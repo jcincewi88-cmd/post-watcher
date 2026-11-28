@@ -1104,6 +1104,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "XsI2_-GCBPI": {
+    "channel": "Washington Post",
+    "next": "2026-11-28T17:20:38+00:00",
+    "title": "These goats are fighting wildfires by snacking on fire-prone brush",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=XsI2_-GCBPI"
+   },
    "YGMLlWA97MM": {
     "channel": "The Tim Dillon Show",
     "next": "2026-11-28T17:20:38+00:00",
@@ -15859,6 +15866,11 @@
   "first_seen": "2026-11-24T22:50:25+00:00",
   "source": "yt-transcripts",
   "title": "Cathie Wood Sells ETH and Solana \ud83d\udcc9 Loads Up on $ANT"
+ },
+ "ytv:XsI2_-GCBPI": {
+  "first_seen": "2026-11-28T17:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "These goats are fighting wildfires by snacking on fire-prone brush"
  },
  "ytv:Xw1a3Lza5I0": {
   "first_seen": "2026-11-25T20:25:28+00:00",
