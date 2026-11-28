@@ -1104,13 +1104,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "8ls7atYLKTI": {
-    "channel": "Fox Business",
-    "next": "2026-11-28T19:30:28+00:00",
-    "title": "SMALL BUSINESS SATURDAY: Former Army Ranger URGES shoppers to buy local and check product origins",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=8ls7atYLKTI"
-   },
    "R5wjFC-S24Y": {
     "channel": "Shawn Ryan Show",
     "next": "2026-11-28T19:40:28+00:00",
@@ -1132,19 +1125,19 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=YGMLlWA97MM"
    },
+   "n7Cq8VVYKkg": {
+    "channel": "Guardian News",
+    "next": "2026-11-28T19:45:19+00:00",
+    "title": "\u00a375,000 worth of tarantulas, scorpions and centipedes found in travellers' luggage",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=n7Cq8VVYKkg"
+   },
    "p_TjtBrGa7w": {
     "channel": "Guardian News",
     "next": "2026-11-28T21:05:36+00:00",
     "title": "Anti-government protesters in Albania hurl firecrackers at police",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=p_TjtBrGa7w"
-   },
-   "xB95ysK7E9Y": {
-    "channel": "Fox Business",
-    "next": "2026-11-28T19:30:28+00:00",
-    "title": "Chang: Clearly there's been a COMPROMISE of national security #shorts",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=xB95ysK7E9Y"
    }
   }
  },
@@ -17507,6 +17500,11 @@
   "first_seen": "2026-11-25T22:15:32+00:00",
   "source": "yt-transcripts",
   "title": "What happens when you let #robots run your life for a day? #AI #tech #AIrobots #robotics"
+ },
+ "ytv:n7Cq8VVYKkg": {
+  "first_seen": "2026-11-28T19:35:19+00:00",
+  "source": "yt-transcripts",
+  "title": "\u00a375,000 worth of tarantulas, scorpions and centipedes found in travellers' luggage"
  },
  "ytv:n8MAQUqh-c4": {
   "first_seen": "2026-11-26T01:05:28+00:00",
