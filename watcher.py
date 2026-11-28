@@ -93,6 +93,8 @@ YT_CHANNELS = [
     ("Saturday Night Live", "UCqFzWxSCi39LnW1JKFR3efg"),
     ("Danny Jones", "UCbtV5L8TVB0zQ9khThGApLw"),
     ("Jimmy Kimmel Live", "UCa6vGFO9ty8v5KZJXQxdhaw"),
+    ("C-SPAN", "UCb--64Gl51jIEVE-GLDAVTg"),
+    ("Right Side Broadcasting Network", "UCHqC-yWZ1kri4YzwRSt6RGQ"),
 ]
 
 # Each source: key, alert label, kind, url, options.
