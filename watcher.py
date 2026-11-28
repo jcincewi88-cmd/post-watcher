@@ -95,6 +95,7 @@ YT_CHANNELS = [
     ("Jimmy Kimmel Live", "UCa6vGFO9ty8v5KZJXQxdhaw"),
     ("C-SPAN", "UCb--64Gl51jIEVE-GLDAVTg"),
     ("Right Side Broadcasting Network", "UCHqC-yWZ1kri4YzwRSt6RGQ"),
+    ("LiveNOW from FOX", "UCJg9wBPyKMNA5sRDnvzmkdg"),
 ]
 
 # Each source: key, alert label, kind, url, options.
