@@ -1106,16 +1106,16 @@
   "yt_pending": {
    "YGMLlWA97MM": {
     "channel": "The Tim Dillon Show",
-    "next": "2026-11-28T16:15:24+00:00",
+    "next": "2026-11-28T16:35:31+00:00",
     "title": "Boomers, Waymos, and The Return of Jensen Huang | The Tim Dillon Show #523",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=YGMLlWA97MM"
    },
    "p_TjtBrGa7w": {
     "channel": "Guardian News",
-    "next": "2026-11-28T16:15:25+00:00",
+    "next": "2026-11-28T16:55:31+00:00",
     "title": "Anti-government protesters in Albania hurl firecrackers at police",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=p_TjtBrGa7w"
    }
   }
@@ -13780,6 +13780,11 @@
   "source": "yt-transcripts",
   "title": "The Making of Confession"
  },
+ "ytv:DMp4Alm3qH8": {
+  "first_seen": "2026-11-28T16:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Ian Tells WILD Story of How His Parents Met in a MENTAL HOSPITAL"
+ },
  "ytv:DReQ9DJBKfo": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -15584,6 +15589,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Social Media is HARDER than Corporate \ud83e\udd2f\ud83d\udd25"
+ },
+ "ytv:V7suUXOzxuE": {
+  "first_seen": "2026-11-28T16:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Gavin Newsom Wants to Champion Serial Killers\""
  },
  "ytv:VLEYkbmScIo": {
   "first_seen": "2026-11-23T22:30:30+00:00",
