@@ -1104,11 +1104,18 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "8ls7atYLKTI": {
+    "channel": "Fox Business",
+    "next": "2026-11-28T19:30:28+00:00",
+    "title": "SMALL BUSINESS SATURDAY: Former Army Ranger URGES shoppers to buy local and check product origins",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=8ls7atYLKTI"
+   },
    "R5wjFC-S24Y": {
     "channel": "Shawn Ryan Show",
-    "next": "2026-11-28T19:20:25+00:00",
+    "next": "2026-11-28T19:40:28+00:00",
     "title": "Iowa Isn't the Only Place With Lead in the Water. \ud83d\ude33",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=R5wjFC-S24Y"
    },
    "XsI2_-GCBPI": {
@@ -1131,6 +1138,13 @@
     "title": "Anti-government protesters in Albania hurl firecrackers at police",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=p_TjtBrGa7w"
+   },
+   "xB95ysK7E9Y": {
+    "channel": "Fox Business",
+    "next": "2026-11-28T19:30:28+00:00",
+    "title": "Chang: Clearly there's been a COMPROMISE of national security #shorts",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=xB95ysK7E9Y"
    }
   }
  },
@@ -13389,6 +13403,11 @@
   "source": "yt-transcripts",
   "title": "MACV-SOG Operator's Most Haunting Memory \ud83d\ude14"
  },
+ "ytv:8ls7atYLKTI": {
+  "first_seen": "2026-11-28T19:20:28+00:00",
+  "source": "yt-transcripts",
+  "title": "SMALL BUSINESS SATURDAY: Former Army Ranger URGES shoppers to buy local and check product origins"
+ },
  "ytv:8mRH0KXTBPY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -18453,6 +18472,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Bessent says Trump administration has \"been in touch\" with Nvidia leadership but still needs answers"
+ },
+ "ytv:xB95ysK7E9Y": {
+  "first_seen": "2026-11-28T19:20:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Chang: Clearly there's been a COMPROMISE of national security #shorts"
  },
  "ytv:xCgNgRE7j5c": {
   "first_seen": "2026-11-25T01:50:23+00:00",
