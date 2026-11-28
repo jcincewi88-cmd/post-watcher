@@ -1123,9 +1123,9 @@
    },
    "vg12dbxc5zA": {
     "channel": "Washington Post",
-    "next": "2026-11-28T23:20:30+00:00",
+    "next": "2026-11-28T23:45:21+00:00",
     "title": "Couple gets married on top of cable car",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=vg12dbxc5zA"
    }
   }
@@ -15794,6 +15794,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Schumer REJECTED By Allies, Slotkin DEFECTS"
+ },
+ "ytv:V_pFnhwqk9s": {
+  "first_seen": "2026-11-28T23:25:21+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018BUY NOW OR BUY YESTERDAY\u2019: Real estate expert urges buyers to act"
  },
  "ytv:VhgX1QrS1y0": {
   "first_seen": "2026-11-28T16:20:27+00:00",
