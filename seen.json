@@ -1104,6 +1104,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "R5wjFC-S24Y": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-11-28T19:20:25+00:00",
+    "title": "Iowa Isn't the Only Place With Lead in the Water. \ud83d\ude33",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=R5wjFC-S24Y"
+   },
    "XsI2_-GCBPI": {
     "channel": "Washington Post",
     "next": "2026-11-28T19:50:44+00:00",
@@ -15217,6 +15224,11 @@
   "source": "yt-transcripts",
   "title": "carnival conspiracy \u26f9\ud83c\udffe"
  },
+ "ytv:R5wjFC-S24Y": {
+  "first_seen": "2026-11-28T19:10:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Iowa Isn't the Only Place With Lead in the Water. \ud83d\ude33"
+ },
  "ytv:R95yrNODsIY": {
   "first_seen": "2026-11-24T03:40:27+00:00",
   "source": "yt-transcripts",
@@ -16746,6 +16758,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "First Lady Melania Trump welcomes official 2026 White House Christmas Tree is HERE"
+ },
+ "ytv:fLczdU1VDmo": {
+  "first_seen": "2026-11-28T19:10:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Ian Made BIG MONEY Making Commercials in the 2000s"
  },
  "ytv:fNngsUm9myk": {
   "first_seen": "2026-11-23T22:30:30+00:00",
