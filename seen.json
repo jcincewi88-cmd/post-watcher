@@ -1103,15 +1103,7 @@
    "UCwWhs_6x42TyRM4Wstoq8HA",
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
-  "yt_pending": {
-   "3teCJO-xyqo": {
-    "channel": "CoinDesk",
-    "next": "2026-11-28T14:10:32+00:00",
-    "title": "CoinDesk Live at Binance Blockchain Week Day 1",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=3teCJO-xyqo"
-   }
-  }
+  "yt_pending": {}
  },
  "http://karpathy.github.io/2015/11/14/ai/": {
   "first_seen": "2026-11-21T02:20:18+00:00",
