@@ -1107,6 +1107,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "2QH7N6cJ5Qo": {
+    "channel": "Business Insider",
+    "next": "2026-11-29T14:20:25+00:00",
+    "title": "How Japan Turns Toxic Plants Into 'Miracle Noodles'",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=2QH7N6cJ5Qo"
+   },
    "6aEKgJxPryA": {
     "channel": "LiveNOW from FOX",
     "next": "2026-11-29T14:15:22+00:00",
@@ -12739,6 +12746,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "How pensions ate the state | FT #shorts"
+ },
+ "ytv:2QH7N6cJ5Qo": {
+  "first_seen": "2026-11-29T14:10:25+00:00",
+  "source": "yt-transcripts",
+  "title": "How Japan Turns Toxic Plants Into 'Miracle Noodles'"
  },
  "ytv:2StIv1cRB9c": {
   "first_seen": "2026-11-25T23:15:29+00:00",
