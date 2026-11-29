@@ -1116,9 +1116,9 @@
    },
    "6aEKgJxPryA": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-11-29T15:35:32+00:00",
+    "next": "2026-11-29T18:20:26+00:00",
     "title": "TOP STORIES: California earthquake aftermath, post-Thanksgiving travel, Mideast latest",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=6aEKgJxPryA"
    },
    "b-SMYAIGOpw": {
@@ -14259,6 +14259,11 @@
   "first_seen": "2026-11-27T21:10:32+00:00",
   "source": "yt-transcripts",
   "title": "The Flight Medic Who Says He Met Jesus After a 140 MPH Bird Strike"
+ },
+ "ytv:GacGWcyg5rE": {
+  "first_seen": "2026-11-29T15:40:26+00:00",
+  "source": "yt-transcripts",
+  "title": "3 killed, 2 injured after shooting in Florida bar parking lot"
  },
  "ytv:GbwGP-HxibY": {
   "first_seen": "2026-11-24T01:35:19+00:00",
