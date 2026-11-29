@@ -1109,9 +1109,9 @@
   "yt_pending": {
    "2QH7N6cJ5Qo": {
     "channel": "Business Insider",
-    "next": "2026-11-29T15:20:25+00:00",
+    "next": "2026-11-29T16:40:35+00:00",
     "title": "How Japan Turns Toxic Plants Into 'Miracle Noodles'",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=2QH7N6cJ5Qo"
    },
    "6aEKgJxPryA": {
@@ -13805,6 +13805,11 @@
   "source": "yt-transcripts",
   "title": "British man swims across Strait of Hormuz, passing burning ships"
  },
+ "ytv:CcKx-PsP2os": {
+  "first_seen": "2026-11-29T15:20:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Gen Keane: Trump is going to FINISH this ONCE AND FOR ALL | Foreign Policy Highlights"
+ },
  "ytv:Cf1hlIU6aTA": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -16389,6 +16394,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang resigns as Nvidia CEO: what it means for the \u201cAI bubble\u201d | The Economist"
+ },
+ "ytv:_8LjwQM62vg": {
+  "first_seen": "2026-11-29T15:20:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Here's how I bring in $135K/year buying abandoned storage units"
  },
  "ytv:_9W8vHOEBeo": {
   "first_seen": "2026-11-28T20:10:23+00:00",
