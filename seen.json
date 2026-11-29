@@ -1116,9 +1116,9 @@
    },
    "6aEKgJxPryA": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-11-29T14:15:22+00:00",
+    "next": "2026-11-29T15:35:32+00:00",
     "title": "TOP STORIES: California earthquake aftermath, post-Thanksgiving travel, Mideast latest",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=6aEKgJxPryA"
    },
    "MM8nz-3T6Vw": {
@@ -17051,6 +17051,11 @@
   "first_seen": "2026-11-25T17:30:35+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Is Back and Stocks Are Bouncing. Will This Rally Continue?"
+ },
+ "ytv:fSOBNJukBEU": {
+  "first_seen": "2026-11-29T14:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "AAA: Post-Thanksgiving travel rush peaks Sunday"
  },
  "ytv:fW9EL9Al_k0": {
   "first_seen": "2026-11-24T21:35:19+00:00",
