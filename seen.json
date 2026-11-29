@@ -1114,12 +1114,12 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=MM8nz-3T6Vw"
    },
-   "vg12dbxc5zA": {
-    "channel": "Washington Post",
-    "next": "2026-11-29T09:55:45+00:00",
-    "title": "Couple gets married on top of cable car",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=vg12dbxc5zA"
+   "b-SMYAIGOpw": {
+    "channel": "Guardian News",
+    "next": "2026-11-29T10:10:38+00:00",
+    "title": "The Guardian speaks to voters as Spain heads to the polls",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=b-SMYAIGOpw"
    }
   }
  },
@@ -16547,6 +16547,11 @@
   "first_seen": "2026-11-25T16:20:26+00:00",
   "source": "yt-transcripts",
   "title": "Dan Ives: Why China Market Access Is the Biggest Threat to Tech"
+ },
+ "ytv:b-SMYAIGOpw": {
+  "first_seen": "2026-11-29T10:00:38+00:00",
+  "source": "yt-transcripts",
+  "title": "The Guardian speaks to voters as Spain heads to the polls"
  },
  "ytv:b1zUvYVXYac": {
   "first_seen": "2026-11-24T01:35:19+00:00",
