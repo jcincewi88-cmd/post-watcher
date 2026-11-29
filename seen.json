@@ -1121,6 +1121,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=6aEKgJxPryA"
    },
+   "P-qzbrnRF-Y": {
+    "channel": "Face the Nation",
+    "next": "2026-11-29T18:35:37+00:00",
+    "title": "Face the Nation: Fitzpatrick, Cohen, McDonagh",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=P-qzbrnRF-Y"
+   },
    "b-SMYAIGOpw": {
     "channel": "Guardian News",
     "next": "2026-11-29T20:45:26+00:00",
@@ -12852,6 +12859,11 @@
   "source": "yt-transcripts",
   "title": "5 0 magnitude earthquake felt in Los Angeles area"
  },
+ "ytv:3MUBLhWdBro": {
+  "first_seen": "2026-11-29T18:25:37+00:00",
+  "source": "yt-transcripts",
+  "title": "AI ate math"
+ },
  "ytv:3NfvFtEfYwQ": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -15181,6 +15193,11 @@
   "first_seen": "2026-11-24T15:35:27+00:00",
   "source": "yt-transcripts",
   "title": "WATCH LIVE: Trump and first lady host annual Thanksgiving turkey pardoning"
+ },
+ "ytv:P-qzbrnRF-Y": {
+  "first_seen": "2026-11-29T18:25:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Face the Nation: Fitzpatrick, Cohen, McDonagh"
  },
  "ytv:P0R2K4-6Wgo": {
   "first_seen": "2026-11-23T22:30:30+00:00",
