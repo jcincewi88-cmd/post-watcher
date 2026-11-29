@@ -1121,13 +1121,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=6aEKgJxPryA"
    },
-   "_fHvQIpGvF4": {
-    "channel": "Face the Nation",
-    "next": "2026-11-29T19:15:27+00:00",
-    "title": "Feeding America CEO says demand at food banks is \"even greater than during the pandemic\"",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=_fHvQIpGvF4"
-   },
    "b-SMYAIGOpw": {
     "channel": "Guardian News",
     "next": "2026-11-29T20:45:26+00:00",
@@ -1141,13 +1134,6 @@
     "title": "LIVE Providence Baptist Church on RSBN- Sunday Morning Worship 11/29/26",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=gOc_ZTBo8ws"
-   },
-   "qEYfAfwr1oI": {
-    "channel": "Face the Nation",
-    "next": "2026-11-29T19:15:27+00:00",
-    "title": "Kevin Hassett says AI boom is a \"much, much different situation\" than dotcom bubble",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=qEYfAfwr1oI"
    }
   }
  },
@@ -12991,6 +12977,11 @@
   "source": "yt-transcripts",
   "title": "The Man Who Predicted The Last Crash WARNS A Recession Starts If These 2 Fail! | Steve Eisman"
  },
+ "ytv:4XVIaiVXxRg": {
+  "first_seen": "2026-11-29T19:15:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Meet Marco Glennwald III, the naming expert who the president hired but never f**king listens to"
+ },
  "ytv:4XjqOxsqjLk": {
   "first_seen": "2026-11-25T18:25:27+00:00",
   "source": "yt-transcripts",
@@ -14020,6 +14011,11 @@
   "first_seen": "2026-11-26T19:00:51+00:00",
   "source": "yt-transcripts",
   "title": "Proof Giants Were Real?! \ud83e\udd2f"
+ },
+ "ytv:EHJMtwcxS7Y": {
+  "first_seen": "2026-11-29T19:15:28+00:00",
+  "source": "yt-transcripts",
+  "title": "They Set Off a Nuke and Never Warned Anyone \ud83d\ude33"
  },
  "ytv:EM0PDXPC4dc": {
   "first_seen": "2026-11-23T22:30:30+00:00",
