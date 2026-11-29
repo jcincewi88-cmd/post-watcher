@@ -1123,9 +1123,9 @@
    },
    "b-SMYAIGOpw": {
     "channel": "Guardian News",
-    "next": "2026-11-29T15:25:21+00:00",
+    "next": "2026-11-29T20:45:26+00:00",
     "title": "The Guardian speaks to voters as Spain heads to the polls",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=b-SMYAIGOpw"
    }
   }
@@ -15614,6 +15614,11 @@
   "first_seen": "2026-11-24T13:20:33+00:00",
   "source": "yt-transcripts",
   "title": "Hamish Falconer and Ed Miliband appear before select committee \u2013 watch live"
+ },
+ "ytv:TAmDEqhNr_g": {
+  "first_seen": "2026-11-29T15:25:26+00:00",
+  "source": "yt-transcripts",
+  "title": "How Wonder is expanding quickly and leaning into automation as it mulls IPO"
  },
  "ytv:TBMxRk4ateI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
