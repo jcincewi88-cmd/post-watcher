@@ -1127,6 +1127,13 @@
     "title": "The Guardian speaks to voters as Spain heads to the polls",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=b-SMYAIGOpw"
+   },
+   "xWhAuc2bBRU": {
+    "channel": "Face the Nation",
+    "next": "2026-11-29T17:15:34+00:00",
+    "title": "Van Hollen says there's not \"big disagreement on the first 100 days\" between him and Schumer",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=xWhAuc2bBRU"
    }
   }
  },
@@ -18904,6 +18911,11 @@
   "first_seen": "2026-11-24T00:05:28+00:00",
   "source": "yt-transcripts",
   "title": "'TREMENDOUS TAX': Trump LEVIES THREAT to companies regarding overseas data centers"
+ },
+ "ytv:xWhAuc2bBRU": {
+  "first_seen": "2026-11-29T17:05:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Van Hollen says there's not \"big disagreement on the first 100 days\" between him and Schumer"
  },
  "ytv:xXzeGLP_Abg": {
   "first_seen": "2026-11-24T01:35:19+00:00",
