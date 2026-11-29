@@ -1107,6 +1107,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "6aEKgJxPryA": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-11-29T13:10:30+00:00",
+    "title": "TOP STORIES: California earthquake aftermath, post-Thanksgiving travel, Mideast latest",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=6aEKgJxPryA"
+   },
    "MM8nz-3T6Vw": {
     "channel": "CoinDesk",
     "next": "2026-11-29T14:20:31+00:00",
@@ -13177,6 +13184,11 @@
   "first_seen": "2026-11-25T12:50:22+00:00",
   "source": "yt-transcripts",
   "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
+ },
+ "ytv:6aEKgJxPryA": {
+  "first_seen": "2026-11-29T13:00:30+00:00",
+  "source": "yt-transcripts",
+  "title": "TOP STORIES: California earthquake aftermath, post-Thanksgiving travel, Mideast latest"
  },
  "ytv:6d_JO9A9-A8": {
   "first_seen": "2026-11-26T01:40:25+00:00",
