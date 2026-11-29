@@ -1121,6 +1121,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=6aEKgJxPryA"
    },
+   "_fHvQIpGvF4": {
+    "channel": "Face the Nation",
+    "next": "2026-11-29T19:15:27+00:00",
+    "title": "Feeding America CEO says demand at food banks is \"even greater than during the pandemic\"",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=_fHvQIpGvF4"
+   },
    "b-SMYAIGOpw": {
     "channel": "Guardian News",
     "next": "2026-11-29T20:45:26+00:00",
@@ -1134,6 +1141,13 @@
     "title": "LIVE Providence Baptist Church on RSBN- Sunday Morning Worship 11/29/26",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=gOc_ZTBo8ws"
+   },
+   "qEYfAfwr1oI": {
+    "channel": "Face the Nation",
+    "next": "2026-11-29T19:15:27+00:00",
+    "title": "Kevin Hassett says AI boom is a \"much, much different situation\" than dotcom bubble",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=qEYfAfwr1oI"
    }
   }
  },
@@ -16507,6 +16521,11 @@
   "source": "yt-transcripts",
   "title": "Tucker Destroys Kratom Salesman Markwayne Mullin"
  },
+ "ytv:_fHvQIpGvF4": {
+  "first_seen": "2026-11-29T19:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Feeding America CEO says demand at food banks is \"even greater than during the pandemic\""
+ },
  "ytv:_fRU62sY7ew": {
   "first_seen": "2026-11-26T13:00:38+00:00",
   "source": "yt-transcripts",
@@ -18186,6 +18205,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Shane Smith Speaks to Aaron Parnas from Moscow"
+ },
+ "ytv:qEYfAfwr1oI": {
+  "first_seen": "2026-11-29T19:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Kevin Hassett says AI boom is a \"much, much different situation\" than dotcom bubble"
  },
  "ytv:qFynpe177w4": {
   "first_seen": "2026-11-28T17:15:30+00:00",
