@@ -1121,13 +1121,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=6aEKgJxPryA"
    },
-   "WreBBgXz6gc": {
-    "channel": "Washington Post",
-    "next": "2026-11-29T20:15:22+00:00",
-    "title": "Never let that flame die\u2019: Breanna Stewart\u2019s advices to women in male-dominated industries",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=WreBBgXz6gc"
-   },
    "b-SMYAIGOpw": {
     "channel": "Guardian News",
     "next": "2026-11-29T20:45:26+00:00",
@@ -16391,6 +16384,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Ben Shapiro Braves the Internet So You Don't Have To"
+ },
+ "ytv:ZQ62PSCCYw4": {
+  "first_seen": "2026-11-29T20:15:37+00:00",
+  "source": "yt-transcripts",
+  "title": "How this 25-year-old bought his $465K apartment in Oslo, Norway. #thepaycheck #costofliving"
  },
  "ytv:ZTDC4QmIpJc": {
   "first_seen": "2026-11-28T22:30:28+00:00",
