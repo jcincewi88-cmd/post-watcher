@@ -1107,6 +1107,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "DQujEFxAYbk": {
+    "channel": "C-SPAN",
+    "next": "2026-11-29T05:35:26+00:00",
+    "title": "Mike Love on the Enviornment",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=DQujEFxAYbk"
+   },
    "MM8nz-3T6Vw": {
     "channel": "CoinDesk",
     "next": "2026-11-29T06:10:39+00:00",
@@ -13884,6 +13891,11 @@
   "first_seen": "2026-11-28T16:15:31+00:00",
   "source": "yt-transcripts",
   "title": "Ian Tells WILD Story of How His Parents Met in a MENTAL HOSPITAL"
+ },
+ "ytv:DQujEFxAYbk": {
+  "first_seen": "2026-11-29T05:25:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Mike Love on the Enviornment"
  },
  "ytv:DReQ9DJBKfo": {
   "first_seen": "2026-11-24T01:35:19+00:00",
