@@ -1134,6 +1134,13 @@
     "title": "LIVE Providence Baptist Church on RSBN- Sunday Morning Worship 11/29/26",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=gOc_ZTBo8ws"
+   },
+   "yoOWUOES4lM": {
+    "channel": "Face the Nation",
+    "next": "2026-11-29T18:15:30+00:00",
+    "title": "GOP Rep. Fitzpatrick predicts \"very, very dangerous place\" without international AI guardrails",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=yoOWUOES4lM"
    }
   }
  },
@@ -19071,6 +19078,11 @@
   "first_seen": "2026-11-25T23:45:31+00:00",
   "source": "yt-transcripts",
   "title": "The Moment the Army Detonated Toxic Lead Azide at an Iowa Ammunition Plant"
+ },
+ "ytv:yoOWUOES4lM": {
+  "first_seen": "2026-11-29T18:05:30+00:00",
+  "source": "yt-transcripts",
+  "title": "GOP Rep. Fitzpatrick predicts \"very, very dangerous place\" without international AI guardrails"
  },
  "ytv:ys7q7sI8cHk": {
   "first_seen": "2026-11-25T01:50:23+00:00",
