@@ -1121,6 +1121,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=6aEKgJxPryA"
    },
+   "WreBBgXz6gc": {
+    "channel": "Washington Post",
+    "next": "2026-11-29T20:15:22+00:00",
+    "title": "Never let that flame die\u2019: Breanna Stewart\u2019s advices to women in male-dominated industries",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=WreBBgXz6gc"
+   },
    "b-SMYAIGOpw": {
     "channel": "Guardian News",
     "next": "2026-11-29T20:45:26+00:00",
@@ -16055,6 +16062,11 @@
   "source": "yt-transcripts",
   "title": "Why Is Everything Crashing?"
  },
+ "ytv:WreBBgXz6gc": {
+  "first_seen": "2026-11-29T20:05:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Never let that flame die\u2019: Breanna Stewart\u2019s advices to women in male-dominated industries"
+ },
  "ytv:WxdtNIzqmro": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -16064,6 +16076,11 @@
   "first_seen": "2026-11-29T17:20:39+00:00",
   "source": "yt-transcripts",
   "title": "'EVEN BIGGER': Jensen Huang\u2019s value goes BEYOND $1 trillion #shorts"
+ },
+ "ytv:X2CxTQaiqD8": {
+  "first_seen": "2026-11-29T20:05:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Jimmy Buffett Scribbled This On a Napkin & Became a Billionaire."
  },
  "ytv:X7HaegPAusg": {
   "first_seen": "2026-11-24T17:35:23+00:00",
