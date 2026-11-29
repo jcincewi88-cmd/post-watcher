@@ -1120,6 +1120,13 @@
     "title": "TOP STORIES: California earthquake aftermath, post-Thanksgiving travel, Mideast latest",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=6aEKgJxPryA"
+   },
+   "T_FFvELkzdQ": {
+    "channel": "Washington Post",
+    "next": "2026-11-29T23:20:31+00:00",
+    "title": "Police discover cannabis farm hidden beneath children\u2019s playground",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=T_FFvELkzdQ"
    }
   }
  },
@@ -15717,6 +15724,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Nelk Boys on Trump Renaming Lake Ontario and Talk GTA6 Release!"
+ },
+ "ytv:T_FFvELkzdQ": {
+  "first_seen": "2026-11-29T23:10:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Police discover cannabis farm hidden beneath children\u2019s playground"
  },
  "ytv:TcIFuEiJgmc": {
   "first_seen": "2026-11-28T22:30:28+00:00",
