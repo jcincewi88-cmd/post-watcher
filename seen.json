@@ -1123,9 +1123,9 @@
    },
    "4qV0XYl4k4g": {
     "channel": "The White House",
-    "next": "2026-11-30T14:55:30+00:00",
+    "next": "2026-11-30T15:40:32+00:00",
     "title": "White House Christmas 2026: America in Bloom",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=4qV0XYl4k4g"
    },
    "A2z9dwvzLDw": {
@@ -1162,13 +1162,6 @@
     "title": "Andy Burnham defends his government's record at parliamentary liaison committee \u2013 watch live",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=T1IWPtiKAV0"
-   },
-   "_x_42MR4ij4": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-11-30T14:55:25+00:00",
-    "title": "President Trump Speaks With Press Following Busy Thanksgiving Trip - 11/29/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=_x_42MR4ij4"
    },
    "gNHmZkPKeYQ": {
     "channel": "Right Side Broadcasting Network",
@@ -12452,6 +12445,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "This is What Kids in China See on TikTok \ud83d\ude33"
+ },
+ "ytv:-JVc8KwUqXU": {
+  "first_seen": "2026-11-30T15:00:32+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: President Trump Signs Major Disaster Declaration for Florida - 11/26/26"
  },
  "ytv:-LF_VETy6U8": {
   "first_seen": "2026-11-25T17:30:35+00:00",
