@@ -1107,6 +1107,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "24qPxkNQLUs": {
+    "channel": "Washington Post",
+    "next": "2026-11-30T00:35:20+00:00",
+    "title": "Medieval cathedral floor discovered in Sudan",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=24qPxkNQLUs"
+   },
    "2QH7N6cJ5Qo": {
     "channel": "Business Insider",
     "next": "2026-11-30T00:50:40+00:00",
@@ -12697,6 +12704,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "FULL EVENT: President Trump Delivers Remarks Following Gov. Newsom's Clemency Decisions - 11/23/26"
+ },
+ "ytv:24qPxkNQLUs": {
+  "first_seen": "2026-11-30T00:25:20+00:00",
+  "source": "yt-transcripts",
+  "title": "Medieval cathedral floor discovered in Sudan"
  },
  "ytv:26L-dQjVab4": {
   "first_seen": "2026-11-25T01:50:23+00:00",
