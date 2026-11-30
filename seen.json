@@ -1212,13 +1212,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=gNHmZkPKeYQ"
    },
-   "mXEjCWVXMvc": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-11-30T18:20:38+00:00",
-    "title": "Fort Hood shooter asks judge to halt execution",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=mXEjCWVXMvc"
-   },
    "mwPKsiTyX9A": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-11-30T18:30:30+00:00",
@@ -17273,6 +17266,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "kurt and svetlana\u2019s love story"
+ },
+ "ytv:coDR48NLmzA": {
+  "first_seen": "2026-11-30T18:25:20+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin's Worst Month Since 2022: Is This the Bottom?"
  },
  "ytv:crtNNGpwesw": {
   "first_seen": "2026-11-23T22:30:30+00:00",
