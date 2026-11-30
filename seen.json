@@ -1151,9 +1151,9 @@
    },
    "Rj8Q-YaYZFs": {
     "channel": "Yahoo Finance",
-    "next": "2026-11-30T23:55:32+00:00",
+    "next": "2026-12-01T02:35:32+00:00",
     "title": "ChatGPT launched 4 years ago, Sam Altman says. \ud83e\udd2f",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=Rj8Q-YaYZFs"
    },
    "SqIg5bzUVdU": {
@@ -15582,6 +15582,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Does your \u2018partner\u2019 have an adam\u2019s apple, Steve?"
+ },
+ "ytv:Om35KDLECLw": {
+  "first_seen": "2026-11-30T23:55:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Hotel Chelsea\u2019s longtime manager let artists pay their rent in art instead of cash"
  },
  "ytv:OrKVJX0DhWk": {
   "first_seen": "2026-11-23T22:30:30+00:00",
