@@ -1156,6 +1156,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=O4ETGyfFDgU"
    },
+   "Rj8Q-YaYZFs": {
+    "channel": "Yahoo Finance",
+    "next": "2026-11-30T21:25:39+00:00",
+    "title": "ChatGPT launched 4 years ago, Sam Altman says. \ud83e\udd2f",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Rj8Q-YaYZFs"
+   },
    "SqIg5bzUVdU": {
     "channel": "C-SPAN",
     "next": "2026-11-30T21:25:32+00:00",
@@ -14075,6 +14082,11 @@
   "source": "yt-transcripts",
   "title": "Even Hackers Aren't SAFE From Other Hackers"
  },
+ "ytv:CYIP6VVgyT4": {
+  "first_seen": "2026-11-30T21:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Jensen Huang Heads to Congress. Will It Clear the Air for Nvidia?"
+ },
  "ytv:CYs13p70rwo": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -14850,6 +14862,11 @@
   "source": "yt-transcripts",
   "title": "US woman chased by turkeys days before Thanksgiving"
  },
+ "ytv:I_giAmOv6Sg": {
+  "first_seen": "2026-11-30T21:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Who Should Actually Sign Aaron Rodgers?"
+ },
  "ytv:IaLUjmsJ9Tk": {
   "first_seen": "2026-11-25T23:15:29+00:00",
   "source": "yt-transcripts",
@@ -14929,6 +14946,11 @@
   "first_seen": "2026-11-24T05:05:33+00:00",
   "source": "yt-transcripts",
   "title": "President Trump claims he convinced Nvidia to bring back Jensen Huang"
+ },
+ "ytv:JD6PUhMCwZk": {
+  "first_seen": "2026-11-30T21:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Why your taxes feel like a waste: Acorns CEO Noah Kerner"
  },
  "ytv:JDCmNgZiLL4": {
   "first_seen": "2026-11-24T19:20:22+00:00",
@@ -15964,6 +15986,11 @@
   "first_seen": "2026-11-27T19:20:33+00:00",
   "source": "yt-transcripts",
   "title": "Black Friday expected to draw 126 MILLION shoppers #shorts"
+ },
+ "ytv:Rj8Q-YaYZFs": {
+  "first_seen": "2026-11-30T21:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "ChatGPT launched 4 years ago, Sam Altman says. \ud83e\udd2f"
  },
  "ytv:Rka8paCMWWI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -17654,6 +17681,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Senator Bernie Sanders: Iran Wasn't Trump's Idea. Someone Else Pushed Him Into It!"
+ },
+ "ytv:eplXayhRvMM": {
+  "first_seen": "2026-11-30T21:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Macron says Trump should stay out of French elections"
  },
  "ytv:eql3qxMWq-M": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -19654,6 +19686,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Sleepy Trump Gets Chummy with Putin and Xi & Accomplishes \u201cNothing of Substance\u201d | The Daily Show"
+ },
+ "ytv:wkcC7X8Xsi0": {
+  "first_seen": "2026-11-30T21:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Mossad, NSA\u2026 and Claude?"
  },
  "ytv:wpRf6pd37fc": {
   "first_seen": "2026-11-23T22:30:30+00:00",
