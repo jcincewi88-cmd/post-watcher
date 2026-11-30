@@ -1144,9 +1144,9 @@
    },
    "DuXTKZtRyPU": {
     "channel": "C-SPAN",
-    "next": "2026-11-30T16:35:31+00:00",
+    "next": "2026-11-30T17:20:30+00:00",
     "title": "Transportation Secretary Duffy Testifies on Air Traffic Control System",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=DuXTKZtRyPU"
    },
    "H8v-n_gk6tY": {
@@ -1155,6 +1155,13 @@
     "title": "Spain Swings Right, Trump Crypto Crashes & SpaceX Denies Iran Starlink Report | PBD Podcast #897",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=H8v-n_gk6tY"
+   },
+   "HyKLreLndxY": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-11-30T16:50:30+00:00",
+    "title": "The First Lady Talks with Kids While Making Crafts at White House Winter Event - 11/30/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=HyKLreLndxY"
    },
    "O4ETGyfFDgU": {
     "channel": "Guardian News",
@@ -1165,9 +1172,9 @@
    },
    "SqIg5bzUVdU": {
     "channel": "C-SPAN",
-    "next": "2026-11-30T16:35:31+00:00",
+    "next": "2026-11-30T17:20:30+00:00",
     "title": "FAA Administrator Testifies on New Air Traffic Control",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=SqIg5bzUVdU"
    },
    "T1IWPtiKAV0": {
@@ -1179,9 +1186,9 @@
    },
    "TD6-X-5UNlA": {
     "channel": "The White House",
-    "next": "2026-11-30T16:35:31+00:00",
+    "next": "2026-11-30T17:20:30+00:00",
     "title": "First Lady Melania Trump Welcomes Adopted and Military Children to the White House for Christmas",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=TD6-X-5UNlA"
    },
    "doQN7ir0yeg": {
@@ -14672,6 +14679,11 @@
   "first_seen": "2026-11-25T18:40:25+00:00",
   "source": "yt-transcripts",
   "title": "Cloud of smoke seen after US army detonates bomb-making chemicals in Iowa"
+ },
+ "ytv:HyKLreLndxY": {
+  "first_seen": "2026-11-30T16:40:30+00:00",
+  "source": "yt-transcripts",
+  "title": "The First Lady Talks with Kids While Making Crafts at White House Winter Event - 11/30/26"
  },
  "ytv:HyooCOuxmCk": {
   "first_seen": "2026-11-25T01:50:23+00:00",
