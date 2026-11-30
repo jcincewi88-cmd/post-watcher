@@ -1109,9 +1109,9 @@
   "yt_pending": {
    "4qV0XYl4k4g": {
     "channel": "The White House",
-    "next": "2026-11-30T19:45:27+00:00",
+    "next": "2026-12-01T01:05:37+00:00",
     "title": "White House Christmas 2026: America in Bloom",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=4qV0XYl4k4g"
    },
    "8uF0y0Rtq9U": {
@@ -16207,6 +16207,11 @@
   "source": "yt-transcripts",
   "title": "Anthropic's IPO: How It Changes Venture | Applied Compute, Bill.com & Mailchimp Acquisitions"
  },
+ "ytv:UGqN8a786ac": {
+  "first_seen": "2026-11-30T19:45:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Does Ruthlessness Actually Work In Business?"
+ },
  "ytv:UPbixF0MU8M": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -19596,6 +19601,11 @@
   "first_seen": "2026-11-26T19:15:40+00:00",
   "source": "yt-transcripts",
   "title": "Consumers look to AI to find best deals ahead of holiday shopping, NRF president says"
+ },
+ "ytv:x42RY8nfO1c": {
+  "first_seen": "2026-11-30T19:45:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Abby Martin DISMANTLES US ARMY Lies On Iowa Lead Explosion"
  },
  "ytv:x9RGaIJz5s4": {
   "first_seen": "2026-11-28T14:25:26+00:00",
