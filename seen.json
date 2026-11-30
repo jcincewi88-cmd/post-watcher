@@ -1144,9 +1144,9 @@
    },
    "H8v-n_gk6tY": {
     "channel": "PBD Podcast",
-    "next": "2026-11-30T14:40:40+00:00",
+    "next": "2026-11-30T16:05:25+00:00",
     "title": "Spain Swings Right, Trump Crypto Crashes & SpaceX Denies Iran Starlink Report | PBD Podcast #897",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=H8v-n_gk6tY"
    },
    "O4ETGyfFDgU": {
@@ -1163,11 +1163,18 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=T1IWPtiKAV0"
    },
+   "_x_42MR4ij4": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-11-30T14:55:25+00:00",
+    "title": "President Trump Speaks With Press Following Busy Thanksgiving Trip - 11/29/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=_x_42MR4ij4"
+   },
    "gNHmZkPKeYQ": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-11-30T14:40:40+00:00",
+    "next": "2026-11-30T16:05:25+00:00",
     "title": "LIVE: First Lady Melania Trump Welcomes Adopted & Military Children to the White House - 11/30/26",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=gNHmZkPKeYQ"
    },
    "nHZILP9hkOk": {
@@ -16780,6 +16787,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Jon Stewart on Unregulated AI & Michael Kosta on Tech Outages and Trump's APEC Nap | The Daily Show"
+ },
+ "ytv:_x_42MR4ij4": {
+  "first_seen": "2026-11-30T14:45:25+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Speaks With Press Following Busy Thanksgiving Trip - 11/29/26"
  },
  "ytv:a2K-AHeZ3o0": {
   "first_seen": "2026-11-23T22:30:30+00:00",
