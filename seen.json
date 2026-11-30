@@ -1123,9 +1123,9 @@
    },
    "4qV0XYl4k4g": {
     "channel": "The White House",
-    "next": "2026-11-30T14:35:22+00:00",
+    "next": "2026-11-30T14:55:30+00:00",
     "title": "White House Christmas 2026: America in Bloom",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=4qV0XYl4k4g"
    },
    "A2z9dwvzLDw": {
@@ -1149,6 +1149,20 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=H8v-n_gk6tY"
    },
+   "O4ETGyfFDgU": {
+    "channel": "Guardian News",
+    "next": "2026-11-30T14:45:30+00:00",
+    "title": "Pedro S\u00e1nchez resigns as leader of Spain\u2019s Socialist party after election loss",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=O4ETGyfFDgU"
+   },
+   "T1IWPtiKAV0": {
+    "channel": "Guardian News",
+    "next": "2026-11-30T14:45:30+00:00",
+    "title": "Andy Burnham defends his government's record at parliamentary liaison committee \u2013 watch live",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=T1IWPtiKAV0"
+   },
    "gNHmZkPKeYQ": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-11-30T14:40:40+00:00",
@@ -1165,9 +1179,9 @@
    },
    "rcyx0JvdLx4": {
     "channel": "Face the Nation",
-    "next": "2026-11-30T14:35:30+00:00",
+    "next": "2026-11-30T15:15:30+00:00",
     "title": "Sen. Chris Van Hollen, Kevin Hassett, more | Face the Nation Full Broadcast - Nov. 29, 2026",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=rcyx0JvdLx4"
    }
   }
@@ -15227,6 +15241,11 @@
   "source": "yt-transcripts",
   "title": "Why WashU\u2019s CIO Is Still Investing in China"
  },
+ "ytv:O4ETGyfFDgU": {
+  "first_seen": "2026-11-30T14:35:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Pedro S\u00e1nchez resigns as leader of Spain\u2019s Socialist party after election loss"
+ },
  "ytv:O5SkYSlU3zE": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -15592,6 +15611,11 @@
   "source": "yt-transcripts",
   "title": "Elizabeth Warren tells us Nvidia and Jensen Huang need to be 'held accountable'"
  },
+ "ytv:Qy3zbJxHPWk": {
+  "first_seen": "2026-11-30T14:35:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Generali CEO on his favourite part of his job: The opportunity of improving the lives of many people"
+ },
  "ytv:QydhA3iVsFQ": {
   "first_seen": "2026-11-24T22:50:25+00:00",
   "source": "yt-transcripts",
@@ -15821,6 +15845,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Democratic governors\u2019 2028 picks"
+ },
+ "ytv:T1IWPtiKAV0": {
+  "first_seen": "2026-11-30T14:35:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Andy Burnham defends his government's record at parliamentary liaison committee \u2013 watch live"
  },
  "ytv:T4ufamhjYRo": {
   "first_seen": "2026-11-24T13:20:33+00:00",
