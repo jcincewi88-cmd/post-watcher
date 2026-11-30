@@ -1107,6 +1107,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "20vIg6qHQdE": {
+    "channel": "Washington Post",
+    "next": "2026-11-30T20:45:29+00:00",
+    "title": "Melania Trump\u2019s holiday decor at the White House features a hologram tree",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=20vIg6qHQdE"
+   },
    "4qV0XYl4k4g": {
     "channel": "The White House",
     "next": "2026-12-01T01:05:37+00:00",
@@ -1221,10 +1228,17 @@
    },
    "pxsDDWHnKis": {
     "channel": "Fox Business",
-    "next": "2026-11-30T20:35:29+00:00",
+    "next": "2026-12-01T01:55:29+00:00",
     "title": "WATCH LIVE: Melania Trump welcomes foster, military children to the White House",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=pxsDDWHnKis"
+   },
+   "qzZYBmJwFuo": {
+    "channel": "Piers Morgan Uncensored",
+    "next": "2026-11-30T20:45:29+00:00",
+    "title": "\u201cIt\u2019s BLOOD LIBEL!\u201d Anti-Israel Ad CENSORED + Spain Far-Right Victory",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=qzZYBmJwFuo"
    },
    "vnsG_XMUwVE": {
     "channel": "Danny Jones",
@@ -12857,6 +12871,11 @@
   "source": "yt-transcripts",
   "title": "The U.S. lost measles-elimination status"
  },
+ "ytv:20vIg6qHQdE": {
+  "first_seen": "2026-11-30T20:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Melania Trump\u2019s holiday decor at the White House features a hologram tree"
+ },
  "ytv:22CcWAfeGLo": {
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
@@ -17622,6 +17641,11 @@
   "source": "yt-transcripts",
   "title": "LIVE: Day One of TPUSA\u2019s AmericaFest Conference - 12/17/26"
  },
+ "ytv:ekWDUVk4958": {
+  "first_seen": "2026-11-30T20:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Is crypto moving past its '90s era? Solana's Anatoly Yakovenko compares it to the early internet"
+ },
  "ytv:el_oC5zPJO0": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -19001,6 +19025,11 @@
   "first_seen": "2026-11-27T17:35:27+00:00",
   "source": "yt-transcripts",
   "title": "Is the PM trading tough questions for TikTok likes? | FT #shorts"
+ },
+ "ytv:qzZYBmJwFuo": {
+  "first_seen": "2026-11-30T20:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cIt\u2019s BLOOD LIBEL!\u201d Anti-Israel Ad CENSORED + Spain Far-Right Victory"
  },
  "ytv:r1HtP0i5QEw": {
   "first_seen": "2026-11-27T18:05:24+00:00",
