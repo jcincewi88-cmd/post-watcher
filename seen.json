@@ -1144,9 +1144,9 @@
    },
    "LtOz162KzKE": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-11-30T19:35:39+00:00",
+    "next": "2026-11-30T21:00:37+00:00",
     "title": "Toriavision with Toria Brooke EP: 019 Ms. United States Michelle Myers",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=LtOz162KzKE"
    },
    "O4ETGyfFDgU": {
@@ -1179,9 +1179,9 @@
    },
    "XA1PNssWrVo": {
     "channel": "C-SPAN",
-    "next": "2026-11-30T19:35:39+00:00",
+    "next": "2026-11-30T21:00:37+00:00",
     "title": "White House Hologram Christmas Tree",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=XA1PNssWrVo"
    },
    "doQN7ir0yeg": {
@@ -1193,9 +1193,9 @@
    },
    "ejgk5qDSPZI": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-11-30T19:35:39+00:00",
+    "next": "2026-11-30T21:00:37+00:00",
     "title": "LIVE: Day One of TPUSA\u2019s AmericaFest Conference - 12/17/26",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=ejgk5qDSPZI"
    },
    "gNHmZkPKeYQ": {
@@ -1225,6 +1225,13 @@
     "title": "WATCH LIVE: Melania Trump welcomes foster, military children to the White House",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=pxsDDWHnKis"
+   },
+   "qUgf0NSuYXQ": {
+    "channel": "Paul Barron Network",
+    "next": "2026-11-30T19:50:37+00:00",
+    "title": "Banks in Danger of Collapse? \ud83d\udcc9 Global Crisis vs Bitcoin",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=qUgf0NSuYXQ"
    },
    "xp2aWSfS_qo": {
     "channel": "Yahoo Finance",
@@ -17625,6 +17632,11 @@
   "source": "yt-transcripts",
   "title": "Down but not out: why ESG investing isn\u2019t going away | FT Rethink"
  },
+ "ytv:fEd-Zo4SooU": {
+  "first_seen": "2026-11-30T19:40:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Why MB&F\u2019s $300K Watches Are More Like Art Than Timepieces | WSJ Coveted"
+ },
  "ytv:fFHjwcRT-tU": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -18894,6 +18906,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "They Want To Livestream An Execution??? \u2620\ufe0f - Tim Dillon"
+ },
+ "ytv:qUgf0NSuYXQ": {
+  "first_seen": "2026-11-30T19:40:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Banks in Danger of Collapse? \ud83d\udcc9 Global Crisis vs Bitcoin"
  },
  "ytv:qaMNDBsD1yo": {
   "first_seen": "2026-11-24T22:45:23+00:00",
