@@ -1151,17 +1151,24 @@
    },
    "O4ETGyfFDgU": {
     "channel": "Guardian News",
-    "next": "2026-11-30T15:10:26+00:00",
+    "next": "2026-11-30T15:50:33+00:00",
     "title": "Pedro S\u00e1nchez resigns as leader of Spain\u2019s Socialist party after election loss",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=O4ETGyfFDgU"
    },
    "T1IWPtiKAV0": {
     "channel": "Guardian News",
-    "next": "2026-11-30T15:10:26+00:00",
+    "next": "2026-11-30T15:50:33+00:00",
     "title": "Andy Burnham defends his government's record at parliamentary liaison committee \u2013 watch live",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=T1IWPtiKAV0"
+   },
+   "doQN7ir0yeg": {
+    "channel": "CoinDesk",
+    "next": "2026-11-30T15:20:33+00:00",
+    "title": "CoinDesk Live at Binance Blockchain Week Day 1 | Replay",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=doQN7ir0yeg"
    },
    "gNHmZkPKeYQ": {
     "channel": "Right Side Broadcasting Network",
@@ -1169,6 +1176,13 @@
     "title": "LIVE: First Lady Melania Trump Welcomes Adopted & Military Children to the White House - 11/30/26",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=gNHmZkPKeYQ"
+   },
+   "iwFT7xz97f0": {
+    "channel": "20VC with Harry Stebbings",
+    "next": "2026-11-30T15:20:33+00:00",
+    "title": "Why an AI Crash Could Be the Best Thing for VC | Why the Mega Platforms Have Won | David Clark",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=iwFT7xz97f0"
    },
    "nHZILP9hkOk": {
     "channel": "Yahoo Finance",
@@ -17206,6 +17220,11 @@
   "source": "yt-transcripts",
   "title": "After 86 days in the NICU, \u2018little miracle\u2019 makes it home in time for Thanksgiving"
  },
+ "ytv:doQN7ir0yeg": {
+  "first_seen": "2026-11-30T15:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "CoinDesk Live at Binance Blockchain Week Day 1 | Replay"
+ },
  "ytv:duqpCH2snqE": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -17715,6 +17734,11 @@
   "first_seen": "2026-11-30T13:00:49+00:00",
   "source": "yt-transcripts",
   "title": "Ethereum\u2019s New Defense Against Smart Contract Exploits"
+ },
+ "ytv:iwFT7xz97f0": {
+  "first_seen": "2026-11-30T15:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Why an AI Crash Could Be the Best Thing for VC | Why the Mega Platforms Have Won | David Clark"
  },
  "ytv:iy0791hzYQI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -19370,6 +19394,11 @@
   "first_seen": "2026-11-28T20:45:21+00:00",
   "source": "yt-transcripts",
   "title": "$6B a year would buy nearly 10% of all XRP"
+ },
+ "ytv:y9yii5yVf_E": {
+  "first_seen": "2026-11-30T15:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Wall Street is watching the bond market"
  },
  "ytv:yANGMVhNiRc": {
   "first_seen": "2026-11-25T01:50:23+00:00",
