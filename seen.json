@@ -1149,13 +1149,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=LtOz162KzKE"
    },
-   "MdIwTcqlqiA": {
-    "channel": "Matt Walsh",
-    "next": "2026-11-30T21:05:30+00:00",
-    "title": "A White Woman Made Mac & Cheese. Black Twitter Lost Its Mind | Ep. 1881",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=MdIwTcqlqiA"
-   },
    "O4ETGyfFDgU": {
     "channel": "Guardian News",
     "next": "2026-12-01T01:20:50+00:00",
@@ -1205,6 +1198,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=gNHmZkPKeYQ"
    },
+   "kXMtKmYjI1I": {
+    "channel": "The Daily Wire",
+    "next": "2026-11-30T21:20:32+00:00",
+    "title": "if it doesn't involve shane gillis or sydney sweeney they dgaf",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=kXMtKmYjI1I"
+   },
    "mwPKsiTyX9A": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-11-30T22:30:43+00:00",
@@ -1225,13 +1225,6 @@
     "title": "WATCH LIVE: Melania Trump welcomes foster, military children to the White House",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=pxsDDWHnKis"
-   },
-   "qzZYBmJwFuo": {
-    "channel": "Piers Morgan Uncensored",
-    "next": "2026-11-30T21:05:50+00:00",
-    "title": "\u201cIt\u2019s BLOOD LIBEL!\u201d Anti-Israel Ad CENSORED + Spain Far-Right Victory",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=qzZYBmJwFuo"
    },
    "xp2aWSfS_qo": {
     "channel": "Yahoo Finance",
@@ -13372,6 +13365,11 @@
   "source": "yt-transcripts",
   "title": "Our Most Compelling Interview of 2026: Dylan Ratigan on How to Save America"
  },
+ "ytv:6LDCUPdJCVo": {
+  "first_seen": "2026-11-30T21:10:32+00:00",
+  "source": "yt-transcripts",
+  "title": "The First Thing That Kills You in a Blackout \ud83d\ude28"
+ },
  "ytv:6OxOt21mcI8": {
   "first_seen": "2026-11-24T22:00:29+00:00",
   "source": "yt-transcripts",
@@ -18271,6 +18269,11 @@
   "first_seen": "2026-11-25T17:30:35+00:00",
   "source": "yt-transcripts",
   "title": "Could AI or BlackRock Kill Bitcoin? #bitcoin #crypto #shorts"
+ },
+ "ytv:kXMtKmYjI1I": {
+  "first_seen": "2026-11-30T21:10:32+00:00",
+  "source": "yt-transcripts",
+  "title": "if it doesn't involve shane gillis or sydney sweeney they dgaf"
  },
  "ytv:kahi_Drg-ks": {
   "first_seen": "2026-11-27T22:10:31+00:00",
