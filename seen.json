@@ -1123,9 +1123,9 @@
    },
    "4qV0XYl4k4g": {
     "channel": "The White House",
-    "next": "2026-11-30T15:40:32+00:00",
+    "next": "2026-11-30T17:05:27+00:00",
     "title": "White House Christmas 2026: America in Bloom",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=4qV0XYl4k4g"
    },
    "A2z9dwvzLDw": {
@@ -1165,9 +1165,9 @@
    },
    "doQN7ir0yeg": {
     "channel": "CoinDesk",
-    "next": "2026-11-30T15:40:36+00:00",
+    "next": "2026-11-30T16:25:27+00:00",
     "title": "CoinDesk Live at Binance Blockchain Week Day 1 | Replay",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=doQN7ir0yeg"
    },
    "gNHmZkPKeYQ": {
@@ -18119,6 +18119,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Charlie Kirk: How Memes Shape Reactions to Violence #shorts"
+ },
+ "ytv:mNDb3RarKCw": {
+  "first_seen": "2026-11-30T15:45:27+00:00",
+  "source": "yt-transcripts",
+  "title": "'NEW REGULATIONS': Mamdani used Black Friday to TARGET Amazon"
  },
  "ytv:mRco3j_4ipI": {
   "first_seen": "2026-11-28T22:30:28+00:00",
