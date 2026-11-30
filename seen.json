@@ -1165,9 +1165,9 @@
    },
    "doQN7ir0yeg": {
     "channel": "CoinDesk",
-    "next": "2026-11-30T15:20:33+00:00",
+    "next": "2026-11-30T15:40:36+00:00",
     "title": "CoinDesk Live at Binance Blockchain Week Day 1 | Replay",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=doQN7ir0yeg"
    },
    "gNHmZkPKeYQ": {
@@ -1177,13 +1177,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=gNHmZkPKeYQ"
    },
-   "iwFT7xz97f0": {
-    "channel": "20VC with Harry Stebbings",
-    "next": "2026-11-30T15:20:33+00:00",
-    "title": "Why an AI Crash Could Be the Best Thing for VC | Why the Mega Platforms Have Won | David Clark",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=iwFT7xz97f0"
-   },
    "nHZILP9hkOk": {
     "channel": "Yahoo Finance",
     "next": "2026-11-30T17:30:26+00:00",
@@ -1191,12 +1184,12 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=nHZILP9hkOk"
    },
-   "rcyx0JvdLx4": {
-    "channel": "Face the Nation",
-    "next": "2026-11-30T15:15:30+00:00",
-    "title": "Sen. Chris Van Hollen, Kevin Hassett, more | Face the Nation Full Broadcast - Nov. 29, 2026",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=rcyx0JvdLx4"
+   "pxsDDWHnKis": {
+    "channel": "Fox Business",
+    "next": "2026-11-30T15:30:36+00:00",
+    "title": "WATCH LIVE: Melania Trump welcomes foster, military children to the White House",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=pxsDDWHnKis"
    }
   }
  },
@@ -15175,6 +15168,11 @@
   "source": "yt-transcripts",
   "title": "COP31 COLLAPSE: Bitter UN fossil fuel dispute breaks out #shorts"
  },
+ "ytv:MpFMwO645MQ": {
+  "first_seen": "2026-11-30T15:20:36+00:00",
+  "source": "yt-transcripts",
+  "title": "SpaceX TORCHES Washington Post over explosive Iran allegations #shorts"
+ },
  "ytv:MqVTEJSLqr0": {
   "first_seen": "2026-11-30T13:15:34+00:00",
   "source": "yt-transcripts",
@@ -18499,6 +18497,11 @@
   "first_seen": "2026-11-29T22:25:25+00:00",
   "source": "yt-transcripts",
   "title": "President Trump answers question on Jensen Huang"
+ },
+ "ytv:pxsDDWHnKis": {
+  "first_seen": "2026-11-30T15:20:36+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: Melania Trump welcomes foster, military children to the White House"
  },
  "ytv:q21TSIP5J5I": {
   "first_seen": "2026-11-27T19:15:38+00:00",
