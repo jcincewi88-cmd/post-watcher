@@ -1107,13 +1107,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "HVteZDOSHZM": {
-    "channel": "Washington Post",
-    "next": "2026-11-30T02:40:21+00:00",
-    "title": "This Dutch cinema uses hypnosis to let viewers relive films anew",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=HVteZDOSHZM"
-   },
    "T_FFvELkzdQ": {
     "channel": "Washington Post",
     "next": "2026-11-30T04:35:28+00:00",
@@ -1123,9 +1116,9 @@
    },
    "Ut6lUzJxesI": {
     "channel": "Guardian News",
-    "next": "2026-11-30T02:40:21+00:00",
+    "next": "2026-11-30T03:20:28+00:00",
     "title": "Spanish PM S\u00e1nchez concedes defeat as rightwing coalition wins election",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=Ut6lUzJxesI"
    }
   }
