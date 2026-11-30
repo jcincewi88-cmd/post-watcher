@@ -1214,10 +1214,17 @@
    },
    "v8-UqJy5NHQ": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-11-30T16:35:29+00:00",
+    "next": "2026-11-30T17:55:30+00:00",
     "title": "Michael Kuenzler Highlights Massive All Family Pharmacy BOGO Sale Ending Today - 11/30/26",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=v8-UqJy5NHQ"
+   },
+   "xp2aWSfS_qo": {
+    "channel": "Yahoo Finance",
+    "next": "2026-11-30T16:45:30+00:00",
+    "title": "Michael Dell says over 90% of the 25 million Trump Accounts he funded remain unclaimed by parents.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=xp2aWSfS_qo"
    }
   }
  },
@@ -15736,6 +15743,11 @@
   "source": "yt-transcripts",
   "title": "'Comedy is Dead!' Bill Maher on Trump, Retirement, Marriage and Why AI is 'An A**hole'"
  },
+ "ytv:RCWQzgvgZlo": {
+  "first_seen": "2026-11-30T16:35:30+00:00",
+  "source": "yt-transcripts",
+  "title": "'NEED TO KNOW': GOP rep discloses KEY question facing Jensen Huang"
+ },
  "ytv:RChSTnLxViM": {
   "first_seen": "2026-11-27T01:10:26+00:00",
   "source": "yt-transcripts",
@@ -19440,6 +19452,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "The \u201cM\u201d Word.. \ud83d\ude05"
+ },
+ "ytv:xp2aWSfS_qo": {
+  "first_seen": "2026-11-30T16:35:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Michael Dell says over 90% of the 25 million Trump Accounts he funded remain unclaimed by parents."
  },
  "ytv:xsJ0SOKS4pg": {
   "first_seen": "2026-11-24T01:35:19+00:00",
