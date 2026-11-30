@@ -1107,12 +1107,26 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "3LW-jJT4yOs": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-11-30T17:45:26+00:00",
+    "title": "Ben Butler Dives into the Florida Flooding Issues Plaguing the State - 11/30/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=3LW-jJT4yOs"
+   },
    "4qV0XYl4k4g": {
     "channel": "The White House",
     "next": "2026-11-30T19:45:27+00:00",
     "title": "White House Christmas 2026: America in Bloom",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=4qV0XYl4k4g"
+   },
+   "8uF0y0Rtq9U": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-11-30T17:45:26+00:00",
+    "title": "FULL EVENT: First Lady Melania Trump Welcomes Adopted & Military Children to White House - 11/30/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=8uF0y0Rtq9U"
    },
    "A2z9dwvzLDw": {
     "channel": "Yahoo Finance",
@@ -12968,6 +12982,11 @@
   "source": "yt-transcripts",
   "title": "5 0 magnitude earthquake felt in Los Angeles area"
  },
+ "ytv:3LW-jJT4yOs": {
+  "first_seen": "2026-11-30T17:35:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Ben Butler Dives into the Florida Flooding Issues Plaguing the State - 11/30/26"
+ },
  "ytv:3MUBLhWdBro": {
   "first_seen": "2026-11-29T18:25:37+00:00",
   "source": "yt-transcripts",
@@ -13637,6 +13656,11 @@
   "first_seen": "2026-11-25T16:20:26+00:00",
   "source": "yt-transcripts",
   "title": "Nelk Boys on Running 7 Marathons in 7 days & GTA 6 Release!"
+ },
+ "ytv:8uF0y0Rtq9U": {
+  "first_seen": "2026-11-30T17:35:26+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: First Lady Melania Trump Welcomes Adopted & Military Children to White House - 11/30/26"
  },
  "ytv:8uXQ3h05QVc": {
   "first_seen": "2026-11-26T23:10:24+00:00",
