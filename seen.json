@@ -1149,6 +1149,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=LtOz162KzKE"
    },
+   "MdIwTcqlqiA": {
+    "channel": "Matt Walsh",
+    "next": "2026-11-30T20:00:43+00:00",
+    "title": "A White Woman Made Mac & Cheese. Black Twitter Lost Its Mind | Ep. 1881",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=MdIwTcqlqiA"
+   },
    "O4ETGyfFDgU": {
     "channel": "Guardian News",
     "next": "2026-11-30T19:55:41+00:00",
@@ -1207,9 +1214,9 @@
    },
    "mwPKsiTyX9A": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-11-30T19:50:36+00:00",
+    "next": "2026-11-30T22:30:43+00:00",
     "title": "Santa Joins Melania Trump & the Children for a Photo and White House Tour - 11/30/26",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=mwPKsiTyX9A"
    },
    "nHZILP9hkOk": {
@@ -1225,13 +1232,6 @@
     "title": "WATCH LIVE: Melania Trump welcomes foster, military children to the White House",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=pxsDDWHnKis"
-   },
-   "qUgf0NSuYXQ": {
-    "channel": "Paul Barron Network",
-    "next": "2026-11-30T19:50:37+00:00",
-    "title": "Banks in Danger of Collapse? \ud83d\udcc9 Global Crisis vs Bitcoin",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=qUgf0NSuYXQ"
    },
    "xp2aWSfS_qo": {
     "channel": "Yahoo Finance",
@@ -15291,6 +15291,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "\"Cops need body cams to DEFEND themselves!\""
+ },
+ "ytv:MdIwTcqlqiA": {
+  "first_seen": "2026-11-30T19:50:43+00:00",
+  "source": "yt-transcripts",
+  "title": "A White Woman Made Mac & Cheese. Black Twitter Lost Its Mind | Ep. 1881"
  },
  "ytv:MdkCjTnyJBw": {
   "first_seen": "2026-11-29T23:20:23+00:00",
