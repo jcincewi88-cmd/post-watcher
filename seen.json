@@ -1121,6 +1121,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=1099Wjnb98U"
    },
+   "4qV0XYl4k4g": {
+    "channel": "The White House",
+    "next": "2026-11-30T14:35:22+00:00",
+    "title": "White House Christmas 2026: America in Bloom",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=4qV0XYl4k4g"
+   },
    "A2z9dwvzLDw": {
     "channel": "Yahoo Finance",
     "next": "2026-11-30T14:45:27+00:00",
@@ -13069,6 +13076,11 @@
   "first_seen": "2026-11-24T16:30:40+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang to Testify Before Senate Over Spy Scandal"
+ },
+ "ytv:4qV0XYl4k4g": {
+  "first_seen": "2026-11-30T14:25:22+00:00",
+  "source": "yt-transcripts",
+  "title": "White House Christmas 2026: America in Bloom"
  },
  "ytv:4r0fwS0QX1Y": {
   "first_seen": "2026-11-24T01:10:26+00:00",
