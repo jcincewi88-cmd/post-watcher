@@ -1107,20 +1107,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "09IY-6oSyCg": {
-    "channel": "Yahoo Finance",
-    "next": "2026-11-30T17:30:26+00:00",
-    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=09IY-6oSyCg"
-   },
-   "1099Wjnb98U": {
-    "channel": "Yahoo Finance",
-    "next": "2026-11-30T17:30:26+00:00",
-    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=1099Wjnb98U"
-   },
    "4qV0XYl4k4g": {
     "channel": "The White House",
     "next": "2026-11-30T19:45:27+00:00",
@@ -1130,17 +1116,10 @@
    },
    "A2z9dwvzLDw": {
     "channel": "Yahoo Finance",
-    "next": "2026-11-30T17:30:26+00:00",
+    "next": "2026-11-30T22:50:28+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=A2z9dwvzLDw"
-   },
-   "BBPRDOg1IOk": {
-    "channel": "Yahoo Finance",
-    "next": "2026-11-30T17:30:26+00:00",
-    "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=BBPRDOg1IOk"
    },
    "DuXTKZtRyPU": {
     "channel": "C-SPAN",
@@ -1214,16 +1193,16 @@
    },
    "mwPKsiTyX9A": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-11-30T17:25:41+00:00",
+    "next": "2026-11-30T17:50:28+00:00",
     "title": "Santa Joins Melania Trump & the Children for a Photo and White House Tour - 11/30/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=mwPKsiTyX9A"
    },
    "nHZILP9hkOk": {
     "channel": "Yahoo Finance",
-    "next": "2026-11-30T17:30:26+00:00",
+    "next": "2026-11-30T22:50:28+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=nHZILP9hkOk"
    },
    "pxsDDWHnKis": {
