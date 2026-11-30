@@ -1107,13 +1107,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "20vIg6qHQdE": {
-    "channel": "Washington Post",
-    "next": "2026-11-30T20:45:29+00:00",
-    "title": "Melania Trump\u2019s holiday decor at the White House features a hologram tree",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=20vIg6qHQdE"
-   },
    "4qV0XYl4k4g": {
     "channel": "The White House",
     "next": "2026-12-01T01:05:37+00:00",
@@ -1235,9 +1228,9 @@
    },
    "qzZYBmJwFuo": {
     "channel": "Piers Morgan Uncensored",
-    "next": "2026-11-30T20:45:29+00:00",
+    "next": "2026-11-30T21:05:50+00:00",
     "title": "\u201cIt\u2019s BLOOD LIBEL!\u201d Anti-Israel Ad CENSORED + Spain Far-Right Victory",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=qzZYBmJwFuo"
    },
    "xp2aWSfS_qo": {
@@ -14784,6 +14777,11 @@
   "source": "yt-transcripts",
   "title": "Cloud of smoke seen after US army detonates bomb-making chemicals in Iowa"
  },
+ "ytv:HxVkSkjrvtA": {
+  "first_seen": "2026-11-30T20:45:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Americans Support Deportations #shorts"
+ },
  "ytv:HyKLreLndxY": {
   "first_seen": "2026-11-30T16:40:30+00:00",
   "source": "yt-transcripts",
@@ -19008,6 +19006,11 @@
   "first_seen": "2026-11-27T16:10:25+00:00",
   "source": "yt-transcripts",
   "title": "U.S. Fertility Rate is CRASHING, Lowest in HISTORY"
+ },
+ "ytv:qwgrJDYY67I": {
+  "first_seen": "2026-11-30T20:45:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Subramanyam slams Lutnick amid Nvidia scandal"
  },
  "ytv:qy4UT7Fq2bU": {
   "first_seen": "2026-11-27T18:10:25+00:00",
