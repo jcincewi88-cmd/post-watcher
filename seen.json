@@ -1135,6 +1135,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=BBPRDOg1IOk"
    },
+   "ivjKcrht9wk": {
+    "channel": "Bankless",
+    "next": "2026-11-30T13:10:49+00:00",
+    "title": "Ethereum\u2019s New Defense Against Smart Contract Exploits",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ivjKcrht9wk"
+   },
    "nHZILP9hkOk": {
     "channel": "Yahoo Finance",
     "next": "2026-11-30T13:20:36+00:00",
@@ -17593,6 +17600,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Matt McCusker's new job"
+ },
+ "ytv:ivjKcrht9wk": {
+  "first_seen": "2026-11-30T13:00:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Ethereum\u2019s New Defense Against Smart Contract Exploits"
  },
  "ytv:iy0791hzYQI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
