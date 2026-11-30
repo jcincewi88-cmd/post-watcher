@@ -1144,9 +1144,9 @@
    },
    "DuXTKZtRyPU": {
     "channel": "C-SPAN",
-    "next": "2026-11-30T16:15:25+00:00",
+    "next": "2026-11-30T16:35:31+00:00",
     "title": "Transportation Secretary Duffy Testifies on Air Traffic Control System",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=DuXTKZtRyPU"
    },
    "H8v-n_gk6tY": {
@@ -1165,9 +1165,9 @@
    },
    "SqIg5bzUVdU": {
     "channel": "C-SPAN",
-    "next": "2026-11-30T16:15:25+00:00",
+    "next": "2026-11-30T16:35:31+00:00",
     "title": "FAA Administrator Testifies on New Air Traffic Control",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=SqIg5bzUVdU"
    },
    "T1IWPtiKAV0": {
@@ -1179,9 +1179,9 @@
    },
    "TD6-X-5UNlA": {
     "channel": "The White House",
-    "next": "2026-11-30T16:15:25+00:00",
+    "next": "2026-11-30T16:35:31+00:00",
     "title": "First Lady Melania Trump Welcomes Adopted and Military Children to the White House for Christmas",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=TD6-X-5UNlA"
    },
    "doQN7ir0yeg": {
@@ -16020,6 +16020,11 @@
   "first_seen": "2026-11-24T22:50:25+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang Returns!\ud83d\ude80Crypto Bear Market Over?"
+ },
+ "ytv:U5GN-IiyHo4": {
+  "first_seen": "2026-11-30T16:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Mac and cheese is racist"
  },
  "ytv:U959KG-3QTU": {
   "first_seen": "2026-11-24T06:20:28+00:00",
