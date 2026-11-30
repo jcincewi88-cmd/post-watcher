@@ -1135,12 +1135,12 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=BBPRDOg1IOk"
    },
-   "ivjKcrht9wk": {
-    "channel": "Bankless",
-    "next": "2026-11-30T13:10:49+00:00",
-    "title": "Ethereum\u2019s New Defense Against Smart Contract Exploits",
+   "H8v-n_gk6tY": {
+    "channel": "PBD Podcast",
+    "next": "2026-11-30T13:25:34+00:00",
+    "title": "Spain Swings Right, Trump Crypto Crashes & SpaceX Denies Iran Starlink Report | PBD Podcast #897",
     "tries": 1,
-    "url": "https://www.youtube.com/watch?v=ivjKcrht9wk"
+    "url": "https://www.youtube.com/watch?v=H8v-n_gk6tY"
    },
    "nHZILP9hkOk": {
     "channel": "Yahoo Finance",
@@ -14416,6 +14416,11 @@
   "source": "yt-transcripts",
   "title": "The U.A.E. Quietly Built Two Bases in Somalia. Now the U.S. Is Eyeing Them."
  },
+ "ytv:H8v-n_gk6tY": {
+  "first_seen": "2026-11-30T13:15:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Spain Swings Right, Trump Crypto Crashes & SpaceX Denies Iran Starlink Report | PBD Podcast #897"
+ },
  "ytv:H9AxUtUmp-U": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -15090,6 +15095,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "COP31 COLLAPSE: Bitter UN fossil fuel dispute breaks out #shorts"
+ },
+ "ytv:MqVTEJSLqr0": {
+  "first_seen": "2026-11-30T13:15:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Male and Female Differences in Memory | Dr. Larry Cahill"
  },
  "ytv:MsRlITVbE80": {
   "first_seen": "2026-11-29T16:05:27+00:00",
