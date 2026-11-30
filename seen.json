@@ -1158,9 +1158,9 @@
    },
    "HyKLreLndxY": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-11-30T16:50:30+00:00",
+    "next": "2026-11-30T17:10:31+00:00",
     "title": "The First Lady Talks with Kids While Making Crafts at White House Winter Event - 11/30/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=HyKLreLndxY"
    },
    "O4ETGyfFDgU": {
@@ -1169,6 +1169,13 @@
     "title": "Pedro S\u00e1nchez resigns as leader of Spain\u2019s Socialist party after election loss",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=O4ETGyfFDgU"
+   },
+   "ONpF2qP4INs": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-11-30T17:00:31+00:00",
+    "title": "FULL EVENT: President Trump & First Lady Call U.S. Service Members on Thanksgiving - 11/26/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ONpF2qP4INs"
    },
    "SqIg5bzUVdU": {
     "channel": "C-SPAN",
@@ -1228,9 +1235,9 @@
    },
    "xp2aWSfS_qo": {
     "channel": "Yahoo Finance",
-    "next": "2026-11-30T16:45:30+00:00",
+    "next": "2026-11-30T17:10:31+00:00",
     "title": "Michael Dell says over 90% of the 25 million Trump Accounts he funded remain unclaimed by parents.",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=xp2aWSfS_qo"
    }
   }
@@ -15374,6 +15381,11 @@
   "first_seen": "2026-11-25T14:20:30+00:00",
   "source": "yt-transcripts",
   "title": "The LOST Art of Disagreeing With People"
+ },
+ "ytv:ONpF2qP4INs": {
+  "first_seen": "2026-11-30T16:50:31+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: President Trump & First Lady Call U.S. Service Members on Thanksgiving - 11/26/26"
  },
  "ytv:OPInvKC5zRc": {
   "first_seen": "2026-11-24T01:35:19+00:00",
