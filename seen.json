@@ -1198,9 +1198,9 @@
    },
    "Vi3HGLpkhIc": {
     "channel": "C-SPAN",
-    "next": "2026-12-01T21:25:23+00:00",
+    "next": "2026-12-01T21:45:25+00:00",
     "title": "White House Holiday Decorations",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Vi3HGLpkhIc"
    },
    "ZQBsvs9_mds": {
@@ -14246,6 +14246,11 @@
   "source": "yt-transcripts",
   "title": "Wes Moore on the AI bubble, Trump and 2028 | The Axios Show"
  },
+ "ytv:B74VACeSDts": {
+  "first_seen": "2026-12-01T21:25:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Kennedy Says He'll Vote to Subpoena Secretary Howard Lutnick"
+ },
  "ytv:BBPRDOg1IOk": {
   "first_seen": "2026-11-30T12:05:21+00:00",
   "source": "yt-transcripts",
@@ -17195,6 +17200,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "What Pornhub Searches Reveal About Human Nature"
+ },
+ "ytv:WDoDW2W925U": {
+  "first_seen": "2026-12-01T21:25:25+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Is the Supreme Court going to choose to arm more killers?\""
  },
  "ytv:WJL2Ta9ZNDg": {
   "first_seen": "2026-11-23T22:30:30+00:00",
