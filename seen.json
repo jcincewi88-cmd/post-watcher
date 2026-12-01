@@ -1128,9 +1128,9 @@
    },
    "8kYU4OZmQas": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-01T15:10:33+00:00",
+    "next": "2026-12-01T15:55:27+00:00",
     "title": "Jensen Huang arrives on Capitol Hill",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=8kYU4OZmQas"
    },
    "AoFw0_5zksc": {
@@ -1142,9 +1142,9 @@
    },
    "BhAzQ703yEI": {
     "channel": "Face the Nation",
-    "next": "2026-12-01T15:10:43+00:00",
+    "next": "2026-12-01T15:35:27+00:00",
     "title": "Watch Live: FAA chief testifies at House hearing as questions remain after rare round stop",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=BhAzQ703yEI"
    },
    "Ei7ABj5tdMQ": {
@@ -1163,9 +1163,9 @@
    },
    "WicfxEVC7ts": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-01T15:10:33+00:00",
+    "next": "2026-12-01T15:55:27+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=WicfxEVC7ts"
    },
    "ZQBsvs9_mds": {
@@ -1184,9 +1184,9 @@
    },
    "fOWMRo0PAps": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-01T15:15:23+00:00",
+    "next": "2026-12-01T15:55:27+00:00",
     "title": "LIVE SOON: FAA hearing amid nationwide ground stop",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=fOWMRo0PAps"
    },
    "kejM28TkVQU": {
@@ -17666,6 +17666,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Jeffrey Epstein\u2019s Brother: \u201cNow We Have Proof That He Didn\u2019t Kill Himself\u201d"
+ },
+ "ytv:cBYsYc_prJg": {
+  "first_seen": "2026-12-01T15:15:27+00:00",
+  "source": "yt-transcripts",
+  "title": "NVIDIA CEO Jensen Huang testifies before congress"
  },
  "ytv:cFTQp3y1qyw": {
   "first_seen": "2026-11-23T22:30:30+00:00",
