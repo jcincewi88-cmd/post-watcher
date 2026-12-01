@@ -1119,6 +1119,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=04LOCR2oWS0"
    },
+   "0UmVAfkvWcg": {
+    "channel": "The White House",
+    "next": "2026-12-01T17:05:35+00:00",
+    "title": "President Trump Participates in a Bilateral Signing Ceremony with the President of Azerbaijan",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=0UmVAfkvWcg"
+   },
    "0_ltgM5N6iY": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-01T16:55:39+00:00",
@@ -1177,10 +1184,17 @@
    },
    "PxjzuT5-QU8": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-01T16:55:35+00:00",
+    "next": "2026-12-01T17:15:35+00:00",
     "title": "President Trump Reacts to Schumer Winning Vote, Space Weapons, & More - 12/01/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=PxjzuT5-QU8"
+   },
+   "SvpFfP5AF8c": {
+    "channel": "The White House",
+    "next": "2026-12-01T17:05:35+00:00",
+    "title": "President Trump Greets the President of the Republic of Azerbaijan",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=SvpFfP5AF8c"
    },
    "TAcnz_T6UoI": {
     "channel": "CoinDesk",
@@ -1203,6 +1217,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=ZQBsvs9_mds"
    },
+   "_dOdLB7_QZo": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-01T17:05:35+00:00",
+    "title": "\"They Stole the Election\": President Trump on Poor Economy After Democrats Stole Election - 12/01/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=_dOdLB7_QZo"
+   },
    "fOWMRo0PAps": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-01T17:15:33+00:00",
@@ -1216,6 +1237,13 @@
     "title": "LIVE NEWS: LA storm watch, Jensen Huang testifies on Capitol Hill, Dem leadership vote & more",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=kejM28TkVQU"
+   },
+   "lA46ZAj4pRk": {
+    "channel": "The White House",
+    "next": "2026-12-01T17:05:35+00:00",
+    "title": "Vice President JD Vance's Remarks in Birmingham, AL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=lA46ZAj4pRk"
    },
    "lYfG9sm68yo": {
     "channel": "Yahoo Finance",
@@ -12750,6 +12778,11 @@
   "source": "yt-transcripts",
   "title": "Terry Bradshaw Wants Aaron Rodgers GONE"
  },
+ "ytv:0UmVAfkvWcg": {
+  "first_seen": "2026-12-01T16:55:35+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Participates in a Bilateral Signing Ceremony with the President of Azerbaijan"
+ },
  "ytv:0VwjZ-uTRQQ": {
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
@@ -16475,6 +16508,11 @@
   "source": "yt-transcripts",
   "title": "FAA Administrator Testifies on New Air Traffic Control"
  },
+ "ytv:SvpFfP5AF8c": {
+  "first_seen": "2026-12-01T16:55:35+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Greets the President of the Republic of Azerbaijan"
+ },
  "ytv:Sw2NvWYKhF8": {
   "first_seen": "2026-11-27T15:10:31+00:00",
   "source": "yt-transcripts",
@@ -17534,6 +17572,11 @@
   "first_seen": "2026-11-24T15:10:28+00:00",
   "source": "yt-transcripts",
   "title": "Why America\u2019s Food Banks Are In Crisis"
+ },
+ "ytv:_dOdLB7_QZo": {
+  "first_seen": "2026-12-01T16:55:35+00:00",
+  "source": "yt-transcripts",
+  "title": "\"They Stole the Election\": President Trump on Poor Economy After Democrats Stole Election - 12/01/26"
  },
  "ytv:_e7oRMEmxgc": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -18920,6 +18963,11 @@
   "source": "yt-transcripts",
   "title": "The price of brisket is going ^ $$$"
  },
+ "ytv:lA46ZAj4pRk": {
+  "first_seen": "2026-12-01T16:55:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Vice President JD Vance's Remarks in Birmingham, AL"
+ },
  "ytv:lC-UhbKM-_w": {
   "first_seen": "2026-11-26T04:10:25+00:00",
   "source": "yt-transcripts",
@@ -19679,6 +19727,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Why Union Voters Shifted Back to Democrats"
+ },
+ "ytv:rDrDC_D1bdY": {
+  "first_seen": "2026-12-01T16:55:35+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Participates in a Colonnade Walk with the President of the Republic of Azerbaijan"
  },
  "ytv:rE-sazAVQVU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
