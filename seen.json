@@ -1147,6 +1147,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=BhAzQ703yEI"
    },
+   "Dvhui0VzJiM": {
+    "channel": "20VC with Harry Stebbings",
+    "next": "2026-12-01T15:55:31+00:00",
+    "title": "Early DPI is just NOISE",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Dvhui0VzJiM"
+   },
    "Ei7ABj5tdMQ": {
     "channel": "Guardian News",
     "next": "2026-12-01T16:45:32+00:00",
@@ -1156,9 +1163,9 @@
    },
    "HHWC2VIOFZc": {
     "channel": "Bankless",
-    "next": "2026-12-01T15:40:35+00:00",
+    "next": "2026-12-01T18:25:31+00:00",
     "title": "Why a Perfectly Correct Smart Contract Can Still Process Stolen Crypto",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=HHWC2VIOFZc"
    },
    "TAcnz_T6UoI": {
@@ -1198,9 +1205,9 @@
    },
    "kejM28TkVQU": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-01T15:40:35+00:00",
+    "next": "2026-12-01T18:25:31+00:00",
     "title": "LIVE NEWS: LA storm watch, Jensen Huang testifies on Capitol Hill, Dem leadership vote & more",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=kejM28TkVQU"
    },
    "lYfG9sm68yo": {
@@ -14388,6 +14395,11 @@
   "first_seen": "2026-11-25T17:30:35+00:00",
   "source": "yt-transcripts",
   "title": "What If Bitcoin Goes Back to 80K?"
+ },
+ "ytv:Dvhui0VzJiM": {
+  "first_seen": "2026-12-01T15:45:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Early DPI is just NOISE"
  },
  "ytv:Dwi_gVb94K8": {
   "first_seen": "2026-11-23T22:30:30+00:00",
