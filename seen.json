@@ -1128,9 +1128,9 @@
    },
    "lYfG9sm68yo": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-01T12:25:22+00:00",
+    "next": "2026-12-01T13:05:27+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=lYfG9sm68yo"
    }
   }
