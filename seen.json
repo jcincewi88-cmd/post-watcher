@@ -1126,6 +1126,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=07yCYRQ8Wzs"
    },
+   "3l_QCazbfdw": {
+    "channel": "Matt Walsh",
+    "next": "2026-12-01T22:35:29+00:00",
+    "title": "She's lying of course",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=3l_QCazbfdw"
+   },
    "75R7DDDjUaY": {
     "channel": "Guardian News",
     "next": "2026-12-01T23:10:30+00:00",
@@ -1163,9 +1170,9 @@
    },
    "H9P6nJvFvwo": {
     "channel": "Guardian News",
-    "next": "2026-12-01T22:20:32+00:00",
+    "next": "2026-12-02T03:45:29+00:00",
     "title": "Russia launches deadly daytime attacks on Kyiv",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=H9P6nJvFvwo"
    },
    "HHWC2VIOFZc": {
@@ -1184,9 +1191,9 @@
    },
    "SvpFfP5AF8c": {
     "channel": "The White House",
-    "next": "2026-12-01T22:20:32+00:00",
+    "next": "2026-12-02T03:45:29+00:00",
     "title": "President Trump Greets the President of the Republic of Azerbaijan",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=SvpFfP5AF8c"
    },
    "TAcnz_T6UoI": {
@@ -1226,9 +1233,9 @@
    },
    "jtkzSRVECCw": {
     "channel": "Guardian News",
-    "next": "2026-12-01T22:20:32+00:00",
+    "next": "2026-12-02T03:45:29+00:00",
     "title": "White House hologram Christmas tree experiences technical difficulties",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=jtkzSRVECCw"
    },
    "kejM28TkVQU": {
@@ -1237,13 +1244,6 @@
     "title": "LIVE NEWS: LA storm watch, Jensen Huang testifies on Capitol Hill, Dem leadership vote & more",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=kejM28TkVQU"
-   },
-   "lA46ZAj4pRk": {
-    "channel": "The White House",
-    "next": "2026-12-01T22:20:32+00:00",
-    "title": "Vice President JD Vance's Remarks in Birmingham, AL",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=lA46ZAj4pRk"
    },
    "lYfG9sm68yo": {
     "channel": "Yahoo Finance",
@@ -1395,6 +1395,11 @@
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "nvidia",
   "title": "AI Is Helping Care Teams Get Patients the Right Care, Sooner"
+ },
+ "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/": {
+  "first_seen": "2026-12-01T22:25:29+00:00",
+  "source": "nvidia",
+  "title": "NVIDIA\u2019s Ian Buck: America\u2019s SI Factories Are Being Built at Home, and Headed to Orbit"
  },
  "https://blogs.nvidia.com/blog/ian-buck-sc26/": {
   "first_seen": "2026-11-21T00:05:17+00:00",
@@ -11906,6 +11911,11 @@
   "source": "sec-press",
   "title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting"
  },
+ "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations": {
+  "first_seen": "2026-12-01T22:25:29+00:00",
+  "source": "sec-press",
+  "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations"
+ },
  "https://www.sec.gov/newsroom/press-releases/2026-93-sec-publishes-updated-market-statistics-highlighting-increase-ipos-proceeds-raised": {
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "sec-press",
@@ -13270,6 +13280,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Richard Wolff CLASHES With Victor Davis Hanson Over China's Economics"
+ },
+ "ytv:3l_QCazbfdw": {
+  "first_seen": "2026-12-01T22:25:29+00:00",
+  "source": "yt-transcripts",
+  "title": "She's lying of course"
  },
  "ytv:3m4ELZJbxkU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -18696,6 +18711,11 @@
   "source": "yt-transcripts",
   "title": "BlackRock\u2019s Bitcoin Bet Is Just Getting Started"
  },
+ "ytv:gC7e3sck6Ko": {
+  "first_seen": "2026-12-01T22:25:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Kennedy says he'd vote to subpoena Lutnick over Nvidia scandal"
+ },
  "ytv:gCT2yPkBK2A": {
   "first_seen": "2026-12-01T20:40:35+00:00",
   "source": "yt-transcripts",
@@ -19420,6 +19440,11 @@
   "first_seen": "2026-11-26T15:15:27+00:00",
   "source": "yt-transcripts",
   "title": "What Democratic control of Congress means for Canada"
+ },
+ "ytv:lcj6jPfuGKY": {
+  "first_seen": "2026-12-01T22:25:29+00:00",
+  "source": "yt-transcripts",
+  "title": "What truly CREATES AI economic value?"
  },
  "ytv:lpGjE2Q0UPI": {
   "first_seen": "2026-11-27T17:10:23+00:00",
@@ -20195,6 +20220,11 @@
   "first_seen": "2026-11-24T22:50:25+00:00",
   "source": "yt-transcripts",
   "title": "NVIDIA Too Little Too Late? \ud83d\udcc9 Recession Fears Grow"
+ },
+ "ytv:rUbPgxJi1vw": {
+  "first_seen": "2026-12-01T22:25:29+00:00",
+  "source": "yt-transcripts",
+  "title": "FAA chief clashes with Democrat over nationwide ground stop"
  },
  "ytv:rX30roug5ic": {
   "first_seen": "2026-11-28T17:15:30+00:00",
