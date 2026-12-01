@@ -1126,6 +1126,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=3l_QCazbfdw"
    },
+   "7-Yv0L2vpz8": {
+    "channel": "Guardian News",
+    "next": "2026-12-01T23:40:40+00:00",
+    "title": "Heavy storms bring dangerous flooding to California",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=7-Yv0L2vpz8"
+   },
    "75R7DDDjUaY": {
     "channel": "Guardian News",
     "next": "2026-12-02T04:35:36+00:00",
@@ -1161,6 +1168,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Ei7ABj5tdMQ"
    },
+   "GhhXjEXTD88": {
+    "channel": "Guardian News",
+    "next": "2026-12-01T23:40:40+00:00",
+    "title": "Man and dog rescued from raging river in California",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=GhhXjEXTD88"
+   },
    "H9P6nJvFvwo": {
     "channel": "Guardian News",
     "next": "2026-12-02T03:45:29+00:00",
@@ -1174,6 +1188,13 @@
     "title": "Why a Perfectly Correct Smart Contract Can Still Process Stolen Crypto",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=HHWC2VIOFZc"
+   },
+   "I6mXAq_usuM": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-01T23:40:40+00:00",
+    "title": "Nvidia CEO Faces Congress, Trump Eyes Cuba & Joe Rogan Loses Top Spot | PBD Podcast #899",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=I6mXAq_usuM"
    },
    "IYDxliBpaQ0": {
     "channel": "C-SPAN",
@@ -1219,9 +1240,9 @@
    },
    "gCT2yPkBK2A": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-01T23:20:46+00:00",
+    "next": "2026-12-02T02:10:40+00:00",
     "title": "WEDNESDAY: Sec. Duffy testifies before Senate Committee on nationwide ground stop",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=gCT2yPkBK2A"
    },
    "jtkzSRVECCw": {
@@ -1376,6 +1397,11 @@
   "first_seen": "2026-12-01T22:30:42+00:00",
   "source": "nvidia",
   "title": "NVIDIA\u2019s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents"
+ },
+ "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/": {
+  "first_seen": "2026-12-01T23:30:40+00:00",
+  "source": "nvidia",
+  "title": "NVIDIA\u2019s Kari Briski: Open Models Are Driving a \u2018Fundamental Shift in Developing and Building Software\u2019"
  },
  "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/": {
   "first_seen": "2026-12-01T10:10:26+00:00",
@@ -13692,6 +13718,11 @@
   "source": "yt-transcripts",
   "title": "Area 51 Raid: What They Don't Want You to Know."
  },
+ "ytv:7-Yv0L2vpz8": {
+  "first_seen": "2026-12-01T23:30:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Heavy storms bring dangerous flooding to California"
+ },
  "ytv:70QEgbeMjT8": {
   "first_seen": "2026-11-26T14:15:23+00:00",
   "source": "yt-transcripts",
@@ -15012,6 +15043,11 @@
   "source": "yt-transcripts",
   "title": "Zelensky and Hungary's Magyar play volleyball"
  },
+ "ytv:GhhXjEXTD88": {
+  "first_seen": "2026-12-01T23:30:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Man and dog rescued from raging river in California"
+ },
  "ytv:GiXy9NZLMfA": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -15286,6 +15322,11 @@
   "first_seen": "2026-11-24T21:05:35+00:00",
   "source": "yt-transcripts",
   "title": "THIS move by Trump was \u2018COMPLETELY UNPRECEDENTED,\u2019 GOP rep says #shorts"
+ },
+ "ytv:I6mXAq_usuM": {
+  "first_seen": "2026-12-01T23:30:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Nvidia CEO Faces Congress, Trump Eyes Cuba & Joe Rogan Loses Top Spot | PBD Podcast #899"
  },
  "ytv:I6ycRUBjT0s": {
   "first_seen": "2026-11-27T14:45:32+00:00",
