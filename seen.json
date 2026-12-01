@@ -1128,9 +1128,9 @@
    },
    "8kYU4OZmQas": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-01T15:55:27+00:00",
+    "next": "2026-12-01T17:15:33+00:00",
     "title": "Jensen Huang arrives on Capitol Hill",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=8kYU4OZmQas"
    },
    "AoFw0_5zksc": {
@@ -1147,13 +1147,6 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=BhAzQ703yEI"
    },
-   "Dvhui0VzJiM": {
-    "channel": "20VC with Harry Stebbings",
-    "next": "2026-12-01T15:55:31+00:00",
-    "title": "Early DPI is just NOISE",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=Dvhui0VzJiM"
-   },
    "Ei7ABj5tdMQ": {
     "channel": "Guardian News",
     "next": "2026-12-01T16:45:32+00:00",
@@ -1168,18 +1161,25 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=HHWC2VIOFZc"
    },
+   "MvK-vFVO5rs": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-01T16:05:33+00:00",
+    "title": "Gov. DeSantis Reveals Massive Holiday Plans to Celebrate Florida's Culture - 11/30/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=MvK-vFVO5rs"
+   },
    "TAcnz_T6UoI": {
     "channel": "CoinDesk",
-    "next": "2026-12-01T15:50:44+00:00",
+    "next": "2026-12-01T16:35:33+00:00",
     "title": "CoinDesk Live at Binance Blockchain Week Day 2 | Replay",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=TAcnz_T6UoI"
    },
    "WicfxEVC7ts": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-01T15:55:27+00:00",
+    "next": "2026-12-01T17:15:33+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=WicfxEVC7ts"
    },
    "ZQBsvs9_mds": {
@@ -1198,9 +1198,9 @@
    },
    "fOWMRo0PAps": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-01T15:55:27+00:00",
+    "next": "2026-12-01T17:15:33+00:00",
     "title": "LIVE SOON: FAA hearing amid nationwide ground stop",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=fOWMRo0PAps"
    },
    "kejM28TkVQU": {
@@ -11711,6 +11711,11 @@
   "source": "cftc-press",
   "title": "CFTC Staff Issues Advisory Concerning the Use of Crypto Assets to Satisfy Financial Resources Requirements"
  },
+ "https://www.cftc.gov/PressRoom/PressReleases/9332-26": {
+  "first_seen": "2026-12-01T15:55:33+00:00",
+  "source": "cftc-press",
+  "title": "CFTC Announces 24/7 Trading Roundtable Participants"
+ },
  "https://www.cftc.gov/PressRoom/SpeechesTestimony/opagunewardena1": {
   "first_seen": "2026-11-25T06:45:34+00:00",
   "source": "cftc-speech",
@@ -15611,6 +15616,11 @@
   "source": "yt-transcripts",
   "title": "Nelk Boys React and Tell All About the Internet Invitational!"
  },
+ "ytv:MvK-vFVO5rs": {
+  "first_seen": "2026-12-01T15:55:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Gov. DeSantis Reveals Massive Holiday Plans to Celebrate Florida's Culture - 11/30/26"
+ },
  "ytv:N1XtjvJxjK0": {
   "first_seen": "2026-12-01T02:05:22+00:00",
   "source": "yt-transcripts",
@@ -17391,6 +17401,11 @@
   "source": "yt-transcripts",
   "title": "Ian's CRAZY Night in Hollywood with Ron Jeremy"
  },
+ "ytv:_IbnkFMw-HM": {
+  "first_seen": "2026-12-01T15:55:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Nvidia's Jensen Huang arrives on Capitol Hill"
+ },
  "ytv:_Kxv6PKYfmQ": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -18430,6 +18445,11 @@
   "first_seen": "2026-12-01T00:15:32+00:00",
   "source": "yt-transcripts",
   "title": "How to REALLY Audit the Government"
+ },
+ "ytv:hpA4xBwmlZA": {
+  "first_seen": "2026-12-01T15:55:33+00:00",
+  "source": "yt-transcripts",
+  "title": "House Speaker Mike Johnson (R-LA) on Nvidia CEO Jensen Huang: \"He's got a lot to answer for.\""
  },
  "ytv:hupzaksP3AU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
