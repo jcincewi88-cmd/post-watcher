@@ -1119,11 +1119,18 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=04LOCR2oWS0"
    },
+   "0_ltgM5N6iY": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-01T16:35:23+00:00",
+    "title": "BREAKING: Schumer elected as next Senate Majority Leader",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=0_ltgM5N6iY"
+   },
    "8NOv9ndauSU": {
     "channel": "Fox Business",
-    "next": "2026-12-01T16:20:43+00:00",
+    "next": "2026-12-01T19:05:23+00:00",
     "title": "WATCH LIVE: Speaker Johnson leads House GOP leadership press conference",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=8NOv9ndauSU"
    },
    "8kYU4OZmQas": {
@@ -12735,6 +12742,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "Supreme Court weighs green cards after asylum loss Monday"
+ },
+ "ytv:0_ltgM5N6iY": {
+  "first_seen": "2026-12-01T16:25:23+00:00",
+  "source": "yt-transcripts",
+  "title": "BREAKING: Schumer elected as next Senate Majority Leader"
  },
  "ytv:0arEf5b7tM0": {
   "first_seen": "2026-11-24T01:35:19+00:00",
