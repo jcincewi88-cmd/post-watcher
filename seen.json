@@ -1203,6 +1203,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=TAcnz_T6UoI"
    },
+   "Vi3HGLpkhIc": {
+    "channel": "C-SPAN",
+    "next": "2026-12-01T21:25:23+00:00",
+    "title": "White House Holiday Decorations",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Vi3HGLpkhIc"
+   },
    "ZQBsvs9_mds": {
     "channel": "Yahoo Finance",
     "next": "2026-12-01T22:50:43+00:00",
@@ -13581,6 +13588,11 @@
   "source": "yt-transcripts",
   "title": "Amazon TAKES AIM at Nvidia, Microsoft and Google in sweeping AI push"
  },
+ "ytv:69lmLakvDdE": {
+  "first_seen": "2026-12-01T21:15:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506"
+ },
  "ytv:6FeBB-PJNfw": {
   "first_seen": "2026-11-28T21:05:29+00:00",
   "source": "yt-transcripts",
@@ -17105,6 +17117,11 @@
   "first_seen": "2026-11-28T16:20:27+00:00",
   "source": "yt-transcripts",
   "title": "The Power Imbalance Is a Fake Problem Made Up By The Left"
+ },
+ "ytv:Vi3HGLpkhIc": {
+  "first_seen": "2026-12-01T21:15:23+00:00",
+  "source": "yt-transcripts",
+  "title": "White House Holiday Decorations"
  },
  "ytv:VkIAQ80DmHw": {
   "first_seen": "2026-11-23T22:30:30+00:00",
