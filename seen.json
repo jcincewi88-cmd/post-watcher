@@ -1142,9 +1142,9 @@
    },
    "BhAzQ703yEI": {
     "channel": "Face the Nation",
-    "next": "2026-12-01T15:35:27+00:00",
+    "next": "2026-12-01T16:15:30+00:00",
     "title": "Watch Live: FAA chief testifies at House hearing as questions remain after rare round stop",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=BhAzQ703yEI"
    },
    "Ei7ABj5tdMQ": {
@@ -17145,6 +17145,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "The Soviet's Plan to Wipe Out America"
+ },
+ "ytv:YkAedfFr88A": {
+  "first_seen": "2026-12-01T15:35:30+00:00",
+  "source": "yt-transcripts",
+  "title": "We're NOT Getting Rid of Thanksgiving #shorts"
  },
  "ytv:YkKy8zZQmLY": {
   "first_seen": "2026-11-24T01:35:19+00:00",
