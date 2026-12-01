@@ -1168,12 +1168,12 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=HHWC2VIOFZc"
    },
-   "MvK-vFVO5rs": {
+   "JLn4ZAGaQ_k": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-01T16:30:32+00:00",
-    "title": "Gov. DeSantis Reveals Massive Holiday Plans to Celebrate Florida's Culture - 11/30/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=MvK-vFVO5rs"
+    "next": "2026-12-01T16:40:50+00:00",
+    "title": "Pres. Trump & Azerbaijan's President Speak on Historic New Trade Deal Between Countries - 12/01/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=JLn4ZAGaQ_k"
    },
    "TAcnz_T6UoI": {
     "channel": "CoinDesk",
@@ -1196,13 +1196,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=ZQBsvs9_mds"
    },
-   "dxiSDY0F1DI": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-01T16:25:33+00:00",
-    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=dxiSDY0F1DI"
-   },
    "fOWMRo0PAps": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-01T17:15:33+00:00",
@@ -1224,12 +1217,26 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=lYfG9sm68yo"
    },
+   "sKnVkg-NIYk": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-01T16:40:50+00:00",
+    "title": "FULL EVENT: Gov. DeSantis Unveils President Eisenhower Statue at Florida Welcome Center - 11/30/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=sKnVkg-NIYk"
+   },
    "u2ETvZSD4bo": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-01T17:30:32+00:00",
     "title": "LIVE: NVIDIA CEO Faces Congress, Schumer\u2019s Tenure in Danger , & White House Updates - 12/01/26",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=u2ETvZSD4bo"
+   },
+   "yltkJFqPwhg": {
+    "channel": "The White House",
+    "next": "2026-12-01T16:40:50+00:00",
+    "title": "President Trump Participates in a Bilateral Meeting with the President of Azerbaijan",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=yltkJFqPwhg"
    }
   }
  },
@@ -15198,6 +15205,11 @@
   "source": "yt-transcripts",
   "title": "Steelers Cut Aaron Rodgers, Iowa Munitions Blast & USAID Files Expose Meta Ties | PBD Podcast #896"
  },
+ "ytv:JLn4ZAGaQ_k": {
+  "first_seen": "2026-12-01T16:30:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Pres. Trump & Azerbaijan's President Speak on Historic New Trade Deal Between Countries - 12/01/26"
+ },
  "ytv:JRgL8Yheczo": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -16022,6 +16034,11 @@
   "first_seen": "2026-11-28T21:20:23+00:00",
   "source": "yt-transcripts",
   "title": "The Recruit Who Didn't Fear His SEAL Commander \ud83d\ude33"
+ },
+ "ytv:Q0NfwN-oN2U": {
+  "first_seen": "2026-12-01T16:30:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Jon Stewart recaps NYC\u2019s belated Thanksgiving parade, vengeful turkeys, and Aaron Rodgers\u2019s rant"
  },
  "ytv:Q1DtUkzh7J4": {
   "first_seen": "2026-11-30T20:05:20+00:00",
@@ -18933,6 +18950,11 @@
   "source": "yt-transcripts",
   "title": "Leaked Draft Report Finds \u2018Catastrophic\u2019 Training Failures at ICE"
  },
+ "ytv:lYYlgg1TaAM": {
+  "first_seen": "2026-12-01T16:30:50+00:00",
+  "source": "yt-transcripts",
+  "title": "CIA Mind Control: The Secret Connection Between MK-Ultra, Charles Manson & JFK | PBD Podcast #898"
+ },
  "ytv:lYfG9sm68yo": {
   "first_seen": "2026-12-01T11:55:21+00:00",
   "source": "yt-transcripts",
@@ -19783,6 +19805,11 @@
   "source": "yt-transcripts",
   "title": "Men have been naming women\u2019s organs after themselves, like some sort of Clitstopher Columbus"
  },
+ "ytv:sKnVkg-NIYk": {
+  "first_seen": "2026-12-01T16:30:50+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: Gov. DeSantis Unveils President Eisenhower Statue at Florida Welcome Center - 11/30/26"
+ },
  "ytv:sN9xRdegdlM": {
   "first_seen": "2026-11-26T15:10:29+00:00",
   "source": "yt-transcripts",
@@ -20542,6 +20569,11 @@
   "first_seen": "2026-12-01T04:50:33+00:00",
   "source": "yt-transcripts",
   "title": "Jimmy Kimmel Wins Bigly in ABC Lawsuit Against FCC, Trump\u2019s Wild Thanksgiving Post & LA Earthquakes"
+ },
+ "ytv:yltkJFqPwhg": {
+  "first_seen": "2026-12-01T16:30:50+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Participates in a Bilateral Meeting with the President of Azerbaijan"
  },
  "ytv:yoOWUOES4lM": {
   "first_seen": "2026-11-29T18:05:30+00:00",
