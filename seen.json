@@ -1161,13 +1161,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=8kYU4OZmQas"
    },
-   "AgENioDOmrs": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-01T18:20:30+00:00",
-    "title": "\"AR-15s Are Protected Under Your Constitutional Right\": NRA's Justin Davis Joins RSBN - 12/01/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=AgENioDOmrs"
-   },
    "AoFw0_5zksc": {
     "channel": "Fox Business",
     "next": "2026-12-01T19:25:35+00:00",
@@ -1240,9 +1233,9 @@
    },
    "b1fO-iLMUNI": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-01T18:20:30+00:00",
+    "next": "2026-12-01T18:40:33+00:00",
     "title": "FULL EVENT: President Trump Holds Massive Signing Ceremony with Azerbaijan's President - 12/01/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=b1fO-iLMUNI"
    },
    "fOWMRo0PAps": {
@@ -1279,6 +1272,13 @@
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=lYfG9sm68yo"
+   },
+   "qqp3NekMvH0": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-01T18:30:33+00:00",
+    "title": "Rep. McClain & Leader Scalise Lay Out Republican Objectives in Final Month of Congress - 12/01/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=qqp3NekMvH0"
    },
    "u2ETvZSD4bo": {
     "channel": "Right Side Broadcasting Network",
@@ -13045,6 +13045,11 @@
   "source": "yt-transcripts",
   "title": "President Trump Participates in an Arrival Ceremony"
  },
+ "ytv:26feoudvKi0": {
+  "first_seen": "2026-12-01T18:20:33+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump provides an update on the conflict with Iran. #news #trump"
+ },
  "ytv:26kBfCITqpY": {
   "first_seen": "2026-11-24T19:25:22+00:00",
   "source": "yt-transcripts",
@@ -19880,6 +19885,11 @@
   "source": "yt-transcripts",
   "title": "What Happens NEXT for Elon Musk?"
  },
+ "ytv:qqp3NekMvH0": {
+  "first_seen": "2026-12-01T18:20:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. McClain & Leader Scalise Lay Out Republican Objectives in Final Month of Congress - 12/01/26"
+ },
  "ytv:qsgucxr4hyE": {
   "first_seen": "2026-11-27T16:10:25+00:00",
   "source": "yt-transcripts",
@@ -20165,6 +20175,11 @@
   "source": "yt-transcripts",
   "title": "Can Nvidia survive without Jensen Huang?"
  },
+ "ytv:szLRmVryczM": {
+  "first_seen": "2026-12-01T18:20:33+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018FIRST DOMINO TO FALL\u2019: Farage explains Spain ousting socialist in key election"
+ },
  "ytv:szfCu5xoDQE": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -20299,6 +20314,11 @@
   "first_seen": "2026-11-27T20:35:46+00:00",
   "source": "yt-transcripts",
   "title": "This Chicago-inspired pizzeria fills up quickly. It\u2019s worthy of the hype."
+ },
+ "ytv:uTKjzflmvYw": {
+  "first_seen": "2026-12-01T18:20:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Evan Thomas on \"Ability, desire, relentless curiosity\" to be a Writer"
  },
  "ytv:uVrHQHq-B5g": {
   "first_seen": "2026-11-23T22:30:30+00:00",
