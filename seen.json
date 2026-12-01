@@ -1196,12 +1196,26 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=TAcnz_T6UoI"
    },
+   "UJ5VO4JpOOI": {
+    "channel": "C-SPAN",
+    "next": "2026-12-01T17:35:29+00:00",
+    "title": "Heated Exchange Over Passenger Reimbursement",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=UJ5VO4JpOOI"
+   },
    "WicfxEVC7ts": {
     "channel": "Yahoo Finance",
     "next": "2026-12-01T20:00:31+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=WicfxEVC7ts"
+   },
+   "Z6OXffBzaks": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-01T17:35:29+00:00",
+    "title": "FULL EVENT: President Trump Holds Major Bilateral Meeting with President of Azerbaijan - 12/01/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Z6OXffBzaks"
    },
    "ZQBsvs9_mds": {
     "channel": "Yahoo Finance",
@@ -1261,16 +1275,16 @@
    },
    "xlITBluD75Y": {
     "channel": "FULL SEND PODCAST",
-    "next": "2026-12-01T17:20:36+00:00",
+    "next": "2026-12-01T17:45:29+00:00",
     "title": "NELK vs. Barstool Sports (The Match)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=xlITBluD75Y"
    },
    "y0zO-nofWA0": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-01T17:20:36+00:00",
+    "next": "2026-12-01T17:45:29+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=y0zO-nofWA0"
    },
    "yltkJFqPwhg": {
@@ -15472,6 +15486,11 @@
   "source": "yt-transcripts",
   "title": "Rick Ross Knew He Was DIFFERENT"
  },
+ "ytv:LGraeFW70Ps": {
+  "first_seen": "2026-12-01T17:25:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump on Schumer leadership win \"He deserves it\""
+ },
  "ytv:LH5snarU-NQ": {
   "first_seen": "2026-11-25T14:20:30+00:00",
   "source": "yt-transcripts",
@@ -16737,6 +16756,11 @@
   "source": "yt-transcripts",
   "title": "Does Ruthlessness Actually Work In Business?"
  },
+ "ytv:UJ5VO4JpOOI": {
+  "first_seen": "2026-12-01T17:25:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Heated Exchange Over Passenger Reimbursement"
+ },
  "ytv:UPbixF0MU8M": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -17381,6 +17405,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Protesters rally during Anthropic's market debut, leading to several arrests"
+ },
+ "ytv:Z6OXffBzaks": {
+  "first_seen": "2026-12-01T17:25:29+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: President Trump Holds Major Bilateral Meeting with President of Azerbaijan - 12/01/26"
  },
  "ytv:Z8IemPdGIHk": {
   "first_seen": "2026-11-25T00:05:28+00:00",
@@ -20571,6 +20600,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Trump impersonator roasts the president alongside Mark Carney"
+ },
+ "ytv:xg_JILjCjPc": {
+  "first_seen": "2026-12-01T17:25:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Time will tell whether Nvidia's board made right decision or not on Huang, GOP lawmaker says"
  },
  "ytv:xhlMLBbG09c": {
   "first_seen": "2026-11-23T22:30:30+00:00",
