@@ -1114,9 +1114,9 @@
   "yt_pending": {
    "04LOCR2oWS0": {
     "channel": "Guardian News",
-    "next": "2026-12-01T17:00:35+00:00",
+    "next": "2026-12-01T22:25:31+00:00",
     "title": "Video shows moment child narrowly escapes being hit by train",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=04LOCR2oWS0"
    },
    "0UmVAfkvWcg": {
@@ -1177,9 +1177,9 @@
    },
    "Po9qmtZtXNU": {
     "channel": "C-SPAN",
-    "next": "2026-12-01T17:00:33+00:00",
+    "next": "2026-12-01T17:25:31+00:00",
     "title": "Sen. Chuck Schumer Elected Senate Majority Leader",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Po9qmtZtXNU"
    },
    "PxjzuT5-QU8": {
@@ -1254,9 +1254,9 @@
    },
    "lYfG9sm68yo": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-01T17:05:29+00:00",
+    "next": "2026-12-01T22:25:31+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=lYfG9sm68yo"
    },
    "u2ETvZSD4bo": {
@@ -15605,6 +15605,11 @@
   "source": "yt-transcripts",
   "title": "'DANGEROUS AND URGENT': Professor details TOXIC danger behind planned army explosion"
  },
+ "ytv:M3deiwjpDJo": {
+  "first_seen": "2026-12-01T17:05:31+00:00",
+  "source": "yt-transcripts",
+  "title": "How to help children think critically in the age of AI | The Economist"
+ },
  "ytv:MAuB0FH63CY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -16104,6 +16109,11 @@
   "first_seen": "2026-12-01T16:45:35+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Reacts to Schumer Winning Vote, Space Weapons, & More - 12/01/26"
+ },
+ "ytv:Pxv9Jbe_mgA": {
+  "first_seen": "2026-12-01T17:05:31+00:00",
+  "source": "yt-transcripts",
+  "title": "How I paid off $11K of credit card debt in 18 months"
  },
  "ytv:Q0NfwN-oN2U": {
   "first_seen": "2026-12-01T16:30:50+00:00",
@@ -16679,6 +16689,11 @@
   "first_seen": "2026-11-24T06:20:28+00:00",
   "source": "yt-transcripts",
   "title": "How Britain bought fake C4 explosives for Ukraine | FT"
+ },
+ "ytv:UAhWmWLeD4M": {
+  "first_seen": "2026-12-01T17:05:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Soul food is not black cuisine"
  },
  "ytv:UBt3FATxak4": {
   "first_seen": "2026-11-24T17:00:48+00:00",
@@ -20794,6 +20809,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "'From Curiosity to Execution': With Solana Foundation's Rachel Conlan"
+ },
+ "ytv:zcyvU8FQMp0": {
+  "first_seen": "2026-12-01T17:05:31+00:00",
+  "source": "yt-transcripts",
+  "title": "JAW-DROPPING: Nearly 4,800 stock trades reportedly attributed to Democrat lawmaker #shorts"
  },
  "ytv:zg4W0E51t0A": {
   "first_seen": "2026-11-29T22:05:20+00:00",
