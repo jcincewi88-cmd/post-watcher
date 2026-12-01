@@ -1119,6 +1119,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=04LOCR2oWS0"
    },
+   "ZQBsvs9_mds": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-01T12:20:28+00:00",
+    "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ZQBsvs9_mds"
+   },
    "lYfG9sm68yo": {
     "channel": "Yahoo Finance",
     "next": "2026-12-01T12:25:22+00:00",
@@ -17082,6 +17089,11 @@
   "first_seen": "2026-11-29T20:15:37+00:00",
   "source": "yt-transcripts",
   "title": "How this 25-year-old bought his $465K apartment in Oslo, Norway. #thepaycheck #costofliving"
+ },
+ "ytv:ZQBsvs9_mds": {
+  "first_seen": "2026-12-01T12:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)"
  },
  "ytv:ZTDC4QmIpJc": {
   "first_seen": "2026-11-28T22:30:28+00:00",
