@@ -1119,6 +1119,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=04LOCR2oWS0"
    },
+   "HHWC2VIOFZc": {
+    "channel": "Bankless",
+    "next": "2026-12-01T13:15:28+00:00",
+    "title": "Why a Perfectly Correct Smart Contract Can Still Process Stolen Crypto",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=HHWC2VIOFZc"
+   },
    "ZQBsvs9_mds": {
     "channel": "Yahoo Finance",
     "next": "2026-12-01T13:25:36+00:00",
@@ -1135,9 +1142,9 @@
    },
    "lYfG9sm68yo": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-01T13:05:27+00:00",
+    "next": "2026-12-01T14:25:28+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=lYfG9sm68yo"
    }
   }
@@ -14711,6 +14718,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Nick Offerman Says Consumerism Sold Us a Lie About Work"
+ },
+ "ytv:HHWC2VIOFZc": {
+  "first_seen": "2026-12-01T13:05:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Why a Perfectly Correct Smart Contract Can Still Process Stolen Crypto"
  },
  "ytv:HKaDDdxOCjY": {
   "first_seen": "2026-11-28T22:30:28+00:00",
