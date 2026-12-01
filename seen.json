@@ -1121,9 +1121,9 @@
    },
    "8NOv9ndauSU": {
     "channel": "Fox Business",
-    "next": "2026-12-01T15:00:35+00:00",
+    "next": "2026-12-01T16:20:43+00:00",
     "title": "WATCH LIVE: Speaker Johnson leads House GOP leadership press conference",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=8NOv9ndauSU"
    },
    "8kYU4OZmQas": {
@@ -1139,6 +1139,13 @@
     "title": "WATCH LIVE: FAA chief faces lawmakers on new air traffic control system",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=AoFw0_5zksc"
+   },
+   "BhAzQ703yEI": {
+    "channel": "Face the Nation",
+    "next": "2026-12-01T15:10:43+00:00",
+    "title": "Watch Live: FAA chief testifies at House hearing as questions remain after rare round stop",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=BhAzQ703yEI"
    },
    "Ei7ABj5tdMQ": {
     "channel": "Guardian News",
@@ -1198,9 +1205,9 @@
    },
    "u2ETvZSD4bo": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-01T14:55:31+00:00",
+    "next": "2026-12-01T15:20:43+00:00",
     "title": "LIVE: NVIDIA CEO Faces Congress, Schumer\u2019s Tenure in Danger , & White House Updates - 12/01/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=u2ETvZSD4bo"
    }
   }
@@ -14090,6 +14097,11 @@
   "source": "yt-transcripts",
   "title": "How the Iran war accidentally boosted clean energy | The Gray Area"
  },
+ "ytv:BhAzQ703yEI": {
+  "first_seen": "2026-12-01T15:00:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Watch Live: FAA chief testifies at House hearing as questions remain after rare round stop"
+ },
  "ytv:Biv75pTjKVg": {
   "first_seen": "2026-11-25T01:05:28+00:00",
   "source": "yt-transcripts",
@@ -17615,6 +17627,11 @@
   "source": "yt-transcripts",
   "title": "Jason Bateman on Thanksgiving with Jimmy Kimmel, Liking His Food HOT & SmartLess at Hollywood Bowl"
  },
+ "ytv:buFMopZP8cE": {
+  "first_seen": "2026-12-01T15:00:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Stephen Miller urges Republicans to work overtime before Democrats take control of Congress"
+ },
  "ytv:bvQ2kR5-9YI": {
   "first_seen": "2026-11-24T19:10:29+00:00",
   "source": "yt-transcripts",
@@ -17669,6 +17686,11 @@
   "first_seen": "2026-11-28T16:05:24+00:00",
   "source": "yt-transcripts",
   "title": "This \u2018Abbott Elementary\u2019 star says the time to be yourself is now"
+ },
+ "ytv:cXc57prqfgs": {
+  "first_seen": "2026-12-01T15:00:43+00:00",
+  "source": "yt-transcripts",
+  "title": "North Korea's Kim Jong Un visits China"
  },
  "ytv:c_jNjznqyxk": {
   "first_seen": "2026-11-24T15:50:37+00:00",
