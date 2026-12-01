@@ -1175,6 +1175,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=dxiSDY0F1DI"
    },
+   "fOWMRo0PAps": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-01T14:50:35+00:00",
+    "title": "LIVE SOON: FAA hearing amid nationwide ground stop",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=fOWMRo0PAps"
+   },
    "kejM28TkVQU": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-01T15:40:35+00:00",
@@ -18045,6 +18052,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Big John Exposes Salim \ud83d\ude21\u26f3\ufe0f"
+ },
+ "ytv:fOWMRo0PAps": {
+  "first_seen": "2026-12-01T14:40:35+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE SOON: FAA hearing amid nationwide ground stop"
  },
  "ytv:fP8JWXthGLM": {
   "first_seen": "2026-11-24T01:35:19+00:00",
