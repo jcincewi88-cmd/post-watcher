@@ -1128,9 +1128,9 @@
    },
    "8kYU4OZmQas": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-01T14:45:34+00:00",
+    "next": "2026-12-01T15:10:33+00:00",
     "title": "Jensen Huang arrives on Capitol Hill",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=8kYU4OZmQas"
    },
    "AoFw0_5zksc": {
@@ -1156,16 +1156,16 @@
    },
    "WicfxEVC7ts": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-01T14:45:34+00:00",
+    "next": "2026-12-01T15:10:33+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=WicfxEVC7ts"
    },
    "ZQBsvs9_mds": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-01T14:50:28+00:00",
+    "next": "2026-12-01T17:30:33+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=ZQBsvs9_mds"
    },
    "dxiSDY0F1DI": {
@@ -17944,6 +17944,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Gen Jack Keane: He's going to FINISH this"
+ },
+ "ytv:eTnDDUcfGmA": {
+  "first_seen": "2026-12-01T14:50:33+00:00",
+  "source": "yt-transcripts",
+  "title": "GOP rep WARNS of potential threat extending FAR beyond Nvidia"
  },
  "ytv:eWtkUbbNnYc": {
   "first_seen": "2026-11-25T01:50:23+00:00",
