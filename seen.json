@@ -1121,19 +1121,19 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=DuXTKZtRyPU"
    },
+   "GNYPbQOiwAg": {
+    "channel": "Face the Nation",
+    "next": "2026-12-01T02:25:23+00:00",
+    "title": "Supreme Court to consider whether some immigrants remain eligible for green cards",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=GNYPbQOiwAg"
+   },
    "HyKLreLndxY": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-01T03:20:34+00:00",
     "title": "The First Lady Talks with Kids While Making Crafts at White House Winter Event - 11/30/26",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=HyKLreLndxY"
-   },
-   "JlQypo-kbvw": {
-    "channel": "Face the Nation",
-    "next": "2026-12-01T02:10:37+00:00",
-    "title": "Amodei, Altman say AI needs regulation ahead of Huang's congressional hearing",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=JlQypo-kbvw"
    },
    "KjZXkSqLkdQ": {
     "channel": "Timcast IRL",
@@ -1170,6 +1170,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=TD6-X-5UNlA"
    },
+   "TrFxMi9bnxI": {
+    "channel": "Face the Nation",
+    "next": "2026-12-01T02:25:23+00:00",
+    "title": "Breaking down the far-right wins in Spain's elections",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=TrFxMi9bnxI"
+   },
    "XA1PNssWrVo": {
     "channel": "C-SPAN",
     "next": "2026-12-01T05:05:38+00:00",
@@ -1183,6 +1190,13 @@
     "title": "LIVE: Day One of TPUSA\u2019s AmericaFest Conference - 12/17/26",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=ejgk5qDSPZI"
+   },
+   "jTz14wAuepY": {
+    "channel": "Face the Nation",
+    "next": "2026-12-01T02:25:23+00:00",
+    "title": "Washington Post reporter on how Iran may have been able to access Starlink",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=jTz14wAuepY"
    },
    "kXMtKmYjI1I": {
     "channel": "The Daily Wire",
@@ -14572,6 +14586,11 @@
   "source": "yt-transcripts",
   "title": "The Most Horrific War Program of All Time"
  },
+ "ytv:GNYPbQOiwAg": {
+  "first_seen": "2026-12-01T02:15:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Supreme Court to consider whether some immigrants remain eligible for green cards"
+ },
  "ytv:GPa6lh5bwQ8": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -16291,6 +16310,11 @@
   "first_seen": "2026-11-25T09:15:34+00:00",
   "source": "yt-transcripts",
   "title": "Moment dog and owner get swept by king tide on Oregon beach"
+ },
+ "ytv:TrFxMi9bnxI": {
+  "first_seen": "2026-12-01T02:15:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Breaking down the far-right wins in Spain's elections"
  },
  "ytv:TyZGpdp0sjU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -18307,6 +18331,11 @@
   "source": "yt-transcripts",
   "title": "AI chip shortage pushes up tech prices amid memory chip squeeze"
  },
+ "ytv:jTz14wAuepY": {
+  "first_seen": "2026-12-01T02:15:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Washington Post reporter on how Iran may have been able to access Starlink"
+ },
  "ytv:jXTY8WwohF0": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -18886,6 +18915,11 @@
   "first_seen": "2026-11-28T21:05:29+00:00",
   "source": "yt-transcripts",
   "title": "SpaceX's orbital data centers will be a 'great complement' to terrestrial ones: FCC chairman #shorts"
+ },
+ "ytv:oUe9KnYb1ro": {
+  "first_seen": "2026-12-01T02:15:23+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018WE CAN\u2019T JUST EXPECT CONSUMERS TO COME TO US\u2019: Top retail CEO unveils Amazon, Ulta push #shorts"
  },
  "ytv:o_NiJBOC86s": {
   "first_seen": "2026-11-24T14:35:34+00:00",
@@ -19741,6 +19775,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang: NVIDIA - The $4 Trillion Company & the AI Revolution | Lex Fridman Podcast #494"
+ },
+ "ytv:vj6c_D058_4": {
+  "first_seen": "2026-12-01T02:15:23+00:00",
+  "source": "yt-transcripts",
+  "title": "'TRAGEDY': Liz Peek laments toll of socialist policies in Europe"
  },
  "ytv:vjjIbvY8tAo": {
   "first_seen": "2026-11-25T17:20:53+00:00",
