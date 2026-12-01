@@ -1126,6 +1126,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=ZQBsvs9_mds"
    },
+   "kejM28TkVQU": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-01T13:10:38+00:00",
+    "title": "LIVE NEWS: LA storm watch, Jensen Huang testifies on Capitol Hill, Dem leadership vote & more",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=kejM28TkVQU"
+   },
    "lYfG9sm68yo": {
     "channel": "Yahoo Finance",
     "next": "2026-12-01T13:05:27+00:00",
@@ -18519,6 +18526,11 @@
   "first_seen": "2026-11-27T14:45:32+00:00",
   "source": "yt-transcripts",
   "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)"
+ },
+ "ytv:kejM28TkVQU": {
+  "first_seen": "2026-12-01T13:00:38+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE NEWS: LA storm watch, Jensen Huang testifies on Capitol Hill, Dem leadership vote & more"
  },
  "ytv:knoQn0yrp4g": {
   "first_seen": "2026-11-26T21:35:25+00:00",
