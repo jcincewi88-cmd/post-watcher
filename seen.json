@@ -1130,9 +1130,9 @@
    },
    "KjZXkSqLkdQ": {
     "channel": "Timcast IRL",
-    "next": "2026-12-01T01:20:31+00:00",
+    "next": "2026-12-01T02:00:31+00:00",
     "title": "Elon Musk Warns THIS IS THE END, USAF Hacked, Tim Pool Posts Footage From Shooting",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=KjZXkSqLkdQ"
    },
    "LtOz162KzKE": {
@@ -13971,6 +13971,11 @@
   "source": "yt-transcripts",
   "title": "Jackie DeAngelis: The MAHA movement is SHINING a light on this"
  },
+ "ytv:BIeLB5Xc61U": {
+  "first_seen": "2026-12-01T01:20:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Senators Hern (R-OK) & Moody (R-FL) Sworn In"
+ },
  "ytv:BLkTe_GChkk": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -15190,6 +15195,11 @@
   "first_seen": "2026-11-27T15:20:44+00:00",
   "source": "yt-transcripts",
   "title": "Why Everything You Buy Sucks Now"
+ },
+ "ytv:LInx0M1PgBo": {
+  "first_seen": "2026-12-01T01:20:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Shawn Ryan vs a Military AI Drone Swarm"
  },
  "ytv:LKUprQDkacY": {
   "first_seen": "2026-11-24T01:35:19+00:00",
