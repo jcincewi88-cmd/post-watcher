@@ -1114,10 +1114,17 @@
   "yt_pending": {
    "04LOCR2oWS0": {
     "channel": "Guardian News",
-    "next": "2026-12-01T11:50:34+00:00",
+    "next": "2026-12-01T12:15:21+00:00",
     "title": "Video shows moment child narrowly escapes being hit by train",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=04LOCR2oWS0"
+   },
+   "lYfG9sm68yo": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-01T12:05:21+00:00",
+    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=lYfG9sm68yo"
    }
   }
  },
@@ -18615,6 +18622,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Leaked Draft Report Finds \u2018Catastrophic\u2019 Training Failures at ICE"
+ },
+ "ytv:lYfG9sm68yo": {
+  "first_seen": "2026-12-01T11:55:21+00:00",
+  "source": "yt-transcripts",
+  "title": "Market Hang (12:30\u20131:30 p.m. ET)"
  },
  "ytv:l_ii0Co_-so": {
   "first_seen": "2026-11-25T00:10:27+00:00",
