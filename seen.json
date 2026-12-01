@@ -1210,6 +1210,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=PGNLkif6veE"
    },
+   "R9Bzk_pFSNw": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-01T23:50:33+00:00",
+    "title": "Legendary investor Warren Buffett dies at age 96",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=R9Bzk_pFSNw"
+   },
    "SvpFfP5AF8c": {
     "channel": "The White House",
     "next": "2026-12-02T03:45:29+00:00",
@@ -14923,6 +14930,11 @@
   "source": "yt-transcripts",
   "title": "Gavin Newsom\u2019s 2028 audition"
  },
+ "ytv:FajhbMCAwZI": {
+  "first_seen": "2026-12-01T23:40:33+00:00",
+  "source": "yt-transcripts",
+  "title": "BREAKING: Legendary investor Warren Buffett dead at 96"
+ },
  "ytv:Faqke661qkA": {
   "first_seen": "2026-11-24T21:50:28+00:00",
   "source": "yt-transcripts",
@@ -16593,6 +16605,11 @@
   "source": "yt-transcripts",
   "title": "\u2018PROPER DECISION\u2019: Trump weighs in on Jensen Huang\u2019s reinstatement as Nvidia CEO"
  },
+ "ytv:R9Bzk_pFSNw": {
+  "first_seen": "2026-12-01T23:40:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Legendary investor Warren Buffett dies at age 96"
+ },
  "ytv:RAqCaZ0LxSQ": {
   "first_seen": "2026-11-25T01:30:26+00:00",
   "source": "yt-transcripts",
@@ -17062,6 +17079,11 @@
   "first_seen": "2026-11-30T20:50:32+00:00",
   "source": "yt-transcripts",
   "title": "UK's Burnham warns risks following a hack on DWP enabled by AI"
+ },
+ "ytv:UgcGqsw3CKs": {
+  "first_seen": "2026-12-01T23:40:33+00:00",
+  "source": "yt-transcripts",
+  "title": "NYU Valuation Professor: Nvidia's Model Is Under Stress From Both Sides"
  },
  "ytv:Uj81Qo15wBc": {
   "first_seen": "2026-11-26T08:15:23+00:00",
