@@ -1126,13 +1126,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=0UmVAfkvWcg"
    },
-   "1TvHeC-JNf0": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-01T18:35:33+00:00",
-    "title": "Founder of AZ Women of Action Kim Miller Joins Matthew Alvarez Live on RSBN - 12/01/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=1TvHeC-JNf0"
-   },
    "75R7DDDjUaY": {
     "channel": "Guardian News",
     "next": "2026-12-01T19:10:27+00:00",
@@ -1153,13 +1146,6 @@
     "title": "Jensen Huang arrives on Capitol Hill",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=8kYU4OZmQas"
-   },
-   "9ICknigz18Y": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-01T18:35:26+00:00",
-    "title": "\"Hope They Set Aside Their Petty Partisan Politics\": Speaker Johnson on Democrat Shutdown - 12/01/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=9ICknigz18Y"
    },
    "AoFw0_5zksc": {
     "channel": "Fox Business",
@@ -1238,6 +1224,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=b1fO-iLMUNI"
    },
+   "dKS-yOPGINU": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-01T18:50:26+00:00",
+    "title": "FULL EVENT: House Republicans Hold Presser Going Into Final Month of Congressional Control - 12/1/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=dKS-yOPGINU"
+   },
    "fOWMRo0PAps": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-01T20:00:31+00:00",
@@ -1273,13 +1266,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=lYfG9sm68yo"
    },
-   "qGMLtMt8z_k": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-01T18:35:26+00:00",
-    "title": "Trump ends decades-old restrictions on Azerbaijan",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=qGMLtMt8z_k"
-   },
    "qqp3NekMvH0": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-01T18:55:20+00:00",
@@ -1293,6 +1279,13 @@
     "title": "LIVE: NVIDIA CEO Faces Congress, Schumer\u2019s Tenure in Danger , & White House Updates - 12/01/26",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=u2ETvZSD4bo"
+   },
+   "xtcf6630YLo": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-01T18:50:26+00:00",
+    "title": "President Trump Welcomes President Aliyev Before Colonnade Tour - 12/01/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=xtcf6630YLo"
    },
    "y0zO-nofWA0": {
     "channel": "Yahoo Finance",
@@ -18175,6 +18168,11 @@
   "source": "yt-transcripts",
   "title": "\"They Broke Reality\" NASA Physicist WARNS of 100-Year Cover-Up | Thomas Campbell"
  },
+ "ytv:dKS-yOPGINU": {
+  "first_seen": "2026-12-01T18:40:26+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: House Republicans Hold Presser Going Into Final Month of Congressional Control - 12/1/26"
+ },
  "ytv:dM--ynsYIYg": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -18674,6 +18672,11 @@
   "first_seen": "2026-11-24T02:30:41+00:00",
   "source": "yt-transcripts",
   "title": "'BAIT AND SWITCH': Mamdani faces backlash over proposed delivery bill"
+ },
+ "ytv:h2BQCVFQADM": {
+  "first_seen": "2026-12-01T18:40:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Chuck Schumer (D-NY) makes his first statement after being elected Senate Majority Leader."
  },
  "ytv:h2vJfPNK-_s": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -20565,6 +20568,11 @@
   "source": "yt-transcripts",
   "title": "Black holes aren\u2019t actually holes"
  },
+ "ytv:w6zCPES3a9A": {
+  "first_seen": "2026-12-01T18:40:26+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump is asked how to prevent another NVIDIA controversy. #news #trump"
+ },
  "ytv:w8ST4G2RzC4": {
   "first_seen": "2026-11-30T22:00:34+00:00",
   "source": "yt-transcripts",
@@ -20804,6 +20812,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "The rise of the 15-foot skeleton"
+ },
+ "ytv:xtcf6630YLo": {
+  "first_seen": "2026-12-01T18:40:26+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Welcomes President Aliyev Before Colonnade Tour - 12/01/26"
  },
  "ytv:xumhx-0P_e4": {
   "first_seen": "2026-11-24T01:35:19+00:00",
