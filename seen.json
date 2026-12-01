@@ -1135,9 +1135,9 @@
    },
    "AoFw0_5zksc": {
     "channel": "Fox Business",
-    "next": "2026-12-01T15:25:31+00:00",
+    "next": "2026-12-01T16:45:32+00:00",
     "title": "WATCH LIVE: FAA chief faces lawmakers on new air traffic control system",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=AoFw0_5zksc"
    },
    "BhAzQ703yEI": {
@@ -1149,9 +1149,9 @@
    },
    "Ei7ABj5tdMQ": {
     "channel": "Guardian News",
-    "next": "2026-12-01T15:25:31+00:00",
+    "next": "2026-12-01T16:45:32+00:00",
     "title": "Explosion interrupts court hearing in Kyiv during Russian attack",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=Ei7ABj5tdMQ"
    },
    "HHWC2VIOFZc": {
@@ -1160,6 +1160,13 @@
     "title": "Why a Perfectly Correct Smart Contract Can Still Process Stolen Crypto",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=HHWC2VIOFZc"
+   },
+   "HPvnqy0dqFM": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-01T15:35:32+00:00",
+    "title": "Why Arian Simone nearly sold Fearless Fund",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=HPvnqy0dqFM"
    },
    "TAcnz_T6UoI": {
     "channel": "CoinDesk",
@@ -1212,9 +1219,9 @@
    },
    "u2ETvZSD4bo": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-01T15:20:43+00:00",
+    "next": "2026-12-01T16:05:32+00:00",
     "title": "LIVE: NVIDIA CEO Faces Congress, Schumer\u2019s Tenure in Danger , & White House Updates - 12/01/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=u2ETvZSD4bo"
    }
   }
@@ -14374,6 +14381,11 @@
   "source": "yt-transcripts",
   "title": "*THXG* \u2018SAD\u2019: Europeans still don\u2019t get the message, Steve Forbes says #shorts"
  },
+ "ytv:DrFeP1t0bM8": {
+  "first_seen": "2026-12-01T15:25:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Is This Robot the Next Labubu?"
+ },
  "ytv:DuXTKZtRyPU": {
   "first_seen": "2026-11-30T16:05:25+00:00",
   "source": "yt-transcripts",
@@ -14858,6 +14870,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "God forbid they cast a British white guy as a British white guy"
+ },
+ "ytv:HPvnqy0dqFM": {
+  "first_seen": "2026-12-01T15:25:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Arian Simone nearly sold Fearless Fund"
  },
  "ytv:HQPgvxNU94M": {
   "first_seen": "2026-11-24T01:35:19+00:00",
