@@ -1170,6 +1170,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=TD6-X-5UNlA"
    },
+   "V4b1vboph-E": {
+    "channel": "C-SPAN",
+    "next": "2026-12-01T00:10:57+00:00",
+    "title": "Washington Today (11-30-2026): Congress works to fund the govt, looks ahead to Huang appearance.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=V4b1vboph-E"
+   },
    "XA1PNssWrVo": {
     "channel": "C-SPAN",
     "next": "2026-12-01T05:05:38+00:00",
@@ -16412,6 +16419,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Social Media is HARDER than Corporate \ud83e\udd2f\ud83d\udd25"
+ },
+ "ytv:V4b1vboph-E": {
+  "first_seen": "2026-12-01T00:00:57+00:00",
+  "source": "yt-transcripts",
+  "title": "Washington Today (11-30-2026): Congress works to fund the govt, looks ahead to Huang appearance."
  },
  "ytv:V7JxpNKFaKw": {
   "first_seen": "2026-11-30T18:10:33+00:00",
