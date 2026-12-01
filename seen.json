@@ -1126,6 +1126,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=8NOv9ndauSU"
    },
+   "8kYU4OZmQas": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-01T14:45:34+00:00",
+    "title": "Jensen Huang arrives on Capitol Hill",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=8kYU4OZmQas"
+   },
    "AoFw0_5zksc": {
     "channel": "Fox Business",
     "next": "2026-12-01T14:45:29+00:00",
@@ -1146,6 +1153,13 @@
     "title": "Why a Perfectly Correct Smart Contract Can Still Process Stolen Crypto",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=HHWC2VIOFZc"
+   },
+   "WicfxEVC7ts": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-01T14:45:34+00:00",
+    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=WicfxEVC7ts"
    },
    "ZQBsvs9_mds": {
     "channel": "Yahoo Finance",
@@ -12727,6 +12741,11 @@
   "source": "yt-transcripts",
   "title": "Pop music has a massive problem"
  },
+ "ytv:1AVuDbQHvDo": {
+  "first_seen": "2026-12-01T14:35:34+00:00",
+  "source": "yt-transcripts",
+  "title": "NBC pulled this ad off the air. Here's the story of the little girl shown at the end."
+ },
  "ytv:1FKSiQ8s4bY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -13731,6 +13750,11 @@
   "first_seen": "2026-11-25T23:10:30+00:00",
   "source": "yt-transcripts",
   "title": "MACV-SOG Operator's Most Haunting Memory \ud83d\ude14"
+ },
+ "ytv:8kYU4OZmQas": {
+  "first_seen": "2026-12-01T14:35:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Jensen Huang arrives on Capitol Hill"
  },
  "ytv:8ls7atYLKTI": {
   "first_seen": "2026-11-28T19:20:28+00:00",
@@ -16796,6 +16820,11 @@
   "first_seen": "2026-11-25T18:45:24+00:00",
   "source": "yt-transcripts",
   "title": "XRP's biggest week of 2026 came after SpaceX listed"
+ },
+ "ytv:WicfxEVC7ts": {
+  "first_seen": "2026-12-01T14:35:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)"
  },
  "ytv:WjnmZ8_tHn4": {
   "first_seen": "2026-11-23T22:30:30+00:00",
