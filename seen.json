@@ -1121,9 +1121,9 @@
    },
    "07yCYRQ8Wzs": {
     "channel": "C-SPAN",
-    "next": "2026-12-01T21:05:32+00:00",
+    "next": "2026-12-01T21:30:24+00:00",
     "title": "Supreme Court Oral Argument on 2nd Amendment & AR-15 Ban",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=07yCYRQ8Wzs"
    },
    "75R7DDDjUaY": {
@@ -1251,13 +1251,6 @@
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=lYfG9sm68yo"
-   },
-   "sKofN7uNGCE": {
-    "channel": "Matt Walsh",
-    "next": "2026-12-01T21:05:37+00:00",
-    "title": "The New York Times Accidentally Makes the Case for Abolishing Food Stamps | Ep. 1882",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=sKofN7uNGCE"
    },
    "u2ETvZSD4bo": {
     "channel": "Right Side Broadcasting Network",
@@ -13148,6 +13141,11 @@
   "source": "yt-transcripts",
   "title": "Erica Chenoweth explains why nonviolent resistance is the key to building a democracy"
  },
+ "ytv:30IXYPmz-M8": {
+  "first_seen": "2026-12-01T21:10:24+00:00",
+  "source": "yt-transcripts",
+  "title": "How did a $30 #soap kit turn into a business on track to make $175K this year? #smallbusiness"
+ },
  "ytv:320ubxcXdh4": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -13742,6 +13740,11 @@
   "first_seen": "2026-11-25T13:35:24+00:00",
   "source": "yt-transcripts",
   "title": "BBQ: The official food of freedom"
+ },
+ "ytv:7VlyVHG1c-g": {
+  "first_seen": "2026-12-01T21:10:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Iran's currency COLLAPSE: The economic toll of US pressure #shorts"
  },
  "ytv:7XjBQqVKNaM": {
   "first_seen": "2026-11-27T15:45:29+00:00",
@@ -18423,6 +18426,11 @@
   "source": "yt-transcripts",
   "title": "Gen Jack Keane: He's going to FINISH this"
  },
+ "ytv:eT2-aAcYggU": {
+  "first_seen": "2026-12-01T21:10:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Auditing the US Government"
+ },
  "ytv:eTnDDUcfGmA": {
   "first_seen": "2026-12-01T14:50:33+00:00",
   "source": "yt-transcripts",
@@ -18962,6 +18970,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "How both parties have fumbled Israel-Gaza"
+ },
+ "ytv:il3zpU3kOjk": {
+  "first_seen": "2026-12-01T21:10:24+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018WHO,\u2019 \u2018WHAT\u2019: Nvidia\u2019s Jensen Huang testifies as questions loom over China\u2019s role"
  },
  "ytv:ipgYd6Zyric": {
   "first_seen": "2026-11-25T01:50:23+00:00",
