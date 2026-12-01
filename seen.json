@@ -1170,13 +1170,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=TD6-X-5UNlA"
    },
-   "V4b1vboph-E": {
-    "channel": "C-SPAN",
-    "next": "2026-12-01T00:10:57+00:00",
-    "title": "Washington Today (11-30-2026): Congress works to fund the govt, looks ahead to Huang appearance.",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=V4b1vboph-E"
-   },
    "XA1PNssWrVo": {
     "channel": "C-SPAN",
     "next": "2026-12-01T05:05:38+00:00",
@@ -14703,6 +14696,11 @@
   "source": "yt-transcripts",
   "title": "Vance and his son serve Thanksgiving lunch to troops"
  },
+ "ytv:HO_MX9kxFL4": {
+  "first_seen": "2026-12-01T00:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Top retail CEO REFUSES price hikes while upgrading holiday products #shorts"
+ },
  "ytv:HPTLKx8Eh-w": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -18077,6 +18075,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Tech workers are flocking to NYC"
+ },
+ "ytv:hooYBpujmm4": {
+  "first_seen": "2026-12-01T00:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "How to REALLY Audit the Government"
  },
  "ytv:hupzaksP3AU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
