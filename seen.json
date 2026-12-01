@@ -1128,9 +1128,9 @@
    },
    "75R7DDDjUaY": {
     "channel": "Guardian News",
-    "next": "2026-12-01T23:10:30+00:00",
+    "next": "2026-12-02T04:35:36+00:00",
     "title": "Israeli settlers attack Palestinian church in occupied West Bank",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=75R7DDDjUaY"
    },
    "8kYU4OZmQas": {
@@ -1184,9 +1184,9 @@
    },
    "PGNLkif6veE": {
     "channel": "Washington Post",
-    "next": "2026-12-01T23:10:33+00:00",
+    "next": "2026-12-01T23:55:36+00:00",
     "title": "Powerful winter storm brings \u2018life-threatening\u2019 flash flooding to the Los Angeles area",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=PGNLkif6veE"
    },
    "SvpFfP5AF8c": {
@@ -18186,6 +18186,11 @@
   "first_seen": "2026-11-25T20:10:30+00:00",
   "source": "yt-transcripts",
   "title": "How Anyone Can Unlock Psychic Abilities."
+ },
+ "ytv:cLi6kl6G7Z0": {
+  "first_seen": "2026-12-01T23:15:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Tucker Reacts to Viral SNL Impersonation\u2026"
  },
  "ytv:cPdMTsTDctI": {
   "first_seen": "2026-11-23T22:30:30+00:00",
