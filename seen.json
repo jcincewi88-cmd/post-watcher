@@ -1177,9 +1177,9 @@
    },
    "IYDxliBpaQ0": {
     "channel": "C-SPAN",
-    "next": "2026-12-01T19:10:47+00:00",
+    "next": "2026-12-01T19:35:33+00:00",
     "title": "Witnesses Testify on the Content Creator Economy",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=IYDxliBpaQ0"
    },
    "SvpFfP5AF8c": {
@@ -1216,13 +1216,6 @@
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=ZQBsvs9_mds"
-   },
-   "dKS-yOPGINU": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-01T19:10:31+00:00",
-    "title": "FULL EVENT: House Republicans Hold Presser Going Into Final Month of Congressional Control - 12/1/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=dKS-yOPGINU"
    },
    "fOWMRo0PAps": {
     "channel": "LiveNOW from FOX",
@@ -1266,26 +1259,12 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=u2ETvZSD4bo"
    },
-   "xtcf6630YLo": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-01T19:10:31+00:00",
-    "title": "President Trump Welcomes President Aliyev Before Colonnade Tour - 12/01/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=xtcf6630YLo"
-   },
    "y0zO-nofWA0": {
     "channel": "Yahoo Finance",
     "next": "2026-12-01T19:50:27+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=y0zO-nofWA0"
-   },
-   "yltkJFqPwhg": {
-    "channel": "The White House",
-    "next": "2026-12-01T19:15:26+00:00",
-    "title": "President Trump Participates in a Bilateral Meeting with the President of Azerbaijan",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=yltkJFqPwhg"
    }
   }
  },
@@ -18694,6 +18673,11 @@
   "source": "yt-transcripts",
   "title": "Bitcoin Loans Are Coming For Your Mortgage"
  },
+ "ytv:goqR-8ZL8M8": {
+  "first_seen": "2026-12-01T19:15:33+00:00",
+  "source": "yt-transcripts",
+  "title": "The dreaded Pap smear could be on the verge of a major transformation"
+ },
  "ytv:gry7Sv1s2hE": {
   "first_seen": "2026-11-25T18:45:24+00:00",
   "source": "yt-transcripts",
@@ -20073,6 +20057,11 @@
   "first_seen": "2026-11-30T14:00:40+00:00",
   "source": "yt-transcripts",
   "title": "Sen. Chris Van Hollen, Kevin Hassett, more | Face the Nation Full Broadcast - Nov. 29, 2026"
+ },
+ "ytv:rd0ZumJyxBM": {
+  "first_seen": "2026-12-01T19:15:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Tim Pool RELEASES FOOTAGE of Shooting At IRL Studio"
  },
  "ytv:rh4QARpGPiQ": {
   "first_seen": "2026-11-25T16:10:33+00:00",
