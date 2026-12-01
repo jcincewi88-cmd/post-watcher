@@ -1217,6 +1217,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=fOWMRo0PAps"
    },
+   "gCT2yPkBK2A": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-01T20:50:35+00:00",
+    "title": "WEDNESDAY: Sec. Duffy testifies before Senate Committee on nationwide ground stop",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=gCT2yPkBK2A"
+   },
    "jtkzSRVECCw": {
     "channel": "Guardian News",
     "next": "2026-12-01T22:20:32+00:00",
@@ -18621,6 +18628,11 @@
   "source": "yt-transcripts",
   "title": "BlackRock\u2019s Bitcoin Bet Is Just Getting Started"
  },
+ "ytv:gCT2yPkBK2A": {
+  "first_seen": "2026-12-01T20:40:35+00:00",
+  "source": "yt-transcripts",
+  "title": "WEDNESDAY: Sec. Duffy testifies before Senate Committee on nationwide ground stop"
+ },
  "ytv:gES15BmdLNY": {
   "first_seen": "2026-11-29T13:15:29+00:00",
   "source": "yt-transcripts",
@@ -20520,6 +20532,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "VP Vance on Jensen Huang: \"He was under no investigation...I don't think he needs a pardon at all.\""
+ },
+ "ytv:v39VudMvIYc": {
+  "first_seen": "2026-12-01T20:40:35+00:00",
+  "source": "yt-transcripts",
+  "title": "They HATE Journalists #shorts"
  },
  "ytv:v3K_JfAkbIY": {
   "first_seen": "2026-12-01T10:45:24+00:00",
