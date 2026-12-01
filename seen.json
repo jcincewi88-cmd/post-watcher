@@ -1196,6 +1196,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=TAcnz_T6UoI"
    },
+   "TC0Y9Rc80Ek": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-01T20:27:36+00:00",
+    "title": "How Much of Human History Would Survive a Total Blackout?",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=TC0Y9Rc80Ek"
+   },
    "ZQBsvs9_mds": {
     "channel": "Yahoo Finance",
     "next": "2026-12-01T22:50:43+00:00",
@@ -16740,6 +16747,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Does taxing the rich actually work? | The Economist"
+ },
+ "ytv:TC0Y9Rc80Ek": {
+  "first_seen": "2026-12-01T20:17:36+00:00",
+  "source": "yt-transcripts",
+  "title": "How Much of Human History Would Survive a Total Blackout?"
  },
  "ytv:TD6-X-5UNlA": {
   "first_seen": "2026-11-30T16:05:25+00:00",
