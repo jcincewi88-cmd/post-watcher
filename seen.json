@@ -1029,6 +1029,11 @@
   "source": "crec",
   "title": "Congressional Record for Nov 27, 2026"
  },
+ "CREC-2026-11-30": {
+  "first_seen": "2026-12-01T11:40:34+00:00",
+  "source": "crec",
+  "title": "Congressional Record for Nov 30, 2026"
+ },
  "__meta__": {
   "seeded": [
    "anthropic",
@@ -1106,7 +1111,15 @@
    "UCwWhs_6x42TyRM4Wstoq8HA",
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
-  "yt_pending": {}
+  "yt_pending": {
+   "04LOCR2oWS0": {
+    "channel": "Guardian News",
+    "next": "2026-12-01T11:50:34+00:00",
+    "title": "Video shows moment child narrowly escapes being hit by train",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=04LOCR2oWS0"
+   }
+  }
  },
  "http://karpathy.github.io/2015/11/14/ai/": {
   "first_seen": "2026-11-21T02:20:18+00:00",
@@ -12537,6 +12550,11 @@
   "first_seen": "2026-11-27T18:05:24+00:00",
   "source": "yt-transcripts",
   "title": "A Message to Trump, Huckabee, and Rubio From Americans Persecuted by Israeli Terrorists"
+ },
+ "ytv:04LOCR2oWS0": {
+  "first_seen": "2026-12-01T11:40:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Video shows moment child narrowly escapes being hit by train"
  },
  "ytv:068qSuPysU8": {
   "first_seen": "2026-11-25T17:30:35+00:00",
