@@ -1149,9 +1149,9 @@
    },
    "BhAzQ703yEI": {
     "channel": "Face the Nation",
-    "next": "2026-12-01T17:35:32+00:00",
+    "next": "2026-12-01T20:20:34+00:00",
     "title": "Watch Live: FAA chief testifies at House hearing as questions remain after rare round stop",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=BhAzQ703yEI"
    },
    "Ei7ABj5tdMQ": {
@@ -13010,6 +13010,11 @@
   "source": "yt-transcripts",
   "title": "Bill Maher Tells Piers Morgan Why He NEVER Married"
  },
+ "ytv:29fNDAWv8qo": {
+  "first_seen": "2026-12-01T17:40:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Van Hollen: \"We've already changed business as usual\""
+ },
  "ytv:2Au7Hh3YtJQ": {
   "first_seen": "2026-11-24T06:10:32+00:00",
   "source": "yt-transcripts",
@@ -18614,6 +18619,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Tech workers are flocking to NYC"
+ },
+ "ytv:hnc69QOWv1M": {
+  "first_seen": "2026-12-01T17:40:34+00:00",
+  "source": "yt-transcripts",
+  "title": "MASSIVE Encryption BREAK As Anthropic HOLDS Latest Model"
  },
  "ytv:hooYBpujmm4": {
   "first_seen": "2026-12-01T00:15:32+00:00",
