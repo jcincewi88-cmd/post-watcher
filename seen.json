@@ -1135,6 +1135,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=HyKLreLndxY"
    },
+   "KjZXkSqLkdQ": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-01T00:55:31+00:00",
+    "title": "Elon Musk Warns THIS IS THE END, USAF Hacked, Tim Pool Posts Footage From Shooting",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=KjZXkSqLkdQ"
+   },
    "LtOz162KzKE": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-01T05:05:38+00:00",
@@ -15110,6 +15117,11 @@
   "first_seen": "2026-11-24T13:20:33+00:00",
   "source": "yt-transcripts",
   "title": "You're allowed to change your dreams (ft Hank Green) | Best of Luck with Kyla Scanlon"
+ },
+ "ytv:KjZXkSqLkdQ": {
+  "first_seen": "2026-12-01T00:45:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Elon Musk Warns THIS IS THE END, USAF Hacked, Tim Pool Posts Footage From Shooting"
  },
  "ytv:KmPzkWDkzk8": {
   "first_seen": "2026-11-24T01:35:19+00:00",
