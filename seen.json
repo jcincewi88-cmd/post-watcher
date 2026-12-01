@@ -1126,6 +1126,20 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=8NOv9ndauSU"
    },
+   "AoFw0_5zksc": {
+    "channel": "Fox Business",
+    "next": "2026-12-01T14:25:22+00:00",
+    "title": "WATCH LIVE: FAA chief faces lawmakers on new air traffic control system",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=AoFw0_5zksc"
+   },
+   "Ei7ABj5tdMQ": {
+    "channel": "Guardian News",
+    "next": "2026-12-01T14:25:22+00:00",
+    "title": "Explosion interrupts court hearing in Kyiv during Russian attack",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Ei7ABj5tdMQ"
+   },
    "HHWC2VIOFZc": {
     "channel": "Bankless",
     "next": "2026-12-01T14:20:33+00:00",
@@ -13918,6 +13932,11 @@
   "source": "yt-transcripts",
   "title": "Chris Christie on how we should change Social Security"
  },
+ "ytv:AoFw0_5zksc": {
+  "first_seen": "2026-12-01T14:15:22+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: FAA chief faces lawmakers on new air traffic control system"
+ },
  "ytv:Aop2MN2s-7w": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -14082,6 +14101,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Why Tech Workers Are Flocking To NYC"
+ },
+ "ytv:CEESyTZ5OhY": {
+  "first_seen": "2026-12-01T14:15:22+00:00",
+  "source": "yt-transcripts",
+  "title": "How the Nvidia Scandal Fits Into a Chinese Spy Campaign"
  },
  "ytv:CEcf-AXqIro": {
   "first_seen": "2026-11-25T15:57:06+00:00",
@@ -14387,6 +14411,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Expert DISCLOSES what could TRIGGER Iranian military action"
+ },
+ "ytv:Ei7ABj5tdMQ": {
+  "first_seen": "2026-12-01T14:15:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Explosion interrupts court hearing in Kyiv during Russian attack"
  },
  "ytv:Eikc6-ww2Dg": {
   "first_seen": "2026-11-25T07:15:29+00:00",
@@ -15507,6 +15536,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Why Katseye is facing gnarly times"
+ },
+ "ytv:NJpCpKSvhuY": {
+  "first_seen": "2026-12-01T14:15:22+00:00",
+  "source": "yt-transcripts",
+  "title": "British Army Tells 100,000 Veterans to Be READY FOR WAR, It's Getting SERIOUS"
  },
  "ytv:NKPvU0Xj5ss": {
   "first_seen": "2026-11-24T01:35:19+00:00",
