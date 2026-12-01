@@ -1182,6 +1182,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=HHWC2VIOFZc"
    },
+   "IYDxliBpaQ0": {
+    "channel": "C-SPAN",
+    "next": "2026-12-01T19:10:47+00:00",
+    "title": "Witnesses Testify on the Content Creator Economy",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=IYDxliBpaQ0"
+   },
    "SvpFfP5AF8c": {
     "channel": "The White House",
     "next": "2026-12-01T19:35:33+00:00",
@@ -14024,6 +14031,11 @@
   "source": "yt-transcripts",
   "title": "DEGREE DISASTER: Half of new grads face a HARSH job reality"
  },
+ "ytv:9_nFLPKhOtU": {
+  "first_seen": "2026-12-01T19:00:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Van Hollen makes his first statement after Sen. Schumer beat him out for Majority Leader."
+ },
  "ytv:9ahsmn2lYyg": {
   "first_seen": "2026-11-25T17:30:35+00:00",
   "source": "yt-transcripts",
@@ -15243,6 +15255,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Who\u2019s behind this?"
+ },
+ "ytv:IYDxliBpaQ0": {
+  "first_seen": "2026-12-01T19:00:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Witnesses Testify on the Content Creator Economy"
  },
  "ytv:I_IoEDbatw8": {
   "first_seen": "2026-11-24T22:45:23+00:00",
