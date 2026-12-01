@@ -1182,13 +1182,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=H9P6nJvFvwo"
    },
-   "HHWC2VIOFZc": {
-    "channel": "Bankless",
-    "next": "2026-12-01T23:50:27+00:00",
-    "title": "Why a Perfectly Correct Smart Contract Can Still Process Stolen Crypto",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=HHWC2VIOFZc"
-   },
    "I6mXAq_usuM": {
     "channel": "PBD Podcast",
     "next": "2026-12-02T00:05:34+00:00",
@@ -1210,13 +1203,6 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=PGNLkif6veE"
    },
-   "R9Bzk_pFSNw": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-01T23:50:33+00:00",
-    "title": "Legendary investor Warren Buffett dies at age 96",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=R9Bzk_pFSNw"
-   },
    "SvpFfP5AF8c": {
     "channel": "The White House",
     "next": "2026-12-02T03:45:29+00:00",
@@ -1233,9 +1219,9 @@
    },
    "Vi3HGLpkhIc": {
     "channel": "C-SPAN",
-    "next": "2026-12-01T23:50:42+00:00",
+    "next": "2026-12-02T02:35:27+00:00",
     "title": "White House Holiday Decorations",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=Vi3HGLpkhIc"
    },
    "fOWMRo0PAps": {
@@ -1258,13 +1244,6 @@
     "title": "White House hologram Christmas tree experiences technical difficulties",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=jtkzSRVECCw"
-   },
-   "kejM28TkVQU": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-01T23:50:27+00:00",
-    "title": "LIVE NEWS: LA storm watch, Jensen Huang testifies on Capitol Hill, Dem leadership vote & more",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=kejM28TkVQU"
    },
    "u2ETvZSD4bo": {
     "channel": "Right Side Broadcasting Network",
@@ -18314,6 +18293,11 @@
   "first_seen": "2026-11-27T18:15:35+00:00",
   "source": "yt-transcripts",
   "title": "Joe Rogan Experience #2588 - Deric Poston & Ehsan Ahmad"
+ },
+ "ytv:cgXPz10XugQ": {
+  "first_seen": "2026-12-01T23:55:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Warren Buffett Receives Presidential Medal of Freedom"
  },
  "ytv:cgccX1hG3Pc": {
   "first_seen": "2026-11-24T10:50:30+00:00",
