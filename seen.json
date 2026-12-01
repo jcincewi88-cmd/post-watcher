@@ -1161,6 +1161,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=8kYU4OZmQas"
    },
+   "9ICknigz18Y": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-01T18:35:26+00:00",
+    "title": "\"Hope They Set Aside Their Petty Partisan Politics\": Speaker Johnson on Democrat Shutdown - 12/01/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=9ICknigz18Y"
+   },
    "AoFw0_5zksc": {
     "channel": "Fox Business",
     "next": "2026-12-01T19:25:35+00:00",
@@ -1272,6 +1279,13 @@
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=lYfG9sm68yo"
+   },
+   "qGMLtMt8z_k": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-01T18:35:26+00:00",
+    "title": "Trump ends decades-old restrictions on Azerbaijan",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=qGMLtMt8z_k"
    },
    "qqp3NekMvH0": {
     "channel": "Right Side Broadcasting Network",
@@ -14035,6 +14049,11 @@
   "source": "yt-transcripts",
   "title": "Trump on Jensen Huang returning to Nvidia"
  },
+ "ytv:9ICknigz18Y": {
+  "first_seen": "2026-12-01T18:25:26+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Hope They Set Aside Their Petty Partisan Politics\": Speaker Johnson on Democrat Shutdown - 12/01/26"
+ },
  "ytv:9OA31x88dRY": {
   "first_seen": "2026-11-28T13:20:25+00:00",
   "source": "yt-transcripts",
@@ -17925,6 +17944,11 @@
   "source": "yt-transcripts",
   "title": "Director of Iowa environmental group says plan to detonate explosives is safest path forward"
  },
+ "ytv:bCLiwgf_zgc": {
+  "first_seen": "2026-12-01T18:25:26+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump reacts to Jensen Huang\u2019s statement ahead of his testimony on Capitol Hill. #news"
+ },
  "ytv:bQFxxAmDU14": {
   "first_seen": "2026-11-27T23:10:23+00:00",
   "source": "yt-transcripts",
@@ -19799,6 +19823,11 @@
   "first_seen": "2026-11-28T17:15:30+00:00",
   "source": "yt-transcripts",
   "title": "Living with parents to buy a home: No longer a 'LOSER' move #shorts"
+ },
+ "ytv:qGMLtMt8z_k": {
+  "first_seen": "2026-12-01T18:25:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump ends decades-old restrictions on Azerbaijan"
  },
  "ytv:qI3CTAUbLLk": {
   "first_seen": "2026-11-25T01:50:23+00:00",
