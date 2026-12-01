@@ -1135,16 +1135,16 @@
    },
    "AoFw0_5zksc": {
     "channel": "Fox Business",
-    "next": "2026-12-01T14:45:29+00:00",
+    "next": "2026-12-01T15:25:31+00:00",
     "title": "WATCH LIVE: FAA chief faces lawmakers on new air traffic control system",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=AoFw0_5zksc"
    },
    "Ei7ABj5tdMQ": {
     "channel": "Guardian News",
-    "next": "2026-12-01T14:45:29+00:00",
+    "next": "2026-12-01T15:25:31+00:00",
     "title": "Explosion interrupts court hearing in Kyiv during Russian attack",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=Ei7ABj5tdMQ"
    },
    "HHWC2VIOFZc": {
@@ -1195,6 +1195,13 @@
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=lYfG9sm68yo"
+   },
+   "u2ETvZSD4bo": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-01T14:55:31+00:00",
+    "title": "LIVE: NVIDIA CEO Faces Congress, Schumer\u2019s Tenure in Danger , & White House Updates - 12/01/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=u2ETvZSD4bo"
    }
   }
  },
@@ -15998,6 +16005,11 @@
   "source": "yt-transcripts",
   "title": "Nelk Boys Predict That AI Will Kill All Humans"
  },
+ "ytv:QQwK--2dONA": {
+  "first_seen": "2026-12-01T14:45:31+00:00",
+  "source": "yt-transcripts",
+  "title": "The great British sell-off | FT #shorts"
+ },
  "ytv:QSS-f4lxlDE": {
   "first_seen": "2026-11-25T16:25:28+00:00",
   "source": "yt-transcripts",
@@ -19762,6 +19774,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Fox News FREAKS Over GTA VI"
+ },
+ "ytv:u2ETvZSD4bo": {
+  "first_seen": "2026-12-01T14:45:31+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: NVIDIA CEO Faces Congress, Schumer\u2019s Tenure in Danger , & White House Updates - 12/01/26"
  },
  "ytv:u2YxtyIKff0": {
   "first_seen": "2026-11-23T22:30:30+00:00",
