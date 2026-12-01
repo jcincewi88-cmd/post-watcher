@@ -1114,16 +1114,16 @@
   "yt_pending": {
    "04LOCR2oWS0": {
     "channel": "Guardian News",
-    "next": "2026-12-01T14:15:34+00:00",
+    "next": "2026-12-01T17:00:35+00:00",
     "title": "Video shows moment child narrowly escapes being hit by train",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=04LOCR2oWS0"
    },
    "8NOv9ndauSU": {
     "channel": "Fox Business",
-    "next": "2026-12-01T14:15:28+00:00",
+    "next": "2026-12-01T15:00:35+00:00",
     "title": "WATCH LIVE: Speaker Johnson leads House GOP leadership press conference",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=8NOv9ndauSU"
    },
    "AoFw0_5zksc": {
@@ -1142,9 +1142,9 @@
    },
    "HHWC2VIOFZc": {
     "channel": "Bankless",
-    "next": "2026-12-01T14:20:33+00:00",
+    "next": "2026-12-01T15:40:35+00:00",
     "title": "Why a Perfectly Correct Smart Contract Can Still Process Stolen Crypto",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=HHWC2VIOFZc"
    },
    "ZQBsvs9_mds": {
@@ -1163,9 +1163,9 @@
    },
    "kejM28TkVQU": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-01T14:15:27+00:00",
+    "next": "2026-12-01T15:40:35+00:00",
     "title": "LIVE NEWS: LA storm watch, Jensen Huang testifies on Capitol Hill, Dem leadership vote & more",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=kejM28TkVQU"
    },
    "lYfG9sm68yo": {
@@ -14606,6 +14606,11 @@
   "first_seen": "2026-11-27T01:10:26+00:00",
   "source": "yt-transcripts",
   "title": "Birthrate COLLAPSE Causing \"Friendsgiving\" Emergence, Thanksgiving Special"
+ },
+ "ytv:G4gpEr6jeBY": {
+  "first_seen": "2026-12-01T14:20:35+00:00",
+  "source": "yt-transcripts",
+  "title": "noted!"
  },
  "ytv:G5w7EyF-aFQ": {
   "first_seen": "2026-11-23T22:30:30+00:00",
