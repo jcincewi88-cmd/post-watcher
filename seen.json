@@ -1198,9 +1198,9 @@
    },
    "Vi3HGLpkhIc": {
     "channel": "C-SPAN",
-    "next": "2026-12-01T21:45:25+00:00",
+    "next": "2026-12-01T22:25:32+00:00",
     "title": "White House Holiday Decorations",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=Vi3HGLpkhIc"
    },
    "ZQBsvs9_mds": {
@@ -19150,6 +19150,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Mike Rowe | Club Random with Bill Maher"
+ },
+ "ytv:jryDPuBmOtQ": {
+  "first_seen": "2026-12-01T21:45:32+00:00",
+  "source": "yt-transcripts",
+  "title": "FAA chief details cause of nationwide ground stop"
  },
  "ytv:jtkzSRVECCw": {
   "first_seen": "2026-12-01T17:00:31+00:00",
