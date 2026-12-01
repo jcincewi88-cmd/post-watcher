@@ -1142,9 +1142,9 @@
    },
    "AoFw0_5zksc": {
     "channel": "Fox Business",
-    "next": "2026-12-01T19:25:35+00:00",
+    "next": "2026-12-02T00:50:28+00:00",
     "title": "WATCH LIVE: FAA chief faces lawmakers on new air traffic control system",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=AoFw0_5zksc"
    },
    "BhAzQ703yEI": {
@@ -1156,9 +1156,9 @@
    },
    "Ei7ABj5tdMQ": {
     "channel": "Guardian News",
-    "next": "2026-12-01T19:25:35+00:00",
+    "next": "2026-12-02T00:50:28+00:00",
     "title": "Explosion interrupts court hearing in Kyiv during Russian attack",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=Ei7ABj5tdMQ"
    },
    "H9P6nJvFvwo": {
@@ -1216,6 +1216,13 @@
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=ZQBsvs9_mds"
+   },
+   "cl-Y3yBVmUs": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-01T19:40:28+00:00",
+    "title": "FULL EVENT: Vice President Vance Speaks at Samford University in Birmingham, AL - 12/01/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=cl-Y3yBVmUs"
    },
    "fOWMRo0PAps": {
     "channel": "LiveNOW from FOX",
@@ -14003,6 +14010,11 @@
   "source": "yt-transcripts",
   "title": "\"Hope They Set Aside Their Petty Partisan Politics\": Speaker Johnson on Democrat Shutdown - 12/01/26"
  },
+ "ytv:9M8Mz_45b1w": {
+  "first_seen": "2026-12-01T19:30:28+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cWe Are Never Going to Come After You for That Money\u201d"
+ },
  "ytv:9OA31x88dRY": {
   "first_seen": "2026-11-28T13:20:25+00:00",
   "source": "yt-transcripts",
@@ -18112,6 +18124,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "a life changing experience"
+ },
+ "ytv:cl-Y3yBVmUs": {
+  "first_seen": "2026-12-01T19:30:28+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: Vice President Vance Speaks at Samford University in Birmingham, AL - 12/01/26"
  },
  "ytv:cm4ojh8gdD8": {
   "first_seen": "2026-11-30T14:50:26+00:00",
