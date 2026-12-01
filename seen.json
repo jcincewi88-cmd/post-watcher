@@ -1112,13 +1112,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "04LOCR2oWS0": {
-    "channel": "Guardian News",
-    "next": "2026-12-01T22:25:31+00:00",
-    "title": "Video shows moment child narrowly escapes being hit by train",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=04LOCR2oWS0"
-   },
    "07yCYRQ8Wzs": {
     "channel": "C-SPAN",
     "next": "2026-12-01T23:30:41+00:00",
@@ -1205,9 +1198,9 @@
    },
    "Vi3HGLpkhIc": {
     "channel": "C-SPAN",
-    "next": "2026-12-01T22:25:32+00:00",
+    "next": "2026-12-01T23:50:42+00:00",
     "title": "White House Holiday Decorations",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=Vi3HGLpkhIc"
    },
    "ZQBsvs9_mds": {
@@ -1244,13 +1237,6 @@
     "title": "LIVE NEWS: LA storm watch, Jensen Huang testifies on Capitol Hill, Dem leadership vote & more",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=kejM28TkVQU"
-   },
-   "lYfG9sm68yo": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-01T22:25:31+00:00",
-    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=lYfG9sm68yo"
    },
    "u2ETvZSD4bo": {
     "channel": "Right Side Broadcasting Network",
@@ -1385,6 +1371,11 @@
   "first_seen": "2026-12-01T10:10:26+00:00",
   "source": "nvidia",
   "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit"
+ },
+ "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/": {
+  "first_seen": "2026-12-01T22:30:42+00:00",
+  "source": "nvidia",
+  "title": "NVIDIA\u2019s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents"
  },
  "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/": {
   "first_seen": "2026-12-01T10:10:26+00:00",
