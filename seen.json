@@ -1142,9 +1142,9 @@
    },
    "dxiSDY0F1DI": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-01T14:00:24+00:00",
+    "next": "2026-12-01T14:20:41+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=dxiSDY0F1DI"
    },
    "kejM28TkVQU": {
@@ -19782,6 +19782,11 @@
   "first_seen": "2026-11-25T16:20:26+00:00",
   "source": "yt-transcripts",
   "title": "No Industry Is Too BIG to Disrupt"
+ },
+ "ytv:uu5ErFjtgW0": {
+  "first_seen": "2026-12-01T14:00:41+00:00",
+  "source": "yt-transcripts",
+  "title": "'ENRICH THEMSELVES': Former prosecutor drops BOMBSHELL claim about government fines"
  },
  "ytv:uuEL_VOVaO4": {
   "first_seen": "2026-11-25T02:05:26+00:00",
