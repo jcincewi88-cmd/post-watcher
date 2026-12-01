@@ -1219,9 +1219,9 @@
    },
    "dKS-yOPGINU": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-01T18:50:26+00:00",
+    "next": "2026-12-01T19:10:31+00:00",
     "title": "FULL EVENT: House Republicans Hold Presser Going Into Final Month of Congressional Control - 12/1/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=dKS-yOPGINU"
    },
    "fOWMRo0PAps": {
@@ -1275,9 +1275,9 @@
    },
    "xtcf6630YLo": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-01T18:50:26+00:00",
+    "next": "2026-12-01T19:10:31+00:00",
     "title": "President Trump Welcomes President Aliyev Before Colonnade Tour - 12/01/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=xtcf6630YLo"
    },
    "y0zO-nofWA0": {
@@ -16135,6 +16135,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Thanksgiving turkeys unveiled ahead of White House pardon"
+ },
+ "ytv:PNmTMJZStXo": {
+  "first_seen": "2026-12-01T18:50:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Families fear separation after Estonia border crossing closures"
  },
  "ytv:PReya3ugUj8": {
   "first_seen": "2026-11-24T22:50:25+00:00",
