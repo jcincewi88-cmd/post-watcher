@@ -1114,9 +1114,9 @@
   "yt_pending": {
    "07yCYRQ8Wzs": {
     "channel": "C-SPAN",
-    "next": "2026-12-01T23:30:41+00:00",
+    "next": "2026-12-02T02:15:30+00:00",
     "title": "Supreme Court Oral Argument on 2nd Amendment & AR-15 Ban",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=07yCYRQ8Wzs"
    },
    "3l_QCazbfdw": {
@@ -14142,6 +14142,11 @@
   "first_seen": "2026-11-25T14:20:30+00:00",
   "source": "yt-transcripts",
   "title": "Hackers Launch CYBER ATTACK on CIA System, This KEEPS HAPPENING"
+ },
+ "ytv:9lN2a1aoLeE": {
+  "first_seen": "2026-12-01T23:35:30+00:00",
+  "source": "yt-transcripts",
+  "title": "This one simple trick is life changing"
  },
  "ytv:9lVSYriKja4": {
   "first_seen": "2026-11-23T22:30:30+00:00",
