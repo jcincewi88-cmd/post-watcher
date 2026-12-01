@@ -1128,16 +1128,16 @@
    },
    "AoFw0_5zksc": {
     "channel": "Fox Business",
-    "next": "2026-12-01T14:25:22+00:00",
+    "next": "2026-12-01T14:45:29+00:00",
     "title": "WATCH LIVE: FAA chief faces lawmakers on new air traffic control system",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=AoFw0_5zksc"
    },
    "Ei7ABj5tdMQ": {
     "channel": "Guardian News",
-    "next": "2026-12-01T14:25:22+00:00",
+    "next": "2026-12-01T14:45:29+00:00",
     "title": "Explosion interrupts court hearing in Kyiv during Russian attack",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Ei7ABj5tdMQ"
    },
    "HHWC2VIOFZc": {
@@ -1156,9 +1156,9 @@
    },
    "dxiSDY0F1DI": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-01T14:20:41+00:00",
+    "next": "2026-12-01T15:05:29+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=dxiSDY0F1DI"
    },
    "kejM28TkVQU": {
@@ -1170,9 +1170,9 @@
    },
    "lYfG9sm68yo": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-01T14:25:28+00:00",
+    "next": "2026-12-01T17:05:29+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=lYfG9sm68yo"
    }
   }
