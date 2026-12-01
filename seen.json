@@ -1135,9 +1135,9 @@
    },
    "kejM28TkVQU": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-01T13:10:38+00:00",
+    "next": "2026-12-01T13:35:25+00:00",
     "title": "LIVE NEWS: LA storm watch, Jensen Huang testifies on Capitol Hill, Dem leadership vote & more",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=kejM28TkVQU"
    },
    "lYfG9sm68yo": {
@@ -13514,6 +13514,11 @@
   "source": "yt-transcripts",
   "title": "Rob Sand shuts down any talk about 2028 presidential candidates"
  },
+ "ytv:7liX4xtQw9k": {
+  "first_seen": "2026-12-01T13:15:25+00:00",
+  "source": "yt-transcripts",
+  "title": "You have more time than you think (ft Ben Cahn & Emil DeRosa) | Best of Luck with Kyla Scanlon"
+ },
  "ytv:7lsr8G8bk1U": {
   "first_seen": "2026-11-24T19:50:29+00:00",
   "source": "yt-transcripts",
@@ -14948,6 +14953,11 @@
   "first_seen": "2026-11-29T03:30:32+00:00",
   "source": "yt-transcripts",
   "title": "Can a Record Label Control an Artist?"
+ },
+ "ytv:IgRwA8xcegs": {
+  "first_seen": "2026-12-01T13:15:25+00:00",
+  "source": "yt-transcripts",
+  "title": "'GIVE THEM NO WINS': Trump gets BLISTERING warning over Dems"
  },
  "ytv:IhadoD7FkJQ": {
   "first_seen": "2026-11-24T01:35:19+00:00",
