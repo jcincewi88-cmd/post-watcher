@@ -1121,16 +1121,16 @@
    },
    "0UmVAfkvWcg": {
     "channel": "The White House",
-    "next": "2026-12-01T18:10:43+00:00",
+    "next": "2026-12-01T19:35:33+00:00",
     "title": "President Trump Participates in a Bilateral Signing Ceremony with the President of Azerbaijan",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=0UmVAfkvWcg"
    },
    "1TvHeC-JNf0": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-01T18:15:30+00:00",
+    "next": "2026-12-01T18:35:33+00:00",
     "title": "Founder of AZ Women of Action Kim Miller Joins Matthew Alvarez Live on RSBN - 12/01/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=1TvHeC-JNf0"
    },
    "3hCghiIDHYs": {
@@ -1191,9 +1191,9 @@
    },
    "H9P6nJvFvwo": {
     "channel": "Guardian News",
-    "next": "2026-12-01T18:10:43+00:00",
+    "next": "2026-12-01T19:35:33+00:00",
     "title": "Russia launches deadly daytime attacks on Kyiv",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=H9P6nJvFvwo"
    },
    "HHWC2VIOFZc": {
@@ -1205,9 +1205,9 @@
    },
    "SvpFfP5AF8c": {
     "channel": "The White House",
-    "next": "2026-12-01T18:10:43+00:00",
+    "next": "2026-12-01T19:35:33+00:00",
     "title": "President Trump Greets the President of the Republic of Azerbaijan",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=SvpFfP5AF8c"
    },
    "TAcnz_T6UoI": {
@@ -1254,9 +1254,9 @@
    },
    "jtkzSRVECCw": {
     "channel": "Guardian News",
-    "next": "2026-12-01T18:10:43+00:00",
+    "next": "2026-12-01T19:35:33+00:00",
     "title": "White House hologram Christmas tree experiences technical difficulties",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=jtkzSRVECCw"
    },
    "kejM28TkVQU": {
@@ -1268,9 +1268,9 @@
    },
    "lA46ZAj4pRk": {
     "channel": "The White House",
-    "next": "2026-12-01T18:10:43+00:00",
+    "next": "2026-12-01T19:35:33+00:00",
     "title": "Vice President JD Vance's Remarks in Birmingham, AL",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=lA46ZAj4pRk"
    },
    "lYfG9sm68yo": {
@@ -1389,6 +1389,11 @@
   "first_seen": "2026-12-01T10:10:26+00:00",
   "source": "nvidia",
   "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies"
+ },
+ "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/": {
+  "first_seen": "2026-12-01T18:15:33+00:00",
+  "source": "nvidia",
+  "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI"
  },
  "https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery/": {
   "first_seen": "2026-11-21T00:05:17+00:00",
@@ -14315,6 +14320,11 @@
   "source": "yt-transcripts",
   "title": "NVIDIA Nukes A.I. Market \ud83d\udcc9 Crypto Crashes?"
  },
+ "ytv:BunPvgcubcQ": {
+  "first_seen": "2026-12-01T18:15:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Everyone Should Hear This\u2026"
+ },
  "ytv:Bxc0kAhILiA": {
   "first_seen": "2026-11-30T17:10:32+00:00",
   "source": "yt-transcripts",
@@ -14604,6 +14614,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "GTA VI: Gaming's billion-dollar bet"
+ },
+ "ytv:E9SJdZ-Ke_M": {
+  "first_seen": "2026-12-01T18:15:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Joe Rogan Experience #2589 - Bobby Lee"
  },
  "ytv:EFYEJmmfS3Q": {
   "first_seen": "2026-11-26T19:00:51+00:00",
@@ -14949,6 +14964,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "EFFECTIVE IMMEDIATELY: Nvidia REINSTATES Jensen Huang as CEO"
+ },
+ "ytv:Gwxgblw23O0": {
+  "first_seen": "2026-12-01T18:15:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Love Letters from William Rehnquist to Sandra Day O'Connor"
  },
  "ytv:Gx4ds5GatZk": {
   "first_seen": "2026-11-30T20:05:20+00:00",
@@ -16694,6 +16714,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "The Midterms Just Destroyed the AI Trade?"
+ },
+ "ytv:TH288QbC4ko": {
+  "first_seen": "2026-12-01T18:15:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump on Jensen Huang return: \"I did the exact right thing\""
  },
  "ytv:TN4nY6xjWkc": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -18465,6 +18490,11 @@
   "source": "yt-transcripts",
   "title": "no one uses tools like the Amish"
  },
+ "ytv:fY34rwJ7qwU": {
+  "first_seen": "2026-12-01T18:15:33+00:00",
+  "source": "yt-transcripts",
+  "title": "\"I'm Hitler, I declare war on you. You don't declare war on me.\""
+ },
  "ytv:fYBlWyH2ijc": {
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
@@ -20100,6 +20130,11 @@
   "source": "yt-transcripts",
   "title": "you know what time it is"
  },
+ "ytv:si9ZF3OdWEo": {
+  "first_seen": "2026-12-01T18:15:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Bobby Lee is Anxious About AI and the State of the World"
+ },
  "ytv:soWiCDtGyyI": {
   "first_seen": "2026-11-24T08:45:25+00:00",
   "source": "yt-transcripts",
@@ -20524,6 +20559,11 @@
   "first_seen": "2026-11-27T20:45:56+00:00",
   "source": "yt-transcripts",
   "title": "XRP is the fuel for $6.21B of real assets"
+ },
+ "ytv:w_7td11FNHY": {
+  "first_seen": "2026-12-01T18:15:33+00:00",
+  "source": "yt-transcripts",
+  "title": "BYE BYE BIBI: NEW ISRAEL PM EISENKOT RISES"
  },
  "ytv:w_QLUF4nSb4": {
   "first_seen": "2026-11-23T22:30:30+00:00",
