@@ -1175,6 +1175,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=IYDxliBpaQ0"
    },
+   "KGAY7OH4zVE": {
+    "channel": "Washington Post",
+    "next": "2026-12-01T21:00:32+00:00",
+    "title": "\u2018Unity is key\u2019: Schumer, Van Hollen pledge to work together during \u2018dark cloud of Trump\u2019",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=KGAY7OH4zVE"
+   },
    "LH_3AAxLXtk": {
     "channel": "Yahoo Finance",
     "next": "2026-12-01T21:15:33+00:00",
@@ -13276,6 +13283,11 @@
   "source": "yt-transcripts",
   "title": "I Quit My 9-5 To Start A Soap Business. I'm On Track To Make $175,000"
  },
+ "ytv:3uED-moLJVI": {
+  "first_seen": "2026-12-01T20:50:32+00:00",
+  "source": "yt-transcripts",
+  "title": "She claims she skips meals...."
+ },
  "ytv:3xTjDU3lz2E": {
   "first_seen": "2026-11-25T17:30:35+00:00",
   "source": "yt-transcripts",
@@ -15465,6 +15477,11 @@
   "first_seen": "2026-11-26T01:00:30+00:00",
   "source": "yt-transcripts",
   "title": "Large fire engulfs vehicles in Cairo highway accident that kills dozens"
+ },
+ "ytv:KGAY7OH4zVE": {
+  "first_seen": "2026-12-01T20:50:32+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018Unity is key\u2019: Schumer, Van Hollen pledge to work together during \u2018dark cloud of Trump\u2019"
  },
  "ytv:KHu9EB1wKg4": {
   "first_seen": "2026-11-25T17:15:23+00:00",
