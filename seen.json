@@ -1119,13 +1119,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=04LOCR2oWS0"
    },
-   "3AW-TBgXFCM": {
-    "channel": "C-SPAN",
-    "next": "2026-12-01T20:05:29+00:00",
-    "title": "Vice President JD Vance: \"We should have addressed the health care crisis when we had the chance\"",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=3AW-TBgXFCM"
-   },
    "75R7DDDjUaY": {
     "channel": "Guardian News",
     "next": "2026-12-01T20:30:30+00:00",
@@ -1182,6 +1175,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=IYDxliBpaQ0"
    },
+   "LH_3AAxLXtk": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-01T20:15:32+00:00",
+    "title": "What questions Jensen Huang will face before Congress.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=LH_3AAxLXtk"
+   },
    "SvpFfP5AF8c": {
     "channel": "The White House",
     "next": "2026-12-01T22:20:32+00:00",
@@ -1195,13 +1195,6 @@
     "title": "CoinDesk Live at Binance Blockchain Week Day 2 | Replay",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=TAcnz_T6UoI"
-   },
-   "Z6OXffBzaks": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-01T20:05:31+00:00",
-    "title": "FULL EVENT: President Trump Holds Major Bilateral Meeting with President of Azerbaijan - 12/01/26",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=Z6OXffBzaks"
    },
    "ZQBsvs9_mds": {
     "channel": "Yahoo Finance",
@@ -1251,6 +1244,13 @@
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=lYfG9sm68yo"
+   },
+   "oqdknMrYoc0": {
+    "channel": "Paul Barron Network",
+    "next": "2026-12-01T20:15:32+00:00",
+    "title": "Bank Fears vs Stablecoin Growth Potential\ud83d\udd25Circle INTERVIEW",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=oqdknMrYoc0"
    },
    "sKofN7uNGCE": {
     "channel": "Matt Walsh",
@@ -15583,6 +15583,11 @@
   "source": "yt-transcripts",
   "title": "Bill Maher Tells Piers Morgan Obama Has Been The Best President Of His Lifetime"
  },
+ "ytv:LH_3AAxLXtk": {
+  "first_seen": "2026-12-01T20:05:32+00:00",
+  "source": "yt-transcripts",
+  "title": "What questions Jensen Huang will face before Congress."
+ },
  "ytv:LIQXGtPzxBA": {
   "first_seen": "2026-11-27T15:20:44+00:00",
   "source": "yt-transcripts",
@@ -19677,6 +19682,11 @@
   "first_seen": "2026-11-27T15:20:44+00:00",
   "source": "yt-transcripts",
   "title": "Do you still need a CRM?"
+ },
+ "ytv:oqdknMrYoc0": {
+  "first_seen": "2026-12-01T20:05:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Bank Fears vs Stablecoin Growth Potential\ud83d\udd25Circle INTERVIEW"
  },
  "ytv:ot0_so2mA-I": {
   "first_seen": "2026-11-24T01:35:19+00:00",
