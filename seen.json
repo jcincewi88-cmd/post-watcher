@@ -1178,6 +1178,16 @@
   "source": "nvidia",
   "title": "AI Helps Recyclers Turn Mixed Waste Into Reusable Material"
  },
+ "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/": {
+  "first_seen": "2026-12-01T10:10:26+00:00",
+  "source": "nvidia",
+  "title": "America\u2019s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers"
+ },
+ "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/": {
+  "first_seen": "2026-12-01T10:10:26+00:00",
+  "source": "nvidia",
+  "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies"
+ },
  "https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery/": {
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "nvidia",
@@ -1208,6 +1218,21 @@
   "source": "nvidia",
   "title": "A New Dawn in the Cloud: \u2018Warhammer 40,000: Dawn of War IV\u2019 Is Coming to GeForce NOW"
  },
+ "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/": {
+  "first_seen": "2026-12-01T10:10:26+00:00",
+  "source": "nvidia",
+  "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources"
+ },
+ "https://blogs.nvidia.com/blog/geonemo-open-toolkit/": {
+  "first_seen": "2026-12-01T10:10:26+00:00",
+  "source": "nvidia",
+  "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit"
+ },
+ "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/": {
+  "first_seen": "2026-12-01T10:10:26+00:00",
+  "source": "nvidia",
+  "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research"
+ },
  "https://blogs.nvidia.com/blog/how-ai-is-helping-care-teams/": {
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "nvidia",
@@ -1223,6 +1248,11 @@
   "source": "nvidia",
   "title": "Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics"
  },
+ "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/": {
+  "first_seen": "2026-12-01T10:10:26+00:00",
+  "source": "nvidia",
+  "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device"
+ },
  "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/": {
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "nvidia",
@@ -1237,6 +1267,11 @@
   "first_seen": "2026-11-23T17:15:19+00:00",
   "source": "nvidia",
   "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season"
+ },
+ "https://blogs.nvidia.com/blog/open-model-risk-management-framework/": {
+  "first_seen": "2026-12-01T10:10:26+00:00",
+  "source": "nvidia",
+  "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks"
  },
  "https://blogs.nvidia.com/blog/open-source-openshell-infrastructure/": {
   "first_seen": "2026-11-21T00:05:17+00:00",
@@ -1257,6 +1292,16 @@
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "nvidia",
   "title": "NVIDIA Expands Slurm to Bring Quantum Computing Into Supercomputing"
+ },
+ "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/": {
+  "first_seen": "2026-12-01T10:10:26+00:00",
+  "source": "nvidia",
+  "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction"
+ },
+ "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/": {
+  "first_seen": "2026-12-01T10:10:26+00:00",
+  "source": "nvidia",
+  "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI"
  },
  "https://gist.github.com/karpathy/00103b0037c5aaea32fe1da1af553355": {
   "first_seen": "2026-11-21T02:35:16+00:00",
