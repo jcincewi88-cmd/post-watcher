@@ -1140,6 +1140,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=ZQBsvs9_mds"
    },
+   "dxiSDY0F1DI": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-01T14:00:24+00:00",
+    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=dxiSDY0F1DI"
+   },
    "kejM28TkVQU": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-01T14:15:27+00:00",
@@ -17790,6 +17797,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "\u201cThe Week After I Got Fired From Fox\u2026\u201d"
+ },
+ "ytv:dxiSDY0F1DI": {
+  "first_seen": "2026-12-01T13:50:24+00:00",
+  "source": "yt-transcripts",
+  "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
  },
  "ytv:dzBOwhPFMrI": {
   "first_seen": "2026-11-23T22:30:30+00:00",
