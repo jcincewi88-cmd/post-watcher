@@ -1210,13 +1210,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=Vi3HGLpkhIc"
    },
-   "ZQBsvs9_mds": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-01T22:50:43+00:00",
-    "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=ZQBsvs9_mds"
-   },
    "fOWMRo0PAps": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-02T01:20:45+00:00",
@@ -12984,6 +12977,11 @@
   "source": "yt-transcripts",
   "title": "CCTV shows unknown object crashing and exploding near Poland-Ukraine border"
  },
+ "ytv:1q07yiwwKWg": {
+  "first_seen": "2026-12-01T22:55:27+00:00",
+  "source": "yt-transcripts",
+  "title": "A Weird AirBnB Moment - JRE Toons"
+ },
  "ytv:1rn_Clc-MM0": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -15323,6 +15321,11 @@
   "first_seen": "2026-12-01T19:00:47+00:00",
   "source": "yt-transcripts",
   "title": "Witnesses Testify on the Content Creator Economy"
+ },
+ "ytv:I_CG-e0Z6sg": {
+  "first_seen": "2026-12-01T22:55:27+00:00",
+  "source": "yt-transcripts",
+  "title": "The Hippie Crash Pad That Was Actually a Lab"
  },
  "ytv:I_IoEDbatw8": {
   "first_seen": "2026-11-24T22:45:23+00:00",
