@@ -1252,6 +1252,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=lYfG9sm68yo"
    },
+   "sKofN7uNGCE": {
+    "channel": "Matt Walsh",
+    "next": "2026-12-01T20:00:23+00:00",
+    "title": "The New York Times Accidentally Makes the Case for Abolishing Food Stamps | Ep. 1882",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=sKofN7uNGCE"
+   },
    "u2ETvZSD4bo": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-01T20:10:43+00:00",
@@ -12738,6 +12745,11 @@
   "source": "yt-transcripts",
   "title": "How the Ultrarich Left Everyone Behind"
  },
+ "ytv:0Bq_cFZeF_0": {
+  "first_seen": "2026-12-01T19:50:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Volatility Week\ud83d\udd25Max Market Pain Nears End?"
+ },
  "ytv:0DZf77jhfow": {
   "first_seen": "2026-11-30T19:10:30+00:00",
   "source": "yt-transcripts",
@@ -20192,6 +20204,11 @@
   "first_seen": "2026-12-01T16:30:50+00:00",
   "source": "yt-transcripts",
   "title": "FULL EVENT: Gov. DeSantis Unveils President Eisenhower Statue at Florida Welcome Center - 11/30/26"
+ },
+ "ytv:sKofN7uNGCE": {
+  "first_seen": "2026-12-01T19:50:23+00:00",
+  "source": "yt-transcripts",
+  "title": "The New York Times Accidentally Makes the Case for Abolishing Food Stamps | Ep. 1882"
  },
  "ytv:sN9xRdegdlM": {
   "first_seen": "2026-11-26T15:10:29+00:00",
