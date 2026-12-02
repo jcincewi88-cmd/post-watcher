@@ -1187,12 +1187,26 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=KYbdE2Y63KQ"
    },
+   "L0UjHQY3SHc": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-02T20:00:30+00:00",
+    "title": "NRA's John Commerford Stresses the Importance of Protecting Americans 2nd Amendment Rights - 12/2/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=L0UjHQY3SHc"
+   },
    "L6Vwq3tRBXI": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-02T19:50:32+00:00",
     "title": "\"You Don't Get to See Some of These Rooms\" President Trump on White House History Museum - 12/2/26",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=L6Vwq3tRBXI"
+   },
+   "OlKiTZ7MECU": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-02T20:00:30+00:00",
+    "title": "\"The Highest Crime... All Occur in States with Stricter Gun Laws\" Sen. Chris Rose - 12/02/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=OlKiTZ7MECU"
    },
    "abJ_y-GZY-8": {
     "channel": "Yahoo Finance",
@@ -15958,6 +15972,11 @@
   "source": "yt-transcripts",
   "title": "CAN WE PREVENT DEMENTIA?"
  },
+ "ytv:L0UjHQY3SHc": {
+  "first_seen": "2026-12-02T19:50:30+00:00",
+  "source": "yt-transcripts",
+  "title": "NRA's John Commerford Stresses the Importance of Protecting Americans 2nd Amendment Rights - 12/2/26"
+ },
  "ytv:L6Vwq3tRBXI": {
   "first_seen": "2026-12-02T19:15:34+00:00",
   "source": "yt-transcripts",
@@ -16537,6 +16556,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Does your \u2018partner\u2019 have an adam\u2019s apple, Steve?"
+ },
+ "ytv:OlKiTZ7MECU": {
+  "first_seen": "2026-12-02T19:50:30+00:00",
+  "source": "yt-transcripts",
+  "title": "\"The Highest Crime... All Occur in States with Stricter Gun Laws\" Sen. Chris Rose - 12/02/26"
  },
  "ytv:Om35KDLECLw": {
   "first_seen": "2026-11-30T23:55:32+00:00",
