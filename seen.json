@@ -1194,6 +1194,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=jxHMOSVsPYM"
    },
+   "k0_MFKDMkdg": {
+    "channel": "C-SPAN",
+    "next": "2026-12-02T22:45:29+00:00",
+    "title": "Rep. Jeffries on Nvidia investigation",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=k0_MFKDMkdg"
+   },
    "lN9cSwFW6X4": {
     "channel": "Guardian News",
     "next": "2026-12-03T01:05:37+00:00",
@@ -15782,6 +15789,11 @@
   "source": "yt-transcripts",
   "title": "'THIS IS VERY SMART': Why Dems are looking to influencers #shorts"
  },
+ "ytv:JER3WbMBeik": {
+  "first_seen": "2026-12-02T22:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Hakeem Jeffries (D-NY) says Commerce Secretary Howard Lutnick will publicly testify under oath"
+ },
  "ytv:JF5W20NVLL4": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -20121,6 +20133,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Nick Offerman on What Big Ag Costs American Farmers"
+ },
+ "ytv:k0_MFKDMkdg": {
+  "first_seen": "2026-12-02T22:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Jeffries on Nvidia investigation"
  },
  "ytv:k0r5Vum4i_g": {
   "first_seen": "2026-11-24T04:15:20+00:00",
