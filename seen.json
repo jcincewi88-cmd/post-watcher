@@ -1132,6 +1132,13 @@
     "title": "WATCH LIVE: Rubio participates in NATO meeting in Brussels",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=rgtHTdYXYAI"
+   },
+   "tZ1p9CR_-HI": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-02T12:20:24+00:00",
+    "title": "Rubio takes questions from reporters following NATO discussions on Ukraine",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=tZ1p9CR_-HI"
    }
   }
  },
@@ -20729,6 +20736,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "The rise, reinvention and uncertain future of Nvidia without Jensen Huang"
+ },
+ "ytv:tZ1p9CR_-HI": {
+  "first_seen": "2026-12-02T12:10:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Rubio takes questions from reporters following NATO discussions on Ukraine"
  },
  "ytv:th4wfMJ4YUo": {
   "first_seen": "2026-11-24T15:50:37+00:00",
