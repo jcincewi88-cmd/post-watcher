@@ -1245,9 +1245,9 @@
    },
    "xWTJ2ZYqnuE": {
     "channel": "Guardian News",
-    "next": "2026-12-02T19:20:41+00:00",
+    "next": "2026-12-02T20:05:22+00:00",
     "title": "Russian launches wave of deadly drone strikes on central Kyiv",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=xWTJ2ZYqnuE"
    },
    "zHPtLxXQQk0": {
@@ -18133,6 +18133,11 @@
   "first_seen": "2026-11-25T18:10:23+00:00",
   "source": "yt-transcripts",
   "title": "'Keep that car until you're on a first-name basis with the tow truck drivers.'"
+ },
+ "ytv:Z-yhdDKAb00": {
+  "first_seen": "2026-12-02T19:25:22+00:00",
+  "source": "yt-transcripts",
+  "title": "MAKE SPAIN GREAT AGAIN \ud83d\udde3\ufe0f\ud83c\uddea\ud83c\uddf8\ud83e\udd85"
  },
  "ytv:Z5-MLwVi2ZU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
