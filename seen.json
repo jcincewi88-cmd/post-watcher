@@ -1133,9 +1133,9 @@
    },
    "CoH0t3eZEVI": {
     "channel": "Face the Nation",
-    "next": "2026-12-02T16:05:31+00:00",
+    "next": "2026-12-02T17:30:35+00:00",
     "title": "Watch Live: Supreme Court considers if AR-15s are protected by Second Amendment | Face The Nation",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=CoH0t3eZEVI"
    },
    "KNzNQCtbNXQ": {
@@ -1154,9 +1154,9 @@
    },
    "KYbdE2Y63KQ": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T16:10:35+00:00",
+    "next": "2026-12-02T17:30:35+00:00",
     "title": "LIVE: President Trump Participates in Bill Signing at Department of the Interior - 12/03/26",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=KYbdE2Y63KQ"
    },
    "OXXuN-LNV4o": {
@@ -1166,18 +1166,11 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=OXXuN-LNV4o"
    },
-   "WlrMiKaBwcs": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-02T16:10:35+00:00",
-    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=WlrMiKaBwcs"
-   },
    "dlE4jx7E_Ek": {
     "channel": "Fox Business",
-    "next": "2026-12-02T16:10:35+00:00",
+    "next": "2026-12-02T18:50:35+00:00",
     "title": "WATCH LIVE: Sean Duffy faces lawmakers over nationwide ground stop",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=dlE4jx7E_Ek"
    },
    "kMRWFX-xZGg": {
@@ -16770,6 +16763,11 @@
   "source": "yt-transcripts",
   "title": "Iowa Isn't the Only Place With Lead in the Water. \ud83d\ude33"
  },
+ "ytv:R7LZ-v1v6Lo": {
+  "first_seen": "2026-12-02T16:10:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Why WorldHotels Is Betting Big On The Future Of Travel"
+ },
  "ytv:R95yrNODsIY": {
   "first_seen": "2026-11-24T03:40:27+00:00",
   "source": "yt-transcripts",
@@ -17259,6 +17257,11 @@
   "first_seen": "2026-11-25T12:05:28+00:00",
   "source": "yt-transcripts",
   "title": "The problem with Schumer"
+ },
+ "ytv:UeAwih0ygMc": {
+  "first_seen": "2026-12-02T16:10:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Three cheers for Chuck Schumer! Hip hip... needs replacement! #dailyshow"
  },
  "ytv:Ug4MG2AcPR8": {
   "first_seen": "2026-11-30T20:50:32+00:00",
@@ -20384,6 +20387,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "\u201cSuccession\u201d star: Ban social media under age 18"
+ },
+ "ytv:pc1KodRqxns": {
+  "first_seen": "2026-12-02T16:10:35+00:00",
+  "source": "yt-transcripts",
+  "title": "GTA 6 CRACKED By AI, Unofficial PC Port is Already HERE"
  },
  "ytv:piHzLN-8S5s": {
   "first_seen": "2026-11-24T01:35:19+00:00",
