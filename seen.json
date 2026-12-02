@@ -1173,6 +1173,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=OXXuN-LNV4o"
    },
+   "TgpvPQRMMNc": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-02T17:45:29+00:00",
+    "title": "Congress passes bill to release more Epstein files",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=TgpvPQRMMNc"
+   },
    "dlE4jx7E_Ek": {
     "channel": "Fox Business",
     "next": "2026-12-02T18:50:35+00:00",
@@ -17193,6 +17200,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "The 2026 Thanksgiving Turkeys Officially Receive Their Pardon - 11/24/26"
+ },
+ "ytv:TgpvPQRMMNc": {
+  "first_seen": "2026-12-02T17:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Congress passes bill to release more Epstein files"
  },
  "ytv:ToFyQz7QgOk": {
   "first_seen": "2026-11-29T20:45:23+00:00",
