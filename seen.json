@@ -1145,6 +1145,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=CoH0t3eZEVI"
    },
+   "HDxNFygrGD8": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-02T19:45:30+00:00",
+    "title": "FULL EVENT: President Trump Gives Press a Unique Tour of White House History Museum - 12/02/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=HDxNFygrGD8"
+   },
    "HU-df268t6k": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-02T19:50:32+00:00",
@@ -15373,6 +15380,11 @@
   "source": "yt-transcripts",
   "title": "WAIT\u2026 Earth Was Built for What?! \ud83e\udd2f"
  },
+ "ytv:HDxNFygrGD8": {
+  "first_seen": "2026-12-02T19:35:30+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: President Trump Gives Press a Unique Tour of White House History Museum - 12/02/26"
+ },
  "ytv:HEEQ-4Oii_k": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -19238,6 +19250,11 @@
   "source": "yt-transcripts",
   "title": "Trump says he'll veto EVERYTHING until Dems want talks #shorts"
  },
+ "ytv:et46KSLHkp0": {
+  "first_seen": "2026-12-02T19:35:30+00:00",
+  "source": "yt-transcripts",
+  "title": "'COMPLETE MORON': Khanna DENIES trading, his filings tell a VERY DIFFERENT story"
+ },
  "ytv:exOIsy7WUiY": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -20072,6 +20089,11 @@
   "first_seen": "2026-11-27T14:45:32+00:00",
   "source": "yt-transcripts",
   "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)"
+ },
+ "ytv:kdMionhtcsA": {
+  "first_seen": "2026-12-02T19:35:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Inside President Trump's First Crypto Dinner"
  },
  "ytv:kejM28TkVQU": {
   "first_seen": "2026-12-01T13:00:38+00:00",
