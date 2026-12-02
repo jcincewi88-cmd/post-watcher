@@ -1201,6 +1201,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=lN9cSwFW6X4"
    },
+   "rRYDNDY2tlE": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-02T16:00:28+00:00",
+    "title": "FULL EVENT: Melania Trump Speaks at & Assists During Marine Toys for Tots Event - 12/02/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=rRYDNDY2tlE"
+   },
    "rgtHTdYXYAI": {
     "channel": "Fox Business",
     "next": "2026-12-02T16:50:35+00:00",
@@ -15647,6 +15654,11 @@
   "source": "yt-transcripts",
   "title": "Joe Rogan Experience #2573 - Legion of Skanks"
  },
+ "ytv:JhO1n7RWigE": {
+  "first_seen": "2026-12-02T15:50:28+00:00",
+  "source": "yt-transcripts",
+  "title": "The First Lady Helps Sort Toys at Toys for Tots Event - 12/02/26"
+ },
  "ytv:Ji-N7w1BhMw": {
   "first_seen": "2026-11-27T14:10:33+00:00",
   "source": "yt-transcripts",
@@ -17206,6 +17218,11 @@
   "first_seen": "2026-11-25T04:45:27+00:00",
   "source": "yt-transcripts",
   "title": "Trump Calls Putin His FRIEND, Sleeps During President Xi\u2019s Speech & Grand Theft Auto VI Mania!"
+ },
+ "ytv:UGPlOuH4jYk": {
+  "first_seen": "2026-12-02T15:50:28+00:00",
+  "source": "yt-transcripts",
+  "title": "THIS will be an \u2018inevitable\u2019 outcome amid Jensen Huang investigation: Former GOP sen"
  },
  "ytv:UGSSg8vv8vg": {
   "first_seen": "2026-11-26T15:15:27+00:00",
@@ -20681,6 +20698,11 @@
   "first_seen": "2026-11-24T22:50:25+00:00",
   "source": "yt-transcripts",
   "title": "NVIDIA Too Little Too Late? \ud83d\udcc9 Recession Fears Grow"
+ },
+ "ytv:rRYDNDY2tlE": {
+  "first_seen": "2026-12-02T15:50:28+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: Melania Trump Speaks at & Assists During Marine Toys for Tots Event - 12/02/26"
  },
  "ytv:rUbPgxJi1vw": {
   "first_seen": "2026-12-01T22:25:29+00:00",
