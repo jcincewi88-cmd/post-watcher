@@ -1112,6 +1112,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "3o_duOZCHsY": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-02T12:50:29+00:00",
+    "title": "LIVE: Rubio at NATO, Sec. Duffy hearing on ground stop, MLB lockout, SoCal storm watch & more",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=3o_duOZCHsY"
+   },
    "fKVF63y6-sE": {
     "channel": "Guardian News",
     "next": "2026-12-02T13:05:29+00:00",
@@ -1125,13 +1132,6 @@
     "title": "WATCH LIVE: Rubio participates in NATO meeting in Brussels",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=rgtHTdYXYAI"
-   },
-   "tZ1p9CR_-HI": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-02T12:40:24+00:00",
-    "title": "Rubio takes questions from reporters following NATO discussions on Ukraine",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=tZ1p9CR_-HI"
    }
   }
  },
@@ -13210,6 +13210,11 @@
   "source": "yt-transcripts",
   "title": "When Trump, Putin and Xi Meet in China, What Does Each Want?"
  },
+ "ytv:3o_duOZCHsY": {
+  "first_seen": "2026-12-02T12:40:29+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: Rubio at NATO, Sec. Duffy hearing on ground stop, MLB lockout, SoCal storm watch & more"
+ },
  "ytv:3oa7QrpyFNk": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -18179,6 +18184,11 @@
   "first_seen": "2026-12-02T10:25:21+00:00",
   "source": "yt-transcripts",
   "title": "'HYPOCRISY': Chip Roy UNLOADS on congressional stock trading"
+ },
+ "ytv:bPDAorhq9fY": {
+  "first_seen": "2026-12-02T12:40:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Ko$ta Doing Business: A Very Merry Biz-Mas Cash-tacular! | The Daily Show"
  },
  "ytv:bQFxxAmDU14": {
   "first_seen": "2026-11-27T23:10:23+00:00",
