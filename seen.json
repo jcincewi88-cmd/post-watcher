@@ -1128,9 +1128,9 @@
    },
    "7-Yv0L2vpz8": {
     "channel": "Guardian News",
-    "next": "2026-12-02T00:05:34+00:00",
+    "next": "2026-12-02T00:50:24+00:00",
     "title": "Heavy storms bring dangerous flooding to California",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=7-Yv0L2vpz8"
    },
    "75R7DDDjUaY": {
@@ -1170,9 +1170,9 @@
    },
    "GhhXjEXTD88": {
     "channel": "Guardian News",
-    "next": "2026-12-02T00:05:34+00:00",
+    "next": "2026-12-02T00:50:24+00:00",
     "title": "Man and dog rescued from raging river in California",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=GhhXjEXTD88"
    },
    "H9P6nJvFvwo": {
@@ -1184,9 +1184,9 @@
    },
    "I6mXAq_usuM": {
     "channel": "PBD Podcast",
-    "next": "2026-12-02T00:05:34+00:00",
+    "next": "2026-12-02T00:50:24+00:00",
     "title": "Nvidia CEO Faces Congress, Trump Eyes Cuba & Joe Rogan Loses Top Spot | PBD Podcast #899",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=I6mXAq_usuM"
    },
    "IYDxliBpaQ0": {
@@ -1223,6 +1223,13 @@
     "title": "White House Holiday Decorations",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=Vi3HGLpkhIc"
+   },
+   "egb80jJbQb8": {
+    "channel": "C-SPAN",
+    "next": "2026-12-02T00:20:24+00:00",
+    "title": "Warren Buffett Receives Presidential Medal of Freedom",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=egb80jJbQb8"
    },
    "fOWMRo0PAps": {
     "channel": "LiveNOW from FOX",
@@ -18630,6 +18637,11 @@
   "first_seen": "2026-11-24T22:50:25+00:00",
   "source": "yt-transcripts",
   "title": "The secretive Iranian cyber unit behind Europe\u2019s freezer hacks | FT #shorts"
+ },
+ "ytv:egb80jJbQb8": {
+  "first_seen": "2026-12-02T00:10:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Warren Buffett Receives Presidential Medal of Freedom"
  },
  "ytv:ejgk5qDSPZI": {
   "first_seen": "2026-11-30T18:20:36+00:00",
