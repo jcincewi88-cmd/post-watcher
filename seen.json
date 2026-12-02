@@ -1121,9 +1121,9 @@
    },
    "7zgBGiMrHno": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-02T14:30:35+00:00",
+    "next": "2026-12-02T14:55:41+00:00",
     "title": "THURSDAY: Nvidia CEO Jensen Huang testifies before Senate committee",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=7zgBGiMrHno"
    },
    "KNzNQCtbNXQ": {
@@ -1135,9 +1135,9 @@
    },
    "KOL_QXXME6A": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T14:30:35+00:00",
+    "next": "2026-12-02T14:55:41+00:00",
     "title": "LIVE: Supreme Court Battles Over Second Amendment as a Government Shutdown Looms - 12/02/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=KOL_QXXME6A"
    },
    "OXXuN-LNV4o": {
@@ -1153,6 +1153,13 @@
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=WlrMiKaBwcs"
+   },
+   "YRZZZiB1Ubw": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-02T14:45:41+00:00",
+    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=YRZZZiB1Ubw"
    },
    "dlE4jx7E_Ek": {
     "channel": "Fox Business",
@@ -2806,6 +2813,11 @@
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
   "title": "Bringing ChatGPT to GenAI.mil"
+ },
+ "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
+  "first_seen": "2026-12-02T14:35:41+00:00",
+  "source": "openai-all",
+  "title": "Bringing dots to more people in ChatGPT Product Dec 2, 2026"
  },
  "https://openai.com/index/broad-access-through-consistent-standards": {
   "first_seen": "2026-11-23T21:45:23+00:00",
@@ -17697,6 +17709,11 @@
   "source": "yt-transcripts",
   "title": "WATCH LIVE: JD Vance address troops at Ohio Air Force base before Thanksgiving"
  },
+ "ytv:YRZZZiB1Ubw": {
+  "first_seen": "2026-12-02T14:35:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)"
+ },
  "ytv:YUFxNNnQ8Ag": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -17816,6 +17833,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "john mulaney\u2019s photoshoot bts!!!"
+ },
+ "ytv:ZAi1pbWTsKo": {
+  "first_seen": "2026-12-02T14:35:41+00:00",
+  "source": "yt-transcripts",
+  "title": "'FREEDOM': Trump official signals what's REALLY at stake for America"
  },
  "ytv:ZAzWPE9CItg": {
   "first_seen": "2026-11-23T22:30:30+00:00",
