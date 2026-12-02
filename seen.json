@@ -1222,6 +1222,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=uoaWZOC63Kw"
    },
+   "vebsbkhtKpQ": {
+    "channel": "Fox Business",
+    "next": "2026-12-02T22:40:27+00:00",
+    "title": "House Speaker-designate Hakeem Jeffries holds press conference at US Capitol",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=vebsbkhtKpQ"
+   },
    "xPZZ-MHQ6cg": {
     "channel": "Saturday Night Live",
     "next": "2026-12-02T23:05:36+00:00",
@@ -15035,6 +15042,11 @@
   "source": "yt-transcripts",
   "title": "Are the rich taxed too much? | The Economist"
  },
+ "ytv:F2XZeZPF09w": {
+  "first_seen": "2026-12-02T22:30:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Why the viral SNL \u201cSister\u201d sketch hits home"
+ },
  "ytv:F3N1EiVYyfQ": {
   "first_seen": "2026-11-27T02:25:21+00:00",
   "source": "yt-transcripts",
@@ -21864,6 +21876,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Nelk Boys React to Brand Risk Boxing and Andrew Tate Arrest!"
+ },
+ "ytv:vebsbkhtKpQ": {
+  "first_seen": "2026-12-02T22:30:27+00:00",
+  "source": "yt-transcripts",
+  "title": "House Speaker-designate Hakeem Jeffries holds press conference at US Capitol"
  },
  "ytv:vfG1XKkvBDg": {
   "first_seen": "2026-11-25T01:50:23+00:00",
