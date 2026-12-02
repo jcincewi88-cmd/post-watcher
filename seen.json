@@ -1124,13 +1124,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=3o_duOZCHsY"
    },
-   "7bD9PR7xDr8": {
-    "channel": "Face the Nation",
-    "next": "2026-12-02T23:15:28+00:00",
-    "title": "Nvidia's top lawyer testifies on Capitol Hill, Huang to testify publicly Thursday",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=7bD9PR7xDr8"
-   },
    "7zgBGiMrHno": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-03T01:05:37+00:00",
@@ -1175,9 +1168,9 @@
    },
    "cisPGKTvmQc": {
     "channel": "C-SPAN",
-    "next": "2026-12-02T23:15:28+00:00",
+    "next": "2026-12-02T23:40:33+00:00",
     "title": "Rep. Gary Peters (D-MI) delivers farewell address",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=cisPGKTvmQc"
    },
    "dlE4jx7E_Ek": {
@@ -1221,13 +1214,6 @@
     "title": "Fireball lights up sky over Russia's Siberia region",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=lN9cSwFW6X4"
-   },
-   "loPRTgVyNjY": {
-    "channel": "Washington Post",
-    "next": "2026-12-02T23:15:28+00:00",
-    "title": "\u2018Release everything\u2019: Senate passes bill on access to Epstein files, Trump signature uncertain",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=loPRTgVyNjY"
    },
    "mMhufpAQvfw": {
     "channel": "C-SPAN",
@@ -17872,6 +17858,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "What Jurassic Park Got Wrong About Dinosaurs"
+ },
+ "ytv:W1jTgSHB17Q": {
+  "first_seen": "2026-12-02T23:20:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Her company ran an experiment on Instacart pricing. Here's what it exposed."
  },
  "ytv:W34bhqqcTXQ": {
   "first_seen": "2026-11-23T22:30:30+00:00",
