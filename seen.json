@@ -1112,6 +1112,20 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "fKVF63y6-sE": {
+    "channel": "Guardian News",
+    "next": "2026-12-02T12:05:22+00:00",
+    "title": "PMQs: Andy Burnham takes questions in parliament \u2013 watch live",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=fKVF63y6-sE"
+   },
+   "lVYU6mbZnE4": {
+    "channel": "Bankless",
+    "next": "2026-12-02T12:05:22+00:00",
+    "title": "Could AI Break Cryptography Before Quantum Computers? Justin Drake says 'Yes'",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=lVYU6mbZnE4"
+   },
    "rgtHTdYXYAI": {
     "channel": "Fox Business",
     "next": "2026-12-02T12:00:26+00:00",
@@ -18736,6 +18750,11 @@
   "source": "yt-transcripts",
   "title": "First Lady Melania Trump welcomes official 2026 White House Christmas Tree is HERE"
  },
+ "ytv:fKVF63y6-sE": {
+  "first_seen": "2026-12-02T11:55:22+00:00",
+  "source": "yt-transcripts",
+  "title": "PMQs: Andy Burnham takes questions in parliament \u2013 watch live"
+ },
  "ytv:fLczdU1VDmo": {
   "first_seen": "2026-11-28T19:10:25+00:00",
   "source": "yt-transcripts",
@@ -19595,6 +19614,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Leaked Draft Report Finds \u2018Catastrophic\u2019 Training Failures at ICE"
+ },
+ "ytv:lVYU6mbZnE4": {
+  "first_seen": "2026-12-02T11:55:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Could AI Break Cryptography Before Quantum Computers? Justin Drake says 'Yes'"
  },
  "ytv:lYYlgg1TaAM": {
   "first_seen": "2026-12-01T16:30:50+00:00",
