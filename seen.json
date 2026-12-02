@@ -1140,9 +1140,9 @@
    },
    "KAUi6JIoxIs": {
     "channel": "Matt Walsh",
-    "next": "2026-12-02T20:15:29+00:00",
+    "next": "2026-12-02T21:00:42+00:00",
     "title": "Social Media And Rap Are Turning Cities Into War Zones | Ep. 1883",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=KAUi6JIoxIs"
    },
    "KNzNQCtbNXQ": {
@@ -1166,19 +1166,19 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=KYbdE2Y63KQ"
    },
-   "OlKiTZ7MECU": {
+   "N2MGd0Fc96I": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T20:20:39+00:00",
-    "title": "\"The Highest Crime... All Occur in States with Stricter Gun Laws\" Sen. Chris Rose - 12/02/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=OlKiTZ7MECU"
+    "next": "2026-12-02T20:30:42+00:00",
+    "title": "Dr. Oz & Kelly Loeffler Discuss How This Will Affect Small Businesses & Employees - 12/01/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=N2MGd0Fc96I"
    },
-   "abJ_y-GZY-8": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-02T20:20:41+00:00",
-    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=abJ_y-GZY-8"
+   "W5KQBxF_15s": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-02T20:30:42+00:00",
+    "title": "HHS Holds Panel on Making Healthcare More Affordable & Accessible to Americans - 12/01/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=W5KQBxF_15s"
    },
    "dlE4jx7E_Ek": {
     "channel": "Fox Business",
@@ -16334,6 +16334,11 @@
   "source": "yt-transcripts",
   "title": "Why AI Agents Could Make the iPhone Duo Worth It"
  },
+ "ytv:N2MGd0Fc96I": {
+  "first_seen": "2026-12-02T20:20:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Dr. Oz & Kelly Loeffler Discuss How This Will Affect Small Businesses & Employees - 12/01/26"
+ },
  "ytv:NHatwv5jWGs": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -17749,6 +17754,11 @@
   "source": "yt-transcripts",
   "title": "A Palestinian American on Our Headlines"
  },
+ "ytv:W5KQBxF_15s": {
+  "first_seen": "2026-12-02T20:20:42+00:00",
+  "source": "yt-transcripts",
+  "title": "HHS Holds Panel on Making Healthcare More Affordable & Accessible to Americans - 12/01/26"
+ },
  "ytv:W8qZXDzj2Bw": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -18153,6 +18163,11 @@
   "first_seen": "2026-11-25T05:20:28+00:00",
   "source": "yt-transcripts",
   "title": "Huang to face congressional HEAT over China chips"
+ },
+ "ytv:Ytlx-qntz_A": {
+  "first_seen": "2026-12-02T20:20:42+00:00",
+  "source": "yt-transcripts",
+  "title": "'Sorry about that': Jensen Huang speaks at Nvidia conference after company scandal"
  },
  "ytv:Yu28wkyDihc": {
   "first_seen": "2026-11-24T18:35:22+00:00",
