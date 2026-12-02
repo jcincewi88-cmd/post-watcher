@@ -1224,13 +1224,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=Vi3HGLpkhIc"
    },
-   "egb80jJbQb8": {
-    "channel": "C-SPAN",
-    "next": "2026-12-02T00:20:24+00:00",
-    "title": "Warren Buffett Receives Presidential Medal of Freedom",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=egb80jJbQb8"
-   },
    "fOWMRo0PAps": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-02T01:20:45+00:00",
@@ -17812,6 +17805,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Nvidia needs Jensen, but can he return?"
+ },
+ "ytv:Zb-jn18c6iE": {
+  "first_seen": "2026-12-02T00:20:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Warren Buffett dies at 96"
  },
  "ytv:ZbtLIpNxEmU": {
   "first_seen": "2026-11-25T00:55:26+00:00",
