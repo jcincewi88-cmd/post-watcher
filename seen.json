@@ -1210,6 +1210,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=Vi3HGLpkhIc"
    },
+   "XyKHaBBDqkQ": {
+    "channel": "CoinDesk",
+    "next": "2026-12-02T01:50:32+00:00",
+    "title": "Anatoly Yakovenko calls Solana \"the least worst blockchain.\"",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=XyKHaBBDqkQ"
+   },
    "gCT2yPkBK2A": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-02T02:10:40+00:00",
@@ -17556,6 +17563,11 @@
   "first_seen": "2026-11-25T20:25:28+00:00",
   "source": "yt-transcripts",
   "title": "How much American AI tech has China got hold of?"
+ },
+ "ytv:XyKHaBBDqkQ": {
+  "first_seen": "2026-12-02T01:40:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Anatoly Yakovenko calls Solana \"the least worst blockchain.\""
  },
  "ytv:XyXBwO5jYpw": {
   "first_seen": "2026-11-23T22:30:30+00:00",
