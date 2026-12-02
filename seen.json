@@ -1147,26 +1147,12 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=8kYU4OZmQas"
    },
-   "AoFw0_5zksc": {
-    "channel": "Fox Business",
-    "next": "2026-12-02T00:50:28+00:00",
-    "title": "WATCH LIVE: FAA chief faces lawmakers on new air traffic control system",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=AoFw0_5zksc"
-   },
    "BhAzQ703yEI": {
     "channel": "Face the Nation",
     "next": "2026-12-02T01:45:37+00:00",
     "title": "Watch Live: FAA chief testifies at House hearing as questions remain after rare round stop",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=BhAzQ703yEI"
-   },
-   "Ei7ABj5tdMQ": {
-    "channel": "Guardian News",
-    "next": "2026-12-02T00:50:28+00:00",
-    "title": "Explosion interrupts court hearing in Kyiv during Russian attack",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=Ei7ABj5tdMQ"
    },
    "GhhXjEXTD88": {
     "channel": "Guardian News",
@@ -1217,6 +1203,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=TAcnz_T6UoI"
    },
+   "V8vE-aN4-38": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-02T01:05:38+00:00",
+    "title": "EPSTEIN BILL PASSES",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=V8vE-aN4-38"
+   },
    "Vi3HGLpkhIc": {
     "channel": "C-SPAN",
     "next": "2026-12-02T02:35:27+00:00",
@@ -1240,9 +1233,9 @@
    },
    "iaB_ZXGX-DE": {
     "channel": "C-SPAN",
-    "next": "2026-12-02T00:55:26+00:00",
+    "next": "2026-12-02T01:15:38+00:00",
     "title": "Rep. AOC on Congressional Leadership: \"The torch will be passed regardless. The question is when.\"",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=iaB_ZXGX-DE"
    },
    "jtkzSRVECCw": {
@@ -17177,6 +17170,11 @@
   "first_seen": "2026-11-28T16:15:31+00:00",
   "source": "yt-transcripts",
   "title": "\"Gavin Newsom Wants to Champion Serial Killers\""
+ },
+ "ytv:V8vE-aN4-38": {
+  "first_seen": "2026-12-02T00:55:38+00:00",
+  "source": "yt-transcripts",
+  "title": "EPSTEIN BILL PASSES"
  },
  "ytv:VA2V23UKpvI": {
   "first_seen": "2026-11-30T18:40:32+00:00",
