@@ -1159,20 +1159,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=KYbdE2Y63KQ"
    },
-   "LV2ARkp7kD8": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T18:55:32+00:00",
-    "title": "Governor DeSantis Clears Up Confusion on Amendment 3 Implementation - 12/2/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=LV2ARkp7kD8"
-   },
-   "LwiNPtmpdM4": {
-    "channel": "C-SPAN",
-    "next": "2026-12-02T18:55:29+00:00",
-    "title": "Sen. Bernie Sanders Declares AI a National Emergency",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=LwiNPtmpdM4"
-   },
    "VViENaakj-4": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-02T19:05:32+00:00",
@@ -1182,9 +1168,9 @@
    },
    "abJ_y-GZY-8": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-02T18:55:29+00:00",
+    "next": "2026-12-02T20:20:41+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=abJ_y-GZY-8"
    },
    "dlE4jx7E_Ek": {
@@ -1229,6 +1215,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=rgtHTdYXYAI"
    },
+   "rhrAVFtkhk4": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-02T19:10:41+00:00",
+    "title": "Matthew Speer Shares Strong Stance on Second Amendment & SCOTUS Discussions - 12/02/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=rhrAVFtkhk4"
+   },
    "uOwb7Hyub7A": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-02T19:10:54+00:00",
@@ -1245,9 +1238,9 @@
    },
    "xWTJ2ZYqnuE": {
     "channel": "Guardian News",
-    "next": "2026-12-02T18:55:32+00:00",
+    "next": "2026-12-02T19:20:41+00:00",
     "title": "Russian launches wave of deadly drone strikes on central Kyiv",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=xWTJ2ZYqnuE"
    },
    "zHPtLxXQQk0": {
@@ -21053,6 +21046,11 @@
   "first_seen": "2026-11-25T16:10:33+00:00",
   "source": "yt-transcripts",
   "title": "Kilmar Abrego Garcia SELF-DEPORTS to Spain, He is GONE"
+ },
+ "ytv:rhrAVFtkhk4": {
+  "first_seen": "2026-12-02T19:00:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Matthew Speer Shares Strong Stance on Second Amendment & SCOTUS Discussions - 12/02/26"
  },
  "ytv:rkDiNKDv3Cg": {
   "first_seen": "2026-11-24T01:35:19+00:00",
