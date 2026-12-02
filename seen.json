@@ -1126,6 +1126,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=7zgBGiMrHno"
    },
+   "KNzNQCtbNXQ": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-02T14:40:34+00:00",
+    "title": "LIVE: NVIDIA CEO Jensen Huang Testifies at Hearing on \u201cProtecting America\u2019s AI Advantage\u201d - 12/03/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=KNzNQCtbNXQ"
+   },
    "KOL_QXXME6A": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-02T14:30:35+00:00",
@@ -1135,9 +1142,9 @@
    },
    "OXXuN-LNV4o": {
     "channel": "Fox Business",
-    "next": "2026-12-02T14:30:29+00:00",
+    "next": "2026-12-02T15:50:34+00:00",
     "title": "WATCH LIVE: Melania Trump celebrates Christmas season with Toys for Tots",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=OXXuN-LNV4o"
    },
    "WlrMiKaBwcs": {
@@ -1154,12 +1161,12 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=dlE4jx7E_Ek"
    },
-   "fKVF63y6-sE": {
+   "lN9cSwFW6X4": {
     "channel": "Guardian News",
-    "next": "2026-12-02T14:30:32+00:00",
-    "title": "PMQs: Andy Burnham takes questions in parliament \u2013 watch live",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=fKVF63y6-sE"
+    "next": "2026-12-02T14:40:34+00:00",
+    "title": "Fireball lights up sky over Russia's Siberia region",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=lN9cSwFW6X4"
    },
    "rgtHTdYXYAI": {
     "channel": "Fox Business",
@@ -15620,6 +15627,11 @@
   "source": "yt-transcripts",
   "title": "Gemma Chan on Sundance Award-Winner \u201cJosephine\u201d | The Daily Show"
  },
+ "ytv:KNzNQCtbNXQ": {
+  "first_seen": "2026-12-02T14:30:34+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: NVIDIA CEO Jensen Huang Testifies at Hearing on \u201cProtecting America\u2019s AI Advantage\u201d - 12/03/26"
+ },
  "ytv:KOL_QXXME6A": {
   "first_seen": "2026-12-02T14:20:35+00:00",
   "source": "yt-transcripts",
@@ -19679,6 +19691,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "This Is Not a Conspiracy Theory\u2026"
+ },
+ "ytv:lN9cSwFW6X4": {
+  "first_seen": "2026-12-02T14:30:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Fireball lights up sky over Russia's Siberia region"
  },
  "ytv:lODnyDeqWvQ": {
   "first_seen": "2026-11-23T22:30:30+00:00",
