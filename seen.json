@@ -1112,26 +1112,12 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "7-Yv0L2vpz8": {
-    "channel": "Guardian News",
-    "next": "2026-12-02T10:15:29+00:00",
-    "title": "Heavy storms bring dangerous flooding to California",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=7-Yv0L2vpz8"
-   },
-   "GhhXjEXTD88": {
-    "channel": "Guardian News",
-    "next": "2026-12-02T10:15:29+00:00",
-    "title": "Man and dog rescued from raging river in California",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=GhhXjEXTD88"
-   },
-   "I6mXAq_usuM": {
-    "channel": "PBD Podcast",
-    "next": "2026-12-02T10:15:29+00:00",
-    "title": "Nvidia CEO Faces Congress, Trump Eyes Cuba & Joe Rogan Loses Top Spot | PBD Podcast #899",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=I6mXAq_usuM"
+   "kd6ItBLW6lA": {
+    "channel": "POLITICO",
+    "next": "2026-12-02T10:30:38+00:00",
+    "title": "Katie Britt knows what Republicans need to change for 2028",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=kd6ItBLW6lA"
    },
    "l40GbFZqLZE": {
     "channel": "The Daily Wire",
@@ -19456,6 +19442,11 @@
   "first_seen": "2026-11-24T16:15:30+00:00",
   "source": "yt-transcripts",
   "title": "Most VCs Are Just Glorified Bankers"
+ },
+ "ytv:kd6ItBLW6lA": {
+  "first_seen": "2026-12-02T10:20:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Katie Britt knows what Republicans need to change for 2028"
  },
  "ytv:kdK-ueQhTCA": {
   "first_seen": "2026-11-27T14:45:32+00:00",
