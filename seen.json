@@ -1138,13 +1138,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=CoH0t3eZEVI"
    },
-   "KAUi6JIoxIs": {
-    "channel": "Matt Walsh",
-    "next": "2026-12-02T21:00:42+00:00",
-    "title": "Social Media And Rap Are Turning Cities Into War Zones | Ep. 1883",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=KAUi6JIoxIs"
-   },
    "KNzNQCtbNXQ": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-03T01:05:37+00:00",
@@ -15825,6 +15818,11 @@
   "source": "yt-transcripts",
   "title": "Elderly woman on mobility scooter appears to damage neighbour's Christmas lights"
  },
+ "ytv:KAIk-I0aqqo": {
+  "first_seen": "2026-12-02T21:00:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Gov. Josh Green (D-HI) says it's \"incredibly unlikely\" that he'll run for President in 2028"
+ },
  "ytv:KAUi6JIoxIs": {
   "first_seen": "2026-12-02T19:40:31+00:00",
   "source": "yt-transcripts",
@@ -18164,6 +18162,11 @@
   "first_seen": "2026-11-24T18:35:22+00:00",
   "source": "yt-transcripts",
   "title": "'HE'LL HAVE TO RESIGN': Nvidia CEO faces BRUTAL warning after controversial comeback"
+ },
+ "ytv:Yv-nTi__Rog": {
+  "first_seen": "2026-12-02T21:00:43+00:00",
+  "source": "yt-transcripts",
+  "title": "This Exxon Refinery Is Pumping Record Amounts of Diesel"
  },
  "ytv:Yx2lgDruVaI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -20794,6 +20797,11 @@
   "first_seen": "2026-11-30T17:20:33+00:00",
   "source": "yt-transcripts",
   "title": "The Price of Knowing What You're Capable Of"
+ },
+ "ytv:pTbYKsNrfcI": {
+  "first_seen": "2026-12-02T21:00:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Cruz presses Duffy on $50 billion funding request"
  },
  "ytv:pU-F3LCNYDI": {
   "first_seen": "2026-11-24T23:00:38+00:00",
