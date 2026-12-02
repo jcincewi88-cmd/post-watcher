@@ -1124,6 +1124,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=3o_duOZCHsY"
    },
+   "7LyHfJNp0GM": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-02T19:40:32+00:00",
+    "title": "President Trump Points Out Intricate Details of Replica Oval Office - 12/02/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=7LyHfJNp0GM"
+   },
    "7zgBGiMrHno": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-02T19:45:29+00:00",
@@ -1140,10 +1147,17 @@
    },
    "HU-df268t6k": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T19:25:34+00:00",
+    "next": "2026-12-02T19:50:32+00:00",
     "title": "FULL EVENT: Gov. DeSantis Explains Amendment 3 Implementation & Property Tax Relief in FL - 12/02/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=HU-df268t6k"
+   },
+   "Iq5ev7IkPiU": {
+    "channel": "C-SPAN",
+    "next": "2026-12-02T19:40:32+00:00",
+    "title": "Duffy explains nationwide ground stop",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Iq5ev7IkPiU"
    },
    "KNzNQCtbNXQ": {
     "channel": "Right Side Broadcasting Network",
@@ -1168,9 +1182,9 @@
    },
    "L6Vwq3tRBXI": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T19:25:34+00:00",
+    "next": "2026-12-02T19:50:32+00:00",
     "title": "\"You Don't Get to See Some of These Rooms\" President Trump on White House History Museum - 12/2/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=L6Vwq3tRBXI"
    },
    "VViENaakj-4": {
@@ -1196,9 +1210,9 @@
    },
    "imPav5V_uhk": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T19:25:32+00:00",
+    "next": "2026-12-02T20:50:32+00:00",
     "title": "How Gov. DeSantis Has Saved Floridians 10 Billion Dollars Over His Eight Successful Years - 12/02/26",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=imPav5V_uhk"
    },
    "jISaFziJHjw": {
@@ -1210,9 +1224,9 @@
    },
    "jxHMOSVsPYM": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-02T19:25:34+00:00",
+    "next": "2026-12-02T19:50:32+00:00",
     "title": "huge fan",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=jxHMOSVsPYM"
    },
    "lN9cSwFW6X4": {
@@ -13854,6 +13868,11 @@
   "source": "yt-transcripts",
   "title": "Miniature Horses & Dude Wipes"
  },
+ "ytv:7LyHfJNp0GM": {
+  "first_seen": "2026-12-02T19:30:32+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Points Out Intricate Details of Replica Oval Office - 12/02/26"
+ },
  "ytv:7Qv9gFnFedU": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -15309,6 +15328,11 @@
   "source": "yt-transcripts",
   "title": "The U.A.E. Quietly Built Two Bases in Somalia. Now the U.S. Is Eyeing Them."
  },
+ "ytv:H5JKZ5maosE": {
+  "first_seen": "2026-12-02T19:30:32+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump in Awe of Replica Oval Office Built for History Museum - 12/02/26"
+ },
  "ytv:H7zG2oEHH0E": {
   "first_seen": "2026-12-02T17:10:38+00:00",
   "source": "yt-transcripts",
@@ -15653,6 +15677,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "President Trump and the First Lady Host the 2026 Thanksgiving Turkey Pardoning"
+ },
+ "ytv:Iq5ev7IkPiU": {
+  "first_seen": "2026-12-02T19:30:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Duffy explains nationwide ground stop"
  },
  "ytv:IvPzjpXV9iY": {
   "first_seen": "2026-11-30T18:40:32+00:00",
