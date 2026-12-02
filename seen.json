@@ -1210,9 +1210,9 @@
    },
    "pE8tGn85zWE": {
     "channel": "Guardian News",
-    "next": "2026-12-02T21:10:26+00:00",
+    "next": "2026-12-02T21:50:27+00:00",
     "title": "Dashcam shows moment explosive projectile hits downtown Kyiv",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=pE8tGn85zWE"
    },
    "rgtHTdYXYAI": {
@@ -4234,6 +4234,11 @@
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
   "title": "Expanding OpenAI\u2019s presence in Brazil"
+ },
+ "https://openai.com/index/expanding-our-salesforce-partnership": {
+  "first_seen": "2026-12-02T21:10:27+00:00",
+  "source": "openai-all",
+  "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots"
  },
  "https://openai.com/index/expanding-stargate-to-michigan": {
   "first_seen": "2026-11-23T21:45:23+00:00",
@@ -12755,6 +12760,11 @@
   "source": "yt-transcripts",
   "title": "Torrential rain pounds California\u2019s coast, flooding Los Angeles and San Francisco"
  },
+ "ytv:-z4X0QeIK_U": {
+  "first_seen": "2026-12-02T21:10:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Supreme Court weighs assault weapons bans"
+ },
  "ytv:03Gb7jofr9E": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -20909,6 +20919,11 @@
   "first_seen": "2026-12-01T10:25:27+00:00",
   "source": "yt-transcripts",
   "title": "Do you know how many pensions you have? | FT #shorts"
+ },
+ "ytv:q0HKSj7uICs": {
+  "first_seen": "2026-12-02T21:10:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Ai Helps Vinnie Find His Wife\ud83e\udd2f"
  },
  "ytv:q21TSIP5J5I": {
   "first_seen": "2026-11-27T19:15:38+00:00",
