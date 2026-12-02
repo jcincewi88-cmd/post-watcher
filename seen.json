@@ -1210,9 +1210,9 @@
    },
    "k0_MFKDMkdg": {
     "channel": "C-SPAN",
-    "next": "2026-12-02T23:05:30+00:00",
+    "next": "2026-12-02T23:50:30+00:00",
     "title": "Rep. Jeffries on Nvidia investigation",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=k0_MFKDMkdg"
    },
    "lN9cSwFW6X4": {
@@ -1238,9 +1238,9 @@
    },
    "pE8tGn85zWE": {
     "channel": "Guardian News",
-    "next": "2026-12-02T23:10:30+00:00",
+    "next": "2026-12-03T01:50:30+00:00",
     "title": "Dashcam shows moment explosive projectile hits downtown Kyiv",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=pE8tGn85zWE"
    },
    "uoaWZOC63Kw": {
@@ -1252,9 +1252,9 @@
    },
    "xPZZ-MHQ6cg": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-02T23:05:36+00:00",
+    "next": "2026-12-03T00:30:30+00:00",
     "title": "happy spotify wrapped day",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=xPZZ-MHQ6cg"
    },
    "xWTJ2ZYqnuE": {
@@ -14703,6 +14703,11 @@
   "source": "yt-transcripts",
   "title": "GTA 6 Gamer Gate? The Girlfriend Problem"
  },
+ "ytv:Cg0DI15uQzU": {
+  "first_seen": "2026-12-02T23:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Shawn Ryan Interviews Shawn Ryan \ud83d\ude02"
+ },
  "ytv:ChwM0y30azc": {
   "first_seen": "2026-11-25T13:00:37+00:00",
   "source": "yt-transcripts",
@@ -15247,6 +15252,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Anthropic Goes Public, Nvidia in Crisis, Markets Tank, Open Source Crackdown?"
+ },
+ "ytv:G9Ntiesek3Y": {
+  "first_seen": "2026-12-02T23:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Do people truly think he's reformed?"
  },
  "ytv:GEQYv0v5ARI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -16477,6 +16487,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "DHH: Future of Programming, AI, Agentic Engineering, Vibe Coding & Linux | Lex Fridman Podcast #501"
+ },
+ "ytv:NZLSMbB4xYE": {
+  "first_seen": "2026-12-02T23:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Speaker Johnson hosts annual Christmas tree lighting at the U.S. Capitol."
  },
  "ytv:N_rSiG70v5U": {
   "first_seen": "2026-11-26T01:15:29+00:00",
@@ -20268,6 +20283,11 @@
   "source": "yt-transcripts",
   "title": "if it doesn't involve shane gillis or sydney sweeney they dgaf"
  },
+ "ytv:kaaSEWDDkmk": {
+  "first_seen": "2026-12-02T23:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cThey\u2019re Behaving Like Animals\u201d"
+ },
  "ytv:kahi_Drg-ks": {
   "first_seen": "2026-11-27T22:10:31+00:00",
   "source": "yt-transcripts",
@@ -21787,6 +21807,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "The CIA Knows EVERY One of These Buildings"
+ },
+ "ytv:ug5SHcLwskE": {
+  "first_seen": "2026-12-02T23:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Scientists Say They\u2019ve Brought Dire Wolves Back From Extinction"
  },
  "ytv:uk1c5N_iEOI": {
   "first_seen": "2026-11-25T14:15:23+00:00",
