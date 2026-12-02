@@ -1210,9 +1210,9 @@
    },
    "pE8tGn85zWE": {
     "channel": "Guardian News",
-    "next": "2026-12-02T21:50:27+00:00",
+    "next": "2026-12-02T23:10:30+00:00",
     "title": "Dashcam shows moment explosive projectile hits downtown Kyiv",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=pE8tGn85zWE"
    },
    "rgtHTdYXYAI": {
@@ -1228,6 +1228,13 @@
     "title": "LIVE: President Trump Delivers Remarks at the National Christmas Tree Lighting Ceremony - 12/03/26",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=uoaWZOC63Kw"
+   },
+   "xPZZ-MHQ6cg": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-02T22:00:30+00:00",
+    "title": "happy spotify wrapped day",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=xPZZ-MHQ6cg"
    },
    "xV39bjnJktQ": {
     "channel": "C-SPAN",
@@ -18902,6 +18909,11 @@
   "source": "yt-transcripts",
   "title": "CRTICIAL: Is The Worlds BIGGEST IPO Ever Good For Markets? [My Trade Plan]"
  },
+ "ytv:cRLxIzT19Y8": {
+  "first_seen": "2026-12-02T21:50:30+00:00",
+  "source": "yt-transcripts",
+  "title": "HOW CAN PARENTS PROTECT THEIR CHILDREN?"
+ },
  "ytv:cUidTxPzC_Q": {
   "first_seen": "2026-11-28T16:05:24+00:00",
   "source": "yt-transcripts",
@@ -22101,6 +22113,11 @@
   "first_seen": "2026-11-24T23:00:38+00:00",
   "source": "yt-transcripts",
   "title": "OMAR FILES UNSEALED: Search warrant documents from raid RELEASED"
+ },
+ "ytv:xPZZ-MHQ6cg": {
+  "first_seen": "2026-12-02T21:50:30+00:00",
+  "source": "yt-transcripts",
+  "title": "happy spotify wrapped day"
  },
  "ytv:xP_s5C8K47U": {
   "first_seen": "2026-11-26T06:10:28+00:00",
