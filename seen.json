@@ -1245,9 +1245,9 @@
    },
    "xWTJ2ZYqnuE": {
     "channel": "Guardian News",
-    "next": "2026-12-02T20:05:22+00:00",
+    "next": "2026-12-02T21:25:22+00:00",
     "title": "Russian launches wave of deadly drone strikes on central Kyiv",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=xWTJ2ZYqnuE"
    },
    "zHPtLxXQQk0": {
@@ -21853,6 +21853,11 @@
   "first_seen": "2026-11-30T21:15:39+00:00",
   "source": "yt-transcripts",
   "title": "Mossad, NSA\u2026 and Claude?"
+ },
+ "ytv:wmDWrP9ptHQ": {
+  "first_seen": "2026-12-02T20:05:22+00:00",
+  "source": "yt-transcripts",
+  "title": "How to Cut Healthcare Spending in Half\u2026"
  },
  "ytv:wpRf6pd37fc": {
   "first_seen": "2026-11-23T22:30:30+00:00",
