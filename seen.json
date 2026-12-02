@@ -1166,6 +1166,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=Iq5ev7IkPiU"
    },
+   "KAUi6JIoxIs": {
+    "channel": "Matt Walsh",
+    "next": "2026-12-02T19:50:31+00:00",
+    "title": "Social Media And Rap Are Turning Cities Into War Zones | Ep. 1883",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=KAUi6JIoxIs"
+   },
    "KNzNQCtbNXQ": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-02T19:45:29+00:00",
@@ -15845,6 +15852,11 @@
   "source": "yt-transcripts",
   "title": "Elderly woman on mobility scooter appears to damage neighbour's Christmas lights"
  },
+ "ytv:KAUi6JIoxIs": {
+  "first_seen": "2026-12-02T19:40:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Social Media And Rap Are Turning Cities Into War Zones | Ep. 1883"
+ },
  "ytv:KEKC6w5Ue5E": {
   "first_seen": "2026-11-26T01:00:30+00:00",
   "source": "yt-transcripts",
@@ -21319,6 +21331,11 @@
   "first_seen": "2026-12-02T05:20:27+00:00",
   "source": "yt-transcripts",
   "title": "This Was Worse Than Human Sacrifice \ud83d\ude33"
+ },
+ "ytv:ssUZt1-YgQY": {
+  "first_seen": "2026-12-02T19:40:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Both Russia and Ukraine Keep Targeting Bridges | WSJ"
  },
  "ytv:swbLHAyGOD0": {
   "first_seen": "2026-11-25T14:25:28+00:00",
