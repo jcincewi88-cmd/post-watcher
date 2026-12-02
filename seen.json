@@ -1166,6 +1166,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=LwiNPtmpdM4"
    },
+   "MPssXpdc8P4": {
+    "channel": "C-SPAN",
+    "next": "2026-12-02T18:00:31+00:00",
+    "title": "Justice Kagan Asks About Prevalence of AR-15 Style Weapons in Mass Shootings",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=MPssXpdc8P4"
+   },
    "OXXuN-LNV4o": {
     "channel": "Fox Business",
     "next": "2026-12-02T18:35:26+00:00",
@@ -1207,6 +1214,13 @@
     "title": "Fireball lights up sky over Russia's Siberia region",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=lN9cSwFW6X4"
+   },
+   "mMhufpAQvfw": {
+    "channel": "C-SPAN",
+    "next": "2026-12-02T18:00:31+00:00",
+    "title": "Rubio participates in NATO family photo",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=mMhufpAQvfw"
    },
    "rgtHTdYXYAI": {
     "channel": "Fox Business",
@@ -16106,6 +16120,11 @@
   "source": "yt-transcripts",
   "title": "CoinDesk Live at Binance Blockchain Week Day 2"
  },
+ "ytv:MPssXpdc8P4": {
+  "first_seen": "2026-12-02T17:50:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Justice Kagan Asks About Prevalence of AR-15 Style Weapons in Mass Shootings"
+ },
  "ytv:MRHtS-900XI": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -20085,6 +20104,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Charlie Kirk: How Memes Shape Reactions to Violence #shorts"
+ },
+ "ytv:mMhufpAQvfw": {
+  "first_seen": "2026-12-02T17:50:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Rubio participates in NATO family photo"
  },
  "ytv:mNDb3RarKCw": {
   "first_seen": "2026-11-30T15:45:27+00:00",
