@@ -11550,6 +11550,11 @@
   "source": "anthropic",
   "title": "Vibe physics"
  },
+ "https://www.anthropic.com/research/wellbeing-ai-use": {
+  "first_seen": "2026-12-02T18:05:21+00:00",
+  "source": "anthropic",
+  "title": "How AI use relates to wellbeing among Claude users"
+ },
  "https://www.anthropic.com/research/what-work-can-robots-do": {
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "anthropic",
