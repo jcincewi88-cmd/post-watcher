@@ -1180,19 +1180,19 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=dlE4jx7E_Ek"
    },
+   "kMRWFX-xZGg": {
+    "channel": "Guardian News",
+    "next": "2026-12-02T16:10:56+00:00",
+    "title": "Nato secretary general holds presser after foreign ministers meeting \u2013 watch live",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=kMRWFX-xZGg"
+   },
    "lN9cSwFW6X4": {
     "channel": "Guardian News",
     "next": "2026-12-02T17:00:42+00:00",
     "title": "Fireball lights up sky over Russia's Siberia region",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=lN9cSwFW6X4"
-   },
-   "rRYDNDY2tlE": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T16:00:28+00:00",
-    "title": "FULL EVENT: Melania Trump Speaks at & Assists During Marine Toys for Tots Event - 12/02/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=rRYDNDY2tlE"
    },
    "rgtHTdYXYAI": {
     "channel": "Fox Business",
@@ -17930,6 +17930,11 @@
   "source": "yt-transcripts",
   "title": "How much influence can $28 million buy at Mount Sinai?"
  },
+ "ytv:Z8Jt_-TpyhQ": {
+  "first_seen": "2026-12-02T16:00:56+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Americans Are FED Up With Congress"
+ },
  "ytv:Z8prkIFGPr0": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -19669,6 +19674,11 @@
   "first_seen": "2026-12-02T09:35:25+00:00",
   "source": "yt-transcripts",
   "title": "Ben Ferguson: Sometimes you have to meet with people you don\u2019t like"
+ },
+ "ytv:kMRWFX-xZGg": {
+  "first_seen": "2026-12-02T16:00:56+00:00",
+  "source": "yt-transcripts",
+  "title": "Nato secretary general holds presser after foreign ministers meeting \u2013 watch live"
  },
  "ytv:kQ7Jkw7pRBU": {
   "first_seen": "2026-11-24T00:10:24+00:00",
