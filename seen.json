@@ -1175,9 +1175,9 @@
    },
    "YRZZZiB1Ubw": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-02T15:10:35+00:00",
+    "next": "2026-12-02T15:50:35+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=YRZZZiB1Ubw"
    },
    "dlE4jx7E_Ek": {
@@ -15163,6 +15163,11 @@
   "source": "yt-transcripts",
   "title": "Jackie Tohn on Nobody Wants This, Her Middle School Dreams & Who Wants to Be a Millionaire Injury"
  },
+ "ytv:H3MyyZQ3SVo": {
+  "first_seen": "2026-12-02T15:10:35+00:00",
+  "source": "yt-transcripts",
+  "title": "How to achieve a more plant-based future"
+ },
  "ytv:H4HFQHgU0mI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -16507,6 +16512,11 @@
   "first_seen": "2026-11-28T21:20:23+00:00",
   "source": "yt-transcripts",
   "title": "The Recruit Who Didn't Fear His SEAL Commander \ud83d\ude33"
+ },
+ "ytv:PxRnJdpTCuA": {
+  "first_seen": "2026-12-02T15:10:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Nvidia causes SERIOUS national security concerns #shorts"
  },
  "ytv:PxjzuT5-QU8": {
   "first_seen": "2026-12-01T16:45:35+00:00",
