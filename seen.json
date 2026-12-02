@@ -1198,9 +1198,9 @@
    },
    "V8vE-aN4-38": {
     "channel": "Timcast IRL",
-    "next": "2026-12-02T01:30:34+00:00",
+    "next": "2026-12-02T02:15:32+00:00",
     "title": "EPSTEIN BILL PASSES",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=V8vE-aN4-38"
    },
    "Vi3HGLpkhIc": {
@@ -1231,12 +1231,12 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=l40GbFZqLZE"
    },
-   "u2ETvZSD4bo": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T01:35:32+00:00",
-    "title": "LIVE: NVIDIA CEO Faces Congress, Schumer\u2019s Tenure in Danger , & White House Updates - 12/01/26",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=u2ETvZSD4bo"
+   "qub8-exvfHE": {
+    "channel": "Fox Business",
+    "next": "2026-12-02T01:45:32+00:00",
+    "title": "WATCH LIVE: MLB Commissioner Rob Manfred speaks ahead of player lockout",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=qub8-exvfHE"
    },
    "uuV66-Z3TME": {
     "channel": "Face the Nation",
@@ -20297,6 +20297,11 @@
   "source": "yt-transcripts",
   "title": "U.S. Fertility Rate is CRASHING, Lowest in HISTORY"
  },
+ "ytv:qub8-exvfHE": {
+  "first_seen": "2026-12-02T01:35:32+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: MLB Commissioner Rob Manfred speaks ahead of player lockout"
+ },
  "ytv:qwgrJDYY67I": {
   "first_seen": "2026-11-30T20:45:50+00:00",
   "source": "yt-transcripts",
@@ -20521,6 +20526,11 @@
   "first_seen": "2026-11-30T16:10:35+00:00",
   "source": "yt-transcripts",
   "title": "Men have been naming women\u2019s organs after themselves, like some sort of Clitstopher Columbus"
+ },
+ "ytv:sJJ2dme_ePw": {
+  "first_seen": "2026-12-02T01:35:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Who should track Nvidia\u2019s chips after the sale?"
  },
  "ytv:sKnVkg-NIYk": {
   "first_seen": "2026-12-01T16:30:50+00:00",
