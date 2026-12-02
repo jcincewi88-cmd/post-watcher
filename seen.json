@@ -1126,9 +1126,9 @@
    },
    "7zgBGiMrHno": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-02T17:00:42+00:00",
+    "next": "2026-12-02T19:45:29+00:00",
     "title": "THURSDAY: Nvidia CEO Jensen Huang testifies before Senate committee",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=7zgBGiMrHno"
    },
    "CoH0t3eZEVI": {
@@ -1140,16 +1140,16 @@
    },
    "KNzNQCtbNXQ": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T17:00:42+00:00",
+    "next": "2026-12-02T19:45:29+00:00",
     "title": "LIVE: NVIDIA CEO Jensen Huang Testifies at Hearing on \u201cProtecting America\u2019s AI Advantage\u201d - 12/03/26",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=KNzNQCtbNXQ"
    },
    "KOL_QXXME6A": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T17:00:42+00:00",
+    "next": "2026-12-02T19:45:29+00:00",
     "title": "LIVE: Supreme Court Battles Over Second Amendment as a Government Shutdown Looms - 12/02/26",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=KOL_QXXME6A"
    },
    "KYbdE2Y63KQ": {
@@ -1182,9 +1182,9 @@
    },
    "lN9cSwFW6X4": {
     "channel": "Guardian News",
-    "next": "2026-12-02T17:00:42+00:00",
+    "next": "2026-12-02T19:45:29+00:00",
     "title": "Fireball lights up sky over Russia's Siberia region",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=lN9cSwFW6X4"
    },
    "rgtHTdYXYAI": {
@@ -19202,6 +19202,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Big John PISSED OFF at Salim Losing Him $1,400,000, Shoots His Shot w/ Breckie Hill, Exposes Portnoy"
+ },
+ "ytv:gRZ2orwTHY0": {
+  "first_seen": "2026-12-02T17:05:29+00:00",
+  "source": "yt-transcripts",
+  "title": "AI Could Break Crypto Before Quantum Does"
  },
  "ytv:gYQt82qVU6o": {
   "first_seen": "2026-11-23T22:30:30+00:00",
