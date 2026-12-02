@@ -1245,6 +1245,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=jtkzSRVECCw"
    },
+   "l40GbFZqLZE": {
+    "channel": "The Daily Wire",
+    "next": "2026-12-02T00:15:22+00:00",
+    "title": "Your freedom comes from your Christian heritage.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=l40GbFZqLZE"
+   },
    "u2ETvZSD4bo": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-02T01:35:32+00:00",
@@ -17429,6 +17436,11 @@
   "source": "yt-transcripts",
   "title": "Jensen Huang Returns to NVIDIA, Trump Meets Xi & Putin, GTA 6 Hits $3.79B | PBD Podcast #894"
  },
+ "ytv:XPPkepGXXLM": {
+  "first_seen": "2026-12-02T00:05:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Jim Norton\u2019s Marriage Comes With a Plot Twist"
+ },
  "ytv:XQoblINbAbs": {
   "first_seen": "2026-11-29T22:45:30+00:00",
   "source": "yt-transcripts",
@@ -19443,6 +19455,11 @@
   "first_seen": "2026-11-27T00:20:28+00:00",
   "source": "yt-transcripts",
   "title": "This Is Not Normal\u2026"
+ },
+ "ytv:l40GbFZqLZE": {
+  "first_seen": "2026-12-02T00:05:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Your freedom comes from your Christian heritage."
  },
  "ytv:l6USUAIKJls": {
   "first_seen": "2026-11-23T22:30:30+00:00",
