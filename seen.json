@@ -1161,9 +1161,9 @@
    },
    "LwiNPtmpdM4": {
     "channel": "C-SPAN",
-    "next": "2026-12-02T18:15:25+00:00",
+    "next": "2026-12-02T18:55:29+00:00",
     "title": "Sen. Bernie Sanders Declares AI a National Emergency",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=LwiNPtmpdM4"
    },
    "OXXuN-LNV4o": {
@@ -1175,9 +1175,9 @@
    },
    "abJ_y-GZY-8": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-02T18:15:25+00:00",
+    "next": "2026-12-02T18:55:29+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=abJ_y-GZY-8"
    },
    "dlE4jx7E_Ek": {
@@ -15627,6 +15627,11 @@
   "source": "yt-transcripts",
   "title": "You Can't Shield Them FOREVER"
  },
+ "ytv:IyKsaKicxHE": {
+  "first_seen": "2026-12-02T18:15:29+00:00",
+  "source": "yt-transcripts",
+  "title": "The Great Feminization - The Dangers of Society Becoming More Feminine"
+ },
  "ytv:J-tbShhTHk4": {
   "first_seen": "2026-11-25T18:15:30+00:00",
   "source": "yt-transcripts",
@@ -16091,6 +16096,11 @@
   "first_seen": "2026-12-01T17:05:31+00:00",
   "source": "yt-transcripts",
   "title": "How to help children think critically in the age of AI | The Economist"
+ },
+ "ytv:M7riTxqPE6s": {
+  "first_seen": "2026-12-02T18:15:29+00:00",
+  "source": "yt-transcripts",
+  "title": "JFK Expert: New FILES DESTROY Lone Gunman Theory"
  },
  "ytv:MAuB0FH63CY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -16721,6 +16731,11 @@
   "first_seen": "2026-11-25T18:45:24+00:00",
   "source": "yt-transcripts",
   "title": "Most people will NEVER own 1,000 XRP"
+ },
+ "ytv:QE8RUq-qiZI": {
+  "first_seen": "2026-12-02T18:15:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Joe Rogan Experience #2590 - Helen Andrews"
  },
  "ytv:QIfcye7AXWU": {
   "first_seen": "2026-11-25T01:50:23+00:00",
