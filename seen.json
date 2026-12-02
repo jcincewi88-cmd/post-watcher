@@ -1236,13 +1236,6 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=xPZZ-MHQ6cg"
    },
-   "xV39bjnJktQ": {
-    "channel": "C-SPAN",
-    "next": "2026-12-02T21:50:48+00:00",
-    "title": "Rep. Jill Tokuda on Jensen Huang Testimony and Other News",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=xV39bjnJktQ"
-   },
    "xWTJ2ZYqnuE": {
     "channel": "Guardian News",
     "next": "2026-12-03T00:05:31+00:00",
@@ -16469,6 +16462,11 @@
   "source": "yt-transcripts",
   "title": "Why WashU\u2019s CIO Is Still Investing in China"
  },
+ "ytv:O-5_6yncSkc": {
+  "first_seen": "2026-12-02T21:55:30+00:00",
+  "source": "yt-transcripts",
+  "title": "A true masterpiece of our age"
+ },
  "ytv:O1Y00FNbr2o": {
   "first_seen": "2026-12-01T01:15:29+00:00",
   "source": "yt-transcripts",
@@ -19518,6 +19516,11 @@
   "first_seen": "2026-11-26T10:15:31+00:00",
   "source": "yt-transcripts",
   "title": "Gordon Chang: This is just common sense"
+ },
+ "ytv:g6J4hMXnRlA": {
+  "first_seen": "2026-12-02T21:55:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Sanders declares AI a \"national emergency\""
  },
  "ytv:g7ceecPoLY4": {
   "first_seen": "2026-11-23T22:30:30+00:00",
