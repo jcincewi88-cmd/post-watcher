@@ -1034,6 +1034,11 @@
   "source": "crec",
   "title": "Congressional Record for Nov 30, 2026"
  },
+ "CREC-2026-12-01": {
+  "first_seen": "2026-12-02T14:50:35+00:00",
+  "source": "crec",
+  "title": "Congressional Record for Dec 1, 2026"
+ },
  "__meta__": {
   "seeded": [
    "anthropic",
@@ -1156,23 +1161,23 @@
    },
    "WlrMiKaBwcs": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-02T14:50:35+00:00",
+    "next": "2026-12-02T16:10:35+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=WlrMiKaBwcs"
    },
    "YRZZZiB1Ubw": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-02T14:45:41+00:00",
+    "next": "2026-12-02T15:10:35+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=YRZZZiB1Ubw"
    },
    "dlE4jx7E_Ek": {
     "channel": "Fox Business",
-    "next": "2026-12-02T14:50:35+00:00",
+    "next": "2026-12-02T16:10:35+00:00",
     "title": "WATCH LIVE: Sean Duffy faces lawmakers over nationwide ground stop",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=dlE4jx7E_Ek"
    },
    "lN9cSwFW6X4": {
