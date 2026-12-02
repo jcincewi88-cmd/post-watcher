@@ -1128,23 +1128,23 @@
    },
    "7-Yv0L2vpz8": {
     "channel": "Guardian News",
-    "next": "2026-12-02T04:50:34+00:00",
+    "next": "2026-12-02T10:15:29+00:00",
     "title": "Heavy storms bring dangerous flooding to California",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=7-Yv0L2vpz8"
    },
    "GhhXjEXTD88": {
     "channel": "Guardian News",
-    "next": "2026-12-02T04:50:34+00:00",
+    "next": "2026-12-02T10:15:29+00:00",
     "title": "Man and dog rescued from raging river in California",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=GhhXjEXTD88"
    },
    "I6mXAq_usuM": {
     "channel": "PBD Podcast",
-    "next": "2026-12-02T04:50:34+00:00",
+    "next": "2026-12-02T10:15:29+00:00",
     "title": "Nvidia CEO Faces Congress, Trump Eyes Cuba & Joe Rogan Loses Top Spot | PBD Podcast #899",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=I6mXAq_usuM"
    },
    "PGNLkif6veE": {
@@ -15613,6 +15613,11 @@
   "first_seen": "2026-11-24T01:10:26+00:00",
   "source": "yt-transcripts",
   "title": "Is a Revolution Imminent?"
+ },
+ "ytv:KnbVfcAqM4I": {
+  "first_seen": "2026-12-02T04:55:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Carrie Coon on Dancing to Freedom in \u201cThe Liberation\u201d | The Daily Show"
  },
  "ytv:Ko-rV1vj-Tk": {
   "first_seen": "2026-11-24T01:35:19+00:00",
