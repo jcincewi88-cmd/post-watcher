@@ -1189,9 +1189,9 @@
    },
    "imPav5V_uhk": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T18:20:33+00:00",
+    "next": "2026-12-02T18:40:33+00:00",
     "title": "How Gov. DeSantis Has Saved Floridians 10 Billion Dollars Over His Eight Successful Years - 12/02/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=imPav5V_uhk"
    },
    "jISaFziJHjw": {
@@ -1208,12 +1208,26 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=kMRWFX-xZGg"
    },
+   "kbYbx994Fe8": {
+    "channel": "C-SPAN",
+    "next": "2026-12-02T18:30:33+00:00",
+    "title": "Rep. Massie says he should have acted sooner on Epstein Files",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=kbYbx994Fe8"
+   },
    "lN9cSwFW6X4": {
     "channel": "Guardian News",
     "next": "2026-12-02T19:45:29+00:00",
     "title": "Fireball lights up sky over Russia's Siberia region",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=lN9cSwFW6X4"
+   },
+   "lY4zW4Fo5p4": {
+    "channel": "C-SPAN",
+    "next": "2026-12-02T18:30:33+00:00",
+    "title": "Transportation Secy. Duffy details preliminary cause of November 13 ground stop",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=lY4zW4Fo5p4"
    },
    "mMhufpAQvfw": {
     "channel": "C-SPAN",
@@ -1222,12 +1236,26 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=mMhufpAQvfw"
    },
+   "o_JPArsiRgc": {
+    "channel": "C-SPAN",
+    "next": "2026-12-02T18:30:33+00:00",
+    "title": "Transportation Secy. Duffy on Lack of Oversight of Maintenance that Caused November 13 Ground Stop",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=o_JPArsiRgc"
+   },
    "rgtHTdYXYAI": {
     "channel": "Fox Business",
     "next": "2026-12-02T22:15:23+00:00",
     "title": "WATCH LIVE: Rubio participates in NATO meeting in Brussels",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=rgtHTdYXYAI"
+   },
+   "sx-Lc30wYzw": {
+    "channel": "C-SPAN",
+    "next": "2026-12-02T18:30:33+00:00",
+    "title": "Rep. Brad Sherman (D-CA) on AI & Competition with China",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=sx-Lc30wYzw"
    },
    "uOwb7Hyub7A": {
     "channel": "Right Side Broadcasting Network",
@@ -17802,6 +17830,11 @@
   "source": "yt-transcripts",
   "title": "BITCOIN: The Answer To The Question You've All Been Waiting For! [Is The Bottom In?]"
  },
+ "ytv:XRVQMbPGzGI": {
+  "first_seen": "2026-12-02T18:20:33+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Tours The People's House, a White House Museum"
+ },
  "ytv:XSZ94TxkarY": {
   "first_seen": "2026-12-02T16:45:46+00:00",
   "source": "yt-transcripts",
@@ -19912,6 +19945,11 @@
   "source": "yt-transcripts",
   "title": "Most VCs Are Just Glorified Bankers"
  },
+ "ytv:kbYbx994Fe8": {
+  "first_seen": "2026-12-02T18:20:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Massie says he should have acted sooner on Epstein Files"
+ },
  "ytv:kd6ItBLW6lA": {
   "first_seen": "2026-12-02T10:20:38+00:00",
   "source": "yt-transcripts",
@@ -20066,6 +20104,11 @@
   "first_seen": "2026-12-02T11:55:22+00:00",
   "source": "yt-transcripts",
   "title": "Could AI Break Cryptography Before Quantum Computers? Justin Drake says 'Yes'"
+ },
+ "ytv:lY4zW4Fo5p4": {
+  "first_seen": "2026-12-02T18:20:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Transportation Secy. Duffy details preliminary cause of November 13 ground stop"
  },
  "ytv:lYYlgg1TaAM": {
   "first_seen": "2026-12-01T16:30:50+00:00",
@@ -20446,6 +20489,11 @@
   "first_seen": "2026-12-01T02:15:23+00:00",
   "source": "yt-transcripts",
   "title": "\u2018WE CAN\u2019T JUST EXPECT CONSUMERS TO COME TO US\u2019: Top retail CEO unveils Amazon, Ulta push #shorts"
+ },
+ "ytv:o_JPArsiRgc": {
+  "first_seen": "2026-12-02T18:20:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Transportation Secy. Duffy on Lack of Oversight of Maintenance that Caused November 13 Ground Stop"
  },
  "ytv:o_NiJBOC86s": {
   "first_seen": "2026-11-24T14:35:34+00:00",
@@ -21127,6 +21175,11 @@
   "source": "yt-transcripts",
   "title": "'REALLY BIG WIN': FCC chairman on approving SpaceX's orbital data centers"
  },
+ "ytv:sx-Lc30wYzw": {
+  "first_seen": "2026-12-02T18:20:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Brad Sherman (D-CA) on AI & Competition with China"
+ },
  "ytv:sxMDpB7obT0": {
   "first_seen": "2026-11-27T21:10:32+00:00",
   "source": "yt-transcripts",
@@ -21231,6 +21284,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Fox News FREAKS Over GTA VI"
+ },
+ "ytv:txfgaEFbAHo": {
+  "first_seen": "2026-12-02T18:20:33+00:00",
+  "source": "yt-transcripts",
+  "title": "\"This Level of Savings Is Really Dramatic\" Gov. DeSantis on Projected Amendment 3 Savings - 12/02/26"
  },
  "ytv:u2ETvZSD4bo": {
   "first_seen": "2026-12-01T14:45:31+00:00",
