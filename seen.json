@@ -1147,13 +1147,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=PGNLkif6veE"
    },
-   "Vi3HGLpkhIc": {
-    "channel": "C-SPAN",
-    "next": "2026-12-02T08:00:34+00:00",
-    "title": "White House Holiday Decorations",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=Vi3HGLpkhIc"
-   },
    "l40GbFZqLZE": {
     "channel": "The Daily Wire",
     "next": "2026-12-02T10:50:38+00:00",
@@ -13032,6 +13025,11 @@
   "first_seen": "2026-11-25T21:35:27+00:00",
   "source": "yt-transcripts",
   "title": "MASSIVE insider trading questions raised after $340K in suspicious bets"
+ },
+ "ytv:2WCWkcuHmdE": {
+  "first_seen": "2026-12-02T08:01:18+00:00",
+  "source": "yt-transcripts",
+  "title": "Warren Buffett, America\u2019s legendary investor, dies at 96 | FT #shorts"
  },
  "ytv:2XtiZkV_iLc": {
   "first_seen": "2026-11-25T18:45:24+00:00",
