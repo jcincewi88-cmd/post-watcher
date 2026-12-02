@@ -1114,9 +1114,9 @@
   "yt_pending": {
    "3o_duOZCHsY": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-02T14:00:32+00:00",
+    "next": "2026-12-02T15:20:36+00:00",
     "title": "LIVE: Rubio at NATO, Sec. Duffy hearing on ground stop, MLB lockout, SoCal storm watch & more",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=3o_duOZCHsY"
    },
    "OXXuN-LNV4o": {
@@ -20885,6 +20885,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "ATTENTION ALL: BUY Bitcoin Right NOW OR WAIT For Further Capitulation? [The Plan]"
+ },
+ "ytv:uXyRJ3btI6w": {
+  "first_seen": "2026-12-02T14:00:36+00:00",
+  "source": "yt-transcripts",
+  "title": "US will face \u2018SEVERE\u2019 consequences if China gets ahead, Wilbur Ross warns"
  },
  "ytv:ubWulIRhxIU": {
   "first_seen": "2026-11-23T22:30:30+00:00",
