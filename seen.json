@@ -1215,13 +1215,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=lN9cSwFW6X4"
    },
-   "lY4zW4Fo5p4": {
-    "channel": "C-SPAN",
-    "next": "2026-12-02T18:50:54+00:00",
-    "title": "Transportation Secy. Duffy details preliminary cause of November 13 ground stop",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=lY4zW4Fo5p4"
-   },
    "mMhufpAQvfw": {
     "channel": "C-SPAN",
     "next": "2026-12-02T19:05:21+00:00",
@@ -1235,13 +1228,6 @@
     "title": "WATCH LIVE: Rubio participates in NATO meeting in Brussels",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=rgtHTdYXYAI"
-   },
-   "sx-Lc30wYzw": {
-    "channel": "C-SPAN",
-    "next": "2026-12-02T18:50:54+00:00",
-    "title": "Rep. Brad Sherman (D-CA) on AI & Competition with China",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=sx-Lc30wYzw"
    },
    "uOwb7Hyub7A": {
     "channel": "Right Side Broadcasting Network",
@@ -17132,6 +17118,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Why Trump listens to Scott Bessent | The Axios Show Recap"
+ },
+ "ytv:S_6dSeJjHAs": {
+  "first_seen": "2026-12-02T18:55:20+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump says US is LEADING in space as weapon testing heats up with China"
  },
  "ytv:SaooKcUhyqA": {
   "first_seen": "2026-11-23T22:30:30+00:00",
