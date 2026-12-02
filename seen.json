@@ -1166,18 +1166,11 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=KYbdE2Y63KQ"
    },
-   "N2MGd0Fc96I": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T20:30:42+00:00",
-    "title": "Dr. Oz & Kelly Loeffler Discuss How This Will Affect Small Businesses & Employees - 12/01/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=N2MGd0Fc96I"
-   },
    "W5KQBxF_15s": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T20:30:42+00:00",
+    "next": "2026-12-02T20:50:45+00:00",
     "title": "HHS Holds Panel on Making Healthcare More Affordable & Accessible to Americans - 12/01/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=W5KQBxF_15s"
    },
    "dlE4jx7E_Ek": {
@@ -1217,9 +1210,9 @@
    },
    "mMhufpAQvfw": {
     "channel": "C-SPAN",
-    "next": "2026-12-02T20:25:35+00:00",
+    "next": "2026-12-02T23:10:45+00:00",
     "title": "Rubio participates in NATO family photo",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=mMhufpAQvfw"
    },
    "rgtHTdYXYAI": {
@@ -19902,6 +19895,11 @@
   "source": "yt-transcripts",
   "title": "Washington Post reporter on how Iran may have been able to access Starlink"
  },
+ "ytv:jVbROUOkU84": {
+  "first_seen": "2026-12-02T20:30:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Nvidia crowd ERUPTS as Jensen Huang makes unexpected return"
+ },
  "ytv:jXTY8WwohF0": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -22261,6 +22259,11 @@
   "first_seen": "2026-11-26T11:25:28+00:00",
   "source": "yt-transcripts",
   "title": "POLITICS MINISTERIAL STATEMENTS OFGEM & MANDELSON"
+ },
+ "ytv:z5TI9SR2sqk": {
+  "first_seen": "2026-12-02T20:30:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Duckworth to Duffy: \"You can't just blame the contractor\""
  },
  "ytv:z5ZYXLQdXZs": {
   "first_seen": "2026-11-23T22:30:30+00:00",
