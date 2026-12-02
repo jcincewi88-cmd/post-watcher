@@ -1231,9 +1231,9 @@
    },
    "uoaWZOC63Kw": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T20:40:42+00:00",
+    "next": "2026-12-03T02:05:25+00:00",
     "title": "LIVE: President Trump Delivers Remarks at the National Christmas Tree Lighting Ceremony - 12/03/26",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=uoaWZOC63Kw"
    },
    "xWTJ2ZYqnuE": {
@@ -18806,6 +18806,11 @@
   "first_seen": "2026-12-01T15:15:27+00:00",
   "source": "yt-transcripts",
   "title": "NVIDIA CEO Jensen Huang testifies before congress"
+ },
+ "ytv:cDUoMi-If28": {
+  "first_seen": "2026-12-02T20:45:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Hackers Have a MAJOR Advantage With AI Agents: Databricks CEO"
  },
  "ytv:cFGsdyUkuio": {
   "first_seen": "2026-12-01T18:10:30+00:00",
