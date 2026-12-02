@@ -1111,7 +1111,15 @@
    "UCwWhs_6x42TyRM4Wstoq8HA",
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
-  "yt_pending": {}
+  "yt_pending": {
+   "rgtHTdYXYAI": {
+    "channel": "Fox Business",
+    "next": "2026-12-02T11:35:30+00:00",
+    "title": "WATCH LIVE: Rubio participates in NATO meeting in Brussels",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=rgtHTdYXYAI"
+   }
+  }
  },
  "http://karpathy.github.io/2015/11/14/ai/": {
   "first_seen": "2026-11-21T02:20:18+00:00",
@@ -16183,6 +16191,11 @@
   "source": "yt-transcripts",
   "title": "MARKET FALLS, ANTHROPIC DOWN, AI BUBBLE POP?"
  },
+ "ytv:P1m3_7R7O6U": {
+  "first_seen": "2026-12-02T11:25:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Do vitamin D supplements really work? | The Economist"
+ },
  "ytv:P1wyCbnLrZg": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -20447,6 +20460,11 @@
   "first_seen": "2026-12-01T19:15:33+00:00",
   "source": "yt-transcripts",
   "title": "Tim Pool RELEASES FOOTAGE of Shooting At IRL Studio"
+ },
+ "ytv:rgtHTdYXYAI": {
+  "first_seen": "2026-12-02T11:25:30+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: Rubio participates in NATO meeting in Brussels"
  },
  "ytv:rh4QARpGPiQ": {
   "first_seen": "2026-11-25T16:10:33+00:00",
