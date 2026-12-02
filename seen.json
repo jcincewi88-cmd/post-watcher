@@ -1133,9 +1133,9 @@
    },
    "CoH0t3eZEVI": {
     "channel": "Face the Nation",
-    "next": "2026-12-02T20:10:48+00:00",
+    "next": "2026-12-03T01:35:25+00:00",
     "title": "Watch Live: Supreme Court considers if AR-15s are protected by Second Amendment | Face The Nation",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=CoH0t3eZEVI"
    },
    "KAUi6JIoxIs": {
@@ -1161,9 +1161,9 @@
    },
    "KYbdE2Y63KQ": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T20:10:48+00:00",
+    "next": "2026-12-03T01:35:25+00:00",
     "title": "LIVE: President Trump Participates in Bill Signing at Department of the Interior - 12/03/26",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=KYbdE2Y63KQ"
    },
    "OlKiTZ7MECU": {
@@ -1196,9 +1196,9 @@
    },
    "jISaFziJHjw": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-02T20:10:37+00:00",
+    "next": "2026-12-02T22:55:25+00:00",
     "title": "the more you know",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=jISaFziJHjw"
    },
    "jxHMOSVsPYM": {
@@ -1229,6 +1229,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=rgtHTdYXYAI"
    },
+   "tsMX4OhXZyY": {
+    "channel": "Washington Post",
+    "next": "2026-12-02T20:25:25+00:00",
+    "title": "Multiple rescues carried out across Southern California after dangerous storm",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=tsMX4OhXZyY"
+   },
    "uoaWZOC63Kw": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-02T20:40:42+00:00",
@@ -1245,9 +1252,9 @@
    },
    "zHPtLxXQQk0": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-02T20:10:37+00:00",
+    "next": "2026-12-02T22:55:25+00:00",
     "title": "Andrew Dismukes Tells Amanda Seyfried About His Documentary Experience - SNL",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=zHPtLxXQQk0"
    }
   }
@@ -21461,6 +21468,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Fox News FREAKS Over GTA VI"
+ },
+ "ytv:tsMX4OhXZyY": {
+  "first_seen": "2026-12-02T20:15:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Multiple rescues carried out across Southern California after dangerous storm"
  },
  "ytv:txfgaEFbAHo": {
   "first_seen": "2026-12-02T18:20:33+00:00",
