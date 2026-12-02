@@ -1119,6 +1119,20 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=3o_duOZCHsY"
    },
+   "7zgBGiMrHno": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-02T14:30:35+00:00",
+    "title": "THURSDAY: Nvidia CEO Jensen Huang testifies before Senate committee",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=7zgBGiMrHno"
+   },
+   "KOL_QXXME6A": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-02T14:30:35+00:00",
+    "title": "LIVE: Supreme Court Battles Over Second Amendment as a Government Shutdown Looms - 12/02/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=KOL_QXXME6A"
+   },
    "OXXuN-LNV4o": {
     "channel": "Fox Business",
     "next": "2026-12-02T14:30:29+00:00",
@@ -13616,6 +13630,11 @@
   "source": "yt-transcripts",
   "title": "Tucker on Who Killed Charlie Kirk"
  },
+ "ytv:6eBU_Gm7TSE": {
+  "first_seen": "2026-12-02T14:20:35+00:00",
+  "source": "yt-transcripts",
+  "title": "House OVERWHELMINGLY Passes New Bill on Epstein Files, Victims Could SUE DOJ"
+ },
  "ytv:6f4oJ7q5wTs": {
   "first_seen": "2026-11-26T19:15:40+00:00",
   "source": "yt-transcripts",
@@ -13800,6 +13819,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Anthropic is the biggest winner from Jensen's Exit"
+ },
+ "ytv:7zgBGiMrHno": {
+  "first_seen": "2026-12-02T14:20:35+00:00",
+  "source": "yt-transcripts",
+  "title": "THURSDAY: Nvidia CEO Jensen Huang testifies before Senate committee"
  },
  "ytv:80mU-KPZYZM": {
   "first_seen": "2026-11-24T22:00:29+00:00",
@@ -15595,6 +15619,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Gemma Chan on Sundance Award-Winner \u201cJosephine\u201d | The Daily Show"
+ },
+ "ytv:KOL_QXXME6A": {
+  "first_seen": "2026-12-02T14:20:35+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: Supreme Court Battles Over Second Amendment as a Government Shutdown Looms - 12/02/26"
  },
  "ytv:KOS2z8mnupw": {
   "first_seen": "2026-11-24T01:35:19+00:00",
