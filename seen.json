@@ -1111,22 +1111,7 @@
    "UCwWhs_6x42TyRM4Wstoq8HA",
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
-  "yt_pending": {
-   "kd6ItBLW6lA": {
-    "channel": "POLITICO",
-    "next": "2026-12-02T10:55:26+00:00",
-    "title": "Katie Britt knows what Republicans need to change for 2028",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=kd6ItBLW6lA"
-   },
-   "l40GbFZqLZE": {
-    "channel": "The Daily Wire",
-    "next": "2026-12-02T10:50:38+00:00",
-    "title": "Your freedom comes from your Christian heritage.",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=l40GbFZqLZE"
-   }
-  }
+  "yt_pending": {}
  },
  "http://karpathy.github.io/2015/11/14/ai/": {
   "first_seen": "2026-11-21T02:20:18+00:00",
