@@ -1177,9 +1177,9 @@
    },
    "IMcwhuFe4kw": {
     "channel": "C-SPAN",
-    "next": "2026-12-02T01:00:34+00:00",
+    "next": "2026-12-02T01:40:49+00:00",
     "title": "Washington Today (12-1-26): Sen. Schumer elected Maj Ldr | Nvidia CEO Huang goes before House Cmtes",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=IMcwhuFe4kw"
    },
    "PGNLkif6veE": {
@@ -16310,6 +16310,11 @@
   "first_seen": "2026-12-01T18:50:31+00:00",
   "source": "yt-transcripts",
   "title": "Families fear separation after Estonia border crossing closures"
+ },
+ "ytv:PREavRhSv6c": {
+  "first_seen": "2026-12-02T01:00:49+00:00",
+  "source": "yt-transcripts",
+  "title": "What did Nvidia\u2019s CEO tell a suspected Chinese spy? | FT #shorts"
  },
  "ytv:PReya3ugUj8": {
   "first_seen": "2026-11-24T22:50:25+00:00",
