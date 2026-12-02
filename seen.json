@@ -1145,13 +1145,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=CoH0t3eZEVI"
    },
-   "IkqR1GPfU2M": {
-    "channel": "POLITICO",
-    "next": "2026-12-02T19:55:37+00:00",
-    "title": "GOP Sen on who\u2019d the easiest Democrat to run against in 2028",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=IkqR1GPfU2M"
-   },
    "KAUi6JIoxIs": {
     "channel": "Matt Walsh",
     "next": "2026-12-02T20:15:29+00:00",
@@ -1180,18 +1173,11 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=KYbdE2Y63KQ"
    },
-   "L0UjHQY3SHc": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T20:00:30+00:00",
-    "title": "NRA's John Commerford Stresses the Importance of Protecting Americans 2nd Amendment Rights - 12/2/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=L0UjHQY3SHc"
-   },
    "OlKiTZ7MECU": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T20:00:30+00:00",
+    "next": "2026-12-02T20:20:39+00:00",
     "title": "\"The Highest Crime... All Occur in States with Stricter Gun Laws\" Sen. Chris Rose - 12/02/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=OlKiTZ7MECU"
    },
    "abJ_y-GZY-8": {
@@ -8397,6 +8383,11 @@
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
   "title": "The Defender\u2019s Window"
+ },
+ "https://openai.com/index/the-demand-for-frontier-intelligence": {
+  "first_seen": "2026-12-02T20:00:39+00:00",
+  "source": "openai-all",
+  "title": "The demand for frontier intelligence Research Dec 2, 2026"
  },
  "https://openai.com/index/the-den-family-social": {
   "first_seen": "2026-11-23T21:45:23+00:00",
