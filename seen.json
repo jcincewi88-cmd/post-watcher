@@ -1126,16 +1126,16 @@
    },
    "7LyHfJNp0GM": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T19:40:32+00:00",
+    "next": "2026-12-02T20:05:37+00:00",
     "title": "President Trump Points Out Intricate Details of Replica Oval Office - 12/02/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=7LyHfJNp0GM"
    },
    "7zgBGiMrHno": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-02T19:45:29+00:00",
+    "next": "2026-12-03T01:05:37+00:00",
     "title": "THURSDAY: Nvidia CEO Jensen Huang testifies before Senate committee",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=7zgBGiMrHno"
    },
    "CoH0t3eZEVI": {
@@ -1145,13 +1145,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=CoH0t3eZEVI"
    },
-   "HDxNFygrGD8": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T19:45:30+00:00",
-    "title": "FULL EVENT: President Trump Gives Press a Unique Tour of White House History Museum - 12/02/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=HDxNFygrGD8"
-   },
    "HU-df268t6k": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-02T19:50:32+00:00",
@@ -1159,12 +1152,12 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=HU-df268t6k"
    },
-   "Iq5ev7IkPiU": {
-    "channel": "C-SPAN",
-    "next": "2026-12-02T19:40:32+00:00",
-    "title": "Duffy explains nationwide ground stop",
+   "IkqR1GPfU2M": {
+    "channel": "POLITICO",
+    "next": "2026-12-02T19:55:37+00:00",
+    "title": "GOP Sen on who\u2019d the easiest Democrat to run against in 2028",
     "tries": 1,
-    "url": "https://www.youtube.com/watch?v=Iq5ev7IkPiU"
+    "url": "https://www.youtube.com/watch?v=IkqR1GPfU2M"
    },
    "KAUi6JIoxIs": {
     "channel": "Matt Walsh",
@@ -1175,16 +1168,16 @@
    },
    "KNzNQCtbNXQ": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T19:45:29+00:00",
+    "next": "2026-12-03T01:05:37+00:00",
     "title": "LIVE: NVIDIA CEO Jensen Huang Testifies at Hearing on \u201cProtecting America\u2019s AI Advantage\u201d - 12/03/26",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=KNzNQCtbNXQ"
    },
    "KOL_QXXME6A": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T19:45:29+00:00",
+    "next": "2026-12-03T01:05:37+00:00",
     "title": "LIVE: Supreme Court Battles Over Second Amendment as a Government Shutdown Looms - 12/02/26",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=KOL_QXXME6A"
    },
    "KYbdE2Y63KQ": {
@@ -1200,13 +1193,6 @@
     "title": "\"You Don't Get to See Some of These Rooms\" President Trump on White House History Museum - 12/2/26",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=L6Vwq3tRBXI"
-   },
-   "VViENaakj-4": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T19:45:35+00:00",
-    "title": "\"This Level of Savings Is Really Dramatic\" Gov. DeSantis on Projected Amendment 3 Savings - 12/02/26",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=VViENaakj-4"
    },
    "abJ_y-GZY-8": {
     "channel": "Yahoo Finance",
@@ -1245,9 +1231,9 @@
    },
    "lN9cSwFW6X4": {
     "channel": "Guardian News",
-    "next": "2026-12-02T19:45:29+00:00",
+    "next": "2026-12-03T01:05:37+00:00",
     "title": "Fireball lights up sky over Russia's Siberia region",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=lN9cSwFW6X4"
    },
    "mMhufpAQvfw": {
@@ -15692,6 +15678,11 @@
   "source": "yt-transcripts",
   "title": "We bought a Brooklyn brownstone for $1.5M and renovated it for about $300K"
  },
+ "ytv:IkqR1GPfU2M": {
+  "first_seen": "2026-12-02T19:45:37+00:00",
+  "source": "yt-transcripts",
+  "title": "GOP Sen on who\u2019d the easiest Democrat to run against in 2028"
+ },
  "ytv:Il5LNcoWA5Q": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -19167,6 +19158,11 @@
   "source": "yt-transcripts",
   "title": "Gen Jack Keane: He's going to FINISH this"
  },
+ "ytv:eRGOAxiCkNs": {
+  "first_seen": "2026-12-02T19:45:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Bank Fails Blamed on Stablecoin Yields??\ud83d\ude02Kristin Smith INTERVIEW\ud83d\udea8Solana Policy Institute"
+ },
  "ytv:eT2-aAcYggU": {
   "first_seen": "2026-12-01T21:10:24+00:00",
   "source": "yt-transcripts",
@@ -20751,6 +20747,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Breaking the Codependency Cycle | Dr. Anna Lembke"
+ },
+ "ytv:pP3O7EMt6Cs": {
+  "first_seen": "2026-12-02T19:45:37+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: Secretary Rubio Meets NATO Secretary General in Belgium - 12/02/26"
  },
  "ytv:pQDswOi2zqg": {
   "first_seen": "2026-11-23T22:30:30+00:00",
