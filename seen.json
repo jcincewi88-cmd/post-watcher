@@ -1124,13 +1124,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=3o_duOZCHsY"
    },
-   "7LyHfJNp0GM": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T20:05:37+00:00",
-    "title": "President Trump Points Out Intricate Details of Replica Oval Office - 12/02/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=7LyHfJNp0GM"
-   },
    "7zgBGiMrHno": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-03T01:05:37+00:00",
@@ -14159,6 +14152,11 @@
   "source": "yt-transcripts",
   "title": "Nelk Boys Predict the Future of Brand Risk vs UFC & Talk on the Victoria's Secret Show!"
  },
+ "ytv:8rp9zvuMOeo": {
+  "first_seen": "2026-12-02T20:10:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Equinix\u2019s CEO: You can walk past a data center and not realize it"
+ },
  "ytv:8tP2WXyK9u8": {
   "first_seen": "2026-11-25T16:20:26+00:00",
   "source": "yt-transcripts",
@@ -20119,6 +20117,11 @@
   "source": "yt-transcripts",
   "title": "\ud83d\udea8 Nvidia reinstates Jensen Huang as CEO, President, and Board Director."
  },
+ "ytv:kt7Sut_2sko": {
+  "first_seen": "2026-12-02T20:10:25+00:00",
+  "source": "yt-transcripts",
+  "title": "We Bought Trump's Memecoin. Here's What Happened."
+ },
  "ytv:ktie292wWms": {
   "first_seen": "2026-11-25T17:30:35+00:00",
   "source": "yt-transcripts",
@@ -21844,6 +21847,11 @@
   "source": "yt-transcripts",
   "title": "Bryan Johnson: \u201cPeople really want me to die\u201d | The Axios Show"
  },
+ "ytv:weclfF5o3-E": {
+  "first_seen": "2026-12-02T20:10:25+00:00",
+  "source": "yt-transcripts",
+  "title": "RFK Jr. Points Out the People Making Health Insurance Choices More Available - 12/01/26"
+ },
  "ytv:wf98yIbLwSg": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -22148,6 +22156,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Did Nixon Really Get Rid of All US Biological Weapons?"
+ },
+ "ytv:yPjlHaB8t_g": {
+  "first_seen": "2026-12-02T20:10:25+00:00",
+  "source": "yt-transcripts",
+  "title": "What They Didn't Tell You About Human Cloning."
  },
  "ytv:yPvLPkMvmLE": {
   "first_seen": "2026-11-23T23:15:31+00:00",
