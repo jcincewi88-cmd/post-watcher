@@ -1196,9 +1196,9 @@
    },
    "k0_MFKDMkdg": {
     "channel": "C-SPAN",
-    "next": "2026-12-02T22:45:29+00:00",
+    "next": "2026-12-02T23:05:30+00:00",
     "title": "Rep. Jeffries on Nvidia investigation",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=k0_MFKDMkdg"
    },
    "lN9cSwFW6X4": {
@@ -1228,13 +1228,6 @@
     "title": "LIVE: President Trump Delivers Remarks at the National Christmas Tree Lighting Ceremony - 12/03/26",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=uoaWZOC63Kw"
-   },
-   "vebsbkhtKpQ": {
-    "channel": "Fox Business",
-    "next": "2026-12-02T22:40:27+00:00",
-    "title": "House Speaker-designate Hakeem Jeffries holds press conference at US Capitol",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=vebsbkhtKpQ"
    },
    "xPZZ-MHQ6cg": {
     "channel": "Saturday Night Live",
@@ -17233,6 +17226,11 @@
   "first_seen": "2026-11-26T13:40:35+00:00",
   "source": "yt-transcripts",
   "title": "45% of data center capacity could be at risk next year. \ud83d\udc40"
+ },
+ "ytv:SDZlo1zeM2c": {
+  "first_seen": "2026-12-02T22:45:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Did Don Jr. hit his face on a door, or was he doing cocaine off a bread knife? #DailyShow #DonJr"
  },
  "ytv:SDhGy8MNmSM": {
   "first_seen": "2026-11-27T02:10:25+00:00",
