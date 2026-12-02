@@ -1184,9 +1184,9 @@
    },
    "Vi3HGLpkhIc": {
     "channel": "C-SPAN",
-    "next": "2026-12-02T02:35:27+00:00",
+    "next": "2026-12-02T08:00:34+00:00",
     "title": "White House Holiday Decorations",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=Vi3HGLpkhIc"
    },
    "gCT2yPkBK2A": {
@@ -1216,13 +1216,6 @@
     "title": "WATCH LIVE: MLB Commissioner Rob Manfred speaks ahead of player lockout",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=qub8-exvfHE"
-   },
-   "uuV66-Z3TME": {
-    "channel": "Face the Nation",
-    "next": "2026-12-02T02:35:29+00:00",
-    "title": "What we know as Jensen Huang sits for closed-door Capitol Hill testimony",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=uuV66-Z3TME"
    }
   }
  },
@@ -19280,6 +19273,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "LEVERAGING PARALLEL PATHWAYS, EXERCISE & COLD TO FOCUS & LEARN BETTER"
+ },
+ "ytv:jYD0GesPjJU": {
+  "first_seen": "2026-12-02T02:40:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Newt Gingrich: I am \u2018VERY WORRIED\u2019 about this"
  },
  "ytv:jZoTujYPduM": {
   "first_seen": "2026-11-26T14:15:23+00:00",
