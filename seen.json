@@ -1166,12 +1166,12 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=LwiNPtmpdM4"
    },
-   "OXXuN-LNV4o": {
-    "channel": "Fox Business",
-    "next": "2026-12-02T18:35:26+00:00",
-    "title": "WATCH LIVE: Melania Trump celebrates Christmas season with Toys for Tots",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=OXXuN-LNV4o"
+   "VViENaakj-4": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-02T18:45:29+00:00",
+    "title": "\"This Level of Savings Is Really Dramatic\" Gov. DeSantis on Projected Amendment 3 Savings - 12/02/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=VViENaakj-4"
    },
    "abJ_y-GZY-8": {
     "channel": "Yahoo Finance",
@@ -1179,6 +1179,13 @@
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=abJ_y-GZY-8"
+   },
+   "ciVCmIwq0KM": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-02T18:45:29+00:00",
+    "title": "How Gov. DeSantis Has Saved Floridians 10 Billion Dollars Over His Eight Successful Years - 12/02/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ciVCmIwq0KM"
    },
    "dlE4jx7E_Ek": {
     "channel": "Fox Business",
@@ -11956,6 +11963,11 @@
   "source": "sec-press",
   "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations"
  },
+ "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers": {
+  "first_seen": "2026-12-02T18:35:29+00:00",
+  "source": "sec-press",
+  "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers"
+ },
  "https://www.sec.gov/newsroom/press-releases/2026-93-sec-publishes-updated-market-statistics-highlighting-increase-ipos-proceeds-raised": {
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "sec-press",
@@ -16031,6 +16043,11 @@
   "source": "yt-transcripts",
   "title": "Nobody Taught Google's AI This \ud83d\ude33"
  },
+ "ytv:LaNZIEzQ_-s": {
+  "first_seen": "2026-12-02T18:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump against stripping of John Wayne's name from Orange County airport"
+ },
  "ytv:LbZHGEJqLYU": {
   "first_seen": "2026-11-25T19:40:31+00:00",
   "source": "yt-transcripts",
@@ -17561,6 +17578,11 @@
   "source": "yt-transcripts",
   "title": "Raoul Pal: My Final Warning To Crypto Investors in 2027"
  },
+ "ytv:VViENaakj-4": {
+  "first_seen": "2026-12-02T18:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "\"This Level of Savings Is Really Dramatic\" Gov. DeSantis on Projected Amendment 3 Savings - 12/02/26"
+ },
  "ytv:VZzLqOx73Go": {
   "first_seen": "2026-11-25T04:45:27+00:00",
   "source": "yt-transcripts",
@@ -18775,6 +18797,11 @@
   "first_seen": "2026-11-30T22:35:32+00:00",
   "source": "yt-transcripts",
   "title": "My Partner\u2019s Wife has Alzheimer\u2019s. This is How I Care for Her."
+ },
+ "ytv:ciVCmIwq0KM": {
+  "first_seen": "2026-12-02T18:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "How Gov. DeSantis Has Saved Floridians 10 Billion Dollars Over His Eight Successful Years - 12/02/26"
  },
  "ytv:cidZ5XRdcHQ": {
   "first_seen": "2026-11-29T11:45:25+00:00",
