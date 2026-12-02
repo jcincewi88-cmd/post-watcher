@@ -1238,9 +1238,9 @@
    },
    "xWTJ2ZYqnuE": {
     "channel": "Guardian News",
-    "next": "2026-12-02T21:25:22+00:00",
+    "next": "2026-12-03T00:05:31+00:00",
     "title": "Russian launches wave of deadly drone strikes on central Kyiv",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=xWTJ2ZYqnuE"
    },
    "zHPtLxXQQk0": {
@@ -18032,6 +18032,11 @@
   "source": "yt-transcripts",
   "title": "These goats are fighting wildfires by snacking on fire-prone brush"
  },
+ "ytv:XvUC6G_AmUw": {
+  "first_seen": "2026-12-02T21:25:31+00:00",
+  "source": "yt-transcripts",
+  "title": "'Better safer than sorry': Bernie Sanders declares AI a \u2018national emergency\u2019"
+ },
  "ytv:Xw1a3Lza5I0": {
   "first_seen": "2026-11-25T20:25:28+00:00",
   "source": "yt-transcripts",
@@ -19916,6 +19921,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "\"We're Conserving Our Values\": Christian Collins on the Importance of Conservatism - 11/24/26"
+ },
+ "ytv:jB961vIsMXY": {
+  "first_seen": "2026-12-02T21:25:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Yeah I\u2019m still calling it John Wayne Airport"
  },
  "ytv:jFzYkttmc-s": {
   "first_seen": "2026-11-25T01:50:23+00:00",
