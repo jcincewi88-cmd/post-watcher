@@ -1119,6 +1119,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=3o_duOZCHsY"
    },
+   "OXXuN-LNV4o": {
+    "channel": "Fox Business",
+    "next": "2026-12-02T13:25:24+00:00",
+    "title": "WATCH LIVE: Melania Trump celebrates Christmas season with Toys for Tots",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=OXXuN-LNV4o"
+   },
    "fKVF63y6-sE": {
     "channel": "Guardian News",
     "next": "2026-12-02T14:30:32+00:00",
@@ -16135,6 +16142,11 @@
   "source": "yt-transcripts",
   "title": "Fort Hood shooter update: judge pauses execution"
  },
+ "ytv:OXXuN-LNV4o": {
+  "first_seen": "2026-12-02T13:15:24+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: Melania Trump celebrates Christmas season with Toys for Tots"
+ },
  "ytv:OXdGzv7aLh8": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -21449,6 +21461,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Why didn't Bitcoin hit a crazy all-time high this year?"
+ },
+ "ytv:ye7BZFkRMrw": {
+  "first_seen": "2026-12-02T13:15:24+00:00",
+  "source": "yt-transcripts",
+  "title": "TRADING ALLEGATIONS: Dem lawmaker SINGLED out over alleged stock trading ABUSES"
  },
  "ytv:yex3BCc04ro": {
   "first_seen": "2026-11-26T21:15:43+00:00",
