@@ -1161,9 +1161,9 @@
    },
    "LwiNPtmpdM4": {
     "channel": "C-SPAN",
-    "next": "2026-12-02T17:50:38+00:00",
+    "next": "2026-12-02T18:15:25+00:00",
     "title": "Sen. Bernie Sanders Declares AI a National Emergency",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=LwiNPtmpdM4"
    },
    "MPssXpdc8P4": {
@@ -1182,9 +1182,9 @@
    },
    "abJ_y-GZY-8": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-02T17:50:38+00:00",
+    "next": "2026-12-02T18:15:25+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=abJ_y-GZY-8"
    },
    "dlE4jx7E_Ek": {
@@ -1228,6 +1228,13 @@
     "title": "WATCH LIVE: Rubio participates in NATO meeting in Brussels",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=rgtHTdYXYAI"
+   },
+   "uOwb7Hyub7A": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-02T18:05:25+00:00",
+    "title": "Supreme Court Holds Important Discussions on 'Lethality\" of Weapons - 12/02/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=uOwb7Hyub7A"
    },
    "uoaWZOC63Kw": {
     "channel": "Right Side Broadcasting Network",
@@ -21239,6 +21246,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "\"We Are Past the Point of No Return\": Ryan Rhodes Speaks on Iowa Ammunition Demolition - 11/24/26"
+ },
+ "ytv:uOwb7Hyub7A": {
+  "first_seen": "2026-12-02T17:55:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Supreme Court Holds Important Discussions on 'Lethality\" of Weapons - 12/02/26"
  },
  "ytv:uR_Z_do4hDc": {
   "first_seen": "2026-11-27T20:35:46+00:00",
