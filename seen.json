@@ -1140,13 +1140,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=75R7DDDjUaY"
    },
-   "8kYU4OZmQas": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-02T01:20:45+00:00",
-    "title": "Jensen Huang arrives on Capitol Hill",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=8kYU4OZmQas"
-   },
    "BhAzQ703yEI": {
     "channel": "Face the Nation",
     "next": "2026-12-02T01:45:37+00:00",
@@ -1184,9 +1177,9 @@
    },
    "PGNLkif6veE": {
     "channel": "Washington Post",
-    "next": "2026-12-02T01:20:38+00:00",
+    "next": "2026-12-02T04:05:21+00:00",
     "title": "Powerful winter storm brings \u2018life-threatening\u2019 flash flooding to the Los Angeles area",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=PGNLkif6veE"
    },
    "SvpFfP5AF8c": {
@@ -1217,13 +1210,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=Vi3HGLpkhIc"
    },
-   "fOWMRo0PAps": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-02T01:20:45+00:00",
-    "title": "LIVE SOON: FAA hearing amid nationwide ground stop",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=fOWMRo0PAps"
-   },
    "gCT2yPkBK2A": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-02T02:10:40+00:00",
@@ -1240,9 +1226,9 @@
    },
    "l40GbFZqLZE": {
     "channel": "The Daily Wire",
-    "next": "2026-12-02T01:20:34+00:00",
+    "next": "2026-12-02T02:45:21+00:00",
     "title": "Your freedom comes from your Christian heritage.",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=l40GbFZqLZE"
    },
    "u2ETvZSD4bo": {
@@ -1395,6 +1381,11 @@
   "first_seen": "2026-12-01T23:30:40+00:00",
   "source": "nvidia",
   "title": "NVIDIA\u2019s Kari Briski: Open Models Are Driving a \u2018Fundamental Shift in Developing and Building Software\u2019"
+ },
+ "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/": {
+  "first_seen": "2026-12-02T01:25:21+00:00",
+  "source": "nvidia",
+  "title": "NVIDIA\u2019s Rev Lebaredian: America\u2019s Factory Comeback Pairs Humans With Machines"
  },
  "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/": {
   "first_seen": "2026-12-01T10:10:26+00:00",
