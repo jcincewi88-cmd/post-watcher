@@ -1126,30 +1126,30 @@
    },
    "7zgBGiMrHno": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-02T14:55:41+00:00",
+    "next": "2026-12-02T15:40:41+00:00",
     "title": "THURSDAY: Nvidia CEO Jensen Huang testifies before Senate committee",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=7zgBGiMrHno"
    },
    "CoH0t3eZEVI": {
     "channel": "Face the Nation",
-    "next": "2026-12-02T14:55:34+00:00",
+    "next": "2026-12-02T15:20:41+00:00",
     "title": "Watch Live: Supreme Court considers if AR-15s are protected by Second Amendment | Face The Nation",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=CoH0t3eZEVI"
    },
    "KNzNQCtbNXQ": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T15:00:38+00:00",
+    "next": "2026-12-02T15:40:41+00:00",
     "title": "LIVE: NVIDIA CEO Jensen Huang Testifies at Hearing on \u201cProtecting America\u2019s AI Advantage\u201d - 12/03/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=KNzNQCtbNXQ"
    },
    "KOL_QXXME6A": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T14:55:41+00:00",
+    "next": "2026-12-02T15:40:41+00:00",
     "title": "LIVE: Supreme Court Battles Over Second Amendment as a Government Shutdown Looms - 12/02/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=KOL_QXXME6A"
    },
    "KYbdE2Y63KQ": {
@@ -1189,9 +1189,9 @@
    },
    "lN9cSwFW6X4": {
     "channel": "Guardian News",
-    "next": "2026-12-02T15:00:38+00:00",
+    "next": "2026-12-02T15:40:41+00:00",
     "title": "Fireball lights up sky over Russia's Siberia region",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=lN9cSwFW6X4"
    },
    "rgtHTdYXYAI": {
@@ -14898,6 +14898,11 @@
   "source": "yt-transcripts",
   "title": "\u2018IT MAKES SENSE\u2019: Democratic governor reveals he enrolled his children in Trump Accounts"
  },
+ "ytv:FHllpz95mhE": {
+  "first_seen": "2026-12-02T15:00:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Mall Cop tells the truth about Mall Santa \ud83c\udf85\ud83c\udffb"
+ },
  "ytv:FKwnYCxF-gg": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -15012,6 +15017,11 @@
   "first_seen": "2026-11-27T01:10:26+00:00",
   "source": "yt-transcripts",
   "title": "Birthrate COLLAPSE Causing \"Friendsgiving\" Emergence, Thanksgiving Special"
+ },
+ "ytv:G1iVOCFbhq0": {
+  "first_seen": "2026-12-02T15:00:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Police officer & 2 children killed in NJ shooting"
  },
  "ytv:G4gpEr6jeBY": {
   "first_seen": "2026-12-01T14:20:35+00:00",
@@ -16277,6 +16287,11 @@
   "first_seen": "2026-11-30T23:55:32+00:00",
   "source": "yt-transcripts",
   "title": "Hotel Chelsea\u2019s longtime manager let artists pay their rent in art instead of cash"
+ },
+ "ytv:OmwcUP5BsrU": {
+  "first_seen": "2026-12-02T15:00:41+00:00",
+  "source": "yt-transcripts",
+  "title": "NJ shooting: officer, 2 children killed"
  },
  "ytv:OrKVJX0DhWk": {
   "first_seen": "2026-11-23T22:30:30+00:00",
