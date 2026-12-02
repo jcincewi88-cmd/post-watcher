@@ -1119,9 +1119,9 @@
   "yt_pending": {
    "3o_duOZCHsY": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-02T18:05:31+00:00",
+    "next": "2026-12-02T23:30:33+00:00",
     "title": "LIVE: Rubio at NATO, Sec. Duffy hearing on ground stop, MLB lockout, SoCal storm watch & more",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=3o_duOZCHsY"
    },
    "7zgBGiMrHno": {
@@ -1187,11 +1187,18 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=dlE4jx7E_Ek"
    },
+   "imPav5V_uhk": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-02T18:20:33+00:00",
+    "title": "How Gov. DeSantis Has Saved Floridians 10 Billion Dollars Over His Eight Successful Years - 12/02/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=imPav5V_uhk"
+   },
    "jISaFziJHjw": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-02T18:05:32+00:00",
+    "next": "2026-12-02T18:50:33+00:00",
     "title": "the more you know",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=jISaFziJHjw"
    },
    "kMRWFX-xZGg": {
@@ -1224,9 +1231,9 @@
    },
    "uOwb7Hyub7A": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T18:05:25+00:00",
+    "next": "2026-12-02T18:30:33+00:00",
     "title": "Supreme Court Holds Important Discussions on 'Lethality\" of Weapons - 12/02/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=uOwb7Hyub7A"
    },
    "uoaWZOC63Kw": {
@@ -1238,9 +1245,9 @@
    },
    "zHPtLxXQQk0": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-02T18:05:32+00:00",
+    "next": "2026-12-02T18:50:33+00:00",
     "title": "Andrew Dismukes Tells Amanda Seyfried About His Documentary Experience - SNL",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=zHPtLxXQQk0"
    }
   }
@@ -13530,6 +13537,11 @@
   "source": "yt-transcripts",
   "title": "Trump weighs in on Putin friendship and Iran war"
  },
+ "ytv:5CtOyTF1Qjk": {
+  "first_seen": "2026-12-02T18:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "KRYSTAL: It\u2019s INSANE for Democrats to stick with Chuck Schumer"
+ },
  "ytv:5E1XYAxTmvI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -19590,6 +19602,11 @@
   "source": "yt-transcripts",
   "title": "\u2018WHO,\u2019 \u2018WHAT\u2019: Nvidia\u2019s Jensen Huang testifies as questions loom over China\u2019s role"
  },
+ "ytv:imPav5V_uhk": {
+  "first_seen": "2026-12-02T18:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "How Gov. DeSantis Has Saved Floridians 10 Billion Dollars Over His Eight Successful Years - 12/02/26"
+ },
  "ytv:ipgYd6Zyric": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -19939,6 +19956,11 @@
   "first_seen": "2026-12-02T00:05:22+00:00",
   "source": "yt-transcripts",
   "title": "Your freedom comes from your Christian heritage."
+ },
+ "ytv:l4CiD3clP6A": {
+  "first_seen": "2026-12-02T18:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cI think that\u2019s connected\u2026\u201d"
  },
  "ytv:l6USUAIKJls": {
   "first_seen": "2026-11-23T22:30:30+00:00",
