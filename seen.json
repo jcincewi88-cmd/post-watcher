@@ -1161,9 +1161,9 @@
    },
    "YtHawqI57_w": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-02T21:15:29+00:00",
+    "next": "2026-12-02T21:35:32+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=YtHawqI57_w"
    },
    "dlE4jx7E_Ek": {
@@ -1228,6 +1228,13 @@
     "title": "LIVE: President Trump Delivers Remarks at the National Christmas Tree Lighting Ceremony - 12/03/26",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=uoaWZOC63Kw"
+   },
+   "xV39bjnJktQ": {
+    "channel": "C-SPAN",
+    "next": "2026-12-02T21:25:32+00:00",
+    "title": "Rep. Jill Tokuda on Jensen Huang Testimony and Other News",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=xV39bjnJktQ"
    },
    "xWTJ2ZYqnuE": {
     "channel": "Guardian News",
@@ -14770,6 +14777,11 @@
   "source": "yt-transcripts",
   "title": "Trump Says Jensen Huang is \"Absolutely Fine\" Based on Info He Has"
  },
+ "ytv:DVeP6_4a0TA": {
+  "first_seen": "2026-12-02T21:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Expert delivers REALITY check on home values #shorts"
+ },
  "ytv:DVmYcN5hqKw": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -14799,6 +14811,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Chloe Radcliffe on her stand-up journey from a Minneapolis open mic to a Comedy Central special"
+ },
+ "ytv:DiIYy6mqX5k": {
+  "first_seen": "2026-12-02T21:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "CHRISTMAS GIFT COME EARLY: White House energy official touts MASSIVE energy win"
  },
  "ytv:DjBSn0WsnEw": {
   "first_seen": "2026-11-26T17:10:29+00:00",
@@ -19250,6 +19267,11 @@
   "source": "yt-transcripts",
   "title": "The AI Bubble Is Deflating. How Low Can Bitcoin Go?"
  },
+ "ytv:eewywTVqPpA": {
+  "first_seen": "2026-12-02T21:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Surveillance Pricing is Terrifying \ud83d\ude33"
+ },
  "ytv:eftmNP-iu50": {
   "first_seen": "2026-11-24T22:50:25+00:00",
   "source": "yt-transcripts",
@@ -22064,6 +22086,11 @@
   "first_seen": "2026-11-24T00:05:28+00:00",
   "source": "yt-transcripts",
   "title": "'TREMENDOUS TAX': Trump LEVIES THREAT to companies regarding overseas data centers"
+ },
+ "ytv:xV39bjnJktQ": {
+  "first_seen": "2026-12-02T21:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Jill Tokuda on Jensen Huang Testimony and Other News"
  },
  "ytv:xWTJ2ZYqnuE": {
   "first_seen": "2026-12-02T18:45:32+00:00",
