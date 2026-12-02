@@ -1159,6 +1159,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=KYbdE2Y63KQ"
    },
+   "LV2ARkp7kD8": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-02T18:55:32+00:00",
+    "title": "Governor DeSantis Clears Up Confusion on Amendment 3 Implementation - 12/2/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=LV2ARkp7kD8"
+   },
    "LwiNPtmpdM4": {
     "channel": "C-SPAN",
     "next": "2026-12-02T18:55:29+00:00",
@@ -1168,9 +1175,9 @@
    },
    "VViENaakj-4": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T18:45:29+00:00",
+    "next": "2026-12-02T19:05:32+00:00",
     "title": "\"This Level of Savings Is Really Dramatic\" Gov. DeSantis on Projected Amendment 3 Savings - 12/02/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=VViENaakj-4"
    },
    "abJ_y-GZY-8": {
@@ -1179,13 +1186,6 @@
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=abJ_y-GZY-8"
-   },
-   "ciVCmIwq0KM": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T18:45:29+00:00",
-    "title": "How Gov. DeSantis Has Saved Floridians 10 Billion Dollars Over His Eight Successful Years - 12/02/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=ciVCmIwq0KM"
    },
    "dlE4jx7E_Ek": {
     "channel": "Fox Business",
@@ -1196,9 +1196,9 @@
    },
    "imPav5V_uhk": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T18:40:33+00:00",
+    "next": "2026-12-02T19:25:32+00:00",
     "title": "How Gov. DeSantis Has Saved Floridians 10 Billion Dollars Over His Eight Successful Years - 12/02/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=imPav5V_uhk"
    },
    "jISaFziJHjw": {
@@ -1207,13 +1207,6 @@
     "title": "the more you know",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=jISaFziJHjw"
-   },
-   "kMRWFX-xZGg": {
-    "channel": "Guardian News",
-    "next": "2026-12-02T18:45:23+00:00",
-    "title": "Nato secretary general holds presser after foreign ministers meeting \u2013 watch live",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=kMRWFX-xZGg"
    },
    "lN9cSwFW6X4": {
     "channel": "Guardian News",
@@ -1263,6 +1256,13 @@
     "title": "LIVE: President Trump Delivers Remarks at the National Christmas Tree Lighting Ceremony - 12/03/26",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=uoaWZOC63Kw"
+   },
+   "xWTJ2ZYqnuE": {
+    "channel": "Guardian News",
+    "next": "2026-12-02T18:55:32+00:00",
+    "title": "Russian launches wave of deadly drone strikes on central Kyiv",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=xWTJ2ZYqnuE"
    },
    "zHPtLxXQQk0": {
     "channel": "Saturday Night Live",
@@ -16003,6 +16003,11 @@
   "source": "yt-transcripts",
   "title": "Piers Morgan Grills Cockroach Party Leader On Where He Is ACTUALLY From"
  },
+ "ytv:LV2ARkp7kD8": {
+  "first_seen": "2026-12-02T18:45:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Governor DeSantis Clears Up Confusion on Amendment 3 Implementation - 12/2/26"
+ },
  "ytv:LVja1L8W7WM": {
   "first_seen": "2026-11-26T21:20:32+00:00",
   "source": "yt-transcripts",
@@ -17987,6 +17992,11 @@
   "first_seen": "2026-11-28T16:05:24+00:00",
   "source": "yt-transcripts",
   "title": "Boomers, Waymos, and The Return of Jensen Huang | The Tim Dillon Show #523"
+ },
+ "ytv:YLJXfBHVzxA": {
+  "first_seen": "2026-12-02T18:45:32+00:00",
+  "source": "yt-transcripts",
+  "title": "SHOCK POLL: MAJORITY Of Dems Prefer SOCIALISM Over Capitalism"
  },
  "ytv:YNFmDAlNhKY": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -21832,6 +21842,11 @@
   "first_seen": "2026-11-24T00:05:28+00:00",
   "source": "yt-transcripts",
   "title": "'TREMENDOUS TAX': Trump LEVIES THREAT to companies regarding overseas data centers"
+ },
+ "ytv:xWTJ2ZYqnuE": {
+  "first_seen": "2026-12-02T18:45:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Russian launches wave of deadly drone strikes on central Kyiv"
  },
  "ytv:xWhAuc2bBRU": {
   "first_seen": "2026-11-29T17:05:34+00:00",
