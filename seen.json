@@ -1215,6 +1215,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=mMhufpAQvfw"
    },
+   "pE8tGn85zWE": {
+    "channel": "Guardian News",
+    "next": "2026-12-02T20:50:25+00:00",
+    "title": "Dashcam shows moment explosive projectile hits downtown Kyiv",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=pE8tGn85zWE"
+   },
    "rgtHTdYXYAI": {
     "channel": "Fox Business",
     "next": "2026-12-02T22:15:23+00:00",
@@ -15905,6 +15912,11 @@
   "source": "yt-transcripts",
   "title": "What Bitcoin holders can learn from Warren Buffett"
  },
+ "ytv:KjH4LES6KZE": {
+  "first_seen": "2026-12-02T20:40:25+00:00",
+  "source": "yt-transcripts",
+  "title": "The Case for Capitalism Needs a Better Messenger #shorts"
+ },
  "ytv:KjZXkSqLkdQ": {
   "first_seen": "2026-12-01T00:45:31+00:00",
   "source": "yt-transcripts",
@@ -20734,6 +20746,11 @@
   "first_seen": "2026-11-25T16:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Trump's new tariffs, Jensen Huang's future and Democrats' lame-duck agenda"
+ },
+ "ytv:pE8tGn85zWE": {
+  "first_seen": "2026-12-02T20:40:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Dashcam shows moment explosive projectile hits downtown Kyiv"
  },
  "ytv:pEIWY6lXw8I": {
   "first_seen": "2026-11-23T22:30:30+00:00",
