@@ -1124,11 +1124,18 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=3o_duOZCHsY"
    },
+   "5TiHlIF3ySY": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-02T15:50:42+00:00",
+    "title": "FULL SPEECH: Melania Trump Delivers Emotional Remarks at Toys for Tots Event - 12/02/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=5TiHlIF3ySY"
+   },
    "7zgBGiMrHno": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-02T15:40:41+00:00",
+    "next": "2026-12-02T17:00:42+00:00",
     "title": "THURSDAY: Nvidia CEO Jensen Huang testifies before Senate committee",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=7zgBGiMrHno"
    },
    "CoH0t3eZEVI": {
@@ -1140,16 +1147,16 @@
    },
    "KNzNQCtbNXQ": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T15:40:41+00:00",
+    "next": "2026-12-02T17:00:42+00:00",
     "title": "LIVE: NVIDIA CEO Jensen Huang Testifies at Hearing on \u201cProtecting America\u2019s AI Advantage\u201d - 12/03/26",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=KNzNQCtbNXQ"
    },
    "KOL_QXXME6A": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T15:40:41+00:00",
+    "next": "2026-12-02T17:00:42+00:00",
     "title": "LIVE: Supreme Court Battles Over Second Amendment as a Government Shutdown Looms - 12/02/26",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=KOL_QXXME6A"
    },
    "KYbdE2Y63KQ": {
@@ -1189,9 +1196,9 @@
    },
    "lN9cSwFW6X4": {
     "channel": "Guardian News",
-    "next": "2026-12-02T15:40:41+00:00",
+    "next": "2026-12-02T17:00:42+00:00",
     "title": "Fireball lights up sky over Russia's Siberia region",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=lN9cSwFW6X4"
    },
    "rgtHTdYXYAI": {
@@ -13365,6 +13372,11 @@
   "source": "yt-transcripts",
   "title": "WE HAVE 18 MONTHS LEFT..."
  },
+ "ytv:4FmqOi3VPwc": {
+  "first_seen": "2026-12-02T15:40:42+00:00",
+  "source": "yt-transcripts",
+  "title": "NEVER JOIN FREE WIFI!"
+ },
  "ytv:4Mr9A3V4zXo": {
   "first_seen": "2026-11-24T19:30:42+00:00",
   "source": "yt-transcripts",
@@ -13509,6 +13521,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Jensen is BACK: Trump Enshrines TOO BIG TO FAIL"
+ },
+ "ytv:5TiHlIF3ySY": {
+  "first_seen": "2026-12-02T15:40:42+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL SPEECH: Melania Trump Delivers Emotional Remarks at Toys for Tots Event - 12/02/26"
  },
  "ytv:5U4397ea-uQ": {
   "first_seen": "2026-11-24T01:35:19+00:00",
