@@ -1124,6 +1124,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=3o_duOZCHsY"
    },
+   "7bD9PR7xDr8": {
+    "channel": "Face the Nation",
+    "next": "2026-12-02T23:15:28+00:00",
+    "title": "Nvidia's top lawyer testifies on Capitol Hill, Huang to testify publicly Thursday",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=7bD9PR7xDr8"
+   },
    "7zgBGiMrHno": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-03T01:05:37+00:00",
@@ -1166,6 +1173,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=YtHawqI57_w"
    },
+   "cisPGKTvmQc": {
+    "channel": "C-SPAN",
+    "next": "2026-12-02T23:15:28+00:00",
+    "title": "Rep. Gary Peters (D-MI) delivers farewell address",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=cisPGKTvmQc"
+   },
    "dlE4jx7E_Ek": {
     "channel": "Fox Business",
     "next": "2026-12-03T00:10:37+00:00",
@@ -1207,6 +1221,13 @@
     "title": "Fireball lights up sky over Russia's Siberia region",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=lN9cSwFW6X4"
+   },
+   "loPRTgVyNjY": {
+    "channel": "Washington Post",
+    "next": "2026-12-02T23:15:28+00:00",
+    "title": "\u2018Release everything\u2019: Senate passes bill on access to Epstein files, Trump signature uncertain",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=loPRTgVyNjY"
    },
    "mMhufpAQvfw": {
     "channel": "C-SPAN",
@@ -13932,6 +13953,11 @@
   "source": "yt-transcripts",
   "title": "Uber's #CEO says this is one of the biggest career mistakes you can make. Are you making it?"
  },
+ "ytv:7bD9PR7xDr8": {
+  "first_seen": "2026-12-02T23:05:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Nvidia's top lawyer testifies on Capitol Hill, Huang to testify publicly Thursday"
+ },
  "ytv:7duhmu3oAEE": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -19022,6 +19048,11 @@
   "source": "yt-transcripts",
   "title": "Will Spain's snap election bring a far-right party into government?"
  },
+ "ytv:cisPGKTvmQc": {
+  "first_seen": "2026-12-02T23:05:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Gary Peters (D-MI) delivers farewell address"
+ },
  "ytv:cjQSlu0t-ds": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -20452,6 +20483,11 @@
   "source": "yt-transcripts",
   "title": "What truly CREATES AI economic value?"
  },
+ "ytv:loPRTgVyNjY": {
+  "first_seen": "2026-12-02T23:05:28+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018Release everything\u2019: Senate passes bill on access to Epstein files, Trump signature uncertain"
+ },
  "ytv:lpGjE2Q0UPI": {
   "first_seen": "2026-11-27T17:10:23+00:00",
   "source": "yt-transcripts",
@@ -20881,6 +20917,11 @@
   "first_seen": "2026-12-01T23:10:26+00:00",
   "source": "yt-transcripts",
   "title": "Joey Diaz Ice Cream Moment - JRE Toons"
+ },
+ "ytv:p4_V--xye8w": {
+  "first_seen": "2026-12-02T23:05:28+00:00",
+  "source": "yt-transcripts",
+  "title": "House Speaker Johnson (R-LA) booed during annual Christmas tree lighting at the U.S. Capitol"
  },
  "ytv:pAvZjdqulxY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -22466,6 +22507,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Get Ready For The Reversal: My Altcoin Buy Zones"
+ },
+ "ytv:z69x4SVdjbw": {
+  "first_seen": "2026-12-02T23:05:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Jeffries on potential government shutdown"
  },
  "ytv:z6Q5FDD0ros": {
   "first_seen": "2026-11-24T17:35:23+00:00",
