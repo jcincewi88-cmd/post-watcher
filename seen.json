@@ -1166,13 +1166,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=KYbdE2Y63KQ"
    },
-   "W5KQBxF_15s": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T20:50:45+00:00",
-    "title": "HHS Holds Panel on Making Healthcare More Affordable & Accessible to Americans - 12/01/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=W5KQBxF_15s"
-   },
    "dlE4jx7E_Ek": {
     "channel": "Fox Business",
     "next": "2026-12-03T00:10:37+00:00",
@@ -1182,9 +1175,9 @@
    },
    "imPav5V_uhk": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-02T20:50:32+00:00",
+    "next": "2026-12-02T23:35:27+00:00",
     "title": "How Gov. DeSantis Has Saved Floridians 10 Billion Dollars Over His Eight Successful Years - 12/02/26",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=imPav5V_uhk"
    },
    "jISaFziJHjw": {
@@ -21896,6 +21889,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Sleepy Trump Gets Chummy with Putin and Xi & Accomplishes \u201cNothing of Substance\u201d | The Daily Show"
+ },
+ "ytv:wipQWIdkwEg": {
+  "first_seen": "2026-12-02T20:55:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Winners and losers from the midterms"
  },
  "ytv:wkcC7X8Xsi0": {
   "first_seen": "2026-11-30T21:15:39+00:00",
