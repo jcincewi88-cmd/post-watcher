@@ -1138,6 +1138,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=CoH0t3eZEVI"
    },
+   "H7zG2oEHH0E": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-02T17:20:38+00:00",
+    "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=H7zG2oEHH0E"
+   },
    "KNzNQCtbNXQ": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-02T19:45:29+00:00",
@@ -11003,6 +11010,11 @@
   "source": "anthropic",
   "title": "Features as classifiers"
  },
+ "https://www.anthropic.com/research/finding-logic-bugs": {
+  "first_seen": "2026-12-02T17:10:38+00:00",
+  "source": "anthropic",
+  "title": "Finding logic bugs without general-purpose bug oracles"
+ },
  "https://www.anthropic.com/research/forecasting-rare-behaviors": {
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "anthropic",
@@ -14608,6 +14620,11 @@
   "source": "yt-transcripts",
   "title": "$5 BILLION NVIDIA SPY OPERATION"
  },
+ "ytv:DDHnxZ5S8-U": {
+  "first_seen": "2026-12-02T17:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Republican Argument -- \"Oh, please!\""
+ },
  "ytv:DDo6c3mdxi0": {
   "first_seen": "2026-11-30T23:50:39+00:00",
   "source": "yt-transcripts",
@@ -15197,6 +15214,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "The U.A.E. Quietly Built Two Bases in Somalia. Now the U.S. Is Eyeing Them."
+ },
+ "ytv:H7zG2oEHH0E": {
+  "first_seen": "2026-12-02T17:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
  },
  "ytv:H8v-n_gk6tY": {
   "first_seen": "2026-11-30T13:15:34+00:00",
@@ -15927,6 +15949,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "Jermaine Haley, WWE star known as Bronson Reed, dead at 38"
+ },
+ "ytv:LgxJI02qtaY": {
+  "first_seen": "2026-12-02T17:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump PRAISES Schumer As Van Hollen BENDS THE KNEE"
  },
  "ytv:Lk9f4pOEwqE": {
   "first_seen": "2026-12-02T16:30:34+00:00",
@@ -18058,6 +18085,11 @@
   "source": "yt-transcripts",
   "title": "Nvidia needs Jensen, but can he return?"
  },
+ "ytv:Z_7lQDK9ypM": {
+  "first_seen": "2026-12-02T17:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump nominee: \"I don't believe all Muslims are terrorists\""
+ },
  "ytv:Zb-jn18c6iE": {
   "first_seen": "2026-12-02T00:20:29+00:00",
   "source": "yt-transcripts",
@@ -19338,6 +19370,11 @@
   "source": "yt-transcripts",
   "title": "the truth about \"dynamic\" pricing"
  },
+ "ytv:hhgzoppLOZ0": {
+  "first_seen": "2026-12-02T17:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Why are protests against #AI data centers helping #BigTech? #datacenters #tech #aiinsider"
+ },
  "ytv:hieH3S0U8-E": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -19442,6 +19479,11 @@
   "first_seen": "2026-11-25T04:45:27+00:00",
   "source": "yt-transcripts",
   "title": "Trump Gets Weird in Asia, Everything is Broken in America & Measles are Making a Comeback!"
+ },
+ "ytv:iX0LXdXN4ok": {
+  "first_seen": "2026-12-02T17:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Warren Buffett\u2019s lesson on investing versus gambling"
  },
  "ytv:iaAHdELGsLg": {
   "first_seen": "2026-11-28T03:45:38+00:00",
@@ -20212,6 +20254,11 @@
   "first_seen": "2026-12-02T02:30:35+00:00",
   "source": "yt-transcripts",
   "title": "Powerful storm batters LA, triggers flash flooding & evacuations"
+ },
+ "ytv:nskCXMm49i0": {
+  "first_seen": "2026-12-02T17:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Ethically GROTESQUE!\" Piers Morgan vs Sam Harris On Israel-Gaza, Joe Rogan, AI & More"
  },
  "ytv:ntk6gDdExxg": {
   "first_seen": "2026-11-23T22:30:30+00:00",
