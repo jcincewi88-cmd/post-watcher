@@ -1238,6 +1238,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=gCT2yPkBK2A"
    },
+   "iaB_ZXGX-DE": {
+    "channel": "C-SPAN",
+    "next": "2026-12-02T00:55:26+00:00",
+    "title": "Rep. AOC on Congressional Leadership: \"The torch will be passed regardless. The question is when.\"",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=iaB_ZXGX-DE"
+   },
    "jtkzSRVECCw": {
     "channel": "Guardian News",
     "next": "2026-12-02T03:45:29+00:00",
@@ -19135,6 +19142,11 @@
   "first_seen": "2026-11-28T03:45:38+00:00",
   "source": "yt-transcripts",
   "title": "How companies are embracing NEW STRATEGIES this holiday season"
+ },
+ "ytv:iaB_ZXGX-DE": {
+  "first_seen": "2026-12-02T00:45:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. AOC on Congressional Leadership: \"The torch will be passed regardless. The question is when.\""
  },
  "ytv:iaSOlyrztlk": {
   "first_seen": "2026-11-23T22:30:30+00:00",
