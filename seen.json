@@ -1138,6 +1138,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=CoH0t3eZEVI"
    },
+   "HU-df268t6k": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-02T19:25:34+00:00",
+    "title": "FULL EVENT: Gov. DeSantis Explains Amendment 3 Implementation & Property Tax Relief in FL - 12/02/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=HU-df268t6k"
+   },
    "KNzNQCtbNXQ": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-02T19:45:29+00:00",
@@ -1158,6 +1165,13 @@
     "title": "LIVE: President Trump Participates in Bill Signing at Department of the Interior - 12/03/26",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=KYbdE2Y63KQ"
+   },
+   "L6Vwq3tRBXI": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-02T19:25:34+00:00",
+    "title": "\"You Don't Get to See Some of These Rooms\" President Trump on White House History Museum - 12/2/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=L6Vwq3tRBXI"
    },
    "VViENaakj-4": {
     "channel": "Right Side Broadcasting Network",
@@ -1193,6 +1207,13 @@
     "title": "the more you know",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=jISaFziJHjw"
+   },
+   "jxHMOSVsPYM": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-02T19:25:34+00:00",
+    "title": "huge fan",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=jxHMOSVsPYM"
    },
    "lN9cSwFW6X4": {
     "channel": "Guardian News",
@@ -12628,6 +12649,11 @@
   "source": "yt-transcripts",
   "title": "What sent #Nvidia's stock soaring $950 billion in a single day? #JensenHuang #AI #firsttrade"
  },
+ "ytv:-G9oWQJdbMU": {
+  "first_seen": "2026-12-02T19:15:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Ms. Rachel Calls Americans RACIST for Mocking Arabic, Says It's 'BEAUTIFUL'"
+ },
  "ytv:-IHgoWzVN2U": {
   "first_seen": "2026-12-02T10:05:22+00:00",
   "source": "yt-transcripts",
@@ -15373,6 +15399,11 @@
   "source": "yt-transcripts",
   "title": "Nelk Boys on Salim's Internet Invitational Performance & Dana White Becoming Press Secretary!"
  },
+ "ytv:HU-df268t6k": {
+  "first_seen": "2026-12-02T19:15:34+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: Gov. DeSantis Explains Amendment 3 Implementation & Property Tax Relief in FL - 12/02/26"
+ },
  "ytv:HU5JTYOu98Y": {
   "first_seen": "2026-11-25T21:45:22+00:00",
   "source": "yt-transcripts",
@@ -15882,6 +15913,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "CAN WE PREVENT DEMENTIA?"
+ },
+ "ytv:L6Vwq3tRBXI": {
+  "first_seen": "2026-12-02T19:15:34+00:00",
+  "source": "yt-transcripts",
+  "title": "\"You Don't Get to See Some of These Rooms\" President Trump on White House History Museum - 12/2/26"
  },
  "ytv:L6s5GDmRinU": {
   "first_seen": "2026-11-25T01:50:23+00:00",
@@ -19838,6 +19874,11 @@
   "source": "yt-transcripts",
   "title": "Mike Rowe | Club Random with Bill Maher"
  },
+ "ytv:jrlwEg3G8sk": {
+  "first_seen": "2026-12-02T19:15:34+00:00",
+  "source": "yt-transcripts",
+  "title": "America is only 12 hours ahead of China in the AI race? Isn\u2019t that just the time difference?"
+ },
  "ytv:jryDPuBmOtQ": {
   "first_seen": "2026-12-01T21:45:32+00:00",
   "source": "yt-transcripts",
@@ -19852,6 +19893,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Joe Rogan Experience #2580 - Kenneth Lacovara"
+ },
+ "ytv:jxHMOSVsPYM": {
+  "first_seen": "2026-12-02T19:15:34+00:00",
+  "source": "yt-transcripts",
+  "title": "huge fan"
  },
  "ytv:k-NKJOhkoBE": {
   "first_seen": "2026-12-01T23:20:35+00:00",
@@ -20897,6 +20943,11 @@
   "first_seen": "2026-12-02T01:35:32+00:00",
   "source": "yt-transcripts",
   "title": "WATCH LIVE: MLB Commissioner Rob Manfred speaks ahead of player lockout"
+ },
+ "ytv:qujvUx2ky7g": {
+  "first_seen": "2026-12-02T19:15:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Top Iran Chief WARNS Data Centers BOMBED If Trump Restarts War"
  },
  "ytv:qwgrJDYY67I": {
   "first_seen": "2026-11-30T20:45:50+00:00",
