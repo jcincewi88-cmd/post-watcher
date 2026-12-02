@@ -1126,6 +1126,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=7zgBGiMrHno"
    },
+   "CoH0t3eZEVI": {
+    "channel": "Face the Nation",
+    "next": "2026-12-02T14:55:34+00:00",
+    "title": "Watch Live: Supreme Court considers if AR-15s are protected by Second Amendment | Face The Nation",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=CoH0t3eZEVI"
+   },
    "KNzNQCtbNXQ": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-02T15:00:38+00:00",
@@ -14528,6 +14535,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Some People Are Just High on Life"
+ },
+ "ytv:CoH0t3eZEVI": {
+  "first_seen": "2026-12-02T14:45:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Watch Live: Supreme Court considers if AR-15s are protected by Second Amendment | Face The Nation"
  },
  "ytv:Cr9NtvCi6GQ": {
   "first_seen": "2026-11-24T01:35:19+00:00",
