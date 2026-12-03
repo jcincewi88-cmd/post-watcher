@@ -1129,13 +1129,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=-otDxy1BSEY"
    },
-   "12v2I5ytgRM": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T19:20:30+00:00",
-    "title": "Mother Shares Heartbreaking Story of Son & His Wife Killed by Illegal Immigrant with CDL - 12/3/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=12v2I5ytgRM"
-   },
    "6Wim7-fUh4w": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-03T21:30:40+00:00",
@@ -1191,13 +1184,6 @@
     "title": "Watch Live: Nvidia CEO Jensen Huang testifies before Senate Banking Committee",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=huHlGgEVTfs"
-   },
-   "i4QCGrLy2vY": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T19:20:30+00:00",
-    "title": "\"We Need No More Members...\" Director Joe Abraham on Victims of Immigration Crime - 12/03/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=i4QCGrLy2vY"
    },
    "mlm8r-wv_LE": {
     "channel": "CoinDesk",
@@ -22487,6 +22473,11 @@
   "first_seen": "2026-12-01T18:15:33+00:00",
   "source": "yt-transcripts",
   "title": "Bobby Lee is Anxious About AI and the State of the World"
+ },
+ "ytv:sjCIG9xD-do": {
+  "first_seen": "2026-12-03T19:20:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Erel Margalit says the cyber threat is imminent as it is now machines to machines | Sozzi Unleashed"
  },
  "ytv:smr_2GRRCug": {
   "first_seen": "2026-12-03T07:30:44+00:00",
