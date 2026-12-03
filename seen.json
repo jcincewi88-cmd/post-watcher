@@ -1166,9 +1166,9 @@
    },
    "RkIIFFaeoKg": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-03T21:05:34+00:00",
+    "next": "2026-12-03T23:45:35+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=RkIIFFaeoKg"
    },
    "T8ztNGTZXr4": {
@@ -16201,6 +16201,11 @@
   "source": "yt-transcripts",
   "title": "Ann Wilson | Club Random with Bill Maher"
  },
+ "ytv:J0zSf9SG4xc": {
+  "first_seen": "2026-12-03T21:05:35+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018You sold out your country\u2019: Nvidia CEO Jensen Huang grilled by senators from both parties"
+ },
  "ytv:J1FUGLfbGdE": {
   "first_seen": "2026-11-24T11:10:28+00:00",
   "source": "yt-transcripts",
@@ -21450,6 +21455,11 @@
   "first_seen": "2026-12-02T23:05:28+00:00",
   "source": "yt-transcripts",
   "title": "\u2018Release everything\u2019: Senate passes bill on access to Epstein files, Trump signature uncertain"
+ },
+ "ytv:lokdVtbDgL4": {
+  "first_seen": "2026-12-03T21:05:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Is Anthropic creating AI slaves?"
  },
  "ytv:lpGjE2Q0UPI": {
   "first_seen": "2026-11-27T17:10:23+00:00",
