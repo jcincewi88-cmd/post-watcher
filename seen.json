@@ -1117,13 +1117,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "OIGTH63VPMg": {
-    "channel": "Tucker Carlson",
-    "next": "2026-12-03T07:05:28+00:00",
-    "title": "BREAKING: Christian Churches Burned in Israeli Terror Attack as American Leaders Sit and Watch",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=OIGTH63VPMg"
-   },
    "pE8tGn85zWE": {
     "channel": "Guardian News",
     "next": "2026-12-03T07:10:33+00:00",
@@ -16344,6 +16337,11 @@
   "first_seen": "2026-11-26T20:10:27+00:00",
   "source": "yt-transcripts",
   "title": "it\u2019s the little things"
+ },
+ "ytv:MggrR72_XOg": {
+  "first_seen": "2026-12-03T07:10:29+00:00",
+  "source": "yt-transcripts",
+  "title": "MORE THAN INVESTMENTS: Cunningham reveals Buffet's advice"
  },
  "ytv:MhPctHd8l4Y": {
   "first_seen": "2026-11-25T01:05:28+00:00",
