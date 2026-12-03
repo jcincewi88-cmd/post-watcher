@@ -1129,6 +1129,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=-otDxy1BSEY"
    },
+   "0NkCaLn4xkM": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-03T14:45:40+00:00",
+    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=0NkCaLn4xkM"
+   },
    "KHXsEA4Pg18": {
     "channel": "C-SPAN",
     "next": "2026-12-03T14:40:36+00:00",
@@ -1149,6 +1156,13 @@
     "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 10:30 AM ET",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=L4HXhlVf3-4"
+   },
+   "eGrFLPpwjWc": {
+    "channel": "Face the Nation",
+    "next": "2026-12-03T14:45:40+00:00",
+    "title": "Why Gadi Eisenkot has only days to form a new Israeli government",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=eGrFLPpwjWc"
    },
    "geZa1mrhcIw": {
     "channel": "Fox Business",
@@ -12813,6 +12827,11 @@
   "source": "yt-transcripts",
   "title": "The Creepiest Place Nobody Has Ever Entered \ud83d\ude33"
  },
+ "ytv:0NkCaLn4xkM": {
+  "first_seen": "2026-12-03T14:35:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)"
+ },
  "ytv:0OGw0kAiJG4": {
   "first_seen": "2026-12-03T07:30:44+00:00",
   "source": "yt-transcripts",
@@ -17403,6 +17422,11 @@
   "source": "yt-transcripts",
   "title": "Lex trains w/ Khabib Nurmagomedov | Exclusive Footage at UFC PI"
  },
+ "ytv:SHpqMjIx4VE": {
+  "first_seen": "2026-12-03T14:35:40+00:00",
+  "source": "yt-transcripts",
+  "title": "DOJ's secret memo on Qatari-gifted Air Force One"
+ },
  "ytv:SIwMtrkQEUU": {
   "first_seen": "2026-11-27T09:00:35+00:00",
   "source": "yt-transcripts",
@@ -19467,6 +19491,11 @@
   "first_seen": "2026-11-27T17:50:26+00:00",
   "source": "yt-transcripts",
   "title": "The moment a semi-truck loses control on Toledo overpass"
+ },
+ "ytv:eGrFLPpwjWc": {
+  "first_seen": "2026-12-03T14:35:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Gadi Eisenkot has only days to form a new Israeli government"
  },
  "ytv:eHIfmojzVfU": {
   "first_seen": "2026-12-01T22:35:25+00:00",
