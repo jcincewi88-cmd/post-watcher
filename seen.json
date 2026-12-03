@@ -1129,6 +1129,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=-otDxy1BSEY"
    },
+   "KHXsEA4Pg18": {
+    "channel": "C-SPAN",
+    "next": "2026-12-03T14:20:28+00:00",
+    "title": "Nvidia CEO Jensen Huang Testifies before U.S. Senate",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=KHXsEA4Pg18"
+   },
    "KtVpt0gZhtg": {
     "channel": "Yahoo Finance",
     "next": "2026-12-03T14:10:38+00:00",
@@ -15989,6 +15996,11 @@
   "source": "yt-transcripts",
   "title": "\u2018Unity is key\u2019: Schumer, Van Hollen pledge to work together during \u2018dark cloud of Trump\u2019"
  },
+ "ytv:KHXsEA4Pg18": {
+  "first_seen": "2026-12-03T14:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Nvidia CEO Jensen Huang Testifies before U.S. Senate"
+ },
  "ytv:KHu9EB1wKg4": {
   "first_seen": "2026-11-25T17:15:23+00:00",
   "source": "yt-transcripts",
@@ -19299,6 +19311,11 @@
   "source": "yt-transcripts",
   "title": "FULL EVENT: House Republicans Hold Presser Going Into Final Month of Congressional Control - 12/1/26"
  },
+ "ytv:dL3ekhh5iu4": {
+  "first_seen": "2026-12-03T14:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "After losing her ability to speak, a brain implant gave her a second chance"
+ },
  "ytv:dM--ynsYIYg": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -19463,6 +19480,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Would America Survive Another Pandemic?"
+ },
+ "ytv:eKg789PH8YI": {
+  "first_seen": "2026-12-03T14:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Mast Says Contradiction between NVIDIA CEO and General Counsel"
  },
  "ytv:eM6IuMMZ8Fk": {
   "first_seen": "2026-11-30T17:20:33+00:00",
