@@ -1138,9 +1138,9 @@
    },
    "IXTlv2QDgfo": {
     "channel": "Fox Business",
-    "next": "2026-12-03T14:50:34+00:00",
+    "next": "2026-12-03T15:15:30+00:00",
     "title": "WATCH LIVE: DOJ announces federal charges tied to Los Mata Fathers gang",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=IXTlv2QDgfo"
    },
    "KHXsEA4Pg18": {
@@ -1159,9 +1159,9 @@
    },
    "L4HXhlVf3-4": {
     "channel": "VirtualBacon",
-    "next": "2026-12-03T14:50:38+00:00",
+    "next": "2026-12-03T17:35:30+00:00",
     "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 10:30 AM ET",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=L4HXhlVf3-4"
    },
    "geZa1mrhcIw": {
@@ -1173,9 +1173,9 @@
    },
    "huHlGgEVTfs": {
     "channel": "Face the Nation",
-    "next": "2026-12-03T14:50:48+00:00",
+    "next": "2026-12-03T15:35:30+00:00",
     "title": "Watch Live: Nvidia CEO Jensen Huang testifies before Senate Banking Committee",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=huHlGgEVTfs"
    },
    "y5hnTCW2JRw": {
@@ -16631,6 +16631,11 @@
   "first_seen": "2026-11-26T01:15:29+00:00",
   "source": "yt-transcripts",
   "title": "Raised by the Devil Himself \ud83d\ude14"
+ },
+ "ytv:NecT7a5Ao00": {
+  "first_seen": "2026-12-03T14:55:30+00:00",
+  "source": "yt-transcripts",
+  "title": "'ARE YOU CORRUPT OR DUMB?' GOP senator blasts Jensen Huang's testimony"
  },
  "ytv:NhQ2Io_XB0A": {
   "first_seen": "2026-11-25T01:50:23+00:00",
