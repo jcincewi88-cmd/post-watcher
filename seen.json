@@ -1116,15 +1116,7 @@
    "UCwWhs_6x42TyRM4Wstoq8HA",
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
-  "yt_pending": {
-   "xPZZ-MHQ6cg": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-03T08:35:30+00:00",
-    "title": "happy spotify wrapped day",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=xPZZ-MHQ6cg"
-   }
-  }
+  "yt_pending": {}
  },
  "http://karpathy.github.io/2015/11/14/ai/": {
   "first_seen": "2026-11-21T02:20:18+00:00",
@@ -16420,6 +16412,11 @@
   "first_seen": "2026-12-02T20:20:42+00:00",
   "source": "yt-transcripts",
   "title": "Dr. Oz & Kelly Loeffler Discuss How This Will Affect Small Businesses & Employees - 12/01/26"
+ },
+ "ytv:N6ap_HMV_VI": {
+  "first_seen": "2026-12-03T08:40:26+00:00",
+  "source": "yt-transcripts",
+  "title": "US trade rep explains Trump admin's NEWLY proposed TARIFFS"
  },
  "ytv:NHatwv5jWGs": {
   "first_seen": "2026-11-24T01:35:19+00:00",
