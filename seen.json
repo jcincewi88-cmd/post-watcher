@@ -1143,6 +1143,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=0NkCaLn4xkM"
    },
+   "CK6WQKG7EME": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-03T15:35:24+00:00",
+    "title": "FULL EVENT: HHS CHOICE Event Featuring RFK Jr., Dr. Oz, & Sen. Sonderling - 12/01/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=CK6WQKG7EME"
+   },
    "IXTlv2QDgfo": {
     "channel": "Fox Business",
     "next": "2026-12-03T15:55:32+00:00",
@@ -1194,9 +1201,9 @@
    },
    "qBqrG-gy0bc": {
     "channel": "Guardian News",
-    "next": "2026-12-03T15:20:37+00:00",
+    "next": "2026-12-03T15:45:24+00:00",
     "title": "Nvidia CEO Jensen Huang appears before US senate banking committee \u2013 watch live",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=qBqrG-gy0bc"
    },
    "y5hnTCW2JRw": {
@@ -14703,6 +14710,11 @@
   "source": "yt-transcripts",
   "title": "Michael Lewis on how a DOGE worker got fired for approaching his job \u201cwith curiosity, not contempt\u201d"
  },
+ "ytv:CK6WQKG7EME": {
+  "first_seen": "2026-12-03T15:25:24+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: HHS CHOICE Event Featuring RFK Jr., Dr. Oz, & Sen. Sonderling - 12/01/26"
+ },
  "ytv:CL44K4d9k-o": {
   "first_seen": "2026-12-03T14:05:31+00:00",
   "source": "yt-transcripts",
@@ -16872,6 +16884,11 @@
   "first_seen": "2026-11-30T01:15:31+00:00",
   "source": "yt-transcripts",
   "title": "'TURMOIL': Nvidia rates could be CUT #shorts"
+ },
+ "ytv:OwlMK0NhQQg": {
+  "first_seen": "2026-12-03T15:25:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Senator Warren Delivers Scathing Remarks Toward Jensen Huang During Opening Statement - 12/03/26"
  },
  "ytv:Ox4ZEuKTDJQ": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -21637,6 +21654,11 @@
   "first_seen": "2026-11-24T20:10:28+00:00",
   "source": "yt-transcripts",
   "title": "What Happens NEXT for Elon Musk?"
+ },
+ "ytv:qpmdpUxuQek": {
+  "first_seen": "2026-12-03T15:25:24+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Our National Security Was Jeopardized\" Chairman Scott Kicks Off Hearing with Jensen Huang - 12/3/26"
  },
  "ytv:qqp3NekMvH0": {
   "first_seen": "2026-12-01T18:20:33+00:00",
