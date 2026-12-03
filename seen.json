@@ -1138,17 +1138,10 @@
    },
    "GB4CpJ9ullg": {
     "channel": "Guardian News",
-    "next": "2026-12-03T19:30:40+00:00",
+    "next": "2026-12-03T20:55:32+00:00",
     "title": "World\u2019s largest wildlife bridge opens in Los Angeles",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=GB4CpJ9ullg"
-   },
-   "KHXsEA4Pg18": {
-    "channel": "C-SPAN",
-    "next": "2026-12-03T19:35:29+00:00",
-    "title": "Nvidia CEO Jensen Huang Testifies before U.S. Senate",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=KHXsEA4Pg18"
    },
    "KtVpt0gZhtg": {
     "channel": "Yahoo Finance",
@@ -1215,9 +1208,9 @@
    },
    "v3ZS3YlD1sk": {
     "channel": "The White House",
-    "next": "2026-12-03T19:35:31+00:00",
+    "next": "2026-12-03T20:15:32+00:00",
     "title": "President Trump Delivers Remarks, Dec. 3, 2026",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=v3ZS3YlD1sk"
    }
   }
@@ -12781,6 +12774,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "They did not \"got this\""
+ },
+ "ytv:-gD7V4V5M4c": {
+  "first_seen": "2026-12-03T19:35:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Nvidia CEO's contentious Senate hearing in three minutes"
  },
  "ytv:-iyZ3O5fnGI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
