@@ -1124,9 +1124,9 @@
   "yt_pending": {
    "-otDxy1BSEY": {
     "channel": "Washington Post",
-    "next": "2026-12-03T19:00:42+00:00",
+    "next": "2026-12-04T00:20:56+00:00",
     "title": "Thief steals $4000 worth of Christmas trees from Boy Scouts",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=-otDxy1BSEY"
    },
    "6Wim7-fUh4w": {
@@ -1199,13 +1199,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=huHlGgEVTfs"
    },
-   "iA8KGG0xWIU": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T19:00:40+00:00",
-    "title": "FULL EVENT: DOJ Speaks on Groundbreaking Case Against Transnational Gang in the U.S. - 12/03/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=iA8KGG0xWIU"
-   },
    "n6rLW5i40nw": {
     "channel": "Fox Business",
     "next": "2026-12-03T19:05:29+00:00",
@@ -1226,6 +1219,13 @@
     "title": "Nvidia CEO Jensen Huang appears before US senate banking committee \u2013 watch live",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=qBqrG-gy0bc"
+   },
+   "v3ZS3YlD1sk": {
+    "channel": "The White House",
+    "next": "2026-12-03T19:10:56+00:00",
+    "title": "President Trump Delivers Remarks, Dec. 3, 2026",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=v3ZS3YlD1sk"
    }
   }
  },
@@ -21374,6 +21374,11 @@
   "source": "yt-transcripts",
   "title": "Macron says Trump should stay out of French elections"
  },
+ "ytv:mc6khh1HRmE": {
+  "first_seen": "2026-12-03T19:00:56+00:00",
+  "source": "yt-transcripts",
+  "title": "The Worst Prediction in Country Music History \ud83d\ude02"
+ },
  "ytv:mfLfu-p7Ybo": {
   "first_seen": "2026-11-25T18:45:24+00:00",
   "source": "yt-transcripts",
@@ -22808,6 +22813,11 @@
   "first_seen": "2026-12-01T10:45:24+00:00",
   "source": "yt-transcripts",
   "title": "Microsoft AI CEO: Don\u2019t build AI we can\u2019t control"
+ },
+ "ytv:v3ZS3YlD1sk": {
+  "first_seen": "2026-12-03T19:00:56+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Delivers Remarks, Dec. 3, 2026"
  },
  "ytv:v8-UqJy5NHQ": {
   "first_seen": "2026-11-30T15:25:20+00:00",
