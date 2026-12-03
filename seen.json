@@ -1152,38 +1152,17 @@
    },
    "GB4CpJ9ullg": {
     "channel": "Guardian News",
-    "next": "2026-12-03T23:40:36+00:00",
+    "next": "2026-12-04T05:05:43+00:00",
     "title": "World\u2019s largest wildlife bridge opens in Los Angeles",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=GB4CpJ9ullg"
-   },
-   "KtVpt0gZhtg": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-03T23:40:38+00:00",
-    "title": "LIVE: Nvidia CEO Jensen Huang testifies to the Senate Banking Committee on chip export controls",
     "tries": 6,
-    "url": "https://www.youtube.com/watch?v=KtVpt0gZhtg"
-   },
-   "Q-1ah10QX9I": {
-    "channel": "The White House",
-    "next": "2026-12-03T23:45:26+00:00",
-    "title": "President Trump and the First Lady Participate in the 2026 National Christmas Tree Lighting",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=Q-1ah10QX9I"
+    "url": "https://www.youtube.com/watch?v=GB4CpJ9ullg"
    },
    "RkIIFFaeoKg": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-03T23:45:35+00:00",
+    "next": "2026-12-04T05:05:43+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=RkIIFFaeoKg"
-   },
-   "SEFol9FIohU": {
-    "channel": "Face the Nation",
-    "next": "2026-12-03T23:45:26+00:00",
-    "title": "Recapping Nvidia CEO Jensen Huang's Senate testimony",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=SEFol9FIohU"
    },
    "UMonepWam8U": {
     "channel": "Right Side Broadcasting Network",
@@ -1247,13 +1226,6 @@
     "title": "saturday!!!",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=tAbE97YfOjE"
-   },
-   "u2HZGftAo0o": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T23:40:44+00:00",
-    "title": "FULL EVENT: President Trump & First Lady Light the National Christmas Tree - 12/03/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=u2HZGftAo0o"
    }
   }
  },
