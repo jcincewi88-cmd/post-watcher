@@ -1136,6 +1136,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=0NkCaLn4xkM"
    },
+   "6Wim7-fUh4w": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-03T16:20:23+00:00",
+    "title": "LIVE NOW: Nvidia CEO Jensen Huang testifies, Trump bill signing, National tree lighting ceremony",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=6Wim7-fUh4w"
+   },
    "CK6WQKG7EME": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-03T16:40:37+00:00",
@@ -1187,9 +1194,9 @@
    },
    "geZa1mrhcIw": {
     "channel": "Fox Business",
-    "next": "2026-12-03T16:05:33+00:00",
+    "next": "2026-12-03T18:50:23+00:00",
     "title": "WATCH LIVE: Jensen Huang testifies before Senate after alleged spy affair",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=geZa1mrhcIw"
    },
    "huHlGgEVTfs": {
@@ -1201,9 +1208,9 @@
    },
    "q6K6e7OeWkc": {
     "channel": "C-SPAN",
-    "next": "2026-12-03T16:05:30+00:00",
+    "next": "2026-12-03T16:50:23+00:00",
     "title": "Jensen Huang enters Senate hearing room",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=q6K6e7OeWkc"
    },
    "qBqrG-gy0bc": {
@@ -11807,6 +11814,11 @@
   "source": "cftc-press",
   "title": "CFTC Announces 24/7 Trading Roundtable Participants"
  },
+ "https://www.cftc.gov/PressRoom/PressReleases/9333-26": {
+  "first_seen": "2026-12-03T16:10:23+00:00",
+  "source": "cftc-press",
+  "title": "CFTC Seeks Public Comment on Notice of Proposed Rulemaking Designed to Better Protect Retail Market Participants"
+ },
  "https://www.cftc.gov/PressRoom/SpeechesTestimony/opagunewardena1": {
   "first_seen": "2026-11-25T06:45:34+00:00",
   "source": "cftc-speech",
@@ -13841,6 +13853,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "The Saddest Disease in the World \ud83d\ude14"
+ },
+ "ytv:6Wim7-fUh4w": {
+  "first_seen": "2026-12-03T16:10:23+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE NOW: Nvidia CEO Jensen Huang testifies, Trump bill signing, National tree lighting ceremony"
  },
  "ytv:6WjmCoFLC4M": {
   "first_seen": "2026-11-25T12:50:22+00:00",
@@ -15942,6 +15959,11 @@
   "source": "yt-transcripts",
   "title": "We\u2019re pregnant. The day care bill with a second kid will be $4,500!"
  },
+ "ytv:J57wFwDDdq8": {
+  "first_seen": "2026-12-03T16:10:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Jensen Huang publicly acknowledges Nvidia chips have been smuggled into China for the first time."
+ },
  "ytv:J7F_L3h5Osw": {
   "first_seen": "2026-11-25T04:45:27+00:00",
   "source": "yt-transcripts",
@@ -17987,6 +18009,11 @@
   "source": "yt-transcripts",
   "title": "Shane Gillis on the SNL Monologue Backlash"
  },
+ "ytv:UyPwj8qgaLw": {
+  "first_seen": "2026-12-03T16:10:23+00:00",
+  "source": "yt-transcripts",
+  "title": "A cancer vaccine made for you is just within reach"
+ },
  "ytv:Uz4-pbK_NQ8": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -17996,6 +18023,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Social Media is HARDER than Corporate \ud83e\udd2f\ud83d\udd25"
+ },
+ "ytv:V0FsITLva34": {
+  "first_seen": "2026-12-03T16:10:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Jensen Huang makes his opening statement before testifying for the Senate Banking Committee. #news"
  },
  "ytv:V36cTpPTiKc": {
   "first_seen": "2026-12-03T15:05:37+00:00",
@@ -18707,6 +18739,11 @@
   "source": "yt-transcripts",
   "title": "Joe Rogan Experience #2583 - Bob Gymlan"
  },
+ "ytv:ZHtNjqFSQag": {
+  "first_seen": "2026-12-03T16:10:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Florida AG on Epstein, Andrew Tate and the Fight Against Big Tech | PBD Podcast #900"
+ },
  "ytv:ZKIjhIKcceg": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -18982,6 +19019,11 @@
   "source": "yt-transcripts",
   "title": "Joe Rogan Experience #2574 - Francis Foster & Konstantin Kisin"
  },
+ "ytv:a6nc8TRt4os": {
+  "first_seen": "2026-12-03T16:10:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Supreme Court Takes On AR-15 BANS, Gun Rights Could EXPAND"
+ },
  "ytv:a9hNTHyeBkw": {
   "first_seen": "2026-11-27T20:20:32+00:00",
   "source": "yt-transcripts",
@@ -19171,6 +19213,11 @@
   "first_seen": "2026-12-02T10:25:21+00:00",
   "source": "yt-transcripts",
   "title": "'HYPOCRISY': Chip Roy UNLOADS on congressional stock trading"
+ },
+ "ytv:bOLfDgXYBsw": {
+  "first_seen": "2026-12-03T16:10:23+00:00",
+  "source": "yt-transcripts",
+  "title": "NVIDIA CEO Jensen Huang testifies before Senate Banking Committee"
  },
  "ytv:bOkKG_4uopQ": {
   "first_seen": "2026-12-03T13:05:26+00:00",
@@ -19711,6 +19758,11 @@
   "first_seen": "2026-12-01T14:50:33+00:00",
   "source": "yt-transcripts",
   "title": "GOP rep WARNS of potential threat extending FAR beyond Nvidia"
+ },
+ "ytv:eV6Mf-5WxkQ": {
+  "first_seen": "2026-12-03T16:10:23+00:00",
+  "source": "yt-transcripts",
+  "title": "This ATTITUDE Will Keep You Broke"
  },
  "ytv:eWtkUbbNnYc": {
   "first_seen": "2026-11-25T01:50:23+00:00",
