@@ -1059,7 +1059,8 @@
    "yt-transcripts"
   ],
   "warned": [
-   "usmint"
+   "usmint",
+   "xai"
   ],
   "yt_channels": [
    "UC0p5jTq6Xx_DosDFxVXnWaQ",
@@ -1119,9 +1120,9 @@
   "yt_pending": {
    "L4HXhlVf3-4": {
     "channel": "VirtualBacon",
-    "next": "2026-12-03T12:25:25+00:00",
+    "next": "2026-12-03T12:46:05+00:00",
     "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 10:30 AM ET",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=L4HXhlVf3-4"
    },
    "asYB9seQVvA": {
