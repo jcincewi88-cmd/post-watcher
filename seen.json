@@ -1136,6 +1136,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=0NkCaLn4xkM"
    },
+   "1IxNj0HqNco": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-03T16:45:36+00:00",
+    "title": "\"Cheated on Their Spouses Like a Rabbit on Spring Break\" Sen. Kennedy on Jensen Huang - 12/03/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=1IxNj0HqNco"
+   },
    "6Wim7-fUh4w": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-03T16:40:42+00:00",
@@ -1152,9 +1159,9 @@
    },
    "CcvNbvYAPZc": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T16:35:30+00:00",
+    "next": "2026-12-03T17:15:36+00:00",
     "title": "\"You Have Proven Over & Over You Cannot Be Trusted\" Sen. Reed on Jensen Huang - 12/03/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=CcvNbvYAPZc"
    },
    "IXTlv2QDgfo": {
@@ -1184,13 +1191,6 @@
     "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 10:30 AM ET",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=L4HXhlVf3-4"
-   },
-   "fhVLtBTbe9A": {
-    "channel": "20VC with Harry Stebbings",
-    "next": "2026-12-03T16:35:22+00:00",
-    "title": "OpenAI Spends $45BN in a Year & Fundraise Hits a Wall | a16z Targets $20BN New Fund",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=fhVLtBTbe9A"
    },
    "geZa1mrhcIw": {
     "channel": "Fox Business",
@@ -13006,6 +13006,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "WARNING: Bitcoin Is BREAKING Critical Support LIVE! [DO THIS QUICK]"
+ },
+ "ytv:1IxNj0HqNco": {
+  "first_seen": "2026-12-03T16:35:36+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Cheated on Their Spouses Like a Rabbit on Spring Break\" Sen. Kennedy on Jensen Huang - 12/03/26"
  },
  "ytv:1LGXLhga7sw": {
   "first_seen": "2026-11-24T01:35:19+00:00",
