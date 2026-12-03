@@ -1157,12 +1157,26 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=KtVpt0gZhtg"
    },
+   "Q-1ah10QX9I": {
+    "channel": "The White House",
+    "next": "2026-12-03T23:20:27+00:00",
+    "title": "President Trump and the First Lady Participate in the 2026 National Christmas Tree Lighting",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Q-1ah10QX9I"
+   },
    "RkIIFFaeoKg": {
     "channel": "Yahoo Finance",
     "next": "2026-12-03T23:45:35+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=RkIIFFaeoKg"
+   },
+   "SEFol9FIohU": {
+    "channel": "Face the Nation",
+    "next": "2026-12-03T23:20:27+00:00",
+    "title": "Recapping Nvidia CEO Jensen Huang's Senate testimony",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=SEFol9FIohU"
    },
    "UMonepWam8U": {
     "channel": "Right Side Broadcasting Network",
@@ -1173,9 +1187,9 @@
    },
    "YYuHOvpLlRQ": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-03T23:05:52+00:00",
+    "next": "2026-12-04T00:30:27+00:00",
     "title": "Amanda Seyfried Is Bringing Her Talents to SNL",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=YYuHOvpLlRQ"
    },
    "bAsHnLgHtxU": {
@@ -12083,6 +12097,11 @@
   "source": "sec-speech",
   "title": "Remarks at the Economic Club of Dallas"
  },
+ "https://www.sec.gov/newsroom/speeches-statements/atkins-remarks-new-york-bar-association-120326": {
+  "first_seen": "2026-12-03T23:10:27+00:00",
+  "source": "sec-speech",
+  "title": "Breaking with the Proxy Voting Status Quo"
+ },
  "https://www.sec.gov/newsroom/speeches-statements/atkins-remarks-sbcfac-meeting-102726": {
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "sec-speech",
@@ -13152,6 +13171,11 @@
   "first_seen": "2026-12-01T00:20:30+00:00",
   "source": "yt-transcripts",
   "title": "These Georgia Politicians Will Turn Georgia Into South Africa"
+ },
+ "ytv:1bB3At2WE0M": {
+  "first_seen": "2026-12-03T23:10:27+00:00",
+  "source": "yt-transcripts",
+  "title": "CIA\u2019s Remote Viewing Exposed"
  },
  "ytv:1bR0gtecoHU": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -17508,6 +17532,11 @@
   "source": "yt-transcripts",
   "title": "A money manager says Amazon, not Google, is the bigger threat to Nvidia | Sozzi Unleashed"
  },
+ "ytv:Q-1ah10QX9I": {
+  "first_seen": "2026-12-03T23:10:27+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump and the First Lady Participate in the 2026 National Christmas Tree Lighting"
+ },
  "ytv:Q0NfwN-oN2U": {
   "first_seen": "2026-12-01T16:30:50+00:00",
   "source": "yt-transcripts",
@@ -17892,6 +17921,11 @@
   "first_seen": "2026-11-27T02:10:25+00:00",
   "source": "yt-transcripts",
   "title": "Elon Musk's Plan Finally Makes Sense \ud83e\udd2f"
+ },
+ "ytv:SEFol9FIohU": {
+  "first_seen": "2026-12-03T23:10:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Recapping Nvidia CEO Jensen Huang's Senate testimony"
  },
  "ytv:SGBssZBpbrI": {
   "first_seen": "2026-11-29T01:15:28+00:00",
@@ -19358,6 +19392,11 @@
   "source": "yt-transcripts",
   "title": "Ian's CRAZY Night in Hollywood with Ron Jeremy"
  },
+ "ytv:_Gol-0KH44c": {
+  "first_seen": "2026-12-03T23:10:27+00:00",
+  "source": "yt-transcripts",
+  "title": "'MONEY'S TIGHT': GOP senator addresses FAA funding challenges"
+ },
  "ytv:_IbnkFMw-HM": {
   "first_seen": "2026-12-01T15:55:33+00:00",
   "source": "yt-transcripts",
@@ -20762,6 +20801,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Crypto Just Failed a Critical Bull Market Test! What's Next?"
+ },
+ "ytv:h8YHDgHAfhI": {
+  "first_seen": "2026-12-03T23:10:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Warren Buffett's three #investing rules for success. #WarrenBuffett #stocks #personalfinance"
  },
  "ytv:h8kkIVCzhY8": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -22227,6 +22271,11 @@
   "first_seen": "2026-12-02T16:10:35+00:00",
   "source": "yt-transcripts",
   "title": "GTA 6 CRACKED By AI, Unofficial PC Port is Already HERE"
+ },
+ "ytv:pc9WKi9Bdl8": {
+  "first_seen": "2026-12-03T23:10:27+00:00",
+  "source": "yt-transcripts",
+  "title": "FAA bars Airbus A220 takeoffs during freezing fog"
  },
  "ytv:phNcj5N3HL0": {
   "first_seen": "2026-12-02T23:15:25+00:00",
