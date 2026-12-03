@@ -1157,6 +1157,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=IXTlv2QDgfo"
    },
+   "JCYBMPKRAFA": {
+    "channel": "C-SPAN",
+    "next": "2026-12-03T17:10:36+00:00",
+    "title": "Sen. Cortez Masto (D-NV) questions Nvidia CEO Jensen Huang's alleged security clearance violations",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=JCYBMPKRAFA"
+   },
    "KHXsEA4Pg18": {
     "channel": "C-SPAN",
     "next": "2026-12-03T19:35:29+00:00",
@@ -1187,9 +1194,9 @@
    },
    "huHlGgEVTfs": {
     "channel": "Face the Nation",
-    "next": "2026-12-03T17:00:29+00:00",
+    "next": "2026-12-03T19:40:36+00:00",
     "title": "Watch Live: Nvidia CEO Jensen Huang testifies before Senate Banking Committee",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=huHlGgEVTfs"
    },
    "ow7lLFD7_hU": {
@@ -15994,6 +16001,11 @@
   "first_seen": "2026-11-25T04:45:27+00:00",
   "source": "yt-transcripts",
   "title": "Gordon Ramsay on Posting a Shirtless Photo for His 60th, Becoming a Grandfather & the Art of Baking"
+ },
+ "ytv:JCYBMPKRAFA": {
+  "first_seen": "2026-12-03T17:00:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Cortez Masto (D-NV) questions Nvidia CEO Jensen Huang's alleged security clearance violations"
  },
  "ytv:JCtfJMGN-Xo": {
   "first_seen": "2026-11-24T05:05:33+00:00",
