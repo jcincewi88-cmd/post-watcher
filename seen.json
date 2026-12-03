@@ -1159,9 +1159,9 @@
    },
    "KHXsEA4Pg18": {
     "channel": "C-SPAN",
-    "next": "2026-12-03T16:50:48+00:00",
+    "next": "2026-12-03T19:35:29+00:00",
     "title": "Nvidia CEO Jensen Huang Testifies before U.S. Senate",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=KHXsEA4Pg18"
    },
    "KtVpt0gZhtg": {
@@ -1191,6 +1191,13 @@
     "title": "Watch Live: Nvidia CEO Jensen Huang testifies before Senate Banking Committee",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=huHlGgEVTfs"
+   },
+   "ow7lLFD7_hU": {
+    "channel": "C-SPAN",
+    "next": "2026-12-03T17:05:29+00:00",
+    "title": "Sen. Kennedy Slams Nvidia CEO Jensen Huang for Affairs and Questions his Reinstatements Validity",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ow7lLFD7_hU"
    },
    "q6K6e7OeWkc": {
     "channel": "C-SPAN",
@@ -13458,6 +13465,11 @@
   "source": "yt-transcripts",
   "title": "Why everyone got the election wrong (except Bill) #election #trending #shorts"
  },
+ "ytv:3rRolHF7QBI": {
+  "first_seen": "2026-12-03T16:55:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Massie: Republicans are AFRAID to BREAK with TRUMP"
+ },
  "ytv:3teCJO-xyqo": {
   "first_seen": "2026-11-28T03:20:36+00:00",
   "source": "yt-transcripts",
@@ -16713,6 +16725,11 @@
   "source": "yt-transcripts",
   "title": "The Creepiest Thing He Found in a Cave \ud83d\ude28"
  },
+ "ytv:NQVhTPuXQ68": {
+  "first_seen": "2026-12-03T16:55:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Jensen Huang: \"My affairs brought turmoil\""
+ },
  "ytv:NRmW99kIYxo": {
   "first_seen": "2026-11-27T14:00:42+00:00",
   "source": "yt-transcripts",
@@ -19543,6 +19560,11 @@
   "source": "yt-transcripts",
   "title": "WATCH LIVE: DOJ launches new crackdown on cyber scams targeting Americans"
  },
+ "ytv:d0ndFlZOKU4": {
+  "first_seen": "2026-12-03T16:55:29+00:00",
+  "source": "yt-transcripts",
+  "title": "NVIDIA CEO Huang & Senator Hagerty Have a Heated Back-and-Forth at Hearing - 12/03/26"
+ },
  "ytv:d5KGw1LSEbA": {
   "first_seen": "2026-11-25T22:40:29+00:00",
   "source": "yt-transcripts",
@@ -21482,6 +21504,11 @@
   "first_seen": "2026-11-25T09:45:23+00:00",
   "source": "yt-transcripts",
   "title": "US RACES to lead AI revolution as White House pushes scientific breakthroughs"
+ },
+ "ytv:ow7lLFD7_hU": {
+  "first_seen": "2026-12-03T16:55:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Kennedy Slams Nvidia CEO Jensen Huang for Affairs and Questions his Reinstatements Validity"
  },
  "ytv:ozaTE5BcwYk": {
   "first_seen": "2026-12-01T23:10:26+00:00",
