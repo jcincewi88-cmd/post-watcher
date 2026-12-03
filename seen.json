@@ -1185,6 +1185,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=L4HXhlVf3-4"
    },
+   "c9jWJ6KJGoo": {
+    "channel": "C-SPAN",
+    "next": "2026-12-03T17:20:33+00:00",
+    "title": "Rep. Sarah Elfreth on NVIDIA CEO Jensen Huang's Testimony and Government Funding",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=c9jWJ6KJGoo"
+   },
    "geZa1mrhcIw": {
     "channel": "Fox Business",
     "next": "2026-12-03T18:50:23+00:00",
@@ -1201,9 +1208,9 @@
    },
    "ow7lLFD7_hU": {
     "channel": "C-SPAN",
-    "next": "2026-12-03T17:05:29+00:00",
+    "next": "2026-12-03T17:30:33+00:00",
     "title": "Sen. Kennedy Slams Nvidia CEO Jensen Huang for Affairs and Questions his Reinstatements Validity",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=ow7lLFD7_hU"
    },
    "q6K6e7OeWkc": {
@@ -1219,6 +1226,13 @@
     "title": "Nvidia CEO Jensen Huang appears before US senate banking committee \u2013 watch live",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=qBqrG-gy0bc"
+   },
+   "vU4znX2AemE": {
+    "channel": "C-SPAN",
+    "next": "2026-12-03T17:20:33+00:00",
+    "title": "Rep. Tom McClintock on NVIDIA CEO Jensen Huang's Testimony and Government Funding",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=vU4znX2AemE"
    }
   }
  },
@@ -14487,6 +14501,11 @@
   "source": "yt-transcripts",
   "title": "Inside the strategy wars to capture Gen Z's spending power"
  },
+ "ytv:AMT1gf9aF54": {
+  "first_seen": "2026-12-03T17:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Tillis wants Senate committee to subpoena Lutnick to testify"
+ },
  "ytv:APTd0tHbtuU": {
   "first_seen": "2026-11-26T19:25:27+00:00",
   "source": "yt-transcripts",
@@ -15786,6 +15805,11 @@
   "first_seen": "2026-11-25T18:40:25+00:00",
   "source": "yt-transcripts",
   "title": "Cloud of smoke seen after US army detonates bomb-making chemicals in Iowa"
+ },
+ "ytv:HvPkgMmJrrU": {
+  "first_seen": "2026-12-03T17:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Van Hollen grills Jensen Huang over his relationship with alleged Chinese spy Alice Huang."
  },
  "ytv:HxVkSkjrvtA": {
   "first_seen": "2026-11-30T20:45:50+00:00",
@@ -19392,6 +19416,11 @@
   "source": "yt-transcripts",
   "title": "Jeffrey Epstein\u2019s Brother: \u201cNow We Have Proof That He Didn\u2019t Kill Himself\u201d"
  },
+ "ytv:c9jWJ6KJGoo": {
+  "first_seen": "2026-12-03T17:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Sarah Elfreth on NVIDIA CEO Jensen Huang's Testimony and Government Funding"
+ },
  "ytv:cBYsYc_prJg": {
   "first_seen": "2026-12-01T15:15:27+00:00",
   "source": "yt-transcripts",
@@ -19951,6 +19980,11 @@
   "first_seen": "2026-12-02T19:10:55+00:00",
   "source": "yt-transcripts",
   "title": "What Everyday Investors Can Learn From Warren Buffett"
+ },
+ "ytv:fA0pJkfirps": {
+  "first_seen": "2026-12-03T17:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "NYC now has more tech workers than San Francisco"
  },
  "ytv:fBH-EnknrEU": {
   "first_seen": "2026-12-03T03:25:21+00:00",
@@ -21407,6 +21441,11 @@
   "source": "yt-transcripts",
   "title": "NSA Issues URGENT Warning About AI, It's Getting SERIOUS"
  },
+ "ytv:oNRpihv95Es": {
+  "first_seen": "2026-12-03T17:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "'WE NEED TO BE CONCERNED': Rep warns about AI chip exports"
+ },
  "ytv:oPbrUELfZ5s": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -22602,6 +22641,11 @@
   "source": "yt-transcripts",
   "title": "New York Wants to BAN Boiling Live Lobsters"
  },
+ "ytv:vU4znX2AemE": {
+  "first_seen": "2026-12-03T17:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Tom McClintock on NVIDIA CEO Jensen Huang's Testimony and Government Funding"
+ },
  "ytv:vZQr5EWr2-I": {
   "first_seen": "2026-11-25T11:10:35+00:00",
   "source": "yt-transcripts",
@@ -22741,6 +22785,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Bitcoin, AI & $40 Trillion in Debt: What Happens Next?"
+ },
+ "ytv:wRm66UfjkIg": {
+  "first_seen": "2026-12-03T17:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "\"I Have to Take It More Seriously\" Jensen Huang on Importance of His Company & Security - 12/03/26"
  },
  "ytv:wZFwjr65_Sg": {
   "first_seen": "2026-11-26T13:55:30+00:00",
@@ -23206,6 +23255,11 @@
   "first_seen": "2026-11-25T20:10:30+00:00",
   "source": "yt-transcripts",
   "title": "Jared Kushner on how the Ukraine war could \u2018escalate massively\u2019"
+ },
+ "ytv:z26wOm2TCxI": {
+  "first_seen": "2026-12-03T17:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Nvidia CEO Jensen Huang admits he was unfaithful"
  },
  "ytv:z3mF9fsXKnE": {
   "first_seen": "2026-11-26T11:25:28+00:00",
