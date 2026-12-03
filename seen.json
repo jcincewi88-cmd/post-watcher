@@ -1116,7 +1116,15 @@
    "UCwWhs_6x42TyRM4Wstoq8HA",
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
-  "yt_pending": {}
+  "yt_pending": {
+   "L4HXhlVf3-4": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-03T12:25:25+00:00",
+    "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 10:30 AM ET",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=L4HXhlVf3-4"
+   }
+  }
  },
  "http://karpathy.github.io/2015/11/14/ai/": {
   "first_seen": "2026-11-21T02:20:18+00:00",
@@ -16042,6 +16050,11 @@
   "first_seen": "2026-12-02T19:50:30+00:00",
   "source": "yt-transcripts",
   "title": "NRA's John Commerford Stresses the Importance of Protecting Americans 2nd Amendment Rights - 12/2/26"
+ },
+ "ytv:L4HXhlVf3-4": {
+  "first_seen": "2026-12-03T12:15:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 10:30 AM ET"
  },
  "ytv:L6Vwq3tRBXI": {
   "first_seen": "2026-12-02T19:15:34+00:00",
