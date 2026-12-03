@@ -1145,9 +1145,9 @@
    },
    "geZa1mrhcIw": {
     "channel": "Fox Business",
-    "next": "2026-12-03T14:05:31+00:00",
+    "next": "2026-12-03T14:45:31+00:00",
     "title": "WATCH LIVE: Jensen Huang testifies before Senate after alleged spy affair",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=geZa1mrhcIw"
    },
    "y5hnTCW2JRw": {
@@ -14628,6 +14628,11 @@
   "first_seen": "2026-11-28T19:15:23+00:00",
   "source": "yt-transcripts",
   "title": "Michael Lewis on how a DOGE worker got fired for approaching his job \u201cwith curiosity, not contempt\u201d"
+ },
+ "ytv:CL44K4d9k-o": {
+  "first_seen": "2026-12-03T14:05:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Could AI REPLACE Real Relationships?"
  },
  "ytv:CM3oXmVoxWo": {
   "first_seen": "2026-11-23T22:30:30+00:00",
