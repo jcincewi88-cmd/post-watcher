@@ -1129,6 +1129,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=-otDxy1BSEY"
    },
+   "12v2I5ytgRM": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-03T19:20:30+00:00",
+    "title": "Mother Shares Heartbreaking Story of Son & His Wife Killed by Illegal Immigrant with CDL - 12/3/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=12v2I5ytgRM"
+   },
    "6Wim7-fUh4w": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-03T21:30:40+00:00",
@@ -1156,13 +1163,6 @@
     "title": "Nvidia CEO Jensen Huang Testifies before U.S. Senate",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=KHXsEA4Pg18"
-   },
-   "KYJ-qBdLrrM": {
-    "channel": "C-SPAN",
-    "next": "2026-12-03T19:05:29+00:00",
-    "title": "Sen. Gallego Questions Nvidia CEO Jensen Huang on Alice Huang's Alleged Ties to China",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=KYJ-qBdLrrM"
    },
    "KtVpt0gZhtg": {
     "channel": "Yahoo Finance",
@@ -1206,11 +1206,18 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=huHlGgEVTfs"
    },
+   "i4QCGrLy2vY": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-03T19:20:30+00:00",
+    "title": "\"We Need No More Members...\" Director Joe Abraham on Victims of Immigration Crime - 12/03/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=i4QCGrLy2vY"
+   },
    "n6rLW5i40nw": {
     "channel": "Fox Business",
-    "next": "2026-12-03T19:05:29+00:00",
+    "next": "2026-12-03T20:30:30+00:00",
     "title": "WATCH LIVE: Trump signs legislation at the Department of the Interior",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=n6rLW5i40nw"
    },
    "q6K6e7OeWkc": {
@@ -13006,6 +13013,11 @@
   "source": "yt-transcripts",
   "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)"
  },
+ "ytv:12v2I5ytgRM": {
+  "first_seen": "2026-12-03T19:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Mother Shares Heartbreaking Story of Son & His Wife Killed by Illegal Immigrant with CDL - 12/3/26"
+ },
  "ytv:13oLTL_UxW8": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -20606,6 +20618,11 @@
   "source": "yt-transcripts",
   "title": "'COIN OF THE REALM': Nvidia's chips in GLOBAL demand #shorts"
  },
+ "ytv:i4QCGrLy2vY": {
+  "first_seen": "2026-12-03T19:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "\"We Need No More Members...\" Director Joe Abraham on Victims of Immigration Crime - 12/03/26"
+ },
  "ytv:i5xL4EgIWYU": {
   "first_seen": "2026-11-25T21:10:27+00:00",
   "source": "yt-transcripts",
@@ -22080,6 +22097,11 @@
   "first_seen": "2026-11-27T02:25:21+00:00",
   "source": "yt-transcripts",
   "title": "President Trump and the First Lady Participate in Holiday Calls to Service Members"
+ },
+ "ytv:qha6h62V4ww": {
+  "first_seen": "2026-12-03T19:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Jon Stewart questions why the very future of humanity seems to rest on Jensen Huang\u2019s shoulders"
  },
  "ytv:qiiWLOZgjes": {
   "first_seen": "2026-11-23T22:30:30+00:00",
