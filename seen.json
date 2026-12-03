@@ -1201,6 +1201,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=pE8tGn85zWE"
    },
+   "ulF8yZ0R0Og": {
+    "channel": "C-SPAN",
+    "next": "2026-12-03T00:40:46+00:00",
+    "title": "Washington Today (12-2-26): Supreme Court hears AR-15 ban case | Senate pass 2nd Epstein files bill",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ulF8yZ0R0Og"
+   },
    "uoaWZOC63Kw": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-03T02:05:25+00:00",
@@ -1210,9 +1217,9 @@
    },
    "xPZZ-MHQ6cg": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-03T00:30:30+00:00",
+    "next": "2026-12-03T03:10:46+00:00",
     "title": "happy spotify wrapped day",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=xPZZ-MHQ6cg"
    },
    "xWTJ2ZYqnuE": {
@@ -18801,6 +18808,11 @@
   "source": "yt-transcripts",
   "title": "Nvidia Earnings: The Chip Company Enters Its Post-Huang Era"
  },
+ "ytv:b3cqXLLNXrg": {
+  "first_seen": "2026-12-03T00:30:46+00:00",
+  "source": "yt-transcripts",
+  "title": "The permitting bill will help us achieve energy dominance, Sen Dave McCormick says"
+ },
  "ytv:b64ZOh6l-3g": {
   "first_seen": "2026-11-25T18:45:24+00:00",
   "source": "yt-transcripts",
@@ -21820,6 +21832,11 @@
   "first_seen": "2026-11-25T14:15:23+00:00",
   "source": "yt-transcripts",
   "title": "Thanksgiving dinner in a meat stick? Let\u2019s try it."
+ },
+ "ytv:ulF8yZ0R0Og": {
+  "first_seen": "2026-12-03T00:30:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Washington Today (12-2-26): Supreme Court hears AR-15 ban case | Senate pass 2nd Epstein files bill"
  },
  "ytv:ulwm0Jxf0NM": {
   "first_seen": "2026-12-01T16:50:33+00:00",
