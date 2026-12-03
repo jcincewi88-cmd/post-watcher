@@ -1143,13 +1143,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=6Wim7-fUh4w"
    },
-   "70800-WgEOI": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T19:15:28+00:00",
-    "title": "\"Taken 5,188 CDL-Related Arrests Off the Road\" AG Blanche on Mjor Safety Operation - 12/03/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=70800-WgEOI"
-   },
    "GB4CpJ9ullg": {
     "channel": "Guardian News",
     "next": "2026-12-03T19:30:40+00:00",
@@ -1185,13 +1178,6 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=RkIIFFaeoKg"
    },
-   "_iOnMriN5Ao": {
-    "channel": "Shawn Ryan Show",
-    "next": "2026-12-03T19:15:31+00:00",
-    "title": "Chase Rice - Country Star Opens Up About the Childhood Abuse He Hid for 30 Years | SRS #362",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=_iOnMriN5Ao"
-   },
    "geZa1mrhcIw": {
     "channel": "Fox Business",
     "next": "2026-12-04T00:10:40+00:00",
@@ -1212,6 +1198,13 @@
     "title": "\"We Need No More Members...\" Director Joe Abraham on Victims of Immigration Crime - 12/03/26",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=i4QCGrLy2vY"
+   },
+   "mlm8r-wv_LE": {
+    "channel": "CoinDesk",
+    "next": "2026-12-03T19:25:31+00:00",
+    "title": "BTC Sell Pressure Is \u2018Gone,\u2019 Says Glassnode Co-Founder After NSA, Cloudflare Warnings",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=mlm8r-wv_LE"
    },
    "n6rLW5i40nw": {
     "channel": "Fox Business",
@@ -1236,10 +1229,17 @@
    },
    "v3ZS3YlD1sk": {
     "channel": "The White House",
-    "next": "2026-12-03T19:10:56+00:00",
+    "next": "2026-12-03T19:35:31+00:00",
     "title": "President Trump Delivers Remarks, Dec. 3, 2026",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=v3ZS3YlD1sk"
+   },
+   "wQsDY_0uhPY": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-03T19:25:31+00:00",
+    "title": "White House Asked GOP to BLOCK Epstein Bill, Not ONE Senator Would",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=wQsDY_0uhPY"
    }
   }
  },
@@ -1952,6 +1952,11 @@
   "first_seen": "2026-11-30T18:35:28+00:00",
   "source": "openai-all",
   "title": "Netomi unlocks the agentic web for the enterprise"
+ },
+ "https://openai.com/business/customer-stories/pillsbury": {
+  "first_seen": "2026-12-03T19:15:31+00:00",
+  "source": "openai-all",
+  "title": "Pillsbury is rethinking access to its collective legal knowledge"
  },
  "https://openai.com/business/customer-stories/revolut": {
   "first_seen": "2026-11-23T21:45:23+00:00",
@@ -10543,6 +10548,11 @@
   "source": "anthropic-news",
   "title": "Download press kit"
  },
+ "https://www.anthropic.com/research/2026-midterms": {
+  "first_seen": "2026-12-03T19:15:31+00:00",
+  "source": "anthropic",
+  "title": "Looking back on the 2026 midterms"
+ },
  "https://www.anthropic.com/research/81k-economics": {
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "anthropic",
@@ -16433,6 +16443,11 @@
   "source": "yt-transcripts",
   "title": "Falling in Love Is Rebellion | Robert Greene"
  },
+ "ytv:Komsa2hJet4": {
+  "first_seen": "2026-12-03T19:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "'BIG WIN': Russian diesel deal DEFENDED"
+ },
  "ytv:KtVpt0gZhtg": {
   "first_seen": "2026-12-03T12:55:22+00:00",
   "source": "yt-transcripts",
@@ -21448,6 +21463,11 @@
   "source": "yt-transcripts",
   "title": "Bitcoin ETFs just set a record nobody wanted."
  },
+ "ytv:mlm8r-wv_LE": {
+  "first_seen": "2026-12-03T19:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "BTC Sell Pressure Is \u2018Gone,\u2019 Says Glassnode Co-Founder After NSA, Cloudflare Warnings"
+ },
  "ytv:mm8aesKdOhQ": {
   "first_seen": "2026-11-24T18:40:23+00:00",
   "source": "yt-transcripts",
@@ -21687,6 +21707,11 @@
   "first_seen": "2026-12-01T02:15:23+00:00",
   "source": "yt-transcripts",
   "title": "\u2018WE CAN\u2019T JUST EXPECT CONSUMERS TO COME TO US\u2019: Top retail CEO unveils Amazon, Ulta push #shorts"
+ },
+ "ytv:oUj7goEgJjY": {
+  "first_seen": "2026-12-03T19:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "HUANG UNDER FIRE: Chinese spy allegations, chip smuggling take center stage at Nvidia hearing"
  },
  "ytv:oZQ1DHcxlwQ": {
   "first_seen": "2026-12-03T01:50:33+00:00",
@@ -23047,6 +23072,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Bitcoin, AI & $40 Trillion in Debt: What Happens Next?"
+ },
+ "ytv:wQsDY_0uhPY": {
+  "first_seen": "2026-12-03T19:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "White House Asked GOP to BLOCK Epstein Bill, Not ONE Senator Would"
  },
  "ytv:wRm66UfjkIg": {
   "first_seen": "2026-12-03T17:10:33+00:00",
