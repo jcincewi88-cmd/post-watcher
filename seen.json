@@ -1136,6 +1136,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=6Wim7-fUh4w"
    },
+   "GB4CpJ9ullg": {
+    "channel": "Guardian News",
+    "next": "2026-12-03T18:25:23+00:00",
+    "title": "World\u2019s largest wildlife bridge opens in Los Angeles",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=GB4CpJ9ullg"
+   },
    "KHXsEA4Pg18": {
     "channel": "C-SPAN",
     "next": "2026-12-03T19:35:29+00:00",
@@ -1191,13 +1198,6 @@
     "title": "WATCH LIVE: Trump signs legislation at the Department of the Interior",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=n6rLW5i40nw"
-   },
-   "ow7lLFD7_hU": {
-    "channel": "C-SPAN",
-    "next": "2026-12-03T18:10:46+00:00",
-    "title": "Sen. Kennedy Slams Nvidia CEO Jensen Huang for Affairs and Questions his Reinstatements Validity",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=ow7lLFD7_hU"
    },
    "q6K6e7OeWkc": {
     "channel": "C-SPAN",
@@ -15485,6 +15485,11 @@
   "source": "yt-transcripts",
   "title": "Do people truly think he's reformed?"
  },
+ "ytv:GB4CpJ9ullg": {
+  "first_seen": "2026-12-03T18:15:23+00:00",
+  "source": "yt-transcripts",
+  "title": "World\u2019s largest wildlife bridge opens in Los Angeles"
+ },
  "ytv:GEQYv0v5ARI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -19154,6 +19159,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Joe Rogan Experience #2577 - Gregory Forth"
+ },
+ "ytv:_kyFHCQ_0gA": {
+  "first_seen": "2026-12-03T18:15:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Warren Buffett Played the LONG Game"
  },
  "ytv:_pSVmCMpQTQ": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -23284,6 +23294,11 @@
   "first_seen": "2026-11-23T23:15:31+00:00",
   "source": "yt-transcripts",
   "title": "How America Actually Beats China \ud83d\ude33"
+ },
+ "ytv:yS7RRN-nsho": {
+  "first_seen": "2026-12-03T18:15:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Derek, More Plates More Dates on Anatoly, Mike O'Hearn, and PED's"
  },
  "ytv:yUdg7drjrZY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
