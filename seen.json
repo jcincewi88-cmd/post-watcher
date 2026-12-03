@@ -1131,9 +1131,9 @@
    },
    "-ozHGowePQE": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-03T15:30:34+00:00",
+    "next": "2026-12-03T15:50:48+00:00",
     "title": "Jensen Huang prepares to testify before the Senate Banking Committee",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=-ozHGowePQE"
    },
    "0NkCaLn4xkM": {
@@ -1159,9 +1159,9 @@
    },
    "KHXsEA4Pg18": {
     "channel": "C-SPAN",
-    "next": "2026-12-03T15:25:33+00:00",
+    "next": "2026-12-03T16:50:48+00:00",
     "title": "Nvidia CEO Jensen Huang Testifies before U.S. Senate",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=KHXsEA4Pg18"
    },
    "KtVpt0gZhtg": {
@@ -1180,9 +1180,9 @@
    },
    "fhVLtBTbe9A": {
     "channel": "20VC with Harry Stebbings",
-    "next": "2026-12-03T15:25:32+00:00",
+    "next": "2026-12-03T15:50:48+00:00",
     "title": "OpenAI Spends $45BN in a Year & Fundraise Hits a Wall | a16z Targets $20BN New Fund",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=fhVLtBTbe9A"
    },
    "geZa1mrhcIw": {
@@ -1198,6 +1198,13 @@
     "title": "Watch Live: Nvidia CEO Jensen Huang testifies before Senate Banking Committee",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=huHlGgEVTfs"
+   },
+   "q6K6e7OeWkc": {
+    "channel": "C-SPAN",
+    "next": "2026-12-03T15:40:48+00:00",
+    "title": "Jensen Huang enters Senate hearing room",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=q6K6e7OeWkc"
    },
    "qBqrG-gy0bc": {
     "channel": "Guardian News",
@@ -21519,6 +21526,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Bob Dylan & The Pope - SNL"
+ },
+ "ytv:q6K6e7OeWkc": {
+  "first_seen": "2026-12-03T15:30:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Jensen Huang enters Senate hearing room"
  },
  "ytv:q8miqVUyh7w": {
   "first_seen": "2026-11-23T22:30:30+00:00",
