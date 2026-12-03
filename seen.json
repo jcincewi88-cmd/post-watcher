@@ -1143,6 +1143,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=KHXsEA4Pg18"
    },
+   "KYJ-qBdLrrM": {
+    "channel": "C-SPAN",
+    "next": "2026-12-03T18:00:22+00:00",
+    "title": "Sen. Gallego Questions Nvidia CEO Jensen Huang on Alice Huang's Alleged Ties to China",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=KYJ-qBdLrrM"
+   },
    "KtVpt0gZhtg": {
     "channel": "Yahoo Finance",
     "next": "2026-12-03T18:20:29+00:00",
@@ -1171,6 +1178,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=huHlGgEVTfs"
    },
+   "n6rLW5i40nw": {
+    "channel": "Fox Business",
+    "next": "2026-12-03T18:00:22+00:00",
+    "title": "WATCH LIVE: Trump signs legislation at the Department of the Interior",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=n6rLW5i40nw"
+   },
    "ow7lLFD7_hU": {
     "channel": "C-SPAN",
     "next": "2026-12-03T18:10:46+00:00",
@@ -1191,6 +1205,13 @@
     "title": "Nvidia CEO Jensen Huang appears before US senate banking committee \u2013 watch live",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=qBqrG-gy0bc"
+   },
+   "zLn1t9vo18Y": {
+    "channel": "C-SPAN",
+    "next": "2026-12-03T18:00:22+00:00",
+    "title": "Sen. John Cornyn (R-TX) Farewell Address",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=zLn1t9vo18Y"
    }
   }
  },
@@ -16229,6 +16250,11 @@
   "source": "yt-transcripts",
   "title": "'NEGLIGENT': Jensen Huang BRACES for congressional GRILLING over China's chip access"
  },
+ "ytv:KYJ-qBdLrrM": {
+  "first_seen": "2026-12-03T17:50:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Gallego Questions Nvidia CEO Jensen Huang on Alice Huang's Alleged Ties to China"
+ },
  "ytv:KYZtf82DPVc": {
   "first_seen": "2026-11-28T02:15:25+00:00",
   "source": "yt-transcripts",
@@ -21269,6 +21295,11 @@
   "source": "yt-transcripts",
   "title": "BREAKING: Jensen #2 THROWS HIM UNDER BUS W/ Spy Revelations"
  },
+ "ytv:n6rLW5i40nw": {
+  "first_seen": "2026-12-03T17:50:22+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: Trump signs legislation at the Department of the Interior"
+ },
  "ytv:n73GYyaSjUg": {
   "first_seen": "2026-11-25T22:15:32+00:00",
   "source": "yt-transcripts",
@@ -23333,6 +23364,11 @@
   "first_seen": "2026-11-26T09:30:26+00:00",
   "source": "yt-transcripts",
   "title": "Kroger AXES 3K US jobs while expanding in India"
+ },
+ "ytv:zLn1t9vo18Y": {
+  "first_seen": "2026-12-03T17:50:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. John Cornyn (R-TX) Farewell Address"
  },
  "ytv:zM4NlcUYBKs": {
   "first_seen": "2026-11-23T22:30:30+00:00",
