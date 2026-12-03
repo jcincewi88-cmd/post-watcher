@@ -42,6 +42,8 @@ KEYWORDS_FILE = Path(__file__).with_name("keywords.txt")
 YT_KEY = "yt-transcripts"
 # minutes to wait before each new try while a video has no captions yet (then give up)
 YT_RETRY_MINUTES = [10, 20, 40, 80, 160, 320]
+# emoji shown on "NEW ..." alerts for particular sources (others get the green circle)
+SOURCE_TAGS = {"sec-speech": "large_blue_circle"}
 YT_BATCH = 25  # most videos sent to Apify in one check
 YT_ICON = "https://www.gstatic.com/youtube/img/branding/favicon/favicon_144x144.png"
 YT_CHANNELS = [
@@ -574,7 +576,8 @@ def main():
             continue
         if it.get("needs_title"):
             it["title"] = page_title(it["url"]) or it["title"]
-        notify(f"NEW {it['label']}", it["title"], click=it["url"])
+        notify(f"NEW {it['label']}", it["title"], click=it["url"],
+               tags=SOURCE_TAGS.get(it["source"], "green_circle"))
         seen[k] = {"title": it["title"], "source": it["source"], "first_seen": now}
         print("NEW", k)
 
