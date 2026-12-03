@@ -1143,6 +1143,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=0NkCaLn4xkM"
    },
+   "4iaBQMeL9rk": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-03T15:55:30+00:00",
+    "title": "\"Do Not Believe Megaspeed Diverted Chips to China\" NVIDIA CEO Confident in His Compliance - 12/03/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=4iaBQMeL9rk"
+   },
    "CK6WQKG7EME": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-03T15:55:29+00:00",
@@ -1208,16 +1215,16 @@
    },
    "q6K6e7OeWkc": {
     "channel": "C-SPAN",
-    "next": "2026-12-03T15:40:48+00:00",
+    "next": "2026-12-03T16:05:30+00:00",
     "title": "Jensen Huang enters Senate hearing room",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=q6K6e7OeWkc"
    },
    "qBqrG-gy0bc": {
     "channel": "Guardian News",
-    "next": "2026-12-03T15:45:24+00:00",
+    "next": "2026-12-03T16:25:30+00:00",
     "title": "Nvidia CEO Jensen Huang appears before US senate banking committee \u2013 watch live",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=qBqrG-gy0bc"
    },
    "y5hnTCW2JRw": {
@@ -13569,6 +13576,11 @@
   "source": "yt-transcripts",
   "title": "Bitcoin BLOODBATH... So What Happens Now??"
  },
+ "ytv:4iaBQMeL9rk": {
+  "first_seen": "2026-12-03T15:45:30+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Do Not Believe Megaspeed Diverted Chips to China\" NVIDIA CEO Confident in His Compliance - 12/03/26"
+ },
  "ytv:4j1zIld3UCw": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -17584,6 +17596,11 @@
   "source": "yt-transcripts",
   "title": "Checks out"
  },
+ "ytv:SleUAilu31o": {
+  "first_seen": "2026-12-03T15:45:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Warren gives her opening remarks as NVIDIA CEO Jensen Huang testifies after being reinstated."
+ },
  "ytv:SlmT1Wxtv2o": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -18788,6 +18805,11 @@
   "first_seen": "2026-11-26T17:05:36+00:00",
   "source": "yt-transcripts",
   "title": "Lo-Fi Winning Beats to Pass the Gravy to"
+ },
+ "ytv:ZxuxJ6sxFaI": {
+  "first_seen": "2026-12-03T15:45:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Elon Musk Forgot to Mention This #shorts"
  },
  "ytv:ZyvL3qJvKro": {
   "first_seen": "2026-11-28T22:30:28+00:00",
@@ -22123,6 +22145,11 @@
   "first_seen": "2026-11-25T15:10:25+00:00",
   "source": "yt-transcripts",
   "title": "GTA VI: Gaming's billion-dollar bet"
+ },
+ "ytv:tWgAXlvHMDQ": {
+  "first_seen": "2026-12-03T15:45:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Nvidia CEO Jensen Huang Full Opening Statement"
  },
  "ytv:tX5oNAxULSY": {
   "first_seen": "2026-11-24T01:35:19+00:00",
