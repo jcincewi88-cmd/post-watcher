@@ -1117,13 +1117,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "CoH0t3eZEVI": {
-    "channel": "Face the Nation",
-    "next": "2026-12-03T01:35:25+00:00",
-    "title": "Watch Live: Supreme Court considers if AR-15s are protected by Second Amendment | Face The Nation",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=CoH0t3eZEVI"
-   },
    "JxhL8UYc_Ac": {
     "channel": "Timcast IRL",
     "next": "2026-12-03T02:10:52+00:00",
@@ -1131,12 +1124,19 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=JxhL8UYc_Ac"
    },
-   "KYbdE2Y63KQ": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T01:35:25+00:00",
-    "title": "LIVE: President Trump Participates in Bill Signing at Department of the Interior - 12/03/26",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=KYbdE2Y63KQ"
+   "MjsCBM9PZ4s": {
+    "channel": "Washington Post",
+    "next": "2026-12-03T01:45:32+00:00",
+    "title": "UNESCO recognizes \u2018Jerusalem sesame bread\u2019 as Palestinian cultural heritage",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=MjsCBM9PZ4s"
+   },
+   "OIGTH63VPMg": {
+    "channel": "Tucker Carlson",
+    "next": "2026-12-03T01:45:32+00:00",
+    "title": "BREAKING: Christian Churches Burned in Israeli Terror Attack as American Leaders Sit and Watch",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=OIGTH63VPMg"
    },
    "YtHawqI57_w": {
     "channel": "Yahoo Finance",
@@ -16375,6 +16375,11 @@
   "source": "yt-transcripts",
   "title": "Elon Musk Makes Says He Was Never MAGA"
  },
+ "ytv:MjsCBM9PZ4s": {
+  "first_seen": "2026-12-03T01:35:32+00:00",
+  "source": "yt-transcripts",
+  "title": "UNESCO recognizes \u2018Jerusalem sesame bread\u2019 as Palestinian cultural heritage"
+ },
  "ytv:MmroOzBvgmo": {
   "first_seen": "2026-11-29T19:10:23+00:00",
   "source": "yt-transcripts",
@@ -16569,6 +16574,11 @@
   "first_seen": "2026-12-02T15:15:33+00:00",
   "source": "yt-transcripts",
   "title": "Rubio meets with NATO, voices concern that Ukraine war could metastasize into Europe"
+ },
+ "ytv:OIGTH63VPMg": {
+  "first_seen": "2026-12-03T01:35:32+00:00",
+  "source": "yt-transcripts",
+  "title": "BREAKING: Christian Churches Burned in Israeli Terror Attack as American Leaders Sit and Watch"
  },
  "ytv:OIRpsYSIhvw": {
   "first_seen": "2026-12-02T15:45:35+00:00",
