@@ -1129,18 +1129,11 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=-otDxy1BSEY"
    },
-   "-ozHGowePQE": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-03T15:50:48+00:00",
-    "title": "Jensen Huang prepares to testify before the Senate Banking Committee",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=-ozHGowePQE"
-   },
    "0NkCaLn4xkM": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-03T15:50:37+00:00",
+    "next": "2026-12-03T17:15:22+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=0NkCaLn4xkM"
    },
    "4iaBQMeL9rk": {
@@ -1187,9 +1180,9 @@
    },
    "fhVLtBTbe9A": {
     "channel": "20VC with Harry Stebbings",
-    "next": "2026-12-03T15:50:48+00:00",
+    "next": "2026-12-03T16:35:22+00:00",
     "title": "OpenAI Spends $45BN in a Year & Fundraise Hits a Wall | a16z Targets $20BN New Fund",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=fhVLtBTbe9A"
    },
    "geZa1mrhcIw": {
@@ -1206,13 +1199,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=huHlGgEVTfs"
    },
-   "pOccDD4koC8": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T15:50:29+00:00",
-    "title": "\"NVIDIA Has Not Sold Restricted Chips... Being Diverted to China\" Jensen Huang Testifies - 12/03/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=pOccDD4koC8"
-   },
    "q6K6e7OeWkc": {
     "channel": "C-SPAN",
     "next": "2026-12-03T16:05:30+00:00",
@@ -1226,6 +1212,13 @@
     "title": "Nvidia CEO Jensen Huang appears before US senate banking committee \u2013 watch live",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=qBqrG-gy0bc"
+   },
+   "uTAnIB5bofo": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-03T16:05:22+00:00",
+    "title": "Jensen Huang Details New Efforts to Secure NVIDIA Chips Moving Forward - 12/03/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=uTAnIB5bofo"
    },
    "y5hnTCW2JRw": {
     "channel": "Yahoo Finance",
@@ -22270,6 +22263,11 @@
   "first_seen": "2026-12-03T14:15:35+00:00",
   "source": "yt-transcripts",
   "title": "Companies are 'ILL-EQUIPPED' knowing who to export to, rep warns"
+ },
+ "ytv:uTAnIB5bofo": {
+  "first_seen": "2026-12-03T15:55:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Jensen Huang Details New Efforts to Secure NVIDIA Chips Moving Forward - 12/03/26"
  },
  "ytv:uTKjzflmvYw": {
   "first_seen": "2026-12-01T18:20:33+00:00",
