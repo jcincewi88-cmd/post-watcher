@@ -1178,13 +1178,6 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=UMonepWam8U"
    },
-   "Uq_dCRWdypA": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T21:10:38+00:00",
-    "title": "FULL HEARING: NVIDIA CEO Jensen Huang Faces Senate Questions Over China Chip Scandal - 12/03/26",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=Uq_dCRWdypA"
-   },
    "geZa1mrhcIw": {
     "channel": "Fox Business",
     "next": "2026-12-04T00:10:40+00:00",
@@ -13120,6 +13113,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Wall Street SURGES as Jensen Huang returns to lead Nvidia"
+ },
+ "ytv:1XJAnPJnPrY": {
+  "first_seen": "2026-12-03T21:15:33+00:00",
+  "source": "yt-transcripts",
+  "title": "'WILD': Oakland's $30 minimum wage sparks JOB DESTRUCTION warning"
  },
  "ytv:1Xmp-cQqNGs": {
   "first_seen": "2026-11-24T01:35:19+00:00",
