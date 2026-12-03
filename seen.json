@@ -1131,16 +1131,16 @@
    },
    "6Wim7-fUh4w": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-03T18:45:30+00:00",
+    "next": "2026-12-03T21:30:40+00:00",
     "title": "LIVE NOW: Nvidia CEO Jensen Huang testifies, Trump bill signing, National tree lighting ceremony",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=6Wim7-fUh4w"
    },
    "GB4CpJ9ullg": {
     "channel": "Guardian News",
-    "next": "2026-12-03T18:45:29+00:00",
+    "next": "2026-12-03T19:30:40+00:00",
     "title": "World\u2019s largest wildlife bridge opens in Los Angeles",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=GB4CpJ9ullg"
    },
    "KHXsEA4Pg18": {
@@ -1187,9 +1187,9 @@
    },
    "geZa1mrhcIw": {
     "channel": "Fox Business",
-    "next": "2026-12-03T18:50:23+00:00",
+    "next": "2026-12-04T00:10:40+00:00",
     "title": "WATCH LIVE: Jensen Huang testifies before Senate after alleged spy affair",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=geZa1mrhcIw"
    },
    "huHlGgEVTfs": {
@@ -1198,6 +1198,13 @@
     "title": "Watch Live: Nvidia CEO Jensen Huang testifies before Senate Banking Committee",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=huHlGgEVTfs"
+   },
+   "iA8KGG0xWIU": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-03T19:00:40+00:00",
+    "title": "FULL EVENT: DOJ Speaks on Groundbreaking Case Against Transnational Gang in the U.S. - 12/03/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=iA8KGG0xWIU"
    },
    "n6rLW5i40nw": {
     "channel": "Fox Business",
@@ -14279,6 +14286,11 @@
   "source": "yt-transcripts",
   "title": "XRP trades level with Ether in Turkey"
  },
+ "ytv:8U37EThZZlY": {
+  "first_seen": "2026-12-03T18:50:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Asst. AG Duva Clarifies Details of Historic Indictment of LMF Gang - 12/03/26"
+ },
  "ytv:8W0nd_9TfUw": {
   "first_seen": "2026-11-25T16:55:28+00:00",
   "source": "yt-transcripts",
@@ -20603,6 +20615,11 @@
   "first_seen": "2026-11-26T18:20:29+00:00",
   "source": "yt-transcripts",
   "title": "What a Marine Le Pen presidency would mean for Europe | The Economist"
+ },
+ "ytv:iA8KGG0xWIU": {
+  "first_seen": "2026-12-03T18:50:40+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: DOJ Speaks on Groundbreaking Case Against Transnational Gang in the U.S. - 12/03/26"
  },
  "ytv:iDe2Gdc6mVc": {
   "first_seen": "2026-12-02T18:25:21+00:00",
