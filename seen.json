@@ -1143,33 +1143,12 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=8rDEAGFZ7aM"
    },
-   "9neMGjVX39E": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T20:45:28+00:00",
-    "title": "The Esteemed Dr. Ben Carson Joins Matthew Alvarez on RSBN Live - 12/03/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=9neMGjVX39E"
-   },
    "GB4CpJ9ullg": {
     "channel": "Guardian News",
     "next": "2026-12-03T20:55:32+00:00",
     "title": "World\u2019s largest wildlife bridge opens in Los Angeles",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=GB4CpJ9ullg"
-   },
-   "I1ji05P3dAw": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T20:45:28+00:00",
-    "title": "\"We Are Very Passionate About Holding States Accountable\" Ally Triolo of the RNC - 12/03/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=I1ji05P3dAw"
-   },
-   "IfnVAU_12Mk": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-03T20:40:38+00:00",
-    "title": "Trump signs American Affordability & Jobs Act",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=IfnVAU_12Mk"
    },
    "KtVpt0gZhtg": {
     "channel": "Yahoo Finance",
@@ -1194,16 +1173,16 @@
    },
    "T8ztNGTZXr4": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T20:45:28+00:00",
+    "next": "2026-12-03T21:05:37+00:00",
     "title": "FULL EVENT: President Signs Massive Economic Bill at Department of the Interior - 12/03/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=T8ztNGTZXr4"
    },
    "UMonepWam8U": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T20:45:28+00:00",
+    "next": "2026-12-03T21:05:37+00:00",
     "title": "WATCH: The Alec Lace Show | Guests: Sen. Eric Schmitt, Jack Brewer & Kimberly Fletcher - 12/3/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=UMonepWam8U"
    },
    "Uq_dCRWdypA": {
@@ -15261,6 +15240,11 @@
   "first_seen": "2026-11-30T15:55:29+00:00",
   "source": "yt-transcripts",
   "title": "It's a fantasy"
+ },
+ "ytv:DzeoGMcnsCg": {
+  "first_seen": "2026-12-03T20:45:37+00:00",
+  "source": "yt-transcripts",
+  "title": "When Should Teens Be Held Accountable? #shorts"
  },
  "ytv:E2TNgG0fQEU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
