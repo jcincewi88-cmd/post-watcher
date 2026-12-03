@@ -1180,9 +1180,9 @@
    },
    "_iOnMriN5Ao": {
     "channel": "Shawn Ryan Show",
-    "next": "2026-12-03T18:55:23+00:00",
+    "next": "2026-12-03T19:15:31+00:00",
     "title": "Chase Rice - Country Star Opens Up About the Childhood Abuse He Hid for 30 Years | SRS #362",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=_iOnMriN5Ao"
    },
    "geZa1mrhcIw": {
@@ -1226,13 +1226,6 @@
     "title": "Nvidia CEO Jensen Huang appears before US senate banking committee \u2013 watch live",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=qBqrG-gy0bc"
-   },
-   "sdm4cmq-QgY": {
-    "channel": "Washington Post",
-    "next": "2026-12-03T18:50:41+00:00",
-    "title": "\u2018I\u2019m a preacher, but your sins are not why we\u2019re here\u2019: Warnock says Huang shouldn\u2019t be Nvidia CEO",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=sdm4cmq-QgY"
    }
   }
  },
@@ -20761,6 +20754,11 @@
   "source": "yt-transcripts",
   "title": "Sozzi Unleashed At The Close | Market Coverage"
  },
+ "ytv:j50gdW_R1Wc": {
+  "first_seen": "2026-12-03T18:55:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Warren Outraged by Nvidia Lobbyist Asking for Questions in Advance"
+ },
  "ytv:j58R4nsOlmo": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -22880,6 +22878,11 @@
   "first_seen": "2026-12-02T22:30:27+00:00",
   "source": "yt-transcripts",
   "title": "House Speaker-designate Hakeem Jeffries holds press conference at US Capitol"
+ },
+ "ytv:vecbKGdc6Z0": {
+  "first_seen": "2026-12-03T18:55:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Jim Banks (R-IN) says Nvidia team lobbied him to view questions in advance of public hearing"
  },
  "ytv:vfG1XKkvBDg": {
   "first_seen": "2026-11-25T01:50:23+00:00",
