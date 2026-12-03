@@ -1123,6 +1123,13 @@
     "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 10:30 AM ET",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=L4HXhlVf3-4"
+   },
+   "asYB9seQVvA": {
+    "channel": "Guardian News",
+    "next": "2026-12-03T12:30:35+00:00",
+    "title": "\u201cWe are confronting an El Ni\u00f1o of exceptional intensity\u201d says world meteorologist",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=asYB9seQVvA"
    }
   }
  },
@@ -18845,6 +18852,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Essentials: How Smells Influence Our Hormones, Health & Behavior | Dr. Noam Sobel"
+ },
+ "ytv:asYB9seQVvA": {
+  "first_seen": "2026-12-03T12:20:35+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cWe are confronting an El Ni\u00f1o of exceptional intensity\u201d says world meteorologist"
  },
  "ytv:awzdIfIo5s8": {
   "first_seen": "2026-11-26T15:35:24+00:00",
