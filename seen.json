@@ -1131,9 +1131,9 @@
    },
    "0NkCaLn4xkM": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-03T14:45:40+00:00",
+    "next": "2026-12-03T15:10:26+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=0NkCaLn4xkM"
    },
    "IXTlv2QDgfo": {
@@ -1163,13 +1163,6 @@
     "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 10:30 AM ET",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=L4HXhlVf3-4"
-   },
-   "eGrFLPpwjWc": {
-    "channel": "Face the Nation",
-    "next": "2026-12-03T14:45:40+00:00",
-    "title": "Why Gadi Eisenkot has only days to form a new Israeli government",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=eGrFLPpwjWc"
    },
    "geZa1mrhcIw": {
     "channel": "Fox Business",
@@ -11979,6 +11972,11 @@
   "source": "sec-speech",
   "title": "Statement on the Commission\u2019s Approval of a Proposed Rule Change to Permit the Listing of Binary Options Overlying Key Performance Indicators"
  },
+ "https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326": {
+  "first_seen": "2026-12-03T14:50:26+00:00",
+  "source": "sec-speech",
+  "title": "Opening Remarks at the Investor Advisory Committee Meeting"
+ },
  "https://www.sec.gov/newsroom/speeches-statements/atkins-remarks-2026-cfri-conference-111226-remarks-2026-corporate-financial-reporting-insights-cfri-conference": {
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "sec-speech",
@@ -13153,6 +13151,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "64,000 Bitcoin Miners Hijacked by Uncensored AI Hackers"
+ },
+ "ytv:2LE7LujF0SI": {
+  "first_seen": "2026-12-03T14:50:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Katie Britt: Republicans should have been 'more focused' before the midterms"
  },
  "ytv:2MZPHo5Yw7Y": {
   "first_seen": "2026-11-24T01:35:19+00:00",
