@@ -5854,6 +5854,11 @@
   "source": "openai-all",
   "title": "A joint statement from OpenAI and Microsoft"
  },
+ "https://openai.com/index/joint-statement-post-quantum-cryptography": {
+  "first_seen": "2026-12-03T03:50:27+00:00",
+  "source": "openai-all",
+  "title": "Joint statement on transition to post-quantum cryptography Company Dec 2, 2026"
+ },
  "https://openai.com/index/jukebox": {
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
