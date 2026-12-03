@@ -1122,6 +1122,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "KtVpt0gZhtg": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-03T13:05:22+00:00",
+    "title": "LIVE: Nvidia CEO Jensen Huang testifies to the Senate Banking Committee on chip export controls",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=KtVpt0gZhtg"
+   },
    "L4HXhlVf3-4": {
     "channel": "VirtualBacon",
     "next": "2026-12-03T13:30:37+00:00",
@@ -16045,6 +16052,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Falling in Love Is Rebellion | Robert Greene"
+ },
+ "ytv:KtVpt0gZhtg": {
+  "first_seen": "2026-12-03T12:55:22+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: Nvidia CEO Jensen Huang testifies to the Senate Banking Committee on chip export controls"
  },
  "ytv:KxKDBjyB_8c": {
   "first_seen": "2026-11-23T22:30:30+00:00",
