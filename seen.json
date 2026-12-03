@@ -1131,9 +1131,9 @@
    },
    "2YEO8mkr038": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T23:50:44+00:00",
+    "next": "2026-12-04T00:35:30+00:00",
     "title": "WATCH: The Alec Lace Show | Guests: Sen. Eric Schmitt, Jack Brewer & Kimberly Fletcher - 12/3/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=2YEO8mkr038"
    },
    "6Wim7-fUh4w": {
@@ -1145,9 +1145,9 @@
    },
    "7a9omPZH3do": {
     "channel": "Guardian News",
-    "next": "2026-12-03T23:55:22+00:00",
+    "next": "2026-12-04T01:15:30+00:00",
     "title": "Crew rescued from grounded ship in the Black Sea",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=7a9omPZH3do"
    },
    "GB4CpJ9ullg": {
@@ -1351,6 +1351,11 @@
   "first_seen": "2026-12-01T10:10:26+00:00",
   "source": "nvidia",
   "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit"
+ },
+ "https://blogs.nvidia.com/blog/grid-data-centers/": {
+  "first_seen": "2026-12-03T23:55:30+00:00",
+  "source": "nvidia",
+  "title": "Light Switch to Dimmer: NVIDIA\u2019s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid"
  },
  "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/": {
   "first_seen": "2026-12-03T16:15:30+00:00",
