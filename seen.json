@@ -1133,9 +1133,9 @@
    },
    "JxhL8UYc_Ac": {
     "channel": "Timcast IRL",
-    "next": "2026-12-03T01:05:29+00:00",
+    "next": "2026-12-03T01:25:29+00:00",
     "title": "NSA Issues EMERGENCY on AI, Fears of ANOTHER Cyber Attack | Timcast IRL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=JxhL8UYc_Ac"
    },
    "KNzNQCtbNXQ": {
@@ -1207,13 +1207,6 @@
     "title": "Dashcam shows moment explosive projectile hits downtown Kyiv",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=pE8tGn85zWE"
-   },
-   "ulF8yZ0R0Og": {
-    "channel": "C-SPAN",
-    "next": "2026-12-03T01:05:29+00:00",
-    "title": "Washington Today (12-2-26): Supreme Court hears AR-15 ban case | Senate pass 2nd Epstein files bill",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=ulF8yZ0R0Og"
    },
    "uoaWZOC63Kw": {
     "channel": "Right Side Broadcasting Network",
@@ -16515,6 +16508,11 @@
   "source": "yt-transcripts",
   "title": "Defending Aden, Yemen\u2019s Holdout Against the Houthis"
  },
+ "ytv:NiO1zRF9Ql0": {
+  "first_seen": "2026-12-03T01:05:29+00:00",
+  "source": "yt-transcripts",
+  "title": "JD Vance's Nvidia Phone Call REVEALED"
+ },
  "ytv:Nk1YeyECJ5s": {
   "first_seen": "2026-11-24T19:45:21+00:00",
   "source": "yt-transcripts",
@@ -18549,6 +18547,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "Former NFL Player Jack Brewer Discusses Thanksgiving Outreach, Community Impact & More - 11/24/26"
+ },
+ "ytv:ZzrP2j5K4uA": {
+  "first_seen": "2026-12-03T01:05:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Bro Has Aim Assist in Real Life \ud83d\udc80"
  },
  "ytv:_-Jhyvos17A": {
   "first_seen": "2026-12-02T18:25:21+00:00",
