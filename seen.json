@@ -1124,9 +1124,9 @@
   "yt_pending": {
    "-otDxy1BSEY": {
     "channel": "Washington Post",
-    "next": "2026-12-03T16:20:34+00:00",
+    "next": "2026-12-03T19:00:42+00:00",
     "title": "Thief steals $4000 worth of Christmas trees from Boy Scouts",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=-otDxy1BSEY"
    },
    "0NkCaLn4xkM": {
@@ -1138,9 +1138,9 @@
    },
    "6Wim7-fUh4w": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-03T16:20:23+00:00",
+    "next": "2026-12-03T16:40:42+00:00",
     "title": "LIVE NOW: Nvidia CEO Jensen Huang testifies, Trump bill signing, National tree lighting ceremony",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=6Wim7-fUh4w"
    },
    "BixsIItWQaE": {
@@ -1226,13 +1226,6 @@
     "title": "Nvidia CEO Jensen Huang appears before US senate banking committee \u2013 watch live",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=qBqrG-gy0bc"
-   },
-   "y5hnTCW2JRw": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-03T16:20:34+00:00",
-    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=y5hnTCW2JRw"
    }
   }
  },
@@ -14431,6 +14424,11 @@
   "source": "yt-transcripts",
   "title": "Bitcoin ETFs Set Records That Will Never Be Broken"
  },
+ "ytv:9mD_oqtyUYA": {
+  "first_seen": "2026-12-03T16:20:42+00:00",
+  "source": "yt-transcripts",
+  "title": "NATIONAL SECURITY ALARM: Senator WARNS China could leapfrog US in battle for AI supremacy"
+ },
  "ytv:9rNbP7MS0po": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -18686,6 +18684,11 @@
   "source": "yt-transcripts",
   "title": "Trump gives Huang STARK advice ahead of hearing #shorts"
  },
+ "ytv:YzmY1wfz3Ho": {
+  "first_seen": "2026-12-03T16:20:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Anthropic\u2019s Cryptography Scare: 'Nothing Breaks', but Bitcoin and Ethereum Can\u2019t Wait"
+ },
  "ytv:Z-HJ51BLjRg": {
   "first_seen": "2026-11-25T18:10:23+00:00",
   "source": "yt-transcripts",
@@ -22106,6 +22109,11 @@
   "source": "yt-transcripts",
   "title": "How #brands are getting in on the #GTA6 hype. #marketing #advertising #cmoinsider"
  },
+ "ytv:sZHWjKvwsII": {
+  "first_seen": "2026-12-03T16:20:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Jenson Huang denies sharing confidential information with alleged Chinese spy Alice Huang. #news"
+ },
  "ytv:s_Rl6MLYg3A": {
   "first_seen": "2026-11-25T19:20:37+00:00",
   "source": "yt-transcripts",
@@ -22185,6 +22193,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "MBS is having a bad year | The Economist"
+ },
+ "ytv:t-bd5xSMs_0": {
+  "first_seen": "2026-12-03T16:20:42+00:00",
+  "source": "yt-transcripts",
+  "title": "H.R. McMaster's advice for NATO if Russia's war in Ukraine spreads"
  },
  "ytv:t09qO4lQ6y8": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -22945,6 +22958,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Why Shane Smith is in Russia"
+ },
+ "ytv:xvN2xda1kDo": {
+  "first_seen": "2026-12-03T16:20:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Jensen Huang: AI visionary, HR nightmare, and master of \u201cI don\u2019t recall\u201d #dailyshow"
  },
  "ytv:xzjW7MZXacw": {
   "first_seen": "2026-11-30T23:05:20+00:00",
