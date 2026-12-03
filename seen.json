@@ -1124,9 +1124,9 @@
   "yt_pending": {
    "KtVpt0gZhtg": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-03T13:05:22+00:00",
+    "next": "2026-12-03T13:25:26+00:00",
     "title": "LIVE: Nvidia CEO Jensen Huang testifies to the Senate Banking Committee on chip export controls",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=KtVpt0gZhtg"
    },
    "L4HXhlVf3-4": {
@@ -18952,6 +18952,11 @@
   "first_seen": "2026-12-02T10:25:21+00:00",
   "source": "yt-transcripts",
   "title": "'HYPOCRISY': Chip Roy UNLOADS on congressional stock trading"
+ },
+ "ytv:bOkKG_4uopQ": {
+  "first_seen": "2026-12-03T13:05:26+00:00",
+  "source": "yt-transcripts",
+  "title": "It's Not Over | This Past Weekend w/ Theo Von #698"
  },
  "ytv:bPDAorhq9fY": {
   "first_seen": "2026-12-02T12:40:29+00:00",
