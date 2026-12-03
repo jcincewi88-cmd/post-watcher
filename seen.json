@@ -1157,13 +1157,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=L4HXhlVf3-4"
    },
-   "ZKeF54eAYcI": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-03T17:25:42+00:00",
-    "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=ZKeF54eAYcI"
-   },
    "geZa1mrhcIw": {
     "channel": "Fox Business",
     "next": "2026-12-03T18:50:23+00:00",
@@ -1180,9 +1173,9 @@
    },
    "ow7lLFD7_hU": {
     "channel": "C-SPAN",
-    "next": "2026-12-03T17:30:33+00:00",
+    "next": "2026-12-03T18:10:46+00:00",
     "title": "Sen. Kennedy Slams Nvidia CEO Jensen Huang for Affairs and Questions his Reinstatements Validity",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=ow7lLFD7_hU"
    },
    "q6K6e7OeWkc": {
@@ -13811,6 +13804,11 @@
   "source": "yt-transcripts",
   "title": "Our Most Compelling Interview of 2026: Dylan Ratigan on How to Save America"
  },
+ "ytv:6ILt0UDr2UY": {
+  "first_seen": "2026-12-03T17:30:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Huang acknowledges Nvidia chips are being smuggled into China"
+ },
  "ytv:6LDCUPdJCVo": {
   "first_seen": "2026-11-30T21:10:32+00:00",
   "source": "yt-transcripts",
@@ -14430,6 +14428,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Solana Foundation\u2019s Nick Ducoff on DTCC Integration and the Tokenization Supercycle"
+ },
+ "ytv:9ylSqTbqwkU": {
+  "first_seen": "2026-12-03T17:30:46+00:00",
+  "source": "yt-transcripts",
+  "title": "John Mearsheimer: Iran ESCALATES, Trump PANICS"
  },
  "ytv:9zLCVcaVguA": {
   "first_seen": "2026-11-25T18:10:23+00:00",
