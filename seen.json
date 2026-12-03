@@ -1135,6 +1135,13 @@
     "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 10:30 AM ET",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=L4HXhlVf3-4"
+   },
+   "geZa1mrhcIw": {
+    "channel": "Fox Business",
+    "next": "2026-12-03T13:45:26+00:00",
+    "title": "WATCH LIVE: Jensen Huang testifies before Senate after alleged spy affair",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=geZa1mrhcIw"
    }
   }
  },
@@ -19837,6 +19844,11 @@
   "first_seen": "2026-11-25T17:30:35+00:00",
   "source": "yt-transcripts",
   "title": "What If 58K Isn't the Bitcoin Bottom?"
+ },
+ "ytv:geZa1mrhcIw": {
+  "first_seen": "2026-12-03T13:35:26+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: Jensen Huang testifies before Senate after alleged spy affair"
  },
  "ytv:gepGPQq4d3Q": {
   "first_seen": "2026-11-29T17:35:23+00:00",
