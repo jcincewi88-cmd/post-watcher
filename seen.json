@@ -1185,6 +1185,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=bAsHnLgHtxU"
    },
+   "dan-WkslOeU": {
+    "channel": "Washington Post",
+    "next": "2026-12-03T23:15:40+00:00",
+    "title": "As deadly storms flood Gaza\u2019s tent cities, this father fears an even worse winter",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=dan-WkslOeU"
+   },
    "geZa1mrhcIw": {
     "channel": "Fox Business",
     "next": "2026-12-04T00:10:40+00:00",
@@ -19856,6 +19863,11 @@
   "source": "yt-transcripts",
   "title": "This \u2018Abbott Elementary\u2019 star says the time to be yourself is now"
  },
+ "ytv:cVSLKo-9jWE": {
+  "first_seen": "2026-12-03T23:05:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Could be the dumbest thing said... ever"
+ },
  "ytv:cXc57prqfgs": {
   "first_seen": "2026-12-01T15:00:43+00:00",
   "source": "yt-transcripts",
@@ -20095,6 +20107,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "How Grand Theft Auto VI Is 30 Years in the Making"
+ },
+ "ytv:dan-WkslOeU": {
+  "first_seen": "2026-12-03T23:05:40+00:00",
+  "source": "yt-transcripts",
+  "title": "As deadly storms flood Gaza\u2019s tent cities, this father fears an even worse winter"
  },
  "ytv:dbrb5QgDpqg": {
   "first_seen": "2026-12-01T03:45:26+00:00",
