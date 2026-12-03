@@ -1129,13 +1129,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=-otDxy1BSEY"
    },
-   "0NkCaLn4xkM": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-03T17:15:22+00:00",
-    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=0NkCaLn4xkM"
-   },
    "6Wim7-fUh4w": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-03T17:20:43+00:00",
@@ -1143,26 +1136,12 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=6Wim7-fUh4w"
    },
-   "CcvNbvYAPZc": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T17:15:36+00:00",
-    "title": "\"You Have Proven Over & Over You Cannot Be Trusted\" Sen. Reed on Jensen Huang - 12/03/26",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=CcvNbvYAPZc"
-   },
    "IXTlv2QDgfo": {
     "channel": "Fox Business",
     "next": "2026-12-03T17:20:37+00:00",
     "title": "WATCH LIVE: DOJ announces federal charges tied to Los Mata Fathers gang",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=IXTlv2QDgfo"
-   },
-   "JCYBMPKRAFA": {
-    "channel": "C-SPAN",
-    "next": "2026-12-03T17:10:36+00:00",
-    "title": "Sen. Cortez Masto (D-NV) questions Nvidia CEO Jensen Huang's alleged security clearance violations",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=JCYBMPKRAFA"
    },
    "KHXsEA4Pg18": {
     "channel": "C-SPAN",
@@ -1184,6 +1163,13 @@
     "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 10:30 AM ET",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=L4HXhlVf3-4"
+   },
+   "ZKeF54eAYcI": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-03T17:25:42+00:00",
+    "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ZKeF54eAYcI"
    },
    "c9jWJ6KJGoo": {
     "channel": "C-SPAN",
@@ -15341,6 +15327,11 @@
   "source": "yt-transcripts",
   "title": "GTA VI Is Finally Out: Here\u2019s How Big It Could Get"
  },
+ "ytv:FTNvNY3WJwA": {
+  "first_seen": "2026-12-03T17:15:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Kennedy doubts Jensen Huang\u2019s intelligence while asking him about Alice Huang. #news #nvidia"
+ },
  "ytv:FUZWF_5Myx0": {
   "first_seen": "2026-12-02T21:35:31+00:00",
   "source": "yt-transcripts",
@@ -18831,6 +18822,11 @@
   "source": "yt-transcripts",
   "title": "Nate Silver: Why the Midterms Look Blue"
  },
+ "ytv:ZKeF54eAYcI": {
+  "first_seen": "2026-12-03T17:15:42+00:00",
+  "source": "yt-transcripts",
+  "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
+ },
  "ytv:ZLZaRoubRVw": {
   "first_seen": "2026-12-03T16:25:35+00:00",
   "source": "yt-transcripts",
@@ -19340,6 +19336,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "What Happens to Your E-Meter When You Leave Scientology."
+ },
+ "ytv:baufq7FLqME": {
+  "first_seen": "2026-12-03T17:15:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Tillis calls for Lutnick to be subpoenaed"
  },
  "ytv:bdImaHPjPBg": {
   "first_seen": "2026-11-25T04:45:27+00:00",
