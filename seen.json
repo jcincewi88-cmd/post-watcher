@@ -1138,9 +1138,9 @@
    },
    "IXTlv2QDgfo": {
     "channel": "Fox Business",
-    "next": "2026-12-03T15:15:30+00:00",
+    "next": "2026-12-03T15:55:32+00:00",
     "title": "WATCH LIVE: DOJ announces federal charges tied to Los Mata Fathers gang",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=IXTlv2QDgfo"
    },
    "KHXsEA4Pg18": {
@@ -1163,6 +1163,13 @@
     "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 10:30 AM ET",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=L4HXhlVf3-4"
+   },
+   "fhVLtBTbe9A": {
+    "channel": "20VC with Harry Stebbings",
+    "next": "2026-12-03T15:25:32+00:00",
+    "title": "OpenAI Spends $45BN in a Year & Fundraise Hits a Wall | a16z Targets $20BN New Fund",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=fhVLtBTbe9A"
    },
    "geZa1mrhcIw": {
     "channel": "Fox Business",
@@ -19844,6 +19851,11 @@
   "source": "yt-transcripts",
   "title": "Sequoia Leaves London, Close Scout Program & End Evergreen Fund | NASDAQ Loses $2.5T in 24 hours"
  },
+ "ytv:fhVLtBTbe9A": {
+  "first_seen": "2026-12-03T15:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "OpenAI Spends $45BN in a Year & Fundraise Hits a Wall | a16z Targets $20BN New Fund"
+ },
  "ytv:flqAXVPzh38": {
   "first_seen": "2026-11-25T21:45:22+00:00",
   "source": "yt-transcripts",
@@ -20828,6 +20840,11 @@
   "first_seen": "2026-12-01T22:25:29+00:00",
   "source": "yt-transcripts",
   "title": "What truly CREATES AI economic value?"
+ },
+ "ytv:lhZkHr3fTFU": {
+  "first_seen": "2026-12-03T15:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Gavin Newsom on Jensen Huang's return as Nvidia CEO: 'Doesn't look good'"
  },
  "ytv:lli5N34my2Y": {
   "first_seen": "2026-12-03T11:10:38+00:00",
