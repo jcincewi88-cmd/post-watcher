@@ -1129,6 +1129,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=-otDxy1BSEY"
    },
+   "2YEO8mkr038": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-03T23:30:24+00:00",
+    "title": "WATCH: The Alec Lace Show | Guests: Sen. Eric Schmitt, Jack Brewer & Kimberly Fletcher - 12/3/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=2YEO8mkr038"
+   },
    "6Wim7-fUh4w": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-04T02:50:49+00:00",
@@ -1180,9 +1187,9 @@
    },
    "UMonepWam8U": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T23:15:29+00:00",
+    "next": "2026-12-04T02:00:24+00:00",
     "title": "WATCH: The Alec Lace Show | Guests: Sen. Eric Schmitt, Jack Brewer & Kimberly Fletcher - 12/3/26",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=UMonepWam8U"
    },
    "YYuHOvpLlRQ": {
@@ -1201,9 +1208,9 @@
    },
    "dan-WkslOeU": {
     "channel": "Washington Post",
-    "next": "2026-12-03T23:15:40+00:00",
+    "next": "2026-12-03T23:40:24+00:00",
     "title": "As deadly storms flood Gaza\u2019s tent cities, this father fears an even worse winter",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=dan-WkslOeU"
    },
    "geZa1mrhcIw": {
@@ -13360,6 +13367,11 @@
   "source": "yt-transcripts",
   "title": "XRP's BIGGEST bull run ever could be LOADING!"
  },
+ "ytv:2YEO8mkr038": {
+  "first_seen": "2026-12-03T23:20:24+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH: The Alec Lace Show | Guests: Sen. Eric Schmitt, Jack Brewer & Kimberly Fletcher - 12/3/26"
+ },
  "ytv:2ay_9jfGrQk": {
   "first_seen": "2026-12-01T16:15:32+00:00",
   "source": "yt-transcripts",
@@ -23779,6 +23791,11 @@
   "first_seen": "2026-12-01T17:10:36+00:00",
   "source": "yt-transcripts",
   "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
+ },
+ "ytv:y1ddFl5ZMSk": {
+  "first_seen": "2026-12-03T23:20:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Katie Britt says China has been 'undermining us at every turn'"
  },
  "ytv:y3XwJg2bBWA": {
   "first_seen": "2026-11-24T01:35:19+00:00",
