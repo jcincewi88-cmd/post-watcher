@@ -1143,12 +1143,26 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=8rDEAGFZ7aM"
    },
+   "9neMGjVX39E": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-03T20:45:28+00:00",
+    "title": "The Esteemed Dr. Ben Carson Joins Matthew Alvarez on RSBN Live - 12/03/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=9neMGjVX39E"
+   },
    "GB4CpJ9ullg": {
     "channel": "Guardian News",
     "next": "2026-12-03T20:55:32+00:00",
     "title": "World\u2019s largest wildlife bridge opens in Los Angeles",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=GB4CpJ9ullg"
+   },
+   "I1ji05P3dAw": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-03T20:45:28+00:00",
+    "title": "\"We Are Very Passionate About Holding States Accountable\" Ally Triolo of the RNC - 12/03/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=I1ji05P3dAw"
    },
    "IfnVAU_12Mk": {
     "channel": "LiveNOW from FOX",
@@ -1178,19 +1192,26 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=RkIIFFaeoKg"
    },
+   "T8ztNGTZXr4": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-03T20:45:28+00:00",
+    "title": "FULL EVENT: President Signs Massive Economic Bill at Department of the Interior - 12/03/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=T8ztNGTZXr4"
+   },
+   "UMonepWam8U": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-03T20:45:28+00:00",
+    "title": "WATCH: The Alec Lace Show | Guests: Sen. Eric Schmitt, Jack Brewer & Kimberly Fletcher - 12/3/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=UMonepWam8U"
+   },
    "Uq_dCRWdypA": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-03T21:10:38+00:00",
     "title": "FULL HEARING: NVIDIA CEO Jensen Huang Faces Senate Questions Over China Chip Scandal - 12/03/26",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=Uq_dCRWdypA"
-   },
-   "foMgCxG7isk": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T20:35:21+00:00",
-    "title": "President Trump Officially Signs Historic Bipartisan American Affordability and Jobs Act - 12/03/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=foMgCxG7isk"
    },
    "geZa1mrhcIw": {
     "channel": "Fox Business",
@@ -14581,6 +14602,11 @@
   "source": "yt-transcripts",
   "title": "NATIONAL SECURITY ALARM: Senator WARNS China could leapfrog US in battle for AI supremacy"
  },
+ "ytv:9neMGjVX39E": {
+  "first_seen": "2026-12-03T20:35:28+00:00",
+  "source": "yt-transcripts",
+  "title": "The Esteemed Dr. Ben Carson Joins Matthew Alvarez on RSBN Live - 12/03/26"
+ },
  "ytv:9rNbP7MS0po": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -15995,6 +16021,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "JD Vance and his son Vivek Vance serve Thanksgiving lunch to troops"
+ },
+ "ytv:I1ji05P3dAw": {
+  "first_seen": "2026-12-03T20:35:28+00:00",
+  "source": "yt-transcripts",
+  "title": "\"We Are Very Passionate About Holding States Accountable\" Ally Triolo of the RNC - 12/03/26"
  },
  "ytv:I2OatwLLsbU": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -17961,6 +17992,11 @@
   "source": "yt-transcripts",
   "title": "Hamish Falconer and Ed Miliband appear before select committee \u2013 watch live"
  },
+ "ytv:T8ztNGTZXr4": {
+  "first_seen": "2026-12-03T20:35:28+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: President Signs Massive Economic Bill at Department of the Interior - 12/03/26"
+ },
  "ytv:T9O2hYywjwk": {
   "first_seen": "2026-12-01T16:20:39+00:00",
   "source": "yt-transcripts",
@@ -18175,6 +18211,11 @@
   "first_seen": "2026-12-01T17:25:29+00:00",
   "source": "yt-transcripts",
   "title": "Heated Exchange Over Passenger Reimbursement"
+ },
+ "ytv:UMonepWam8U": {
+  "first_seen": "2026-12-03T20:35:28+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH: The Alec Lace Show | Guests: Sen. Eric Schmitt, Jack Brewer & Kimberly Fletcher - 12/3/26"
  },
  "ytv:UPbixF0MU8M": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -23650,6 +23691,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "life in the big city"
+ },
+ "ytv:ytgqVhr9PZc": {
+  "first_seen": "2026-12-03T20:35:28+00:00",
+  "source": "yt-transcripts",
+  "title": "They're trying to erase American icons"
  },
  "ytv:yxDnc8_uJwY": {
   "first_seen": "2026-11-27T21:30:45+00:00",
