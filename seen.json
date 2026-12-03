@@ -1138,9 +1138,9 @@
    },
    "7a9omPZH3do": {
     "channel": "Guardian News",
-    "next": "2026-12-03T23:10:32+00:00",
+    "next": "2026-12-03T23:55:22+00:00",
     "title": "Crew rescued from grounded ship in the Black Sea",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=7a9omPZH3do"
    },
    "GB4CpJ9ullg": {
@@ -1227,13 +1227,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=lJXlxn4A_xo"
    },
-   "n6rLW5i40nw": {
-    "channel": "Fox Business",
-    "next": "2026-12-03T23:10:38+00:00",
-    "title": "WATCH LIVE: Trump signs legislation at the Department of the Interior",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=n6rLW5i40nw"
-   },
    "q6K6e7OeWkc": {
     "channel": "C-SPAN",
     "next": "2026-12-04T02:15:30+00:00",
@@ -1250,9 +1243,9 @@
    },
    "tAbE97YfOjE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-03T23:15:19+00:00",
+    "next": "2026-12-04T00:35:22+00:00",
     "title": "saturday!!!",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=tAbE97YfOjE"
    }
   }
@@ -22991,6 +22984,11 @@
   "first_seen": "2026-12-02T12:10:24+00:00",
   "source": "yt-transcripts",
   "title": "Rubio takes questions from reporters following NATO discussions on Ukraine"
+ },
+ "ytv:tbTlm1Nu_hM": {
+  "first_seen": "2026-12-03T23:15:22+00:00",
+  "source": "yt-transcripts",
+  "title": "What Was Hitler Building Underground During WW2? \ud83e\udd2f"
  },
  "ytv:tcarMj686mY": {
   "first_seen": "2026-12-03T20:00:46+00:00",
