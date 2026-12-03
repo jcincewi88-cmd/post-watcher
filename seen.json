@@ -1166,9 +1166,9 @@
    },
    "Q-1ah10QX9I": {
     "channel": "The White House",
-    "next": "2026-12-03T23:20:27+00:00",
+    "next": "2026-12-03T23:45:26+00:00",
     "title": "President Trump and the First Lady Participate in the 2026 National Christmas Tree Lighting",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Q-1ah10QX9I"
    },
    "RkIIFFaeoKg": {
@@ -1180,9 +1180,9 @@
    },
    "SEFol9FIohU": {
     "channel": "Face the Nation",
-    "next": "2026-12-03T23:20:27+00:00",
+    "next": "2026-12-03T23:45:26+00:00",
     "title": "Recapping Nvidia CEO Jensen Huang's Senate testimony",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=SEFol9FIohU"
    },
    "UMonepWam8U": {
@@ -1201,9 +1201,9 @@
    },
    "bAsHnLgHtxU": {
     "channel": "Fox Business",
-    "next": "2026-12-03T23:20:33+00:00",
+    "next": "2026-12-04T00:05:26+00:00",
     "title": "WATCH: President Trump, first lady participate in 2026 National Christmas Tree Lighting",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=bAsHnLgHtxU"
    },
    "dan-WkslOeU": {
@@ -12887,6 +12887,11 @@
   "source": "yt-transcripts",
   "title": "Supreme Court weighs assault weapons bans"
  },
+ "ytv:0-BrhB4V-wc": {
+  "first_seen": "2026-12-03T23:25:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Elon Musk is pitching \u201cuniversal high income,\u201d not just basic income."
+ },
  "ytv:03Gb7jofr9E": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -18936,6 +18941,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "THURSDAY: Chicago Thanksgiving Day Parade on C-SPAN"
+ },
+ "ytv:Y1rloIF5t6Y": {
+  "first_seen": "2026-12-03T23:25:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Could AI hack your bank account | FT #shorts"
  },
  "ytv:Y2L_L5YwUdw": {
   "first_seen": "2026-11-24T22:50:25+00:00",
