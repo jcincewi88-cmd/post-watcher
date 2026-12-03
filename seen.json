@@ -1171,6 +1171,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=L4HXhlVf3-4"
    },
+   "RkIIFFaeoKg": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-03T18:40:41+00:00",
+    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=RkIIFFaeoKg"
+   },
    "geZa1mrhcIw": {
     "channel": "Fox Business",
     "next": "2026-12-03T18:50:23+00:00",
@@ -1208,10 +1215,17 @@
    },
    "sdm4cmq-QgY": {
     "channel": "Washington Post",
-    "next": "2026-12-03T18:30:38+00:00",
+    "next": "2026-12-03T18:50:41+00:00",
     "title": "\u2018I\u2019m a preacher, but your sins are not why we\u2019re here\u2019: Warnock says Huang shouldn\u2019t be Nvidia CEO",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=sdm4cmq-QgY"
+   },
+   "z-PwsuivUcI": {
+    "channel": "C-SPAN",
+    "next": "2026-12-03T18:40:41+00:00",
+    "title": "Sen. Warren Grilled Nvidia CEO Jensen Huang on his Communications with the U.S. Government",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=z-PwsuivUcI"
    }
   }
  },
@@ -12955,6 +12969,11 @@
   "source": "yt-transcripts",
   "title": "Bitcoin Is the Hedge Against a U.S. Default Nobody Sees Coming"
  },
+ "ytv:0joyjNh40Ig": {
+  "first_seen": "2026-12-03T18:30:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Rounds presses Huang on Nvidia's dealings with Megaspeed"
+ },
  "ytv:0qlJ4i9Ahpw": {
   "first_seen": "2026-11-30T18:45:32+00:00",
   "source": "yt-transcripts",
@@ -13389,6 +13408,11 @@
   "first_seen": "2026-12-01T01:30:35+00:00",
   "source": "yt-transcripts",
   "title": "Los Angeles Mayor gives update as city prepares for major storm, flash floods"
+ },
+ "ytv:3JokytnZlzg": {
+  "first_seen": "2026-12-03T18:30:41+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Transnational Gangs... Cannot Escape Accountability \" Aaron Pavlovic on Puerto Rican Gang - 12/3/26"
  },
  "ytv:3KcIOygy_Eo": {
   "first_seen": "2026-11-28T22:30:28+00:00",
@@ -17645,6 +17669,11 @@
   "source": "yt-transcripts",
   "title": "Is Van Hollen a progressive 2028 catch?"
  },
+ "ytv:RkIIFFaeoKg": {
+  "first_seen": "2026-12-03T18:30:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Market Hang (12:30\u20131:30 p.m. ET)"
+ },
  "ytv:Rka8paCMWWI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -18034,6 +18063,11 @@
   "first_seen": "2026-11-30T19:45:37+00:00",
   "source": "yt-transcripts",
   "title": "Does Ruthlessness Actually Work In Business?"
+ },
+ "ytv:UHQodFo1aU8": {
+  "first_seen": "2026-12-03T18:30:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Warner presses Huang on Trump's role in his reinstatement as Nvidia CEO"
  },
  "ytv:UJ5VO4JpOOI": {
   "first_seen": "2026-12-01T17:25:29+00:00",
@@ -23399,6 +23433,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Tucker and Megyn Kelly Speak Out on Russell Brand\u2019s Trial and Netflix\u2019s Smear Campaign"
+ },
+ "ytv:z-PwsuivUcI": {
+  "first_seen": "2026-12-03T18:30:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Warren Grilled Nvidia CEO Jensen Huang on his Communications with the U.S. Government"
  },
  "ytv:z0T-xAqwYf4": {
   "first_seen": "2026-11-25T20:10:30+00:00",
