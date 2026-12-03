@@ -1059,8 +1059,7 @@
    "yt-transcripts"
   ],
   "warned": [
-   "usmint",
-   "xai"
+   "usmint"
   ],
   "yt_channels": [
    "UC0p5jTq6Xx_DosDFxVXnWaQ",
@@ -1127,9 +1126,9 @@
    },
    "asYB9seQVvA": {
     "channel": "Guardian News",
-    "next": "2026-12-03T12:30:35+00:00",
+    "next": "2026-12-03T12:50:36+00:00",
     "title": "\u201cWe are confronting an El Ni\u00f1o of exceptional intensity\u201d says world meteorologist",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=asYB9seQVvA"
    }
   }
