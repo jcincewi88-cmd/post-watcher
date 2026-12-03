@@ -1131,6 +1131,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=CoH0t3eZEVI"
    },
+   "JxhL8UYc_Ac": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-03T01:05:29+00:00",
+    "title": "NSA Issues EMERGENCY on AI, Fears of ANOTHER Cyber Attack | Timcast IRL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=JxhL8UYc_Ac"
+   },
    "KNzNQCtbNXQ": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-03T01:05:37+00:00",
@@ -15833,6 +15840,11 @@
   "source": "yt-transcripts",
   "title": "What's with all the tech outages? | FT #shorts"
  },
+ "ytv:JToTdKTaE_Y": {
+  "first_seen": "2026-12-03T00:55:29+00:00",
+  "source": "yt-transcripts",
+  "title": "NEW: US court to allow firing squad execution of Fort Hood shooter"
+ },
  "ytv:JVOw8slGQmg": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -15897,6 +15909,11 @@
   "first_seen": "2026-11-24T22:05:27+00:00",
   "source": "yt-transcripts",
   "title": "Anthropic closes below its $83 IPO price less than a week later from its debut."
+ },
+ "ytv:JxhL8UYc_Ac": {
+  "first_seen": "2026-12-03T00:55:29+00:00",
+  "source": "yt-transcripts",
+  "title": "NSA Issues EMERGENCY on AI, Fears of ANOTHER Cyber Attack | Timcast IRL"
  },
  "ytv:Jy0vAQBGg44": {
   "first_seen": "2026-11-23T22:30:30+00:00",
