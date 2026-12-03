@@ -1116,15 +1116,7 @@
    "UCwWhs_6x42TyRM4Wstoq8HA",
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
-  "yt_pending": {
-   "z9jKAdAla_g": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-03T11:25:38+00:00",
-    "title": "US MILITARY OFFICIALS GIVE UPDATE ON GAZA",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=z9jKAdAla_g"
-   }
-  }
+  "yt_pending": {}
  },
  "http://karpathy.github.io/2015/11/14/ai/": {
   "first_seen": "2026-11-21T02:20:18+00:00",
