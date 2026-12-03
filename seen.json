@@ -1131,17 +1131,10 @@
    },
    "6Wim7-fUh4w": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-03T17:20:43+00:00",
+    "next": "2026-12-03T18:45:30+00:00",
     "title": "LIVE NOW: Nvidia CEO Jensen Huang testifies, Trump bill signing, National tree lighting ceremony",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=6Wim7-fUh4w"
-   },
-   "IXTlv2QDgfo": {
-    "channel": "Fox Business",
-    "next": "2026-12-03T17:20:37+00:00",
-    "title": "WATCH LIVE: DOJ announces federal charges tied to Los Mata Fathers gang",
     "tries": 4,
-    "url": "https://www.youtube.com/watch?v=IXTlv2QDgfo"
+    "url": "https://www.youtube.com/watch?v=6Wim7-fUh4w"
    },
    "KHXsEA4Pg18": {
     "channel": "C-SPAN",
@@ -15342,6 +15335,11 @@
   "first_seen": "2026-11-26T01:05:28+00:00",
   "source": "yt-transcripts",
   "title": "CIA and top US intel office BREACHED amid FBI probe#shorts"
+ },
+ "ytv:FXy0ziaoBN4": {
+  "first_seen": "2026-12-03T17:25:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Thomas Massie REVEALS Epstein Files Hidden By Trump"
  },
  "ytv:F_gpZUW-DYk": {
   "first_seen": "2026-11-24T01:35:19+00:00",
