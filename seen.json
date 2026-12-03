@@ -1159,9 +1159,9 @@
    },
    "KtVpt0gZhtg": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-03T18:20:29+00:00",
+    "next": "2026-12-03T23:40:38+00:00",
     "title": "LIVE: Nvidia CEO Jensen Huang testifies to the Senate Banking Committee on chip export controls",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=KtVpt0gZhtg"
    },
    "L4HXhlVf3-4": {
@@ -1205,6 +1205,13 @@
     "title": "Nvidia CEO Jensen Huang appears before US senate banking committee \u2013 watch live",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=qBqrG-gy0bc"
+   },
+   "sdm4cmq-QgY": {
+    "channel": "Washington Post",
+    "next": "2026-12-03T18:30:38+00:00",
+    "title": "\u2018I\u2019m a preacher, but your sins are not why we\u2019re here\u2019: Warnock says Huang shouldn\u2019t be Nvidia CEO",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=sdm4cmq-QgY"
    }
   }
  },
@@ -20173,6 +20180,11 @@
   "source": "yt-transcripts",
   "title": "'SEX SELLS': Trump BETS EVERYTHING On Jensen Return"
  },
+ "ytv:ffeQ-82vDyk": {
+  "first_seen": "2026-12-03T18:20:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Joe Rogan Experience #2591 - Derek, More Plates More Dates"
+ },
  "ytv:ffh7fdwfrWU": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -22332,6 +22344,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "you know what time it is"
+ },
+ "ytv:sdm4cmq-QgY": {
+  "first_seen": "2026-12-03T18:20:38+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018I\u2019m a preacher, but your sins are not why we\u2019re here\u2019: Warnock says Huang shouldn\u2019t be Nvidia CEO"
  },
  "ytv:si9ZF3OdWEo": {
   "first_seen": "2026-12-01T18:15:33+00:00",
