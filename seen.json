@@ -1173,10 +1173,17 @@
    },
    "RkIIFFaeoKg": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-03T18:40:41+00:00",
+    "next": "2026-12-03T19:05:23+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=RkIIFFaeoKg"
+   },
+   "_iOnMriN5Ao": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-03T18:55:23+00:00",
+    "title": "Chase Rice - Country Star Opens Up About the Childhood Abuse He Hid for 30 Years | SRS #362",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=_iOnMriN5Ao"
    },
    "geZa1mrhcIw": {
     "channel": "Fox Business",
@@ -1219,13 +1226,6 @@
     "title": "\u2018I\u2019m a preacher, but your sins are not why we\u2019re here\u2019: Warnock says Huang shouldn\u2019t be Nvidia CEO",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=sdm4cmq-QgY"
-   },
-   "z-PwsuivUcI": {
-    "channel": "C-SPAN",
-    "next": "2026-12-03T18:40:41+00:00",
-    "title": "Sen. Warren Grilled Nvidia CEO Jensen Huang on his Communications with the U.S. Government",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=z-PwsuivUcI"
    }
   }
  },
@@ -15254,6 +15254,11 @@
   "source": "yt-transcripts",
   "title": "Expert DISCLOSES what could TRIGGER Iranian military action"
  },
+ "ytv:Egx--3_coGk": {
+  "first_seen": "2026-12-03T18:45:23+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018Do you think Elvis is still alive?:\u2019 Sen. Kennedy questions Huang over affair"
+ },
  "ytv:Ei7ABj5tdMQ": {
   "first_seen": "2026-12-01T14:15:22+00:00",
   "source": "yt-transcripts",
@@ -19208,6 +19213,11 @@
   "first_seen": "2026-12-03T07:30:44+00:00",
   "source": "yt-transcripts",
   "title": "Will Kevin Warsh ruin Christmas? | FT #shorts"
+ },
+ "ytv:_iOnMriN5Ao": {
+  "first_seen": "2026-12-03T18:45:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Chase Rice - Country Star Opens Up About the Childhood Abuse He Hid for 30 Years | SRS #362"
  },
  "ytv:_k9l-Qx3YvY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
