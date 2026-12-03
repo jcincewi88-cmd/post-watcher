@@ -1168,9 +1168,9 @@
    },
    "xPZZ-MHQ6cg": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-03T03:10:46+00:00",
+    "next": "2026-12-03T08:35:30+00:00",
     "title": "happy spotify wrapped day",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=xPZZ-MHQ6cg"
    },
    "xWTJ2ZYqnuE": {
@@ -18329,6 +18329,11 @@
   "source": "yt-transcripts",
   "title": "This Exxon Refinery Is Pumping Record Amounts of Diesel"
  },
+ "ytv:YwLrnusk5i4": {
+  "first_seen": "2026-12-03T03:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Everything You Know About El Dorado Is Wrong \ud83e\udd2f"
+ },
  "ytv:Yx2lgDruVaI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -18993,6 +18998,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "The Crypto Market Could Stay Flat While These Coins Win"
+ },
+ "ytv:cHkVk4y0kR8": {
+  "first_seen": "2026-12-03T03:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Congress Grills Jensen Huang for 12 Hours & John Wayne\u2019s Name Stripped from Airport | The Daily Show"
  },
  "ytv:cIzPT8NBBn8": {
   "first_seen": "2026-11-27T20:30:51+00:00",
@@ -20038,6 +20048,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Economist Daniel Susskind on why teaching kids to code didn\u2019t future-proof their career prospects"
+ },
+ "ytv:izybegfhV5g": {
+  "first_seen": "2026-12-03T03:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "You\u2019re Not Pure Enough! #clubrandom #jimnorton"
  },
  "ytv:j1Mn2Siw7ho": {
   "first_seen": "2026-11-25T01:50:23+00:00",
