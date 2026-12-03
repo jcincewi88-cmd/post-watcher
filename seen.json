@@ -1143,13 +1143,6 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=6Wim7-fUh4w"
    },
-   "BixsIItWQaE": {
-    "channel": "Face the Nation",
-    "next": "2026-12-03T16:25:30+00:00",
-    "title": "Jensen Huang says he believes Nvidia chips were smuggled into China inside computers",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=BixsIItWQaE"
-   },
    "CK6WQKG7EME": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-03T16:40:37+00:00",
@@ -1222,9 +1215,9 @@
    },
    "qBqrG-gy0bc": {
     "channel": "Guardian News",
-    "next": "2026-12-03T16:25:30+00:00",
+    "next": "2026-12-03T17:45:35+00:00",
     "title": "Nvidia CEO Jensen Huang appears before US senate banking committee \u2013 watch live",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=qBqrG-gy0bc"
    }
   }
@@ -14294,6 +14287,11 @@
   "source": "yt-transcripts",
   "title": "Nelk Boys Predict the Future of Brand Risk vs UFC & Talk on the Victoria's Secret Show!"
  },
+ "ytv:8nqS5V-xIi8": {
+  "first_seen": "2026-12-03T16:25:35+00:00",
+  "source": "yt-transcripts",
+  "title": "\"We Need to Understand the Imminent Threat Right Now\" Sen. Tillis at Export Hearing - 12/03/26"
+ },
  "ytv:8rp9zvuMOeo": {
   "first_seen": "2026-12-02T20:10:25+00:00",
   "source": "yt-transcripts",
@@ -17379,6 +17377,11 @@
   "source": "yt-transcripts",
   "title": "Regime Change Portfolio \u26a0\ufe0f Darius Dale Warns of Exit Risk"
  },
+ "ytv:QzGJhVvCa5I": {
+  "first_seen": "2026-12-03T16:25:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Warner Questions Nvidia CEO Jensen Huang on President Trump's Influence Over his Reinstatement"
+ },
  "ytv:QzLKDL651yI": {
   "first_seen": "2026-11-25T17:20:53+00:00",
   "source": "yt-transcripts",
@@ -17668,6 +17671,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Don't Wait Until It's Too Late: Crucial Financial Lessons From 25 Experts"
+ },
+ "ytv:SqBqTyVgGfU": {
+  "first_seen": "2026-12-03T16:25:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Warren: \"Mr. Huang is not some bumbling fool\""
  },
  "ytv:SqIg5bzUVdU": {
   "first_seen": "2026-11-30T16:05:25+00:00",
@@ -18773,6 +18781,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Nate Silver: Why the Midterms Look Blue"
+ },
+ "ytv:ZLZaRoubRVw": {
+  "first_seen": "2026-12-03T16:25:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Nvidia CEO Jensen Huang tells Sen. Rounds about Megaspeed's \"no-sell\" categorization"
  },
  "ytv:ZLc10VTmzh4": {
   "first_seen": "2026-11-26T17:25:27+00:00",
@@ -20428,6 +20441,11 @@
   "first_seen": "2026-12-01T19:20:33+00:00",
   "source": "yt-transcripts",
   "title": "Chuck Schumer wins vote for Senate majority leader"
+ },
+ "ytv:ig8kC3QN4vw": {
+  "first_seen": "2026-12-03T16:25:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Nvidia CEO Jensen Huang sworn in before Senate testimony"
  },
  "ytv:iktoMYDQDMU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -23113,6 +23131,11 @@
   "first_seen": "2026-11-29T18:05:30+00:00",
   "source": "yt-transcripts",
   "title": "GOP Rep. Fitzpatrick predicts \"very, very dangerous place\" without international AI guardrails"
+ },
+ "ytv:ypf9q-3PfSI": {
+  "first_seen": "2026-12-03T16:25:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Al Green (D-TX) Introduces Resolution to Impeach President Trump."
  },
  "ytv:ys7q7sI8cHk": {
   "first_seen": "2026-11-25T01:50:23+00:00",
