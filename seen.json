@@ -1138,9 +1138,9 @@
    },
    "8rDEAGFZ7aM": {
     "channel": "Matt Walsh",
-    "next": "2026-12-03T20:30:32+00:00",
+    "next": "2026-12-03T20:50:38+00:00",
     "title": "The \"People\" Cancelling John Wayne Should Be Stripped of Citizenship & Deported | Ep. 1884",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=8rDEAGFZ7aM"
    },
    "GB4CpJ9ullg": {
@@ -1149,6 +1149,13 @@
     "title": "World\u2019s largest wildlife bridge opens in Los Angeles",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=GB4CpJ9ullg"
+   },
+   "IfnVAU_12Mk": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-03T20:40:38+00:00",
+    "title": "Trump signs American Affordability & Jobs Act",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=IfnVAU_12Mk"
    },
    "KtVpt0gZhtg": {
     "channel": "Yahoo Finance",
@@ -1173,9 +1180,9 @@
    },
    "Uq_dCRWdypA": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T20:25:40+00:00",
+    "next": "2026-12-03T21:10:38+00:00",
     "title": "FULL HEARING: NVIDIA CEO Jensen Huang Faces Senate Questions Over China Chip Scandal - 12/03/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=Uq_dCRWdypA"
    },
    "foMgCxG7isk": {
@@ -1199,18 +1206,11 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=huHlGgEVTfs"
    },
-   "mlm8r-wv_LE": {
-    "channel": "CoinDesk",
-    "next": "2026-12-03T20:25:34+00:00",
-    "title": "BTC Sell Pressure Is \u2018Gone,\u2019 Says Glassnode Co-Founder After NSA, Cloudflare Warnings",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=mlm8r-wv_LE"
-   },
    "n6rLW5i40nw": {
     "channel": "Fox Business",
-    "next": "2026-12-03T20:30:30+00:00",
+    "next": "2026-12-03T23:10:38+00:00",
     "title": "WATCH LIVE: Trump signs legislation at the Department of the Interior",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=n6rLW5i40nw"
    },
    "q6K6e7OeWkc": {
@@ -1222,9 +1222,9 @@
    },
    "qBqrG-gy0bc": {
     "channel": "Guardian News",
-    "next": "2026-12-03T20:25:39+00:00",
+    "next": "2026-12-04T01:50:38+00:00",
     "title": "Nvidia CEO Jensen Huang appears before US senate banking committee \u2013 watch live",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=qBqrG-gy0bc"
    },
    "v3ZS3YlD1sk": {
@@ -1233,13 +1233,6 @@
     "title": "President Trump Delivers Remarks, Dec. 3, 2026",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=v3ZS3YlD1sk"
-   },
-   "wQqiNPznis4": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T20:25:40+00:00",
-    "title": "FULL EVENT: AG Blanche Holds Presser on Massive Illegal CDL Crackdown - 12/03/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=wQqiNPznis4"
    }
   }
  },
@@ -16123,6 +16116,11 @@
   "source": "yt-transcripts",
   "title": "Can a Record Label Control an Artist?"
  },
+ "ytv:IfnVAU_12Mk": {
+  "first_seen": "2026-12-03T20:30:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump signs American Affordability & Jobs Act"
+ },
  "ytv:IgRwA8xcegs": {
   "first_seen": "2026-12-01T13:15:25+00:00",
   "source": "yt-transcripts",
@@ -17277,6 +17275,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Woodward says Trump is \u201cmuch worse than Nixon\u201d"
+ },
+ "ytv:P4px0DdAujI": {
+  "first_seen": "2026-12-03T20:30:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Senator Bernie Moreno presses Jensen Huang"
  },
  "ytv:P53rz9uzxos": {
   "first_seen": "2026-11-23T22:30:30+00:00",
