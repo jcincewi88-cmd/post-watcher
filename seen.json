@@ -1166,9 +1166,9 @@
    },
    "Uq_dCRWdypA": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T20:05:34+00:00",
+    "next": "2026-12-03T20:25:40+00:00",
     "title": "FULL HEARING: NVIDIA CEO Jensen Huang Faces Senate Questions Over China Chip Scandal - 12/03/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Uq_dCRWdypA"
    },
    "geZa1mrhcIw": {
@@ -1222,9 +1222,9 @@
    },
    "wQqiNPznis4": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T20:05:34+00:00",
+    "next": "2026-12-03T20:25:40+00:00",
     "title": "FULL EVENT: AG Blanche Holds Presser on Massive Illegal CDL Crackdown - 12/03/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=wQqiNPznis4"
    }
   }
@@ -20299,6 +20299,11 @@
   "source": "yt-transcripts",
   "title": "Lawmakers discuss party leadership and direction"
  },
+ "ytv:fcEbQHqAlW4": {
+  "first_seen": "2026-12-03T20:05:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Tucker Left Speechless (Democrats Exposed)"
+ },
  "ytv:fcNom_MzQDE": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -23493,6 +23498,11 @@
   "first_seen": "2026-11-24T18:15:37+00:00",
   "source": "yt-transcripts",
   "title": "Everybody just started taking Bitcoin as collateral."
+ },
+ "ytv:yJhsNUdVtWw": {
+  "first_seen": "2026-12-03T20:05:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Warren Buffett's Greatest SUPERPOWER"
  },
  "ytv:yMot-sqxCRI": {
   "first_seen": "2026-11-26T21:15:43+00:00",
