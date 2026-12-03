@@ -1116,7 +1116,15 @@
    "UCwWhs_6x42TyRM4Wstoq8HA",
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
-  "yt_pending": {}
+  "yt_pending": {
+   "z9jKAdAla_g": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-03T11:25:38+00:00",
+    "title": "US MILITARY OFFICIALS GIVE UPDATE ON GAZA",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=z9jKAdAla_g"
+   }
+  }
  },
  "http://karpathy.github.io/2015/11/14/ai/": {
   "first_seen": "2026-11-21T02:20:18+00:00",
@@ -18058,6 +18066,11 @@
   "source": "yt-transcripts",
   "title": "4 surprising foods that cause bloating \u2014 and no, it\u2019s not just beans"
  },
+ "ytv:XCtwxuh7N-g": {
+  "first_seen": "2026-12-03T11:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "'AMERICAN CAPITALISM': Warren Buffett's legacy lives on"
+ },
  "ytv:XI5HoAj7ELM": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -22707,6 +22720,11 @@
   "first_seen": "2026-11-25T17:20:53+00:00",
   "source": "yt-transcripts",
   "title": "I\u2019m A Google Worker Making $323K/Year \u2013 But Living On A Minimum-Wage Budget"
+ },
+ "ytv:z9jKAdAla_g": {
+  "first_seen": "2026-12-03T11:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "US MILITARY OFFICIALS GIVE UPDATE ON GAZA"
  },
  "ytv:zFXxGsHd5eE": {
   "first_seen": "2026-11-25T01:50:23+00:00",
