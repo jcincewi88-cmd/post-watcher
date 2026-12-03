@@ -1178,6 +1178,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=Uq_dCRWdypA"
    },
+   "foMgCxG7isk": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-03T20:35:21+00:00",
+    "title": "President Trump Officially Signs Historic Bipartisan American Affordability and Jobs Act - 12/03/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=foMgCxG7isk"
+   },
    "geZa1mrhcIw": {
     "channel": "Fox Business",
     "next": "2026-12-04T00:10:40+00:00",
@@ -20371,6 +20378,11 @@
   "source": "yt-transcripts",
   "title": "Q&A Andrea Mitchell, NBC Chief Washington Correspondent"
  },
+ "ytv:foMgCxG7isk": {
+  "first_seen": "2026-12-03T20:25:21+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Officially Signs Historic Bipartisan American Affordability and Jobs Act - 12/03/26"
+ },
  "ytv:fpH9_JW3X6o": {
   "first_seen": "2026-12-03T18:00:52+00:00",
   "source": "yt-transcripts",
@@ -20705,6 +20717,11 @@
   "first_seen": "2026-12-03T19:10:30+00:00",
   "source": "yt-transcripts",
   "title": "\"We Need No More Members...\" Director Joe Abraham on Victims of Immigration Crime - 12/03/26"
+ },
+ "ytv:i5jigKSrNAs": {
+  "first_seen": "2026-12-03T20:25:21+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump on Democrats Being Scared of a Strong American Economy - 12/03/26"
  },
  "ytv:i5xL4EgIWYU": {
   "first_seen": "2026-11-25T21:10:27+00:00",
