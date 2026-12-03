@@ -1138,9 +1138,9 @@
    },
    "GB4CpJ9ullg": {
     "channel": "Guardian News",
-    "next": "2026-12-03T18:25:23+00:00",
+    "next": "2026-12-03T18:45:29+00:00",
     "title": "World\u2019s largest wildlife bridge opens in Los Angeles",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=GB4CpJ9ullg"
    },
    "KHXsEA4Pg18": {
@@ -1152,9 +1152,9 @@
    },
    "KYJ-qBdLrrM": {
     "channel": "C-SPAN",
-    "next": "2026-12-03T18:20:52+00:00",
+    "next": "2026-12-03T19:05:29+00:00",
     "title": "Sen. Gallego Questions Nvidia CEO Jensen Huang on Alice Huang's Alleged Ties to China",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=KYJ-qBdLrrM"
    },
    "KtVpt0gZhtg": {
@@ -1187,9 +1187,9 @@
    },
    "n6rLW5i40nw": {
     "channel": "Fox Business",
-    "next": "2026-12-03T18:20:52+00:00",
+    "next": "2026-12-03T19:05:29+00:00",
     "title": "WATCH LIVE: Trump signs legislation at the Department of the Interior",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=n6rLW5i40nw"
    },
    "q6K6e7OeWkc": {
@@ -12119,6 +12119,11 @@
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "sec-speech",
   "title": "Remarks at the Practicing Law Institute\u2019s 58th Annual Institute on Securities Regulation"
+ },
+ "https://www.sec.gov/newsroom/speeches-statements/uyeda-remarks-investor-advisory-committee-meeting-120326": {
+  "first_seen": "2026-12-03T18:25:29+00:00",
+  "source": "sec-speech",
+  "title": "Remarks at the Investor Advisory Committee Meeting"
  },
  "https://www.sec.gov/newsroom/speeches-statements/uyeda-remarks-sbcfac-102726": {
   "first_seen": "2026-11-20T20:33:39+00:00",
