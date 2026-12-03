@@ -1171,13 +1171,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=L4HXhlVf3-4"
    },
-   "ZKoOfLD6avk": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T18:15:24+00:00",
-    "title": "Massive Indictment of Members of the LMF Gang Operating in Indianapolis Announced - 12/03/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=ZKoOfLD6avk"
-   },
    "geZa1mrhcIw": {
     "channel": "Fox Business",
     "next": "2026-12-03T18:50:23+00:00",
@@ -13600,6 +13593,11 @@
   "source": "yt-transcripts",
   "title": "NEAR's Illia Polosukhin Makes the Case for Privacy as AI Agents Take Over Trading"
  },
+ "ytv:4arwI3vyjyM": {
+  "first_seen": "2026-12-03T18:18:16+00:00",
+  "source": "yt-transcripts",
+  "title": "Bill Gates: \"I would definitely slow things down\" | The Economist"
+ },
  "ytv:4bwpYsV9z1E": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -18219,6 +18217,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Raoul Pal: My Final Warning To Crypto Investors in 2027"
+ },
+ "ytv:VT_3o-Xr41Q": {
+  "first_seen": "2026-12-03T18:18:16+00:00",
+  "source": "yt-transcripts",
+  "title": "Huang grilled by Senator Kennedy: Do you think Elvis is still alive?"
  },
  "ytv:VViENaakj-4": {
   "first_seen": "2026-12-02T18:35:29+00:00",
