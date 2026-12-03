@@ -1143,6 +1143,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=6Wim7-fUh4w"
    },
+   "BixsIItWQaE": {
+    "channel": "Face the Nation",
+    "next": "2026-12-03T16:25:30+00:00",
+    "title": "Jensen Huang says he believes Nvidia chips were smuggled into China inside computers",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=BixsIItWQaE"
+   },
    "CK6WQKG7EME": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-03T16:40:37+00:00",
@@ -1152,9 +1159,9 @@
    },
    "CcvNbvYAPZc": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T16:15:22+00:00",
+    "next": "2026-12-03T16:35:30+00:00",
     "title": "\"You Have Proven Over & Over You Cannot Be Trusted\" Sen. Reed on Jensen Huang - 12/03/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=CcvNbvYAPZc"
    },
    "IXTlv2QDgfo": {
@@ -1358,6 +1365,11 @@
   "first_seen": "2026-12-01T10:10:26+00:00",
   "source": "nvidia",
   "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit"
+ },
+ "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/": {
+  "first_seen": "2026-12-03T16:15:30+00:00",
+  "source": "nvidia",
+  "title": "NVIDIA\u2019s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench"
  },
  "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/": {
   "first_seen": "2026-12-01T22:30:42+00:00",
@@ -11114,6 +11126,11 @@
   "source": "anthropic",
   "title": "Harness design long running apps"
  },
+ "https://www.anthropic.com/research/honeytokens": {
+  "first_seen": "2026-12-03T16:15:30+00:00",
+  "source": "anthropic",
+  "title": "Containing AI agents with honeytokens"
+ },
  "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic": {
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "anthropic",
@@ -14678,6 +14695,11 @@
   "first_seen": "2026-11-25T01:05:28+00:00",
   "source": "yt-transcripts",
   "title": "Bernie Sanders Is an Anti-Semite?"
+ },
+ "ytv:BixsIItWQaE": {
+  "first_seen": "2026-12-03T16:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Jensen Huang says he believes Nvidia chips were smuggled into China inside computers"
  },
  "ytv:Bj0R67ONlVU": {
   "first_seen": "2026-11-28T21:05:29+00:00",
@@ -21369,6 +21391,11 @@
   "source": "yt-transcripts",
   "title": "photoshoot bts \ud83d\udcf8 phoebe bridgers!!!"
  },
+ "ytv:oc7tOtEePuY": {
+  "first_seen": "2026-12-03T16:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "How honey producers use technology to blend, track, and bottle raw #honey. #tech #bees #aiinaction"
+ },
  "ytv:och7L1SzIyI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -22583,6 +22610,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "LIVE: California earthquake, NYC Thanksgiving parade, holiday weekend weather, more top stories"
+ },
+ "ytv:vsdZ31BEIow": {
+  "first_seen": "2026-12-03T16:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "CCTV shows the moment Russia strikes shopping centre in Ukraine"
  },
  "ytv:vuBqQP5PeEk": {
   "first_seen": "2026-12-01T09:45:28+00:00",
