@@ -1129,6 +1129,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=-otDxy1BSEY"
    },
+   "-ozHGowePQE": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-03T15:30:34+00:00",
+    "title": "Jensen Huang prepares to testify before the Senate Banking Committee",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=-ozHGowePQE"
+   },
    "0NkCaLn4xkM": {
     "channel": "Yahoo Finance",
     "next": "2026-12-03T15:50:37+00:00",
@@ -12741,6 +12748,11 @@
   "source": "yt-transcripts",
   "title": "Thief steals $4000 worth of Christmas trees from Boy Scouts"
  },
+ "ytv:-ozHGowePQE": {
+  "first_seen": "2026-12-03T15:20:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Jensen Huang prepares to testify before the Senate Banking Committee"
+ },
  "ytv:-pASejKU7Ww": {
   "first_seen": "2026-12-03T05:00:39+00:00",
   "source": "yt-transcripts",
@@ -21260,6 +21272,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Could Ro Khanna be America\u2019s next president?"
+ },
+ "ytv:olqNrDw587E": {
+  "first_seen": "2026-12-03T15:20:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Bill Gates: Elon Musk\u2019s \u201czero deaths\u201d claim is \u201ca horrendous lie\u201d | The Economist"
  },
  "ytv:om0tPjtAbto": {
   "first_seen": "2026-11-28T18:05:28+00:00",
