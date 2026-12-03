@@ -1126,16 +1126,16 @@
    },
    "MjsCBM9PZ4s": {
     "channel": "Washington Post",
-    "next": "2026-12-03T01:45:32+00:00",
+    "next": "2026-12-03T02:10:33+00:00",
     "title": "UNESCO recognizes \u2018Jerusalem sesame bread\u2019 as Palestinian cultural heritage",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=MjsCBM9PZ4s"
    },
    "OIGTH63VPMg": {
     "channel": "Tucker Carlson",
-    "next": "2026-12-03T01:45:32+00:00",
+    "next": "2026-12-03T02:10:33+00:00",
     "title": "BREAKING: Christian Churches Burned in Israeli Terror Attack as American Leaders Sit and Watch",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=OIGTH63VPMg"
    },
    "YtHawqI57_w": {
@@ -1175,9 +1175,9 @@
    },
    "pE8tGn85zWE": {
     "channel": "Guardian News",
-    "next": "2026-12-03T01:50:30+00:00",
+    "next": "2026-12-03T07:10:33+00:00",
     "title": "Dashcam shows moment explosive projectile hits downtown Kyiv",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=pE8tGn85zWE"
    },
    "uoaWZOC63Kw": {
@@ -20900,6 +20900,11 @@
   "source": "yt-transcripts",
   "title": "\u2018WE CAN\u2019T JUST EXPECT CONSUMERS TO COME TO US\u2019: Top retail CEO unveils Amazon, Ulta push #shorts"
  },
+ "ytv:oZQ1DHcxlwQ": {
+  "first_seen": "2026-12-03T01:50:33+00:00",
+  "source": "yt-transcripts",
+  "title": "US court allows execution of Fort Hood shooter"
+ },
  "ytv:o_JPArsiRgc": {
   "first_seen": "2026-12-02T18:20:33+00:00",
   "source": "yt-transcripts",
@@ -22499,6 +22504,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Essentials: Cold & Heat Exposure for Metabolic Health | Dr. Susanna S\u00f8berg"
+ },
+ "ytv:yZ6h1CTY7V0": {
+  "first_seen": "2026-12-03T01:50:33+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018LONG-TERM HOLDINGS\u2019: Strategist revisits Buffett\u2019s investing playbook"
  },
  "ytv:yawHhhUA0Hk": {
   "first_seen": "2026-11-23T22:30:30+00:00",
