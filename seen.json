@@ -1171,18 +1171,11 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=RkIIFFaeoKg"
    },
-   "T8ztNGTZXr4": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T21:05:37+00:00",
-    "title": "FULL EVENT: President Signs Massive Economic Bill at Department of the Interior - 12/03/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=T8ztNGTZXr4"
-   },
    "UMonepWam8U": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T21:05:37+00:00",
+    "next": "2026-12-03T21:50:28+00:00",
     "title": "WATCH: The Alec Lace Show | Guests: Sen. Eric Schmitt, Jack Brewer & Kimberly Fletcher - 12/3/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=UMonepWam8U"
    },
    "Uq_dCRWdypA": {
@@ -1205,6 +1198,13 @@
     "title": "Watch Live: Nvidia CEO Jensen Huang testifies before Senate Banking Committee",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=huHlGgEVTfs"
+   },
+   "lJXlxn4A_xo": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-03T21:20:28+00:00",
+    "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=lJXlxn4A_xo"
    },
    "n6rLW5i40nw": {
     "channel": "Fox Business",
@@ -14801,6 +14801,11 @@
   "source": "yt-transcripts",
   "title": "Jackie DeAngelis: The MAHA movement is SHINING a light on this"
  },
+ "ytv:BGl1tG0G9C8": {
+  "first_seen": "2026-12-03T21:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "The Richest Pastor in America?! \ud83d\ude33"
+ },
  "ytv:BIeLB5Xc61U": {
   "first_seen": "2026-12-01T01:20:31+00:00",
   "source": "yt-transcripts",
@@ -17205,6 +17210,11 @@
   "first_seen": "2026-12-02T15:00:41+00:00",
   "source": "yt-transcripts",
   "title": "NJ shooting: officer, 2 children killed"
+ },
+ "ytv:OoxyJyKnkd4": {
+  "first_seen": "2026-12-03T21:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "How Five Iron Golf Is Making Millions From the Global Golf Boom"
  },
  "ytv:OrKVJX0DhWk": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -19891,6 +19901,11 @@
   "source": "yt-transcripts",
   "title": "NVIDIA CEO Huang & Senator Hagerty Have a Heated Back-and-Forth at Hearing - 12/03/26"
  },
+ "ytv:d24KbJ-RIeA": {
+  "first_seen": "2026-12-03T21:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cGROW a F***ING PAIR!\u201d Tommy Vietor vs Dave Smith & Andrew Wilson + Ron Perlman Uncensored!"
+ },
  "ytv:d5KGw1LSEbA": {
   "first_seen": "2026-11-25T22:40:29+00:00",
   "source": "yt-transcripts",
@@ -21355,6 +21370,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Piers Morgan Grills Doron Spielman Over Israel-Gaza 'Hypocrisy'"
+ },
+ "ytv:lJXlxn4A_xo": {
+  "first_seen": "2026-12-03T21:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)"
  },
  "ytv:lKLwR5FYBnY": {
   "first_seen": "2026-11-26T01:45:30+00:00",
