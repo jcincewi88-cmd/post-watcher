@@ -1194,9 +1194,9 @@
    },
    "lJXlxn4A_xo": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-03T21:20:28+00:00",
+    "next": "2026-12-03T21:40:47+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=lJXlxn4A_xo"
    },
    "n6rLW5i40nw": {
@@ -16743,6 +16743,11 @@
   "first_seen": "2026-11-30T18:20:36+00:00",
   "source": "yt-transcripts",
   "title": "Toriavision with Toria Brooke EP: 019 Ms. United States Michelle Myers"
+ },
+ "ytv:Lu5KR0cFC8M": {
+  "first_seen": "2026-12-03T21:20:47+00:00",
+  "source": "yt-transcripts",
+  "title": "CA earthquakes: 4.0 & 2.5 quakes strike"
  },
  "ytv:LwNpXcHfhDI": {
   "first_seen": "2026-11-30T15:05:29+00:00",
