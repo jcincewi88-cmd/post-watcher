@@ -1136,13 +1136,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=0NkCaLn4xkM"
    },
-   "1IxNj0HqNco": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-03T16:45:36+00:00",
-    "title": "\"Cheated on Their Spouses Like a Rabbit on Spring Break\" Sen. Kennedy on Jensen Huang - 12/03/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=1IxNj0HqNco"
-   },
    "6Wim7-fUh4w": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-03T17:20:43+00:00",
@@ -1201,9 +1194,9 @@
    },
    "q6K6e7OeWkc": {
     "channel": "C-SPAN",
-    "next": "2026-12-03T16:50:23+00:00",
+    "next": "2026-12-03T18:10:32+00:00",
     "title": "Jensen Huang enters Senate hearing room",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=q6K6e7OeWkc"
    },
    "qBqrG-gy0bc": {
@@ -14595,6 +14588,11 @@
   "source": "yt-transcripts",
   "title": "Sen. Kennedy Says He'll Vote to Subpoena Secretary Howard Lutnick"
  },
+ "ytv:B7WuCG27Nm0": {
+  "first_seen": "2026-12-03T16:50:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Warren grills Nvidia CEO Jensen Huang"
+ },
  "ytv:BBPRDOg1IOk": {
   "first_seen": "2026-11-30T12:05:21+00:00",
   "source": "yt-transcripts",
@@ -18849,6 +18847,11 @@
   "first_seen": "2026-12-02T00:20:29+00:00",
   "source": "yt-transcripts",
   "title": "Warren Buffett dies at 96"
+ },
+ "ytv:Zb_g0YRAh0A": {
+  "first_seen": "2026-12-03T16:50:32+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Do you think Elvis is still alive?!?\""
  },
  "ytv:ZbtLIpNxEmU": {
   "first_seen": "2026-11-25T00:55:26+00:00",
