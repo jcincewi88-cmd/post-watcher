@@ -1136,6 +1136,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=6Wim7-fUh4w"
    },
+   "F9Z7Zsn9p2g": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-03T19:55:34+00:00",
+    "title": "\"We Need People... To Speak the Truth\" AG Blanche Calls Out Democrat Politicians - 12/03/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=F9Z7Zsn9p2g"
+   },
    "GB4CpJ9ullg": {
     "channel": "Guardian News",
     "next": "2026-12-03T20:55:32+00:00",
@@ -1159,9 +1166,9 @@
    },
    "RkIIFFaeoKg": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-03T19:45:28+00:00",
+    "next": "2026-12-03T21:05:34+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=RkIIFFaeoKg"
    },
    "geZa1mrhcIw": {
@@ -1173,16 +1180,16 @@
    },
    "huHlGgEVTfs": {
     "channel": "Face the Nation",
-    "next": "2026-12-03T19:40:36+00:00",
+    "next": "2026-12-04T01:05:34+00:00",
     "title": "Watch Live: Nvidia CEO Jensen Huang testifies before Senate Banking Committee",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=huHlGgEVTfs"
    },
    "mlm8r-wv_LE": {
     "channel": "CoinDesk",
-    "next": "2026-12-03T19:45:31+00:00",
+    "next": "2026-12-03T20:25:34+00:00",
     "title": "BTC Sell Pressure Is \u2018Gone,\u2019 Says Glassnode Co-Founder After NSA, Cloudflare Warnings",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=mlm8r-wv_LE"
    },
    "n6rLW5i40nw": {
@@ -15365,6 +15372,11 @@
   "source": "yt-transcripts",
   "title": "President Trump Signs Executive Orders, Nov. 26, 2026"
  },
+ "ytv:F9Z7Zsn9p2g": {
+  "first_seen": "2026-12-03T19:45:34+00:00",
+  "source": "yt-transcripts",
+  "title": "\"We Need People... To Speak the Truth\" AG Blanche Calls Out Democrat Politicians - 12/03/26"
+ },
  "ytv:FG1bRbdxUXM": {
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
@@ -23064,6 +23076,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Bitcoin, AI & $40 Trillion in Debt: What Happens Next?"
+ },
+ "ytv:wPne3VZ4xMM": {
+  "first_seen": "2026-12-03T19:45:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Every Parent NEEDS to Hear This"
  },
  "ytv:wQsDY_0uhPY": {
   "first_seen": "2026-12-03T19:15:31+00:00",
