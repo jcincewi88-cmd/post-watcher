@@ -1136,6 +1136,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=0NkCaLn4xkM"
    },
+   "IXTlv2QDgfo": {
+    "channel": "Fox Business",
+    "next": "2026-12-03T14:50:34+00:00",
+    "title": "WATCH LIVE: DOJ announces federal charges tied to Los Mata Fathers gang",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=IXTlv2QDgfo"
+   },
    "KHXsEA4Pg18": {
     "channel": "C-SPAN",
     "next": "2026-12-03T14:40:36+00:00",
@@ -15737,6 +15744,11 @@
   "source": "yt-transcripts",
   "title": "Who\u2019s behind this?"
  },
+ "ytv:IXTlv2QDgfo": {
+  "first_seen": "2026-12-03T14:40:34+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: DOJ announces federal charges tied to Los Mata Fathers gang"
+ },
  "ytv:IYDxliBpaQ0": {
   "first_seen": "2026-12-01T19:00:47+00:00",
   "source": "yt-transcripts",
@@ -16551,6 +16563,11 @@
   "first_seen": "2026-12-03T08:40:26+00:00",
   "source": "yt-transcripts",
   "title": "US trade rep explains Trump admin's NEWLY proposed TARIFFS"
+ },
+ "ytv:NFQPjQfUDn0": {
+  "first_seen": "2026-12-03T14:40:34+00:00",
+  "source": "yt-transcripts",
+  "title": "The $3K Blockbuster That Upended Watchmaking\u2019s Boldest Brand"
  },
  "ytv:NHatwv5jWGs": {
   "first_seen": "2026-11-24T01:35:19+00:00",
