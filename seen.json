@@ -1199,13 +1199,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=huHlGgEVTfs"
    },
-   "lJXlxn4A_xo": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-03T23:45:52+00:00",
-    "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=lJXlxn4A_xo"
-   },
    "q6K6e7OeWkc": {
     "channel": "C-SPAN",
     "next": "2026-12-04T02:15:30+00:00",
@@ -16819,6 +16812,11 @@
   "source": "yt-transcripts",
   "title": "'DANGEROUS AND URGENT': Professor details TOXIC danger behind planned army explosion"
  },
+ "ytv:M1yVmYLFZ8o": {
+  "first_seen": "2026-12-03T23:50:32+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018THESE GUYS ARE NUTS\u2019: Gen. Keith Kellogg issues stark warning over Iranian leadership"
+ },
  "ytv:M3deiwjpDJo": {
   "first_seen": "2026-12-01T17:05:31+00:00",
   "source": "yt-transcripts",
@@ -17873,6 +17871,11 @@
   "first_seen": "2026-12-02T22:10:32+00:00",
   "source": "yt-transcripts",
   "title": "The REAL Impact of AI According To Hollywood Movie Producer"
+ },
+ "ytv:RpfiXI48izs": {
+  "first_seen": "2026-12-03T23:50:32+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump and First Lady Melania Trump Light National Christmas Tree"
  },
  "ytv:Rw7y3hgSH50": {
   "first_seen": "2026-11-25T01:50:23+00:00",
