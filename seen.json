@@ -1129,13 +1129,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=-otDxy1BSEY"
    },
-   "3nDszmdFoK8": {
-    "channel": "Paul Barron Network",
-    "next": "2026-12-03T20:00:25+00:00",
-    "title": "Crypto Doomsday\ud83d\udea8@TimWarrenTrades Technical Analysis\ud83d\udd25",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=3nDszmdFoK8"
-   },
    "6Wim7-fUh4w": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-03T21:30:40+00:00",
@@ -22670,6 +22663,11 @@
   "first_seen": "2026-12-02T12:10:24+00:00",
   "source": "yt-transcripts",
   "title": "Rubio takes questions from reporters following NATO discussions on Ukraine"
+ },
+ "ytv:tcarMj686mY": {
+  "first_seen": "2026-12-03T20:00:46+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Tells Stories of America's Greatest Engineering Achievements - 12/03/26"
  },
  "ytv:th4wfMJ4YUo": {
   "first_seen": "2026-11-24T15:50:37+00:00",
