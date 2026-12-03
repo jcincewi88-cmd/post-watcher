@@ -1124,9 +1124,9 @@
   "yt_pending": {
    "-otDxy1BSEY": {
     "channel": "Washington Post",
-    "next": "2026-12-03T14:15:22+00:00",
+    "next": "2026-12-03T14:55:35+00:00",
     "title": "Thief steals $4000 worth of Christmas trees from Boy Scouts",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=-otDxy1BSEY"
    },
    "KHXsEA4Pg18": {
@@ -1138,9 +1138,9 @@
    },
    "KtVpt0gZhtg": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-03T14:10:38+00:00",
+    "next": "2026-12-03T15:35:35+00:00",
     "title": "LIVE: Nvidia CEO Jensen Huang testifies to the Senate Banking Committee on chip export controls",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=KtVpt0gZhtg"
    },
    "L4HXhlVf3-4": {
@@ -1159,9 +1159,9 @@
    },
    "y5hnTCW2JRw": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-03T14:15:22+00:00",
+    "next": "2026-12-03T14:55:35+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=y5hnTCW2JRw"
    }
   }
@@ -21071,6 +21071,11 @@
   "source": "yt-transcripts",
   "title": "Ukraine strikes Russian warship near Libya"
  },
+ "ytv:oITeM4F3XIE": {
+  "first_seen": "2026-12-03T14:15:35+00:00",
+  "source": "yt-transcripts",
+  "title": "NSA Issues URGENT Warning About AI, It's Getting SERIOUS"
+ },
  "ytv:oPbrUELfZ5s": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -22040,6 +22045,11 @@
   "first_seen": "2026-11-27T20:35:46+00:00",
   "source": "yt-transcripts",
   "title": "This Chicago-inspired pizzeria fills up quickly. It\u2019s worthy of the hype."
+ },
+ "ytv:uT8RlfJKEYY": {
+  "first_seen": "2026-12-03T14:15:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Companies are 'ILL-EQUIPPED' knowing who to export to, rep warns"
  },
  "ytv:uTKjzflmvYw": {
   "first_seen": "2026-12-01T18:20:33+00:00",
