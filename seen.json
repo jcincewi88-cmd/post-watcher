@@ -1222,9 +1222,9 @@
    },
    "tAbE97YfOjE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-03T22:10:32+00:00",
+    "next": "2026-12-03T22:30:32+00:00",
     "title": "saturday!!!",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=tAbE97YfOjE"
    }
   }
@@ -18319,6 +18319,11 @@
   "source": "yt-transcripts",
   "title": "The Diseases That Ended Entire Civilizations \ud83d\ude28"
  },
+ "ytv:UkOZYM5RzSQ": {
+  "first_seen": "2026-12-03T22:10:32+00:00",
+  "source": "yt-transcripts",
+  "title": "MASSIE: I DON'T THINK EPSTEIN KILLED HIMSELF"
+ },
  "ytv:UlEXOB6pPjc": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -20438,6 +20443,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "Lawmakers discuss party leadership and direction"
+ },
+ "ytv:fYGTw9yeMSg": {
+  "first_seen": "2026-12-03T22:10:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Former CIA Intelligence Officer REJECTS Nvidia 'Chinese Spy' Alice Huang Claims"
  },
  "ytv:fcEbQHqAlW4": {
   "first_seen": "2026-12-03T20:05:40+00:00",
