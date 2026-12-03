@@ -1166,9 +1166,9 @@
    },
    "KtVpt0gZhtg": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-03T15:35:35+00:00",
+    "next": "2026-12-03T18:20:29+00:00",
     "title": "LIVE: Nvidia CEO Jensen Huang testifies to the Senate Banking Committee on chip export controls",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=KtVpt0gZhtg"
    },
    "L4HXhlVf3-4": {
@@ -1194,10 +1194,17 @@
    },
    "huHlGgEVTfs": {
     "channel": "Face the Nation",
-    "next": "2026-12-03T15:35:30+00:00",
+    "next": "2026-12-03T17:00:29+00:00",
     "title": "Watch Live: Nvidia CEO Jensen Huang testifies before Senate Banking Committee",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=huHlGgEVTfs"
+   },
+   "pOccDD4koC8": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-03T15:50:29+00:00",
+    "title": "\"NVIDIA Has Not Sold Restricted Chips... Being Diverted to China\" Jensen Huang Testifies - 12/03/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=pOccDD4koC8"
    },
    "q6K6e7OeWkc": {
     "channel": "C-SPAN",
@@ -21386,6 +21393,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Breaking the Codependency Cycle | Dr. Anna Lembke"
+ },
+ "ytv:pOccDD4koC8": {
+  "first_seen": "2026-12-03T15:40:29+00:00",
+  "source": "yt-transcripts",
+  "title": "\"NVIDIA Has Not Sold Restricted Chips... Being Diverted to China\" Jensen Huang Testifies - 12/03/26"
  },
  "ytv:pP3O7EMt6Cs": {
   "first_seen": "2026-12-02T19:45:37+00:00",
