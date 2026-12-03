@@ -1136,6 +1136,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=6Wim7-fUh4w"
    },
+   "8rDEAGFZ7aM": {
+    "channel": "Matt Walsh",
+    "next": "2026-12-03T20:30:32+00:00",
+    "title": "The \"People\" Cancelling John Wayne Should Be Stripped of Citizenship & Deported | Ep. 1884",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=8rDEAGFZ7aM"
+   },
    "GB4CpJ9ullg": {
     "channel": "Guardian News",
     "next": "2026-12-03T20:55:32+00:00",
@@ -1215,9 +1222,9 @@
    },
    "v3ZS3YlD1sk": {
     "channel": "The White House",
-    "next": "2026-12-03T20:15:32+00:00",
+    "next": "2026-12-03T21:40:32+00:00",
     "title": "President Trump Delivers Remarks, Dec. 3, 2026",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=v3ZS3YlD1sk"
    },
    "wQqiNPznis4": {
@@ -12099,6 +12106,11 @@
   "source": "sec-speech",
   "title": "Remarks at the Stanford University Private Capital Roundtable"
  },
+ "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326": {
+  "first_seen": "2026-12-03T20:20:32+00:00",
+  "source": "sec-speech",
+  "title": "Responsible Use of Super Intelligence in Financial Reporting: The Guiding Principles Still Hold"
+ },
  "https://www.sec.gov/newsroom/speeches-statements/remarks-selway-sta-annual-conference-2026-102926": {
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "sec-speech",
@@ -14423,6 +14435,11 @@
   "first_seen": "2026-12-03T16:25:35+00:00",
   "source": "yt-transcripts",
   "title": "\"We Need to Understand the Imminent Threat Right Now\" Sen. Tillis at Export Hearing - 12/03/26"
+ },
+ "ytv:8rDEAGFZ7aM": {
+  "first_seen": "2026-12-03T20:20:32+00:00",
+  "source": "yt-transcripts",
+  "title": "The \"People\" Cancelling John Wayne Should Be Stripped of Citizenship & Deported | Ep. 1884"
  },
  "ytv:8rp9zvuMOeo": {
   "first_seen": "2026-12-02T20:10:25+00:00",
@@ -18573,6 +18590,11 @@
   "first_seen": "2026-11-29T20:05:22+00:00",
   "source": "yt-transcripts",
   "title": "Jimmy Buffett Scribbled This On a Napkin & Became a Billionaire."
+ },
+ "ytv:X2sc1wL6E4o": {
+  "first_seen": "2026-12-03T20:20:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Washington has been talking about permitting reform for decades. POTUS got it done."
  },
  "ytv:X7HaegPAusg": {
   "first_seen": "2026-11-24T17:35:23+00:00",
