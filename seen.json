@@ -1164,6 +1164,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=L4HXhlVf3-4"
    },
+   "ZKoOfLD6avk": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-03T18:15:24+00:00",
+    "title": "Massive Indictment of Members of the LMF Gang Operating in Indianapolis Announced - 12/03/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ZKoOfLD6avk"
+   },
    "geZa1mrhcIw": {
     "channel": "Fox Business",
     "next": "2026-12-03T18:50:23+00:00",
@@ -5087,6 +5094,11 @@
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
   "title": "How we detect frontier model misalignment"
+ },
+ "https://openai.com/index/how-we-measure-alignment": {
+  "first_seen": "2026-12-03T18:05:24+00:00",
+  "source": "openai-all",
+  "title": "How we measure alignment Safety and Alignment Dec 3, 2026"
  },
  "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment": {
   "first_seen": "2026-11-23T21:45:23+00:00",
@@ -14178,6 +14190,11 @@
   "source": "yt-transcripts",
   "title": "GETTING THE DEAL DONE\u2019: Benny Johnson defends Trump\u2019s bipartisan approach #trump #shorts #politics"
  },
+ "ytv:8G0FY_0XAqM": {
+  "first_seen": "2026-12-03T18:05:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Senator Warren presses Jensen Huang on chips."
+ },
  "ytv:8H1rJipdyFE": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -17908,6 +17925,11 @@
   "source": "yt-transcripts",
   "title": "Congress passes bill to release more Epstein files"
  },
+ "ytv:TkfltUyvOA0": {
+  "first_seen": "2026-12-03T18:05:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin just broke something"
+ },
  "ytv:ToFyQz7QgOk": {
   "first_seen": "2026-11-29T20:45:23+00:00",
   "source": "yt-transcripts",
@@ -18862,6 +18884,11 @@
   "first_seen": "2026-12-03T17:15:42+00:00",
   "source": "yt-transcripts",
   "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
+ },
+ "ytv:ZKoOfLD6avk": {
+  "first_seen": "2026-12-03T18:05:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Massive Indictment of Members of the LMF Gang Operating in Indianapolis Announced - 12/03/26"
  },
  "ytv:ZLZaRoubRVw": {
   "first_seen": "2026-12-03T16:25:35+00:00",
