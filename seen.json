@@ -1131,9 +1131,9 @@
    },
    "BkO2d57BN0E": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-04T11:30:39+00:00",
+    "next": "2026-12-04T12:10:39+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=BkO2d57BN0E"
    },
    "Gb7J2CD0e_o": {
@@ -1156,6 +1156,13 @@
     "title": "Jean-No\u00ebl Barrot and Ed Miliband deliver joint statement on Russia \u2013 watch live",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=VAQb4jMnBl8"
+   },
+   "cFJoDXwpQhk": {
+    "channel": "Guardian News",
+    "next": "2026-12-04T11:40:39+00:00",
+    "title": "Jean-No\u00ebl Barrot and Ed Miliband hold press conference \u2013 watch live",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=cFJoDXwpQhk"
    },
    "w9jxBsvOBr8": {
     "channel": "Guardian News",
@@ -19950,6 +19957,11 @@
   "first_seen": "2026-12-01T18:10:30+00:00",
   "source": "yt-transcripts",
   "title": "Can a new prime minister change Israel?"
+ },
+ "ytv:cFJoDXwpQhk": {
+  "first_seen": "2026-12-04T11:30:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Jean-No\u00ebl Barrot and Ed Miliband hold press conference \u2013 watch live"
  },
  "ytv:cFTQp3y1qyw": {
   "first_seen": "2026-11-23T22:30:30+00:00",
