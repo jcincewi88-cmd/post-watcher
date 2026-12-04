@@ -1189,6 +1189,13 @@
     "title": "LIVE: President Trump Delivers Remarks to the Reagan National Defense Forum - 12/04/26",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=uQSzQIr7ih4"
+   },
+   "wxpj-bCFesw": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-04T14:30:27+00:00",
+    "title": "LIVE NEWS: Trump heads to PHX, US-Iran war, Tracking storms, Trump arch latest & more",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=wxpj-bCFesw"
    }
   }
  },
@@ -23846,6 +23853,11 @@
   "first_seen": "2026-11-24T16:05:25+00:00",
   "source": "yt-transcripts",
   "title": "Nava is a #popstar whose music draws on her Persian roots. She also happens to be #AI-generated."
+ },
+ "ytv:wxpj-bCFesw": {
+  "first_seen": "2026-12-04T14:20:27+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE NEWS: Trump heads to PHX, US-Iran war, Tracking storms, Trump arch latest & more"
  },
  "ytv:x0PNQnTY9sQ": {
   "first_seen": "2026-11-26T19:15:40+00:00",
