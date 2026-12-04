@@ -1148,6 +1148,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=BkO2d57BN0E"
    },
+   "FlcAl585eKY": {
+    "channel": "Guardian News",
+    "next": "2026-12-04T14:05:26+00:00",
+    "title": "Unconscious man saved from speeding train in Vietnam",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=FlcAl585eKY"
+   },
    "JXB7KdnBM3I": {
     "channel": "Guardian News",
     "next": "2026-12-04T15:35:25+00:00",
@@ -15628,6 +15635,11 @@
   "source": "yt-transcripts",
   "title": "Anthony Kim on Hustling Golf at 8 Years Old and What Drove Him to Succeed"
  },
+ "ytv:FlcAl585eKY": {
+  "first_seen": "2026-12-04T13:55:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Unconscious man saved from speeding train in Vietnam"
+ },
  "ytv:Flx7_WF17Lo": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -15732,6 +15744,11 @@
   "first_seen": "2026-12-03T11:10:38+00:00",
   "source": "yt-transcripts",
   "title": "Huang takes the hot seat"
+ },
+ "ytv:GS_qlsBrTMc": {
+  "first_seen": "2026-12-04T13:55:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump signs 'MIRACLE BILL' to boost manufacturing"
  },
  "ytv:GSwsxX05-ng": {
   "first_seen": "2026-11-25T01:50:23+00:00",
