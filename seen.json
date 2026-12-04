@@ -1136,16 +1136,16 @@
    },
    "6IXUSTu2eL0": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-04T13:40:26+00:00",
+    "next": "2026-12-04T14:00:35+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=6IXUSTu2eL0"
    },
    "BkO2d57BN0E": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-04T13:35:26+00:00",
+    "next": "2026-12-04T16:20:35+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=BkO2d57BN0E"
    },
    "JXB7KdnBM3I": {
