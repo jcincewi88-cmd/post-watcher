@@ -1192,9 +1192,9 @@
    },
    "awIWGTspA4E": {
     "channel": "C-SPAN",
-    "next": "2026-12-04T17:30:33+00:00",
+    "next": "2026-12-04T17:50:45+00:00",
     "title": "President Trump Keynote Address at Reagan National Defense Forum",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=awIWGTspA4E"
    },
    "fZAn-yUaC40": {
@@ -19141,6 +19141,11 @@
   "source": "yt-transcripts",
   "title": "Americans want their politicians to be \u2018fighters\u2019 | FT #shorts"
  },
+ "ytv:XV3Lvk1St7g": {
+  "first_seen": "2026-12-04T17:30:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump\u2019s plan to get the world hooked on US energy"
+ },
  "ytv:XVRy-tDWBA8": {
   "first_seen": "2026-11-27T18:55:20+00:00",
   "source": "yt-transcripts",
@@ -22441,6 +22446,11 @@
   "source": "yt-transcripts",
   "title": "Elon Musk says he\u2019ll donate another SpaceX share to every kid in America, every year."
  },
+ "ytv:nkiSrakHr40": {
+  "first_seen": "2026-12-04T17:30:45+00:00",
+  "source": "yt-transcripts",
+  "title": "\"The Chip Is the Most Powerful Weapon in the World\" President Trump on SI Race - 12/04/26"
+ },
  "ytv:nrQSicTQCsA": {
   "first_seen": "2026-12-02T02:30:35+00:00",
   "source": "yt-transcripts",
@@ -23405,6 +23415,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Can Nvidia survive without Jensen Huang?"
+ },
+ "ytv:syng-FF7KoU": {
+  "first_seen": "2026-12-04T17:30:45+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: President Trump Speaks to Press Before Packed Trip to West Coast - 12/04/26"
  },
  "ytv:szLRmVryczM": {
   "first_seen": "2026-12-01T18:20:33+00:00",
