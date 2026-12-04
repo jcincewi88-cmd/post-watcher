@@ -1183,6 +1183,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=VAQb4jMnBl8"
    },
+   "WmPMM2U3EeU": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-04T17:35:31+00:00",
+    "title": "Bitcoin Live: Monday's Plan | VirtualBacon 9:00 AM ET",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=WmPMM2U3EeU"
+   },
    "awIWGTspA4E": {
     "channel": "C-SPAN",
     "next": "2026-12-04T17:30:33+00:00",
@@ -1204,18 +1211,11 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=fmB8aO6hEuo"
    },
-   "hiO4a3fv_Dc": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-04T17:25:25+00:00",
-    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=hiO4a3fv_Dc"
-   },
    "lBmFMnJ7oQ4": {
     "channel": "The Daily Wire",
-    "next": "2026-12-04T17:25:29+00:00",
+    "next": "2026-12-04T18:05:31+00:00",
     "title": "Imagine getting called a chud by the most powerful body in the country",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=lBmFMnJ7oQ4"
    },
    "mF2dHCkkGRs": {
@@ -19026,6 +19026,11 @@
   "source": "yt-transcripts",
   "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
  },
+ "ytv:WmPMM2U3EeU": {
+  "first_seen": "2026-12-04T17:25:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin Live: Monday's Plan | VirtualBacon 9:00 AM ET"
+ },
  "ytv:WreBBgXz6gc": {
   "first_seen": "2026-11-29T20:05:22+00:00",
   "source": "yt-transcripts",
@@ -22600,6 +22605,11 @@
   "first_seen": "2026-12-01T20:05:32+00:00",
   "source": "yt-transcripts",
   "title": "Bank Fears vs Stablecoin Growth Potential\ud83d\udd25Circle INTERVIEW"
+ },
+ "ytv:orQBu2a20OE": {
+  "first_seen": "2026-12-04T17:25:31+00:00",
+  "source": "yt-transcripts",
+  "title": "It's happening exactly as he predicted"
  },
  "ytv:os-OuXBjyTM": {
   "first_seen": "2026-12-02T19:05:35+00:00",
