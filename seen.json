@@ -1192,13 +1192,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=bAsHnLgHtxU"
    },
-   "q6K6e7OeWkc": {
-    "channel": "C-SPAN",
-    "next": "2026-12-04T02:15:30+00:00",
-    "title": "Jensen Huang enters Senate hearing room",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=q6K6e7OeWkc"
-   },
    "tAbE97YfOjE": {
     "channel": "Saturday Night Live",
     "next": "2026-12-04T03:15:39+00:00",
@@ -14927,6 +14920,11 @@
   "first_seen": "2026-12-01T18:15:33+00:00",
   "source": "yt-transcripts",
   "title": "Everyone Should Hear This\u2026"
+ },
+ "ytv:BvEcIxAo1ok": {
+  "first_seen": "2026-12-04T02:15:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Shawn Ryan Has One Rule for Staying Married \ud83d\ude33"
  },
  "ytv:Bw34PvxIxSw": {
   "first_seen": "2026-12-03T07:20:33+00:00",
