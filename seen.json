@@ -1159,9 +1159,9 @@
    },
    "T53xUHRdUKI": {
     "channel": "Timcast IRL",
-    "next": "2026-12-04T01:00:40+00:00",
+    "next": "2026-12-04T01:21:12+00:00",
     "title": "Bitcoin CRASHES As AI Fears EXPLODE | Timcast IRL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=T53xUHRdUKI"
    },
    "UMonepWam8U": {
@@ -1212,13 +1212,6 @@
     "title": "saturday!!!",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=tAbE97YfOjE"
-   },
-   "uL8JOD5DJno": {
-    "channel": "C-SPAN",
-    "next": "2026-12-04T01:00:46+00:00",
-    "title": "Washington Today (12-3-26): Nvidia CEO Huang grilled by both GOP & Dem Senators on China & AI chips",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=uL8JOD5DJno"
    }
   }
  },
