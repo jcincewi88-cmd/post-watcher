@@ -1127,6 +1127,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "-OV80jGojAI": {
+    "channel": "Washington Post",
+    "next": "2026-12-04T23:20:22+00:00",
+    "title": "Plane drops pro-democracy leaflets over Havana, defying Cuban government",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=-OV80jGojAI"
+   },
    "1ev3B4kviuw": {
     "channel": "Yahoo Finance",
     "next": "2026-12-05T03:45:20+00:00",
@@ -12825,6 +12832,11 @@
   "source": "yt-transcripts",
   "title": "The Greatest Flight Of My Life"
  },
+ "ytv:-OV80jGojAI": {
+  "first_seen": "2026-12-04T23:10:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Plane drops pro-democracy leaflets over Havana, defying Cuban government"
+ },
  "ytv:-Pf0oYvGc1I": {
   "first_seen": "2026-11-25T07:20:29+00:00",
   "source": "yt-transcripts",
@@ -17565,6 +17577,11 @@
   "source": "yt-transcripts",
   "title": "The US economy lost 6,000 jobs in November."
  },
+ "ytv:O8dSujcmDz4": {
+  "first_seen": "2026-12-04T23:10:22+00:00",
+  "source": "yt-transcripts",
+  "title": "How to Get Eaten by a Great White (Tutorial) \ud83e\udd2f"
+ },
  "ytv:OAg6_i-ECQU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -19909,6 +19926,11 @@
   "first_seen": "2026-11-28T01:10:29+00:00",
   "source": "yt-transcripts",
   "title": "The UNTOLD STORY of Ian Crossland, From Ground Zero to the Super Bowl"
+ },
+ "ytv:ZlxKpZ9-H8w": {
+  "first_seen": "2026-12-04T23:10:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Shawn Ryan Asks Chase Rice What Really Happens on Survivor"
  },
  "ytv:Zng5DkMO8e8": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -24979,6 +25001,11 @@
   "first_seen": "2026-12-03T20:35:28+00:00",
   "source": "yt-transcripts",
   "title": "They're trying to erase American icons"
+ },
+ "ytv:ytl6fH-RZyk": {
+  "first_seen": "2026-12-04T23:10:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Bill to unlock trillions in energy projects, boosting steel"
  },
  "ytv:yxDnc8_uJwY": {
   "first_seen": "2026-11-27T21:30:45+00:00",
