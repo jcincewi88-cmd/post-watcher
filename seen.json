@@ -1197,6 +1197,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=hiO4a3fv_Dc"
    },
+   "lBmFMnJ7oQ4": {
+    "channel": "The Daily Wire",
+    "next": "2026-12-04T17:05:28+00:00",
+    "title": "Imagine getting called a chud by the most powerful body in the country",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=lBmFMnJ7oQ4"
+   },
    "mF2dHCkkGRs": {
     "channel": "Yahoo Finance",
     "next": "2026-12-04T17:05:22+00:00",
@@ -21904,6 +21911,11 @@
   "first_seen": "2026-12-01T16:55:35+00:00",
   "source": "yt-transcripts",
   "title": "Vice President JD Vance's Remarks in Birmingham, AL"
+ },
+ "ytv:lBmFMnJ7oQ4": {
+  "first_seen": "2026-12-04T16:55:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Imagine getting called a chud by the most powerful body in the country"
  },
  "ytv:lC-UhbKM-_w": {
   "first_seen": "2026-11-26T04:10:25+00:00",
