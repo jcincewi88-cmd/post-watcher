@@ -1239,6 +1239,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=mF2dHCkkGRs"
    },
+   "pPq3GItjFu8": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-04T21:00:26+00:00",
+    "title": "FULL SPEECH: President Trump Speaks at Arizona Semiconductor Groundbreaking Ceremony - 12/04/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=pPq3GItjFu8"
+   },
    "uQSzQIr7ih4": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-05T00:50:36+00:00",
@@ -22750,6 +22757,11 @@
   "source": "yt-transcripts",
   "title": "\"I've Never Told This Story\" Real Life GTA 6 Couple Tell All | Mari & Roger Reaves"
  },
+ "ytv:npCCWENKYN0": {
+  "first_seen": "2026-12-04T20:50:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump goes on another crazy rant about not winning the Nobel Peace Prize..."
+ },
  "ytv:nrQSicTQCsA": {
   "first_seen": "2026-12-02T02:30:35+00:00",
   "source": "yt-transcripts",
@@ -23019,6 +23031,11 @@
   "first_seen": "2026-12-02T19:45:37+00:00",
   "source": "yt-transcripts",
   "title": "FULL EVENT: Secretary Rubio Meets NATO Secretary General in Belgium - 12/02/26"
+ },
+ "ytv:pPq3GItjFu8": {
+  "first_seen": "2026-12-04T20:50:26+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL SPEECH: President Trump Speaks at Arizona Semiconductor Groundbreaking Ceremony - 12/04/26"
  },
  "ytv:pQDswOi2zqg": {
   "first_seen": "2026-11-23T22:30:30+00:00",
