@@ -1136,9 +1136,9 @@
    },
    "6IXUSTu2eL0": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-04T14:00:35+00:00",
+    "next": "2026-12-04T14:40:53+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=6IXUSTu2eL0"
    },
    "BkO2d57BN0E": {
@@ -1178,10 +1178,17 @@
    },
    "fZAn-yUaC40": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-04T13:55:32+00:00",
+    "next": "2026-12-04T14:20:53+00:00",
     "title": "LIVE: President Trump Participates in Arizona Semiconductor Groundbreaking Ceremony - 12/04/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=fZAn-yUaC40"
+   },
+   "uQSzQIr7ih4": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-04T14:10:53+00:00",
+    "title": "LIVE: President Trump Delivers Remarks to the Reagan National Defense Forum - 12/04/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=uQSzQIr7ih4"
    }
   }
  },
@@ -11974,6 +11981,11 @@
   "first_seen": "2026-12-04T13:35:25+00:00",
   "source": "sec-press",
   "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud"
+ },
+ "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications": {
+  "first_seen": "2026-12-04T14:00:53+00:00",
+  "source": "sec-press",
+  "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications"
  },
  "https://www.sec.gov/newsroom/press-releases/2026-93-sec-publishes-updated-market-statistics-highlighting-increase-ipos-proceeds-raised": {
   "first_seen": "2026-11-20T20:33:39+00:00",
@@ -23349,6 +23361,11 @@
   "first_seen": "2026-12-02T17:55:25+00:00",
   "source": "yt-transcripts",
   "title": "Supreme Court Holds Important Discussions on 'Lethality\" of Weapons - 12/02/26"
+ },
+ "ytv:uQSzQIr7ih4": {
+  "first_seen": "2026-12-04T14:00:53+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: President Trump Delivers Remarks to the Reagan National Defense Forum - 12/04/26"
  },
  "ytv:uR_Z_do4hDc": {
   "first_seen": "2026-11-27T20:35:46+00:00",
