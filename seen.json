@@ -1044,6 +1044,11 @@
   "source": "crec",
   "title": "Congressional Record for Dec 2, 2026"
  },
+ "CREC-2026-12-03": {
+  "first_seen": "2026-12-04T12:20:32+00:00",
+  "source": "crec",
+  "title": "Congressional Record for Dec 3, 2026"
+ },
  "__meta__": {
   "seeded": [
    "anthropic",
@@ -1135,13 +1140,6 @@
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=BkO2d57BN0E"
-   },
-   "Gb7J2CD0e_o": {
-    "channel": "PBD Podcast",
-    "next": "2026-12-04T12:20:32+00:00",
-    "title": "NVIDIA Under Fire, Trump Eyes Hegseth's Exit & Supreme Court AR-15 Showdown | PBD #901",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=Gb7J2CD0e_o"
    },
    "JXB7KdnBM3I": {
     "channel": "Guardian News",
