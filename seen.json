@@ -1131,9 +1131,9 @@
    },
    "BkO2d57BN0E": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-04T11:05:32+00:00",
+    "next": "2026-12-04T11:30:39+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=BkO2d57BN0E"
    },
    "Gb7J2CD0e_o": {
@@ -17880,6 +17880,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Will Jensen Return to NVIDIA | Kalshi, Mercor, Fractile: Mega-Rounds Continue"
+ },
+ "ytv:R_HWpkANkEs": {
+  "first_seen": "2026-12-04T11:10:39+00:00",
+  "source": "yt-transcripts",
+  "title": "I dread children\u2019s parties. Is it bad if I skip the birthdays of my friends\u2019 kids?"
  },
  "ytv:RdqEJXtjd_E": {
   "first_seen": "2026-12-02T22:00:37+00:00",
