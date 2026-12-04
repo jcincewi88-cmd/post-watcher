@@ -1148,6 +1148,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=20f5kpAxugU"
    },
+   "344IbovyCUA": {
+    "channel": "The Daily Wire",
+    "next": "2026-12-04T23:35:27+00:00",
+    "title": "JD Vance Has a Plan. Knowles Loves It. Shapiro Despises It.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=344IbovyCUA"
+   },
    "FlcAl585eKY": {
     "channel": "Guardian News",
     "next": "2026-12-05T00:35:24+00:00",
@@ -2001,6 +2008,11 @@
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
   "title": "Shield helps technicians hand off legacy portal work with OpenAI"
+ },
+ "https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
+  "first_seen": "2026-12-04T23:25:27+00:00",
+  "source": "openai-all",
+  "title": "Sierra completes 3 months of work in 2 days with Codex"
  },
  "https://openai.com/business/customer-stories/smart-biz-it-dots": {
   "first_seen": "2026-11-30T18:35:28+00:00",
@@ -13551,6 +13563,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Inside Drakes 20v1 Stream & Barstool Internet Invitational - Nelk Boys Reveal All!"
+ },
+ "ytv:344IbovyCUA": {
+  "first_seen": "2026-12-04T23:25:27+00:00",
+  "source": "yt-transcripts",
+  "title": "JD Vance Has a Plan. Knowles Loves It. Shapiro Despises It."
  },
  "ytv:37HT-LxRA-8": {
   "first_seen": "2026-12-02T19:05:35+00:00",
