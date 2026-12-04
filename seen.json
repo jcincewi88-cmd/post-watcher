@@ -1148,6 +1148,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=2qkL5pUIVQs"
    },
+   "56SlZS-tz3s": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-04T19:11:03+00:00",
+    "title": "Rep. Gary Click Delivers Big Announcement on Ohio Legislature & More Important Updates - 12/04/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=56SlZS-tz3s"
+   },
    "BkO2d57BN0E": {
     "channel": "Yahoo Finance",
     "next": "2026-12-04T21:45:22+00:00",
@@ -1161,13 +1168,6 @@
     "title": "Unconscious man saved from speeding train in Vietnam",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=FlcAl585eKY"
-   },
-   "LvakBWHH5Wc": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-04T18:55:30+00:00",
-    "title": "President Trump Previews Important Trip to Arizona & California - 12/04/26",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=LvakBWHH5Wc"
    },
    "Trkyz_dItp8": {
     "channel": "Yahoo Finance",
@@ -13858,6 +13858,11 @@
   "source": "yt-transcripts",
   "title": "The man who sold a fake country | FT #shorts"
  },
+ "ytv:56SlZS-tz3s": {
+  "first_seen": "2026-12-04T19:01:03+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Gary Click Delivers Big Announcement on Ohio Legislature & More Important Updates - 12/04/26"
+ },
  "ytv:58rDgpBqOxU": {
   "first_seen": "2026-11-27T18:35:27+00:00",
   "source": "yt-transcripts",
@@ -14197,6 +14202,11 @@
   "first_seen": "2026-11-26T14:15:23+00:00",
   "source": "yt-transcripts",
   "title": "How a Thanksgiving Tradition Connects to Presidential Power"
+ },
+ "ytv:72X2-FnVdho": {
+  "first_seen": "2026-12-04T19:01:03+00:00",
+  "source": "yt-transcripts",
+  "title": "Fed Rate Shock Clock \u23f0 Crypto Market Update"
  },
  "ytv:73FJZ849vSE": {
   "first_seen": "2026-11-25T15:05:33+00:00",
@@ -15777,6 +15787,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Logan Paul HATES Golf \ud83e\udd2c\u26f3\ufe0f"
+ },
+ "ytv:FhaLHu9-d2M": {
+  "first_seen": "2026-12-04T19:01:03+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Mass Murder And Barbarism!\" Eisenkot REJECTS Netanyahu | Feat Benjamin Moser & Trita Parsi"
  },
  "ytv:Fin8r_5bUH8": {
   "first_seen": "2026-11-26T18:15:32+00:00",
@@ -19572,6 +19587,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Anthropic, Elon, and a Lead filled Thanksgiving | The Tim Dillon Show #522"
+ },
+ "ytv:ZCSsQT17ZFM": {
+  "first_seen": "2026-12-04T19:01:03+00:00",
+  "source": "yt-transcripts",
+  "title": "ISRAEL DERANGEMENT: Haley Stevens LOSES IT On Elissa Slotkin"
  },
  "ytv:ZDtq1u6aGIE": {
   "first_seen": "2026-11-30T19:05:30+00:00",
