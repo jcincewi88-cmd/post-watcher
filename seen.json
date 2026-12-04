@@ -1185,23 +1185,23 @@
    },
    "fmB8aO6hEuo": {
     "channel": "Fox Business",
-    "next": "2026-12-04T14:35:36+00:00",
+    "next": "2026-12-04T15:00:26+00:00",
     "title": "WATCH LIVE: Trump delivers remarks at TSMC groundbreaking in Phoenix",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=fmB8aO6hEuo"
    },
    "mF2dHCkkGRs": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-04T14:35:36+00:00",
+    "next": "2026-12-04T15:00:26+00:00",
     "title": "\ud83d\udea8 The US labor market shrunk in November.",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=mF2dHCkkGRs"
    },
    "uQSzQIr7ih4": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-04T14:35:35+00:00",
+    "next": "2026-12-04T15:20:26+00:00",
     "title": "LIVE: President Trump Delivers Remarks to the Reagan National Defense Forum - 12/04/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=uQSzQIr7ih4"
    },
    "wxpj-bCFesw": {
@@ -21692,6 +21692,11 @@
   "first_seen": "2026-12-02T19:35:30+00:00",
   "source": "yt-transcripts",
   "title": "Inside President Trump's First Crypto Dinner"
+ },
+ "ytv:keFJYh8ZyeM": {
+  "first_seen": "2026-12-04T14:40:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump speaks to reporters before heading to Arizona, Epstein, Nvidia, John Wayne"
  },
  "ytv:keTMaDCf4J8": {
   "first_seen": "2026-12-03T04:10:40+00:00",
