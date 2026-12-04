@@ -1143,9 +1143,9 @@
    },
    "AlxwqyzizWY": {
     "channel": "VirtualBacon",
-    "next": "2026-12-04T15:50:28+00:00",
+    "next": "2026-12-04T16:15:27+00:00",
     "title": "Bitcoin Crashes to $50,000 on Quantum FUD: The Big Trade?",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=AlxwqyzizWY"
    },
    "BkO2d57BN0E": {
@@ -16699,6 +16699,11 @@
   "first_seen": "2026-12-03T12:55:22+00:00",
   "source": "yt-transcripts",
   "title": "LIVE: Nvidia CEO Jensen Huang testifies to the Senate Banking Committee on chip export controls"
+ },
+ "ytv:KviHGrvqETM": {
+  "first_seen": "2026-12-04T15:55:27+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cNvidia is all about Jensen,\" Trump says."
  },
  "ytv:KxKDBjyB_8c": {
   "first_seen": "2026-11-23T22:30:30+00:00",
