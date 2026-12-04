@@ -1155,13 +1155,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=BkO2d57BN0E"
    },
-   "EVe6HCvqquM": {
-    "channel": "Paul Barron Network",
-    "next": "2026-12-04T19:40:36+00:00",
-    "title": "Crypto Quantum Panic!\ud83d\udd25Altcoin Hunger Games! @TheRollupCo",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=EVe6HCvqquM"
-   },
    "FlcAl585eKY": {
     "channel": "Guardian News",
     "next": "2026-12-05T00:35:24+00:00",
@@ -1213,9 +1206,9 @@
    },
    "fmB8aO6hEuo": {
     "channel": "Fox Business",
-    "next": "2026-12-04T19:45:29+00:00",
+    "next": "2026-12-05T01:05:36+00:00",
     "title": "WATCH LIVE: Trump delivers remarks at TSMC groundbreaking in Phoenix",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=fmB8aO6hEuo"
    },
    "lBmFMnJ7oQ4": {
@@ -1227,17 +1220,10 @@
    },
    "mF2dHCkkGRs": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-04T19:45:29+00:00",
+    "next": "2026-12-05T01:05:36+00:00",
     "title": "\ud83d\udea8 The US labor market shrunk in November.",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=mF2dHCkkGRs"
-   },
-   "ppX-3BlG1l4": {
-    "channel": "CoinDesk",
-    "next": "2026-12-04T19:40:36+00:00",
-    "title": "Doge to $1, XRP to $5, ETH to $8K or Cardano to a cent?",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=ppX-3BlG1l4"
    },
    "uQSzQIr7ih4": {
     "channel": "Right Side Broadcasting Network",
@@ -1248,9 +1234,9 @@
    },
    "wxpj-bCFesw": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-04T19:40:53+00:00",
+    "next": "2026-12-05T01:05:36+00:00",
     "title": "LIVE NEWS: Trump heads to PHX, US-Iran war, Tracking storms, Trump arch latest & more",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=wxpj-bCFesw"
    }
   }
