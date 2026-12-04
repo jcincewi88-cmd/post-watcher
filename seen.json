@@ -1136,9 +1136,9 @@
    },
    "6IXUSTu2eL0": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-04T16:05:41+00:00",
+    "next": "2026-12-04T18:50:50+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=6IXUSTu2eL0"
    },
    "AlxwqyzizWY": {
@@ -4214,6 +4214,11 @@
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "openai",
   "title": "A milestone in expanding access to AI"
+ },
+ "https://openai.com/index/expanding-ai-access-california-government": {
+  "first_seen": "2026-12-04T16:10:50+00:00",
+  "source": "openai-all",
+  "title": "Expanding AI access for California\u2019s public servants"
  },
  "https://openai.com/index/expanding-ai-access-us-government": {
   "first_seen": "2026-11-23T21:45:23+00:00",
@@ -20279,6 +20284,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "JRE MMA Show #189 with Tommy McMillen"
+ },
+ "ytv:cyirxe4oe1o": {
+  "first_seen": "2026-12-04T16:10:50+00:00",
+  "source": "yt-transcripts",
+  "title": "JD Vance FIRES First Shot in 2028 Race, GOP Battle Has BEGUN"
  },
  "ytv:czf3fTb3IbY": {
   "first_seen": "2026-11-25T01:50:23+00:00",
