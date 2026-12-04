@@ -1211,6 +1211,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=awIWGTspA4E"
    },
+   "bJgVi73sr_U": {
+    "channel": "C-SPAN",
+    "next": "2026-12-04T18:45:29+00:00",
+    "title": "Trump: Huang's future at Nvidia \"largely\" up to senators",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=bJgVi73sr_U"
+   },
    "fZAn-yUaC40": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-04T19:10:49+00:00",
@@ -20114,6 +20121,11 @@
   "first_seen": "2026-12-02T03:05:19+00:00",
   "source": "yt-transcripts",
   "title": "White House Provided Guidance to Jensen Huang & Solicited Ballroom Donation"
+ },
+ "ytv:bJgVi73sr_U": {
+  "first_seen": "2026-12-04T18:45:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump: Huang's future at Nvidia \"largely\" up to senators"
  },
  "ytv:bNVDmroOyrQ": {
   "first_seen": "2026-12-03T22:40:29+00:00",
