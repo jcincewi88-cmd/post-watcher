@@ -1150,9 +1150,9 @@
    },
    "FlcAl585eKY": {
     "channel": "Guardian News",
-    "next": "2026-12-04T14:05:26+00:00",
+    "next": "2026-12-04T14:25:29+00:00",
     "title": "Unconscious man saved from speeding train in Vietnam",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=FlcAl585eKY"
    },
    "JXB7KdnBM3I": {
@@ -17301,6 +17301,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "How US intervention is changing Venezuela"
+ },
+ "ytv:OSTjJY8fjCc": {
+  "first_seen": "2026-12-04T14:05:29+00:00",
+  "source": "yt-transcripts",
+  "title": "ESPN's Paul Finebaum says GOP Senators wanted him to run against 'woke Disney'"
  },
  "ytv:OTvWWNBJh8c": {
   "first_seen": "2026-11-28T22:30:28+00:00",
