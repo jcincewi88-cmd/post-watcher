@@ -1157,6 +1157,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=RkIIFFaeoKg"
    },
+   "T53xUHRdUKI": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-04T01:00:40+00:00",
+    "title": "Bitcoin CRASHES As AI Fears EXPLODE | Timcast IRL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=T53xUHRdUKI"
+   },
    "UMonepWam8U": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-04T02:00:24+00:00",
@@ -15585,6 +15592,11 @@
   "source": "yt-transcripts",
   "title": "Thomas Massie REVEALS Epstein Files Hidden By Trump"
  },
+ "ytv:FYEvWXk7gMM": {
+  "first_seen": "2026-12-04T00:50:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Nvidia CEO grilled over relationship with suspected Chinese spy | FT #shorts"
+ },
  "ytv:F_gpZUW-DYk": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -18074,6 +18086,11 @@
   "first_seen": "2026-11-24T13:20:33+00:00",
   "source": "yt-transcripts",
   "title": "Hamish Falconer and Ed Miliband appear before select committee \u2013 watch live"
+ },
+ "ytv:T53xUHRdUKI": {
+  "first_seen": "2026-12-04T00:50:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin CRASHES As AI Fears EXPLODE | Timcast IRL"
  },
  "ytv:T8ztNGTZXr4": {
   "first_seen": "2026-12-03T20:35:28+00:00",
