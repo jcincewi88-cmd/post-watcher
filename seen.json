@@ -1171,13 +1171,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=UMonepWam8U"
    },
-   "YYuHOvpLlRQ": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-04T03:10:45+00:00",
-    "title": "Amanda Seyfried Is Bringing Her Talents to SNL",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=YYuHOvpLlRQ"
-   },
    "bAsHnLgHtxU": {
     "channel": "Fox Business",
     "next": "2026-12-04T04:15:28+00:00",
@@ -12973,6 +12966,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Bitcoin Is the Hedge Against a U.S. Default Nobody Sees Coming"
+ },
+ "ytv:0hPeVoH_GKU": {
+  "first_seen": "2026-12-04T03:15:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Jensen Huang Gets Roasted on Capitol Hill & Nvidia Needs an HR Department | The Daily Show"
  },
  "ytv:0joyjNh40Ig": {
   "first_seen": "2026-12-03T18:30:41+00:00",
