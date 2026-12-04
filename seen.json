@@ -1169,13 +1169,6 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=KHE0QoMDsN8"
    },
-   "RFmArHgR9WQ": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-04T20:55:28+00:00",
-    "title": "\"Apple Is Investing $600 Billion in America\" President Trump on Massive U.S. Investments - 12/04/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=RFmArHgR9WQ"
-   },
    "Trkyz_dItp8": {
     "channel": "Yahoo Finance",
     "next": "2026-12-04T22:20:30+00:00",
@@ -1241,9 +1234,9 @@
    },
    "pPq3GItjFu8": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-04T21:00:26+00:00",
+    "next": "2026-12-04T21:20:31+00:00",
     "title": "FULL SPEECH: President Trump Speaks at Arizona Semiconductor Groundbreaking Ceremony - 12/04/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=pPq3GItjFu8"
    },
    "uQSzQIr7ih4": {
@@ -24106,6 +24099,11 @@
   "first_seen": "2026-12-02T01:15:30+00:00",
   "source": "yt-transcripts",
   "title": "What we know as Jensen Huang sits for closed-door Capitol Hill testimony"
+ },
+ "ytv:uv7w3BgxRNw": {
+  "first_seen": "2026-12-04T21:00:31+00:00",
+  "source": "yt-transcripts",
+  "title": "'I BELIEVED': The word that may keep Jensen Huang out of court"
  },
  "ytv:uvHn0ZnaWoA": {
   "first_seen": "2026-11-24T15:15:42+00:00",
