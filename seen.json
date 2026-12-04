@@ -1166,9 +1166,9 @@
    },
    "YYuHOvpLlRQ": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-04T00:30:27+00:00",
+    "next": "2026-12-04T03:10:45+00:00",
     "title": "Amanda Seyfried Is Bringing Her Talents to SNL",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=YYuHOvpLlRQ"
    },
    "bAsHnLgHtxU": {
@@ -1205,6 +1205,13 @@
     "title": "saturday!!!",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=tAbE97YfOjE"
+   },
+   "uL8JOD5DJno": {
+    "channel": "C-SPAN",
+    "next": "2026-12-04T00:40:45+00:00",
+    "title": "Washington Today (12-3-26): Nvidia CEO Huang grilled by both GOP & Dem Senators on China & AI chips",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=uL8JOD5DJno"
    }
   }
  },
@@ -16523,6 +16530,11 @@
   "source": "yt-transcripts",
   "title": "Elon Musk Warns THIS IS THE END, USAF Hacked, Tim Pool Posts Footage From Shooting"
  },
+ "ytv:Km4S5tBQN_I": {
+  "first_seen": "2026-12-04T00:30:45+00:00",
+  "source": "yt-transcripts",
+  "title": "This Clip Exposes Netanyahu\u2026"
+ },
  "ytv:KmPzkWDkzk8": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -23112,6 +23124,11 @@
   "first_seen": "2026-11-24T18:05:29+00:00",
   "source": "yt-transcripts",
   "title": "Why Chornobyl\u2019s $1.5B Nuclear Structure Is No Longer Secure | WSJ"
+ },
+ "ytv:uL8JOD5DJno": {
+  "first_seen": "2026-12-04T00:30:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Washington Today (12-3-26): Nvidia CEO Huang grilled by both GOP & Dem Senators on China & AI chips"
  },
  "ytv:uNLIfkleowk": {
   "first_seen": "2026-11-28T22:30:28+00:00",
