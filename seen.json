@@ -1155,6 +1155,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=BkO2d57BN0E"
    },
+   "EVe6HCvqquM": {
+    "channel": "Paul Barron Network",
+    "next": "2026-12-04T19:40:36+00:00",
+    "title": "Crypto Quantum Panic!\ud83d\udd25Altcoin Hunger Games! @TheRollupCo",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=EVe6HCvqquM"
+   },
    "FlcAl585eKY": {
     "channel": "Guardian News",
     "next": "2026-12-05T00:35:24+00:00",
@@ -1211,18 +1218,11 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=fmB8aO6hEuo"
    },
-   "krHKlV-O7Ds": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-04T19:30:29+00:00",
-    "title": "FULL EVENT: Sec. Rollins & Usha Vance Host Christmas Book Reading - 12/03/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=krHKlV-O7Ds"
-   },
    "lBmFMnJ7oQ4": {
     "channel": "The Daily Wire",
-    "next": "2026-12-04T19:30:27+00:00",
+    "next": "2026-12-04T22:10:36+00:00",
     "title": "Imagine getting called a chud by the most powerful body in the country",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=lBmFMnJ7oQ4"
    },
    "mF2dHCkkGRs": {
@@ -1232,11 +1232,18 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=mF2dHCkkGRs"
    },
+   "ppX-3BlG1l4": {
+    "channel": "CoinDesk",
+    "next": "2026-12-04T19:40:36+00:00",
+    "title": "Doge to $1, XRP to $5, ETH to $8K or Cardano to a cent?",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ppX-3BlG1l4"
+   },
    "uQSzQIr7ih4": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-04T19:25:22+00:00",
+    "next": "2026-12-05T00:50:36+00:00",
     "title": "LIVE: President Trump Delivers Remarks to the Reagan National Defense Forum - 12/04/26",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=uQSzQIr7ih4"
    },
    "wxpj-bCFesw": {
@@ -11308,6 +11315,11 @@
   "source": "anthropic",
   "title": "Measuring agent autonomy"
  },
+ "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": {
+  "first_seen": "2026-12-04T19:30:36+00:00",
+  "source": "anthropic",
+  "title": "Measuring model capabilities for pacing the frontier"
+ },
  "https://www.anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning": {
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "anthropic",
@@ -15553,6 +15565,11 @@
   "source": "yt-transcripts",
   "title": "CAUTION: Don't Ignore The Signs The Market Is Giving You Here! [My Bitcoin Plan]"
  },
+ "ytv:EVe6HCvqquM": {
+  "first_seen": "2026-12-04T19:30:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Crypto Quantum Panic!\ud83d\udd25Altcoin Hunger Games! @TheRollupCo"
+ },
  "ytv:EXCap_sCwfE": {
   "first_seen": "2026-11-25T17:35:24+00:00",
   "source": "yt-transcripts",
@@ -16742,6 +16759,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "How Athletes Continue To Compete In Their 70s, 80s, And 90s"
+ },
+ "ytv:KUFH9tV0ht4": {
+  "first_seen": "2026-12-04T19:30:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump defends Jensen Huang after brutal US Senate hearing"
  },
  "ytv:KVDs3-zuTyo": {
   "first_seen": "2026-11-26T13:20:33+00:00",
@@ -22982,6 +23004,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Is this the beginning of the end of Brexit? | FT #shorts"
+ },
+ "ytv:ppX-3BlG1l4": {
+  "first_seen": "2026-12-04T19:30:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Doge to $1, XRP to $5, ETH to $8K or Cardano to a cent?"
  },
  "ytv:ppbOJ3Ut9II": {
   "first_seen": "2026-11-25T18:45:24+00:00",
