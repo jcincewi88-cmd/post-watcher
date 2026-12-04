@@ -1169,6 +1169,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=KHE0QoMDsN8"
    },
+   "RFmArHgR9WQ": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-04T20:35:28+00:00",
+    "title": "\"Apple Is Investing $600 Billion in America\" President Trump on Massive U.S. Investments - 12/04/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=RFmArHgR9WQ"
+   },
    "Trkyz_dItp8": {
     "channel": "Yahoo Finance",
     "next": "2026-12-04T22:20:30+00:00",
@@ -18187,6 +18194,11 @@
   "first_seen": "2026-12-04T10:00:41+00:00",
   "source": "yt-transcripts",
   "title": "Gavin Newsom blasts Trump\u2019s \u2018crony capitalism\u2019"
+ },
+ "ytv:RFmArHgR9WQ": {
+  "first_seen": "2026-12-04T20:25:28+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Apple Is Investing $600 Billion in America\" President Trump on Massive U.S. Investments - 12/04/26"
  },
  "ytv:RG_VSseoIvE": {
   "first_seen": "2026-11-25T07:55:19+00:00",
