@@ -1148,13 +1148,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=6IXUSTu2eL0"
    },
-   "AlxwqyzizWY": {
-    "channel": "VirtualBacon",
-    "next": "2026-12-04T18:20:53+00:00",
-    "title": "Bitcoin Crashes to $50,000 on Quantum FUD: The Big Trade?",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=AlxwqyzizWY"
-   },
    "BkO2d57BN0E": {
     "channel": "Yahoo Finance",
     "next": "2026-12-04T21:45:22+00:00",
@@ -20197,6 +20190,11 @@
   "first_seen": "2026-11-28T02:15:25+00:00",
   "source": "yt-transcripts",
   "title": "\u2018WORST GOVERNANCE SITUATION\u2019: Former Medtronic chairman RIPS Nvidia\u2019s board"
+ },
+ "ytv:c43xPcZLUJo": {
+  "first_seen": "2026-12-04T18:25:20+00:00",
+  "source": "yt-transcripts",
+  "title": "Update on suspect after Elko New Market police chief killed in Minneapolis"
  },
  "ytv:c56sbKRdt8A": {
   "first_seen": "2026-11-23T22:30:30+00:00",
