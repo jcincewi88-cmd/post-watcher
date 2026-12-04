@@ -1143,6 +1143,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=Gb7J2CD0e_o"
    },
+   "JXB7KdnBM3I": {
+    "channel": "Guardian News",
+    "next": "2026-12-04T05:05:28+00:00",
+    "title": "Venezuela opposition figure Edmundo Gonz\u00e1lez returns from exile",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=JXB7KdnBM3I"
+   },
    "RkIIFFaeoKg": {
     "channel": "Yahoo Finance",
     "next": "2026-12-04T05:05:43+00:00",
@@ -16325,6 +16332,11 @@
   "source": "yt-transcripts",
   "title": "LIVE FROM RUSSIA | VICE News"
  },
+ "ytv:JXB7KdnBM3I": {
+  "first_seen": "2026-12-04T04:55:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Venezuela opposition figure Edmundo Gonz\u00e1lez returns from exile"
+ },
  "ytv:JYzMtbySiek": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -16374,6 +16386,11 @@
   "first_seen": "2026-12-03T11:40:21+00:00",
   "source": "yt-transcripts",
   "title": "Bill Gates: Tech bosses have \u201cunprecedented\u201d power | The Economist"
+ },
+ "ytv:Jp0myG3h-lk": {
+  "first_seen": "2026-12-04T04:55:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Tech giants, NSA sound alarm over AI encryption threat"
  },
  "ytv:JpCFZNcVjFs": {
   "first_seen": "2026-11-24T01:35:19+00:00",
