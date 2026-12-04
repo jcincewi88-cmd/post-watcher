@@ -1134,6 +1134,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=1ev3B4kviuw"
    },
+   "20f5kpAxugU": {
+    "channel": "Guardian News",
+    "next": "2026-12-04T18:50:43+00:00",
+    "title": "Cubans brave the sea and the authorities to scavenge goods from a sunken ship",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=20f5kpAxugU"
+   },
    "2qkL5pUIVQs": {
     "channel": "Guardian News",
     "next": "2026-12-04T21:10:23+00:00",
@@ -1183,11 +1190,18 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=VAQb4jMnBl8"
    },
+   "WMlw-5jlAt0": {
+    "channel": "The White House",
+    "next": "2026-12-04T18:50:43+00:00",
+    "title": "President Trump Participates in the TSMC Groundbreaking Ceremony",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=WMlw-5jlAt0"
+   },
    "WmPMM2U3EeU": {
     "channel": "VirtualBacon",
-    "next": "2026-12-04T18:40:39+00:00",
+    "next": "2026-12-04T20:00:43+00:00",
     "title": "Bitcoin Live: Monday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=WmPMM2U3EeU"
    },
    "awIWGTspA4E": {
@@ -13281,6 +13295,11 @@
   "source": "yt-transcripts",
   "title": "The U.S. lost measles-elimination status"
  },
+ "ytv:20f5kpAxugU": {
+  "first_seen": "2026-12-04T18:40:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Cubans brave the sea and the authorities to scavenge goods from a sunken ship"
+ },
  "ytv:20vIg6qHQdE": {
   "first_seen": "2026-11-30T20:35:29+00:00",
   "source": "yt-transcripts",
@@ -19016,6 +19035,11 @@
   "source": "yt-transcripts",
   "title": "Larry Fink called bank cash a HUGE mistake. XRP could ROCKET"
  },
+ "ytv:WMlw-5jlAt0": {
+  "first_seen": "2026-12-04T18:40:43+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Participates in the TSMC Groundbreaking Ceremony"
+ },
  "ytv:WOhaLhJl8L0": {
   "first_seen": "2026-11-28T21:05:29+00:00",
   "source": "yt-transcripts",
@@ -20821,6 +20845,11 @@
   "source": "yt-transcripts",
   "title": "Senator Bernie Sanders: Iran Wasn't Trump's Idea. Someone Else Pushed Him Into It!"
  },
+ "ytv:ep9FQySjibQ": {
+  "first_seen": "2026-12-04T18:40:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Ali Bedford Talks About How You Can Get Involved With Charities Around the Nation - 12/04/26"
+ },
  "ytv:eplXayhRvMM": {
   "first_seen": "2026-11-30T21:15:39+00:00",
   "source": "yt-transcripts",
@@ -22180,6 +22209,11 @@
   "first_seen": "2026-11-27T17:10:23+00:00",
   "source": "yt-transcripts",
   "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
+ },
+ "ytv:lq3eoNtRlls": {
+  "first_seen": "2026-12-04T18:40:43+00:00",
+  "source": "yt-transcripts",
+  "title": "NYC second-home tax is 'BLATANTLY ILLEGAL,' attorney says"
  },
  "ytv:lqP8E2Be45s": {
   "first_seen": "2026-11-25T16:40:36+00:00",
