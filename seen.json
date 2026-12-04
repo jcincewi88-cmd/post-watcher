@@ -1157,9 +1157,9 @@
    },
    "W9CGOwWZ3bE": {
     "channel": "The Daily Wire",
-    "next": "2026-12-04T23:00:43+00:00",
+    "next": "2026-12-05T01:40:56+00:00",
     "title": "Congressional hearings shouldn\u2019t be this entertaining",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=W9CGOwWZ3bE"
    },
    "WMlw-5jlAt0": {
@@ -1203,6 +1203,13 @@
     "title": "WATCH LIVE: Trump delivers remarks at TSMC groundbreaking in Phoenix",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=fmB8aO6hEuo"
+   },
+   "iyIrDYx79UI": {
+    "channel": "C-SPAN",
+    "next": "2026-12-04T23:10:56+00:00",
+    "title": "Trump participates in groundbreaking at chip manufacturer",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=iyIrDYx79UI"
    },
    "jkCMJzIKaPE": {
     "channel": "Yahoo Finance",
@@ -21843,6 +21850,11 @@
   "source": "yt-transcripts",
   "title": "Economist Daniel Susskind on why teaching kids to code didn\u2019t future-proof their career prospects"
  },
+ "ytv:iyIrDYx79UI": {
+  "first_seen": "2026-12-04T23:00:56+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump participates in groundbreaking at chip manufacturer"
+ },
  "ytv:iyzam7QvlFI": {
   "first_seen": "2026-12-04T18:10:27+00:00",
   "source": "yt-transcripts",
@@ -23982,6 +23994,11 @@
   "first_seen": "2026-12-04T21:10:29+00:00",
   "source": "yt-transcripts",
   "title": "'NOT MY MONEY': Congressman confronted over family's stock as trading ban LOOMS"
+ },
+ "ytv:tvNvyKRgl2U": {
+  "first_seen": "2026-12-04T23:00:56+00:00",
+  "source": "yt-transcripts",
+  "title": "CF Daines"
  },
  "ytv:tvpBGTekQVc": {
   "first_seen": "2026-12-03T17:35:21+00:00",
