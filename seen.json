@@ -1129,9 +1129,9 @@
   "yt_pending": {
    "1ev3B4kviuw": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-04T18:15:31+00:00",
+    "next": "2026-12-04T19:40:30+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=1ev3B4kviuw"
    },
    "2qkL5pUIVQs": {
@@ -1178,9 +1178,9 @@
    },
    "Trkyz_dItp8": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-04T18:15:31+00:00",
+    "next": "2026-12-04T19:40:30+00:00",
     "title": "Meet some of the biggest leaders on Forbes 30 Under 30 Hall of Shame list.",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=Trkyz_dItp8"
    },
    "VAQb4jMnBl8": {
@@ -15143,6 +15143,11 @@
   "source": "yt-transcripts",
   "title": "Sen. Banks Denounced Nvidia CEO Jensen Huang's Support of U.S. AI Dominance"
  },
+ "ytv:CRHPHfrPS48": {
+  "first_seen": "2026-12-04T18:20:30+00:00",
+  "source": "yt-transcripts",
+  "title": "What happens next with Jensen Huang?"
+ },
  "ytv:CWK5KXhdbc4": {
   "first_seen": "2026-11-25T20:45:27+00:00",
   "source": "yt-transcripts",
@@ -15932,6 +15937,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Did bad intelligence play a role in Jensen Huang's #Nvidia exit? #tech #AIinsider #JensenHuang"
+ },
+ "ytv:GoLvEp9zEpg": {
+  "first_seen": "2026-12-04T18:20:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Nutrition misinformation on social media is rife. How can you spot it?"
  },
  "ytv:Gp9yQYHRDA0": {
   "first_seen": "2026-12-04T17:20:33+00:00",
@@ -21683,6 +21693,11 @@
   "source": "yt-transcripts",
   "title": "President Trump Gaggles with Press Upon Departure from the White House Dec. 4, 2026"
  },
+ "ytv:jdsHL2O8Tl8": {
+  "first_seen": "2026-12-04T18:20:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Economic Security is National Security"
+ },
  "ytv:jeKD85EPlAc": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -22487,6 +22502,11 @@
   "first_seen": "2026-12-04T17:30:45+00:00",
   "source": "yt-transcripts",
   "title": "\"The Chip Is the Most Powerful Weapon in the World\" President Trump on SI Race - 12/04/26"
+ },
+ "ytv:nmCz_EU9nLg": {
+  "first_seen": "2026-12-04T18:20:30+00:00",
+  "source": "yt-transcripts",
+  "title": "\"I've Never Told This Story\" Real Life GTA 6 Couple Tell All | Mari & Roger Reaves"
  },
  "ytv:nrQSicTQCsA": {
   "first_seen": "2026-12-02T02:30:35+00:00",
