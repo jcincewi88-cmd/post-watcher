@@ -1141,6 +1141,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=6IXUSTu2eL0"
    },
+   "AlxwqyzizWY": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-04T15:50:28+00:00",
+    "title": "Bitcoin Crashes to $50,000 on Quantum FUD: The Big Trade?",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=AlxwqyzizWY"
+   },
    "BkO2d57BN0E": {
     "channel": "Yahoo Finance",
     "next": "2026-12-04T16:20:35+00:00",
@@ -1154,13 +1161,6 @@
     "title": "Unconscious man saved from speeding train in Vietnam",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=FlcAl585eKY"
-   },
-   "JXB7KdnBM3I": {
-    "channel": "Guardian News",
-    "next": "2026-12-04T15:35:25+00:00",
-    "title": "Venezuela opposition figure Edmundo Gonz\u00e1lez returns from exile",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=JXB7KdnBM3I"
    },
    "VAQb4jMnBl8": {
     "channel": "Guardian News",
@@ -1213,9 +1213,9 @@
    },
    "wxpj-bCFesw": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-04T15:35:22+00:00",
+    "next": "2026-12-04T17:00:28+00:00",
     "title": "LIVE NEWS: Trump heads to PHX, US-Iran war, Tracking storms, Trump arch latest & more",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=wxpj-bCFesw"
    }
   }
@@ -14794,6 +14794,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Chris Christie on how we should change Social Security"
+ },
+ "ytv:AlxwqyzizWY": {
+  "first_seen": "2026-12-04T15:40:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin Crashes to $50,000 on Quantum FUD: The Big Trade?"
  },
  "ytv:AoFw0_5zksc": {
   "first_seen": "2026-12-01T14:15:22+00:00",
