@@ -1180,17 +1180,10 @@
    },
    "bAsHnLgHtxU": {
     "channel": "Fox Business",
-    "next": "2026-12-04T00:05:26+00:00",
+    "next": "2026-12-04T01:30:47+00:00",
     "title": "WATCH: President Trump, first lady participate in 2026 National Christmas Tree Lighting",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=bAsHnLgHtxU"
-   },
-   "geZa1mrhcIw": {
-    "channel": "Fox Business",
-    "next": "2026-12-04T00:10:40+00:00",
-    "title": "WATCH LIVE: Jensen Huang testifies before Senate after alleged spy affair",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=geZa1mrhcIw"
    },
    "huHlGgEVTfs": {
     "channel": "Face the Nation",
@@ -1198,6 +1191,13 @@
     "title": "Watch Live: Nvidia CEO Jensen Huang testifies before Senate Banking Committee",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=huHlGgEVTfs"
+   },
+   "ia4bZCcDxUc": {
+    "channel": "Face the Nation",
+    "next": "2026-12-04T00:20:47+00:00",
+    "title": "Lawmakers fell short in questioning of Jensen Huang, tech writer says",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ia4bZCcDxUc"
    },
    "q6K6e7OeWkc": {
     "channel": "C-SPAN",
@@ -18857,6 +18857,11 @@
   "source": "yt-transcripts",
   "title": "KRYSTAL: Voters Must Hold Democrats Accountable on Dark Money"
  },
+ "ytv:XgLaBqix5mk": {
+  "first_seen": "2026-12-04T00:10:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Florida SUES Planned Parenthood Over Abortion Pills"
+ },
  "ytv:Xh8zlul1kdY": {
   "first_seen": "2026-11-24T22:45:23+00:00",
   "source": "yt-transcripts",
@@ -20022,6 +20027,11 @@
   "source": "yt-transcripts",
   "title": "\u2018BIG PICTURE\u2019: THIS is a chips scandal, former counterterrorism coordinator says"
  },
+ "ytv:cu8rrinsrS0": {
+  "first_seen": "2026-12-04T00:10:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Why the White House Is Split Over Selling A.I. Chips to China"
+ },
  "ytv:cuSelUkY9dU": {
   "first_seen": "2026-12-01T00:50:23+00:00",
   "source": "yt-transcripts",
@@ -21031,6 +21041,11 @@
   "first_seen": "2026-12-02T17:10:38+00:00",
   "source": "yt-transcripts",
   "title": "Warren Buffett\u2019s lesson on investing versus gambling"
+ },
+ "ytv:ia4bZCcDxUc": {
+  "first_seen": "2026-12-04T00:10:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Lawmakers fell short in questioning of Jensen Huang, tech writer says"
  },
  "ytv:iaAHdELGsLg": {
   "first_seen": "2026-11-28T03:45:38+00:00",
