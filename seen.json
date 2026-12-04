@@ -1192,9 +1192,9 @@
    },
    "WmPMM2U3EeU": {
     "channel": "VirtualBacon",
-    "next": "2026-12-04T17:55:31+00:00",
+    "next": "2026-12-04T18:40:39+00:00",
     "title": "Bitcoin Live: Monday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=WmPMM2U3EeU"
    },
    "awIWGTspA4E": {
@@ -22483,6 +22483,11 @@
   "source": "yt-transcripts",
   "title": "Senator Kennedy presses Jensen Huang on his security measures and Alice Huang."
  },
+ "ytv:nzZkbfKBz8k": {
+  "first_seen": "2026-12-04T18:00:39+00:00",
+  "source": "yt-transcripts",
+  "title": "White House economist breaks down 'UNUSUAL STORY' behind negative job report"
+ },
  "ytv:o5VJo-XzzGo": {
   "first_seen": "2026-11-25T08:15:25+00:00",
   "source": "yt-transcripts",
@@ -24382,6 +24387,11 @@
   "first_seen": "2026-11-30T06:20:29+00:00",
   "source": "yt-transcripts",
   "title": "Can you plan for a job that doesn\u2019t exist? | FT Working It"
+ },
+ "ytv:y4Y24jAxAJo": {
+  "first_seen": "2026-12-04T18:00:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Nvidia Stock Faces New Test as Washington Scrutiny Deepens"
  },
  "ytv:y5hnTCW2JRw": {
   "first_seen": "2026-12-03T13:40:38+00:00",
