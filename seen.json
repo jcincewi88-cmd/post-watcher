@@ -1134,6 +1134,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=2qkL5pUIVQs"
    },
+   "6IXUSTu2eL0": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-04T13:40:26+00:00",
+    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=6IXUSTu2eL0"
+   },
    "BkO2d57BN0E": {
     "channel": "Yahoo Finance",
     "next": "2026-12-04T13:35:26+00:00",
@@ -13928,6 +13935,11 @@
   "first_seen": "2026-12-03T17:30:46+00:00",
   "source": "yt-transcripts",
   "title": "Huang acknowledges Nvidia chips are being smuggled into China"
+ },
+ "ytv:6IXUSTu2eL0": {
+  "first_seen": "2026-12-04T13:30:26+00:00",
+  "source": "yt-transcripts",
+  "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
  },
  "ytv:6LDCUPdJCVo": {
   "first_seen": "2026-11-30T21:10:32+00:00",
