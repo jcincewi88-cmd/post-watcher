@@ -1176,6 +1176,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=Trkyz_dItp8"
    },
+   "W9CGOwWZ3bE": {
+    "channel": "The Daily Wire",
+    "next": "2026-12-04T20:30:23+00:00",
+    "title": "Congressional hearings shouldn\u2019t be this entertaining",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=W9CGOwWZ3bE"
+   },
    "WMlw-5jlAt0": {
     "channel": "The White House",
     "next": "2026-12-04T21:15:29+00:00",
@@ -13501,6 +13508,11 @@
   "source": "yt-transcripts",
   "title": "How did a $30 #soap kit turn into a business on track to make $175K this year? #smallbusiness"
  },
+ "ytv:31E4aJP11RQ": {
+  "first_seen": "2026-12-04T20:20:23+00:00",
+  "source": "yt-transcripts",
+  "title": "SKIMS is relaunching it's advent calendar. \ud83d\uddd3\ufe0f"
+ },
  "ytv:320ubxcXdh4": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -19075,6 +19087,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Bitwise CIO Matt Hougan on Why Solana ETF Could Hit $10B"
+ },
+ "ytv:W9CGOwWZ3bE": {
+  "first_seen": "2026-12-04T20:20:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Congressional hearings shouldn\u2019t be this entertaining"
  },
  "ytv:WD3tegSwSwg": {
   "first_seen": "2026-11-25T01:50:23+00:00",
