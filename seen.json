@@ -1192,9 +1192,9 @@
    },
    "hiO4a3fv_Dc": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-04T15:20:38+00:00",
+    "next": "2026-12-04T16:05:22+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=hiO4a3fv_Dc"
    },
    "mF2dHCkkGRs": {
@@ -21494,6 +21494,11 @@
   "first_seen": "2026-11-30T19:15:26+00:00",
   "source": "yt-transcripts",
   "title": "Trump CRYPTO CRASHES As His Family Cashes In"
+ },
+ "ytv:jdj3HPRXcds": {
+  "first_seen": "2026-12-04T15:25:22+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Gaggles with Press Upon Departure from the White House Dec. 4, 2026"
  },
  "ytv:jeKD85EPlAc": {
   "first_seen": "2026-11-23T22:30:30+00:00",
