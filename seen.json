@@ -1162,6 +1162,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=FlcAl585eKY"
    },
+   "KHE0QoMDsN8": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-04T20:25:45+00:00",
+    "title": "Is Anthropic's IPO the Top for AI Stocks?",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=KHE0QoMDsN8"
+   },
    "Trkyz_dItp8": {
     "channel": "Yahoo Finance",
     "next": "2026-12-04T22:20:30+00:00",
@@ -13019,6 +13026,11 @@
   "source": "yt-transcripts",
   "title": "Terry Bradshaw Wants Aaron Rodgers GONE"
  },
+ "ytv:0UkttZ3BuDk": {
+  "first_seen": "2026-12-04T20:15:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Is Quantum Computing a Threat to Your Bank, Not Just Bitcoin?"
+ },
  "ytv:0UmVAfkvWcg": {
   "first_seen": "2026-12-01T16:55:35+00:00",
   "source": "yt-transcripts",
@@ -16728,6 +16740,11 @@
   "first_seen": "2026-12-01T20:50:32+00:00",
   "source": "yt-transcripts",
   "title": "\u2018Unity is key\u2019: Schumer, Van Hollen pledge to work together during \u2018dark cloud of Trump\u2019"
+ },
+ "ytv:KHE0QoMDsN8": {
+  "first_seen": "2026-12-04T20:15:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Is Anthropic's IPO the Top for AI Stocks?"
  },
  "ytv:KHXsEA4Pg18": {
   "first_seen": "2026-12-03T14:10:28+00:00",
@@ -22218,6 +22235,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Piers Morgan Grills Doron Spielman Over Israel-Gaza 'Hypocrisy'"
+ },
+ "ytv:lIAQAjxGoew": {
+  "first_seen": "2026-12-04T20:15:45+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump & Sec. Lutnick on Massive Economic Boost of Chip Building in U.S. - 12/04/26"
  },
  "ytv:lJXlxn4A_xo": {
   "first_seen": "2026-12-03T21:10:28+00:00",
