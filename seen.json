@@ -1185,12 +1185,12 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=bAsHnLgHtxU"
    },
-   "huHlGgEVTfs": {
-    "channel": "Face the Nation",
-    "next": "2026-12-04T01:05:34+00:00",
-    "title": "Watch Live: Nvidia CEO Jensen Huang testifies before Senate Banking Committee",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=huHlGgEVTfs"
+   "d28G-oyluuY": {
+    "channel": "Washington Post",
+    "next": "2026-12-04T01:15:46+00:00",
+    "title": "Bernie Sanders says AI is a \u2018national emergency,\u2019 demands Congress pause advanced AI",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=d28G-oyluuY"
    },
    "q6K6e7OeWkc": {
     "channel": "C-SPAN",
@@ -20074,6 +20074,11 @@
   "first_seen": "2026-12-03T21:10:28+00:00",
   "source": "yt-transcripts",
   "title": "\u201cGROW a F***ING PAIR!\u201d Tommy Vietor vs Dave Smith & Andrew Wilson + Ron Perlman Uncensored!"
+ },
+ "ytv:d28G-oyluuY": {
+  "first_seen": "2026-12-04T01:05:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Bernie Sanders says AI is a \u2018national emergency,\u2019 demands Congress pause advanced AI"
  },
  "ytv:d5KGw1LSEbA": {
   "first_seen": "2026-11-25T22:40:29+00:00",
