@@ -1178,9 +1178,9 @@
    },
    "awIWGTspA4E": {
     "channel": "C-SPAN",
-    "next": "2026-12-04T22:35:29+00:00",
+    "next": "2026-12-05T03:55:39+00:00",
     "title": "President Trump Keynote Address at Reagan National Defense Forum",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=awIWGTspA4E"
    },
    "fZAn-yUaC40": {
@@ -15920,6 +15920,11 @@
   "first_seen": "2026-12-02T23:10:30+00:00",
   "source": "yt-transcripts",
   "title": "Do people truly think he's reformed?"
+ },
+ "ytv:GAFeFJ__4T4": {
+  "first_seen": "2026-12-04T22:35:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Authors on love letters between Rehnquist and O'Connor"
  },
  "ytv:GB4CpJ9ullg": {
   "first_seen": "2026-12-03T18:15:23+00:00",
