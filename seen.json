@@ -1171,9 +1171,9 @@
    },
    "RFmArHgR9WQ": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-04T20:35:28+00:00",
+    "next": "2026-12-04T20:55:28+00:00",
     "title": "\"Apple Is Investing $600 Billion in America\" President Trump on Massive U.S. Investments - 12/04/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=RFmArHgR9WQ"
    },
    "Trkyz_dItp8": {
@@ -18050,6 +18050,11 @@
   "source": "yt-transcripts",
   "title": "Do you think college is still worth it?"
  },
+ "ytv:QZZZdDw4hCU": {
+  "first_seen": "2026-12-04T20:35:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Washington DC Crime Dropped! #shorts"
+ },
  "ytv:QZbEiQ7zrmg": {
   "first_seen": "2026-11-24T22:05:27+00:00",
   "source": "yt-transcripts",
@@ -21354,6 +21359,11 @@
   "first_seen": "2026-11-29T17:35:23+00:00",
   "source": "yt-transcripts",
   "title": "Golfers return to East Potomac course after storm despite Trump comments"
+ },
+ "ytv:gh8yj07nnp0": {
+  "first_seen": "2026-12-04T20:35:28+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Produce World's First 1.4-Nanometer Chips\" President Trump on Historic Moment for America - 12/4/26"
  },
  "ytv:ghAlXAihwjw": {
   "first_seen": "2026-11-27T15:10:31+00:00",
