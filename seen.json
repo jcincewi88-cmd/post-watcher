@@ -1192,9 +1192,9 @@
    },
    "awIWGTspA4E": {
     "channel": "C-SPAN",
-    "next": "2026-12-04T18:35:21+00:00",
+    "next": "2026-12-04T19:55:26+00:00",
     "title": "President Trump Keynote Address at Reagan National Defense Forum",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=awIWGTspA4E"
    },
    "fZAn-yUaC40": {
@@ -17666,6 +17666,11 @@
   "source": "yt-transcripts",
   "title": "Feel like we should take a break and come back in 2027"
  },
+ "ytv:PCppj4JbCjk": {
+  "first_seen": "2026-12-04T18:35:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Report: NO EVIDENCE Boat Strike Targets Were Drug Traffickers"
+ },
  "ytv:PFwO7OSDOH8": {
   "first_seen": "2026-11-30T02:05:28+00:00",
   "source": "yt-transcripts",
@@ -17855,6 +17860,11 @@
   "first_seen": "2026-12-02T18:15:29+00:00",
   "source": "yt-transcripts",
   "title": "Joe Rogan Experience #2590 - Helen Andrews"
+ },
+ "ytv:QHArIaIw_lc": {
+  "first_seen": "2026-12-04T18:35:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Carla Sands Tackles the Hard-Hitting Issues Facing America Today - 12/04/26"
  },
  "ytv:QIfcye7AXWU": {
   "first_seen": "2026-11-25T01:50:23+00:00",
