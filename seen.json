@@ -1148,6 +1148,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=BkO2d57BN0E"
    },
+   "DSpV-Apz08A": {
+    "channel": "Washington Post",
+    "next": "2026-12-04T21:45:19+00:00",
+    "title": "Most men skip this test. It can save their life.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=DSpV-Apz08A"
+   },
    "FlcAl585eKY": {
     "channel": "Guardian News",
     "next": "2026-12-05T00:35:24+00:00",
@@ -13932,6 +13939,11 @@
   "source": "yt-transcripts",
   "title": "Inside the mind of a hostage, from survival to forgiveness | The Gray Area"
  },
+ "ytv:5E9QTPrupFY": {
+  "first_seen": "2026-12-04T21:35:19+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump tell reporter she has 'average intelligence' after Jensen Huang question"
+ },
  "ytv:5FmrS4gdH0I": {
   "first_seen": "2026-11-30T20:00:50+00:00",
   "source": "yt-transcripts",
@@ -15416,6 +15428,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "Trump Says Jensen Huang is \"Absolutely Fine\" Based on Info He Has"
+ },
+ "ytv:DSpV-Apz08A": {
+  "first_seen": "2026-12-04T21:35:19+00:00",
+  "source": "yt-transcripts",
+  "title": "Most men skip this test. It can save their life."
  },
  "ytv:DVeP6_4a0TA": {
   "first_seen": "2026-12-02T21:15:32+00:00",
