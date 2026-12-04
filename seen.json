@@ -1168,6 +1168,13 @@
     "title": "Jean-No\u00ebl Barrot and Ed Miliband hold press conference \u2013 watch live",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=cFJoDXwpQhk"
+   },
+   "fZAn-yUaC40": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-04T13:55:32+00:00",
+    "title": "LIVE: President Trump Participates in Arizona Semiconductor Groundbreaking Ceremony - 12/04/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=fZAn-yUaC40"
    }
   }
  },
@@ -20705,6 +20712,11 @@
   "first_seen": "2026-12-03T22:10:32+00:00",
   "source": "yt-transcripts",
   "title": "Former CIA Intelligence Officer REJECTS Nvidia 'Chinese Spy' Alice Huang Claims"
+ },
+ "ytv:fZAn-yUaC40": {
+  "first_seen": "2026-12-04T13:45:32+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: President Trump Participates in Arizona Semiconductor Groundbreaking Ceremony - 12/04/26"
  },
  "ytv:fcEbQHqAlW4": {
   "first_seen": "2026-12-03T20:05:40+00:00",
