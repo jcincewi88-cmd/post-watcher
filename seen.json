@@ -1162,13 +1162,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=FlcAl585eKY"
    },
-   "KHE0QoMDsN8": {
-    "channel": "VirtualBacon",
-    "next": "2026-12-04T21:35:20+00:00",
-    "title": "Is Anthropic's IPO the Top for AI Stocks?",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=KHE0QoMDsN8"
-   },
    "Trkyz_dItp8": {
     "channel": "Yahoo Finance",
     "next": "2026-12-04T22:20:30+00:00",
@@ -1178,9 +1171,9 @@
    },
    "W9CGOwWZ3bE": {
     "channel": "The Daily Wire",
-    "next": "2026-12-04T21:35:20+00:00",
+    "next": "2026-12-04T23:00:43+00:00",
     "title": "Congressional hearings shouldn\u2019t be this entertaining",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=W9CGOwWZ3bE"
    },
    "WMlw-5jlAt0": {
@@ -1220,9 +1213,9 @@
    },
    "jkCMJzIKaPE": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-04T21:40:33+00:00",
+    "next": "2026-12-04T22:20:43+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=jkCMJzIKaPE"
    },
    "lBmFMnJ7oQ4": {
@@ -1241,9 +1234,9 @@
    },
    "mygLtBKgP-w": {
     "channel": "The White House",
-    "next": "2026-12-04T21:40:33+00:00",
+    "next": "2026-12-04T22:20:43+00:00",
     "title": "President Trump Participates in a Groundbreaking Ceremony at TSMC in Phoenix, AZ",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=mygLtBKgP-w"
    },
    "pPq3GItjFu8": {
@@ -16128,6 +16121,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Why AI giants want to regulate themselves"
+ },
+ "ytv:H4qhprbkAv0": {
+  "first_seen": "2026-12-04T21:40:43+00:00",
+  "source": "yt-transcripts",
+  "title": "WALL STREET SHOCK: Expected jobs gains turn into actual LOSSES"
  },
  "ytv:H5-OqZSicDU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
