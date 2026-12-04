@@ -1157,9 +1157,9 @@
    },
    "FlcAl585eKY": {
     "channel": "Guardian News",
-    "next": "2026-12-04T16:30:26+00:00",
+    "next": "2026-12-04T19:10:49+00:00",
     "title": "Unconscious man saved from speeding train in Vietnam",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=FlcAl585eKY"
    },
    "VAQb4jMnBl8": {
@@ -1178,9 +1178,9 @@
    },
    "fZAn-yUaC40": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-04T16:30:26+00:00",
+    "next": "2026-12-04T19:10:49+00:00",
     "title": "LIVE: President Trump Participates in Arizona Semiconductor Groundbreaking Ceremony - 12/04/26",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=fZAn-yUaC40"
    },
    "fmB8aO6hEuo": {
@@ -18375,6 +18375,11 @@
   "source": "yt-transcripts",
   "title": "he\u2019s just catching up on the times"
  },
+ "ytv:TSfUkae0oPY": {
+  "first_seen": "2026-12-04T16:30:49+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Defends Nvidia CEO Jensen Huang"
+ },
  "ytv:TTI9LwUqq40": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -21329,6 +21334,11 @@
   "first_seen": "2026-11-25T04:45:27+00:00",
   "source": "yt-transcripts",
   "title": "Trump Gets Weird in Asia, Everything is Broken in America & Measles are Making a Comeback!"
+ },
+ "ytv:iUZXLsSSpgc": {
+  "first_seen": "2026-12-04T16:30:49+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump on the MLB Lockout: \"Let them fight.\""
  },
  "ytv:iX0LXdXN4ok": {
   "first_seen": "2026-12-02T17:10:38+00:00",
