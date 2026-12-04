@@ -1206,9 +1206,9 @@
    },
    "uQSzQIr7ih4": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-04T15:20:26+00:00",
+    "next": "2026-12-04T16:40:32+00:00",
     "title": "LIVE: President Trump Delivers Remarks to the Reagan National Defense Forum - 12/04/26",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=uQSzQIr7ih4"
    },
    "wxpj-bCFesw": {
@@ -14919,6 +14919,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "I've been making a silly mistake with my card for years, says credit expert"
+ },
+ "ytv:BXDr1AhgGpY": {
+  "first_seen": "2026-12-04T15:20:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Nvidia GRILLED over alleged connection to attacks on US troops"
  },
  "ytv:BXaQkcD0BaU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
