@@ -1136,9 +1136,9 @@
    },
    "20f5kpAxugU": {
     "channel": "Guardian News",
-    "next": "2026-12-04T21:15:29+00:00",
+    "next": "2026-12-04T23:55:31+00:00",
     "title": "Cubans brave the sea and the authorities to scavenge goods from a sunken ship",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=20f5kpAxugU"
    },
    "BkO2d57BN0E": {
@@ -1178,9 +1178,9 @@
    },
    "WMlw-5jlAt0": {
     "channel": "The White House",
-    "next": "2026-12-04T21:15:29+00:00",
+    "next": "2026-12-04T23:55:31+00:00",
     "title": "President Trump Participates in the TSMC Groundbreaking Ceremony",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=WMlw-5jlAt0"
    },
    "WmPMM2U3EeU": {
@@ -13351,6 +13351,11 @@
   "first_seen": "2026-11-24T19:25:22+00:00",
   "source": "yt-transcripts",
   "title": "What 126 candidates face on their first day of training at #OCS. #Navy #bootcamp"
+ },
+ "ytv:26w8fBtgvl8": {
+  "first_seen": "2026-12-04T21:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Congress DEMANDS Answers From Jensen Huang"
  },
  "ytv:28PbpfKNs1I": {
   "first_seen": "2026-11-25T01:50:23+00:00",
