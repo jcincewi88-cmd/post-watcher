@@ -1127,6 +1127,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "1ev3B4kviuw": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-04T17:15:29+00:00",
+    "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=1ev3B4kviuw"
+   },
    "2qkL5pUIVQs": {
     "channel": "Guardian News",
     "next": "2026-12-04T21:10:23+00:00",
@@ -1162,6 +1169,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=FlcAl585eKY"
    },
+   "Trkyz_dItp8": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-04T17:15:29+00:00",
+    "title": "Meet some of the biggest leaders on Forbes 30 Under 30 Hall of Shame list.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Trkyz_dItp8"
+   },
    "VAQb4jMnBl8": {
     "channel": "Guardian News",
     "next": "2026-12-04T19:50:32+00:00",
@@ -1178,9 +1192,9 @@
    },
    "fmB8aO6hEuo": {
     "channel": "Fox Business",
-    "next": "2026-12-04T17:05:22+00:00",
+    "next": "2026-12-04T19:45:29+00:00",
     "title": "WATCH LIVE: Trump delivers remarks at TSMC groundbreaking in Phoenix",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=fmB8aO6hEuo"
    },
    "hiO4a3fv_Dc": {
@@ -1192,16 +1206,16 @@
    },
    "lBmFMnJ7oQ4": {
     "channel": "The Daily Wire",
-    "next": "2026-12-04T17:05:28+00:00",
+    "next": "2026-12-04T17:25:29+00:00",
     "title": "Imagine getting called a chud by the most powerful body in the country",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=lBmFMnJ7oQ4"
    },
    "mF2dHCkkGRs": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-04T17:05:22+00:00",
+    "next": "2026-12-04T19:45:29+00:00",
     "title": "\ud83d\udea8 The US labor market shrunk in November.",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=mF2dHCkkGRs"
    },
    "uQSzQIr7ih4": {
@@ -13190,6 +13204,11 @@
   "source": "yt-transcripts",
   "title": "Databricks CEO: AGI Is Already Here, Why Companies Are Behind, and the Superintelligence Debate"
  },
+ "ytv:1ev3B4kviuw": {
+  "first_seen": "2026-12-04T17:05:29+00:00",
+  "source": "yt-transcripts",
+  "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
+ },
  "ytv:1ff8cugYvjg": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -14615,6 +14634,11 @@
   "source": "yt-transcripts",
   "title": "\u201cWe Are Never Going to Come After You for That Money\u201d"
  },
+ "ytv:9N-4EPBDS74": {
+  "first_seen": "2026-12-04T17:05:29+00:00",
+  "source": "yt-transcripts",
+  "title": "The AI trade is deflating, not bursting | The 8:30"
+ },
  "ytv:9OA31x88dRY": {
   "first_seen": "2026-11-28T13:20:25+00:00",
   "source": "yt-transcripts",
@@ -15469,6 +15493,11 @@
   "first_seen": "2026-11-25T17:35:24+00:00",
   "source": "yt-transcripts",
   "title": "The most famous economist you've probably never heard of | FT #shorts"
+ },
+ "ytv:EXZ27c-IsQI": {
+  "first_seen": "2026-12-04T17:05:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump reacts to Jensen Huang's testimony as lawmakers accuse AI giant of lying"
  },
  "ytv:EZ9CZ0y6_KA": {
   "first_seen": "2026-11-26T17:50:36+00:00",
@@ -17105,6 +17134,11 @@
   "source": "yt-transcripts",
   "title": "Warren Buffett was the person I most admired in business: Former Amex CEO"
  },
+ "ytv:MjT3p1XPHzw": {
+  "first_seen": "2026-12-04T17:05:29+00:00",
+  "source": "yt-transcripts",
+  "title": "The National Security RISK Facing Nvidia"
+ },
  "ytv:MjsCBM9PZ4s": {
   "first_seen": "2026-12-03T01:35:32+00:00",
   "source": "yt-transcripts",
@@ -18449,6 +18483,11 @@
   "first_seen": "2026-12-01T02:15:23+00:00",
   "source": "yt-transcripts",
   "title": "Breaking down the far-right wins in Spain's elections"
+ },
+ "ytv:Trkyz_dItp8": {
+  "first_seen": "2026-12-04T17:05:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Meet some of the biggest leaders on Forbes 30 Under 30 Hall of Shame list."
  },
  "ytv:TyZGpdp0sjU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
