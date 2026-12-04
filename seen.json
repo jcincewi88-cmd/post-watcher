@@ -1141,13 +1141,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=20f5kpAxugU"
    },
-   "2qkL5pUIVQs": {
-    "channel": "Guardian News",
-    "next": "2026-12-04T21:10:23+00:00",
-    "title": "Moment man saves unconscious motorcyclist from oncoming train in Vietnam",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=2qkL5pUIVQs"
-   },
    "BkO2d57BN0E": {
     "channel": "Yahoo Finance",
     "next": "2026-12-04T21:45:22+00:00",
@@ -1218,6 +1211,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=fmB8aO6hEuo"
    },
+   "jkCMJzIKaPE": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-04T21:20:29+00:00",
+    "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=jkCMJzIKaPE"
+   },
    "lBmFMnJ7oQ4": {
     "channel": "The Daily Wire",
     "next": "2026-12-04T22:10:36+00:00",
@@ -1231,6 +1231,13 @@
     "title": "\ud83d\udea8 The US labor market shrunk in November.",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=mF2dHCkkGRs"
+   },
+   "mygLtBKgP-w": {
+    "channel": "The White House",
+    "next": "2026-12-04T21:20:29+00:00",
+    "title": "President Trump Participates in a Groundbreaking Ceremony at TSMC in Phoenix, AZ",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=mygLtBKgP-w"
    },
    "pPq3GItjFu8": {
     "channel": "Right Side Broadcasting Network",
@@ -21935,6 +21942,11 @@
   "source": "yt-transcripts",
   "title": "The UNTHINKABLE is About to Happen to Crypto"
  },
+ "ytv:jkCMJzIKaPE": {
+  "first_seen": "2026-12-04T21:10:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)"
+ },
  "ytv:jlUBmphD2MY": {
   "first_seen": "2026-11-25T21:40:24+00:00",
   "source": "yt-transcripts",
@@ -22599,6 +22611,11 @@
   "first_seen": "2026-11-30T17:15:41+00:00",
   "source": "yt-transcripts",
   "title": "Santa Joins Melania Trump & the Children for a Photo and White House Tour - 11/30/26"
+ },
+ "ytv:mygLtBKgP-w": {
+  "first_seen": "2026-12-04T21:10:29+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Participates in a Groundbreaking Ceremony at TSMC in Phoenix, AZ"
  },
  "ytv:n3J7Dllduw8": {
   "first_seen": "2026-12-03T22:50:32+00:00",
@@ -23889,6 +23906,11 @@
   "first_seen": "2026-12-02T20:15:25+00:00",
   "source": "yt-transcripts",
   "title": "Multiple rescues carried out across Southern California after dangerous storm"
+ },
+ "ytv:tuRjupT3r4M": {
+  "first_seen": "2026-12-04T21:10:29+00:00",
+  "source": "yt-transcripts",
+  "title": "'NOT MY MONEY': Congressman confronted over family's stock as trading ban LOOMS"
  },
  "ytv:tvpBGTekQVc": {
   "first_seen": "2026-12-03T17:35:21+00:00",
