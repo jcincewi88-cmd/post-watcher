@@ -1143,9 +1143,9 @@
    },
    "AlxwqyzizWY": {
     "channel": "VirtualBacon",
-    "next": "2026-12-04T17:00:31+00:00",
+    "next": "2026-12-04T18:20:53+00:00",
     "title": "Bitcoin Crashes to $50,000 on Quantum FUD: The Big Trade?",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=AlxwqyzizWY"
    },
    "BkO2d57BN0E": {
@@ -1168,13 +1168,6 @@
     "title": "Jean-No\u00ebl Barrot and Ed Miliband deliver joint statement on Russia \u2013 watch live",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=VAQb4jMnBl8"
-   },
-   "cFJoDXwpQhk": {
-    "channel": "Guardian News",
-    "next": "2026-12-04T16:55:35+00:00",
-    "title": "Jean-No\u00ebl Barrot and Ed Miliband hold press conference \u2013 watch live",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=cFJoDXwpQhk"
    },
    "fZAn-yUaC40": {
     "channel": "Right Side Broadcasting Network",
@@ -1220,9 +1213,9 @@
    },
    "wxpj-bCFesw": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-04T17:00:28+00:00",
+    "next": "2026-12-04T19:40:53+00:00",
     "title": "LIVE NEWS: Trump heads to PHX, US-Iran war, Tracking storms, Trump arch latest & more",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=wxpj-bCFesw"
    }
   }
