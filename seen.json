@@ -1192,6 +1192,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=bAsHnLgHtxU"
    },
+   "nf76o6PAhA4": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-04T02:40:26+00:00",
+    "title": "WATCH: Trump rings in holiday season at National Christmas Tree lighting",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=nf76o6PAhA4"
+   },
    "tAbE97YfOjE": {
     "channel": "Saturday Night Live",
     "next": "2026-12-04T03:15:39+00:00",
@@ -17891,6 +17898,11 @@
   "source": "yt-transcripts",
   "title": "President Trump and First Lady Melania Trump Light National Christmas Tree"
  },
+ "ytv:RubAyGXq6zk": {
+  "first_seen": "2026-12-04T02:30:26+00:00",
+  "source": "yt-transcripts",
+  "title": "The hearing gave us \u2018AMMUNITION\u2019: Sen Jim Banks"
+ },
  "ytv:Rw7y3hgSH50": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -22010,6 +22022,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "FFmpeg: The Incredible Technology Behind Video on the Internet | Lex Fridman Podcast #496"
+ },
+ "ytv:nf76o6PAhA4": {
+  "first_seen": "2026-12-04T02:30:26+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH: Trump rings in holiday season at National Christmas Tree lighting"
  },
  "ytv:ngknTtr2toc": {
   "first_seen": "2026-11-24T17:15:28+00:00",
