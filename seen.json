@@ -1136,9 +1136,9 @@
    },
    "20f5kpAxugU": {
     "channel": "Guardian News",
-    "next": "2026-12-04T19:15:23+00:00",
+    "next": "2026-12-04T19:55:24+00:00",
     "title": "Cubans brave the sea and the authorities to scavenge goods from a sunken ship",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=20f5kpAxugU"
    },
    "2qkL5pUIVQs": {
@@ -1147,13 +1147,6 @@
     "title": "Moment man saves unconscious motorcyclist from oncoming train in Vietnam",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=2qkL5pUIVQs"
-   },
-   "56SlZS-tz3s": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-04T19:11:03+00:00",
-    "title": "Rep. Gary Click Delivers Big Announcement on Ohio Legislature & More Important Updates - 12/04/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=56SlZS-tz3s"
    },
    "BkO2d57BN0E": {
     "channel": "Yahoo Finance",
@@ -1164,9 +1157,9 @@
    },
    "FlcAl585eKY": {
     "channel": "Guardian News",
-    "next": "2026-12-04T19:10:49+00:00",
+    "next": "2026-12-05T00:35:24+00:00",
     "title": "Unconscious man saved from speeding train in Vietnam",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=FlcAl585eKY"
    },
    "Trkyz_dItp8": {
@@ -1185,9 +1178,9 @@
    },
    "WMlw-5jlAt0": {
     "channel": "The White House",
-    "next": "2026-12-04T19:15:23+00:00",
+    "next": "2026-12-04T19:55:24+00:00",
     "title": "President Trump Participates in the TSMC Groundbreaking Ceremony",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=WMlw-5jlAt0"
    },
    "WmPMM2U3EeU": {
@@ -1206,9 +1199,9 @@
    },
    "fZAn-yUaC40": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-04T19:10:49+00:00",
+    "next": "2026-12-05T00:35:24+00:00",
     "title": "LIVE: President Trump Participates in Arizona Semiconductor Groundbreaking Ceremony - 12/04/26",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=fZAn-yUaC40"
    },
    "fmB8aO6hEuo": {
@@ -20612,6 +20605,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "How Grand Theft Auto VI Is 30 Years in the Making"
+ },
+ "ytv:dahUxdlTsnY": {
+  "first_seen": "2026-12-04T19:15:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Senators Tell Nvidia CEO 'You SOLD OUT Your Country', It Got BRUTAL"
  },
  "ytv:dan-WkslOeU": {
   "first_seen": "2026-12-03T23:05:40+00:00",
