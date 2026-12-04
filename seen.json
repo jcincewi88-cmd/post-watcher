@@ -1143,13 +1143,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=JXB7KdnBM3I"
    },
-   "UMonepWam8U": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-04T07:20:39+00:00",
-    "title": "WATCH: The Alec Lace Show | Guests: Sen. Eric Schmitt, Jack Brewer & Kimberly Fletcher - 12/3/26",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=UMonepWam8U"
-   },
    "bAsHnLgHtxU": {
     "channel": "Fox Business",
     "next": "2026-12-04T09:40:24+00:00",
@@ -14881,6 +14874,11 @@
   "source": "yt-transcripts",
   "title": "The plane seat upgrade we didn\u2019t know we needed"
  },
+ "ytv:BlIqUnraGnA": {
+  "first_seen": "2026-12-04T07:20:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Gwyneth Paltrow on Cooking Topless, Note from Madonna, Interviewing Robert Downey Jr & Goop Gifts"
+ },
  "ytv:BmaEKpp2JDk": {
   "first_seen": "2026-11-30T19:25:32+00:00",
   "source": "yt-transcripts",
@@ -15660,6 +15658,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "How Backpack Won CFTC Approval: Mark Wetjen Explains \u201cNovel but Compliant\u201d"
+ },
+ "ytv:GMElpANYYyA": {
+  "first_seen": "2026-12-04T07:20:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Amble \u2013 Church Bells"
  },
  "ytv:GMF_uSBTs_8": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -17475,6 +17478,11 @@
   "first_seen": "2026-12-02T11:00:52+00:00",
   "source": "yt-transcripts",
   "title": "Huang\u2019s Maybach misstep"
+ },
+ "ytv:PmE_T-ge7EI": {
+  "first_seen": "2026-12-04T07:20:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Beanie Feldstein on Working with De Niro, Her Mom \u201cStealing\u201d Her Baby & Meeting Her Wife\u2019s Family"
  },
  "ytv:PmorrL8AjSc": {
   "first_seen": "2026-11-25T17:30:35+00:00",
