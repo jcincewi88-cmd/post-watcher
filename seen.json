@@ -1176,6 +1176,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=WmPMM2U3EeU"
    },
+   "X3i4R-mxOOs": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-04T22:50:25+00:00",
+    "title": "USAID Docs Allege Campaign To SILENCE Conservatives | Timcast IRL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=X3i4R-mxOOs"
+   },
    "awIWGTspA4E": {
     "channel": "C-SPAN",
     "next": "2026-12-05T03:55:39+00:00",
@@ -12891,6 +12898,11 @@
   "source": "yt-transcripts",
   "title": "This #AI music star earns thousands of dollars, and some #fans don't know she's fake. #influencer"
  },
+ "ytv:-ulXahbjfh8": {
+  "first_seen": "2026-12-04T22:40:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Meet the original"
+ },
  "ytv:-yIQdQvb50k": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -19275,6 +19287,11 @@
   "first_seen": "2026-12-03T20:20:32+00:00",
   "source": "yt-transcripts",
   "title": "Washington has been talking about permitting reform for decades. POTUS got it done."
+ },
+ "ytv:X3i4R-mxOOs": {
+  "first_seen": "2026-12-04T22:40:25+00:00",
+  "source": "yt-transcripts",
+  "title": "USAID Docs Allege Campaign To SILENCE Conservatives | Timcast IRL"
  },
  "ytv:X7HaegPAusg": {
   "first_seen": "2026-11-24T17:35:23+00:00",
