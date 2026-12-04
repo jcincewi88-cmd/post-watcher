@@ -1124,9 +1124,9 @@
   "yt_pending": {
    "2qkL5pUIVQs": {
     "channel": "Guardian News",
-    "next": "2026-12-04T11:45:25+00:00",
+    "next": "2026-12-04T13:05:38+00:00",
     "title": "Moment man saves unconscious motorcyclist from oncoming train in Vietnam",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=2qkL5pUIVQs"
    },
    "BkO2d57BN0E": {
@@ -1152,16 +1152,16 @@
    },
    "VAQb4jMnBl8": {
     "channel": "Guardian News",
-    "next": "2026-12-04T11:40:29+00:00",
+    "next": "2026-12-04T14:25:38+00:00",
     "title": "Jean-No\u00ebl Barrot and Ed Miliband deliver joint statement on Russia \u2013 watch live",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=VAQb4jMnBl8"
    },
    "cFJoDXwpQhk": {
     "channel": "Guardian News",
-    "next": "2026-12-04T11:40:39+00:00",
+    "next": "2026-12-04T12:05:38+00:00",
     "title": "Jean-No\u00ebl Barrot and Ed Miliband hold press conference \u2013 watch live",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=cFJoDXwpQhk"
    }
   }
@@ -15085,6 +15085,11 @@
   "first_seen": "2026-12-02T14:45:34+00:00",
   "source": "yt-transcripts",
   "title": "Watch Live: Supreme Court considers if AR-15s are protected by Second Amendment | Face The Nation"
+ },
+ "ytv:Cpbhw78wR-E": {
+  "first_seen": "2026-12-04T11:45:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Can AI Break Crypto?"
  },
  "ytv:Cr9NtvCi6GQ": {
   "first_seen": "2026-11-24T01:35:19+00:00",
