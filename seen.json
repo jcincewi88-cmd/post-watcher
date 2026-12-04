@@ -1190,6 +1190,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=fmB8aO6hEuo"
    },
+   "hiO4a3fv_Dc": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-04T15:00:31+00:00",
+    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=hiO4a3fv_Dc"
+   },
    "mF2dHCkkGRs": {
     "channel": "Yahoo Finance",
     "next": "2026-12-04T15:00:26+00:00",
@@ -11843,6 +11850,11 @@
   "source": "cftc-press",
   "title": "CFTC Seeks Public Comment on Notice of Proposed Rulemaking Designed to Better Protect Retail Market Participants"
  },
+ "https://www.cftc.gov/PressRoom/PressReleases/9334-26": {
+  "first_seen": "2026-12-04T14:50:31+00:00",
+  "source": "cftc-press",
+  "title": "CFTC Approves Final Rule Concerning Event Contracts Involving Enumerated Activities"
+ },
  "https://www.cftc.gov/PressRoom/SpeechesTestimony/opagunewardena1": {
   "first_seen": "2026-11-25T06:45:34+00:00",
   "source": "cftc-speech",
@@ -21112,6 +21124,11 @@
   "first_seen": "2026-12-02T17:10:38+00:00",
   "source": "yt-transcripts",
   "title": "Why are protests against #AI data centers helping #BigTech? #datacenters #tech #aiinsider"
+ },
+ "ytv:hiO4a3fv_Dc": {
+  "first_seen": "2026-12-04T14:50:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)"
  },
  "ytv:hieH3S0U8-E": {
   "first_seen": "2026-11-23T22:30:30+00:00",
