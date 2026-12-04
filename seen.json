@@ -1141,13 +1141,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=20f5kpAxugU"
    },
-   "DSpV-Apz08A": {
-    "channel": "Washington Post",
-    "next": "2026-12-04T22:05:28+00:00",
-    "title": "Most men skip this test. It can save their life.",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=DSpV-Apz08A"
-   },
    "FlcAl585eKY": {
     "channel": "Guardian News",
     "next": "2026-12-05T00:35:24+00:00",
@@ -13823,6 +13816,11 @@
   "source": "yt-transcripts",
   "title": "\u201cI Just Sold Everything\u201d - WTF Happened To Crypto?!"
  },
+ "ytv:4dN302jGCoM": {
+  "first_seen": "2026-12-04T22:05:32+00:00",
+  "source": "yt-transcripts",
+  "title": "#AI companies are spending BIG on #ads. But where is all that money going? #marketing #cmoinsider"
+ },
  "ytv:4h04X5ljWqs": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -23517,6 +23515,11 @@
   "first_seen": "2026-11-24T22:50:25+00:00",
   "source": "yt-transcripts",
   "title": "NVIDIA Too Little Too Late? \ud83d\udcc9 Recession Fears Grow"
+ },
+ "ytv:rR66UUUkhNY": {
+  "first_seen": "2026-12-04T22:05:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Christmas Came Early at the Shawn Ryan Show \ud83c\udf81"
  },
  "ytv:rRYDNDY2tlE": {
   "first_seen": "2026-12-02T15:50:28+00:00",
