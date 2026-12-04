@@ -1213,9 +1213,9 @@
    },
    "jkCMJzIKaPE": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-04T21:20:29+00:00",
+    "next": "2026-12-04T21:40:33+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=jkCMJzIKaPE"
    },
    "lBmFMnJ7oQ4": {
@@ -1234,16 +1234,16 @@
    },
    "mygLtBKgP-w": {
     "channel": "The White House",
-    "next": "2026-12-04T21:20:29+00:00",
+    "next": "2026-12-04T21:40:33+00:00",
     "title": "President Trump Participates in a Groundbreaking Ceremony at TSMC in Phoenix, AZ",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=mygLtBKgP-w"
    },
    "pPq3GItjFu8": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-04T21:20:31+00:00",
+    "next": "2026-12-04T22:00:33+00:00",
     "title": "FULL SPEECH: President Trump Speaks at Arizona Semiconductor Groundbreaking Ceremony - 12/04/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=pPq3GItjFu8"
    },
    "uQSzQIr7ih4": {
@@ -19391,6 +19391,11 @@
   "first_seen": "2026-11-24T22:45:23+00:00",
   "source": "yt-transcripts",
   "title": "For some wholesome family bonding\u2764\ufe0f"
+ },
+ "ytv:XhaFSZEzIcA": {
+  "first_seen": "2026-12-04T21:20:33+00:00",
+  "source": "yt-transcripts",
+  "title": "How RFK Jr. could change our food without making it any healthier"
  },
  "ytv:Xirb98KJP6I": {
   "first_seen": "2026-11-30T19:10:30+00:00",
