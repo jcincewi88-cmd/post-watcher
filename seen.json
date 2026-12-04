@@ -1150,6 +1150,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=GB4CpJ9ullg"
    },
+   "Gb7J2CD0e_o": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-04T01:40:36+00:00",
+    "title": "NVIDIA Under Fire, Trump Eyes Hegseth's Exit & Supreme Court AR-15 Showdown | PBD #901",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Gb7J2CD0e_o"
+   },
    "RkIIFFaeoKg": {
     "channel": "Yahoo Finance",
     "next": "2026-12-04T05:05:43+00:00",
@@ -15728,6 +15735,11 @@
   "source": "yt-transcripts",
   "title": "3 killed, 2 injured after shooting in Florida bar parking lot"
  },
+ "ytv:Gb7J2CD0e_o": {
+  "first_seen": "2026-12-04T01:30:36+00:00",
+  "source": "yt-transcripts",
+  "title": "NVIDIA Under Fire, Trump Eyes Hegseth's Exit & Supreme Court AR-15 Showdown | PBD #901"
+ },
  "ytv:GbwGP-HxibY": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -20112,6 +20124,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Joe Rogan Experience #2578 - Calley Means"
+ },
+ "ytv:dMeCLGLcZ6M": {
+  "first_seen": "2026-12-04T01:30:36+00:00",
+  "source": "yt-transcripts",
+  "title": "World\u2019s Biggest Wildlife Crossing Opens Near Los Angeles"
  },
  "ytv:dMzxNcagnBs": {
   "first_seen": "2026-11-28T16:05:24+00:00",
