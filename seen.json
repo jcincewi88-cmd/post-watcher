@@ -1178,9 +1178,9 @@
    },
    "WmPMM2U3EeU": {
     "channel": "VirtualBacon",
-    "next": "2026-12-04T20:00:43+00:00",
+    "next": "2026-12-04T22:40:50+00:00",
     "title": "Bitcoin Live: Monday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=WmPMM2U3EeU"
    },
    "awIWGTspA4E": {
@@ -16364,6 +16364,11 @@
   "source": "yt-transcripts",
   "title": "Washington Today (12-1-26): Sen. Schumer elected Maj Ldr | Nvidia CEO Huang goes before House Cmtes"
  },
+ "ytv:INS-UJjmgg8": {
+  "first_seen": "2026-12-04T20:00:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Is Anthropic's IPO Just a Crypto Token Launch? #Anthropic #Shorts"
+ },
  "ytv:INS0Ur8ahtQ": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -21319,6 +21324,11 @@
   "source": "yt-transcripts",
   "title": "The dreaded Pap smear could be on the verge of a major transformation"
  },
+ "ytv:gqO2XYzzakQ": {
+  "first_seen": "2026-12-04T20:00:50+00:00",
+  "source": "yt-transcripts",
+  "title": "The Man Who Saved The World By Doing Nothing."
+ },
  "ytv:gqnram-nORg": {
   "first_seen": "2026-12-03T23:30:44+00:00",
   "source": "yt-transcripts",
@@ -21358,6 +21368,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Is it fair to charge my sis a fee to stay in mom\u2019s rental when I stay for free?"
+ },
+ "ytv:h31-CrbIl8Q": {
+  "first_seen": "2026-12-04T20:00:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Sens. Merkley & Daines on Nvidia Hearing"
  },
  "ytv:h4JhXQoW6kE": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -23453,6 +23468,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Vivek Ramaswamy, French Riots, & The MAGA Cult | The Tim Dillon Show #518"
+ },
+ "ytv:rzhLLzjN6Ns": {
+  "first_seen": "2026-12-04T20:00:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Sens. Merkley & Daines on Filibuster Reform"
  },
  "ytv:rzzRcA73a1o": {
   "first_seen": "2026-12-01T08:15:30+00:00",
