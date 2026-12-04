@@ -1150,9 +1150,9 @@
    },
    "FlcAl585eKY": {
     "channel": "Guardian News",
-    "next": "2026-12-04T14:25:29+00:00",
+    "next": "2026-12-04T15:05:36+00:00",
     "title": "Unconscious man saved from speeding train in Vietnam",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=FlcAl585eKY"
    },
    "JXB7KdnBM3I": {
@@ -1178,10 +1178,24 @@
    },
    "fZAn-yUaC40": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-04T14:20:53+00:00",
+    "next": "2026-12-04T15:05:36+00:00",
     "title": "LIVE: President Trump Participates in Arizona Semiconductor Groundbreaking Ceremony - 12/04/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=fZAn-yUaC40"
+   },
+   "fmB8aO6hEuo": {
+    "channel": "Fox Business",
+    "next": "2026-12-04T14:35:36+00:00",
+    "title": "WATCH LIVE: Trump delivers remarks at TSMC groundbreaking in Phoenix",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=fmB8aO6hEuo"
+   },
+   "mF2dHCkkGRs": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-04T14:35:36+00:00",
+    "title": "\ud83d\udea8 The US labor market shrunk in November.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=mF2dHCkkGRs"
    },
    "uQSzQIr7ih4": {
     "channel": "Right Side Broadcasting Network",
@@ -17244,6 +17258,11 @@
   "source": "yt-transcripts",
   "title": "A wealth tax would 'anti-America': Affirm CEO #shorts"
  },
+ "ytv:O8OMbLLOvyk": {
+  "first_seen": "2026-12-04T14:25:36+00:00",
+  "source": "yt-transcripts",
+  "title": "The US economy lost 6,000 jobs in November."
+ },
  "ytv:OAg6_i-ECQU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -20794,6 +20813,11 @@
   "source": "yt-transcripts",
   "title": "WHAT FRANCE'S PROTESTS MEAN FOR THE FUTURE"
  },
+ "ytv:fmB8aO6hEuo": {
+  "first_seen": "2026-12-04T14:25:36+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: Trump delivers remarks at TSMC groundbreaking in Phoenix"
+ },
  "ytv:fmG_5XZE_B0": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -21939,6 +21963,11 @@
   "source": "yt-transcripts",
   "title": "Firefighters demonstrate dangers of deep-frying a frozen turkey"
  },
+ "ytv:mF2dHCkkGRs": {
+  "first_seen": "2026-12-04T14:25:36+00:00",
+  "source": "yt-transcripts",
+  "title": "\ud83d\udea8 The US labor market shrunk in November."
+ },
  "ytv:mJviDNOhIyw": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -22133,6 +22162,11 @@
   "first_seen": "2026-11-30T12:05:21+00:00",
   "source": "yt-transcripts",
   "title": "Market Hang (12:30\u20131:30 p.m. ET)"
+ },
+ "ytv:nHqekHVTDzg": {
+  "first_seen": "2026-12-04T14:25:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Not Every Illegal Immigrant Is a CRIMINAL"
  },
  "ytv:nKSsFZrrPYU": {
   "first_seen": "2026-11-28T22:30:28+00:00",
