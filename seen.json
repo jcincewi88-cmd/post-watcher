@@ -1131,15 +1131,7 @@
    "UCwWhs_6x42TyRM4Wstoq8HA",
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
-  "yt_pending": {
-   "s3GIiXMKOcg": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-05T12:05:34+00:00",
-    "title": "President Trump Breaks Ground at TSMC in Phoenix, Arizona - 12/04/26",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=s3GIiXMKOcg"
-   }
-  }
+  "yt_pending": {}
  },
  "http://karpathy.github.io/2015/11/14/ai/": {
   "first_seen": "2026-11-21T02:20:18+00:00",
