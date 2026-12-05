@@ -1160,6 +1160,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=_rFVUblNCpY"
    },
+   "fQBIw-7ZQyo": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-05T19:55:41+00:00",
+    "title": "happy hanukkah!",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=fQBIw-7ZQyo"
+   },
    "oJ7KnB2FCtM": {
     "channel": "The White House",
     "next": "2026-12-05T20:10:35+00:00",
@@ -20131,6 +20138,11 @@
   "source": "yt-transcripts",
   "title": "If he can be elected president, you can get through this week \ud83d\udcaa"
  },
+ "ytv:Zc__8T5V8Eg": {
+  "first_seen": "2026-12-05T19:45:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Can Quantum Computers Steal Your Bitcoin?"
+ },
  "ytv:Zd1P2a1tsPQ": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -21470,6 +21482,11 @@
   "first_seen": "2026-12-04T00:05:25+00:00",
   "source": "yt-transcripts",
   "title": "Bill Maher: Everyone Has A 'Freak' Side"
+ },
+ "ytv:fQBIw-7ZQyo": {
+  "first_seen": "2026-12-05T19:45:41+00:00",
+  "source": "yt-transcripts",
+  "title": "happy hanukkah!"
  },
  "ytv:fQQl6qSQERk": {
   "first_seen": "2026-11-25T19:10:28+00:00",
@@ -23190,6 +23207,11 @@
   "first_seen": "2026-12-04T18:00:39+00:00",
   "source": "yt-transcripts",
   "title": "White House economist breaks down 'UNUSUAL STORY' behind negative job report"
+ },
+ "ytv:o4FfVgZGl2o": {
+  "first_seen": "2026-12-05T19:45:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Iran retracts claim it shot down US F-16 fighter jet"
  },
  "ytv:o5VJo-XzzGo": {
   "first_seen": "2026-11-25T08:15:25+00:00",
