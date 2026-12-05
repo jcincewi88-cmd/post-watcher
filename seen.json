@@ -1178,9 +1178,9 @@
    },
    "W9CGOwWZ3bE": {
     "channel": "The Daily Wire",
-    "next": "2026-12-05T01:40:56+00:00",
+    "next": "2026-12-05T07:05:35+00:00",
     "title": "Congressional hearings shouldn\u2019t be this entertaining",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=W9CGOwWZ3bE"
    },
    "WmPMM2U3EeU": {
@@ -1206,9 +1206,9 @@
    },
    "iyIrDYx79UI": {
     "channel": "C-SPAN",
-    "next": "2026-12-05T01:40:43+00:00",
+    "next": "2026-12-05T04:25:35+00:00",
     "title": "Trump participates in groundbreaking at chip manufacturer",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=iyIrDYx79UI"
    },
    "kHulCIchhr8": {
@@ -24440,6 +24440,11 @@
   "first_seen": "2026-11-25T11:10:35+00:00",
   "source": "yt-transcripts",
   "title": "My boyfriend said he\u2019d propose soon. I\u2019ve been waiting for a year."
+ },
+ "ytv:vZZJmsvQJhs": {
+  "first_seen": "2026-12-05T01:45:35+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Renames Airspace, Peak and Forest for John Wayne"
  },
  "ytv:vZ_4BOhFm2U": {
   "first_seen": "2026-11-25T01:10:29+00:00",
