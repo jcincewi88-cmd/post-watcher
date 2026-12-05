@@ -1127,13 +1127,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "-OV80jGojAI": {
-    "channel": "Washington Post",
-    "next": "2026-12-05T01:50:35+00:00",
-    "title": "Plane drops pro-democracy leaflets over Havana, defying Cuban government",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=-OV80jGojAI"
-   },
    "1ev3B4kviuw": {
     "channel": "Yahoo Finance",
     "next": "2026-12-05T03:45:20+00:00",
@@ -1154,13 +1147,6 @@
     "title": "El Salvador holds mass trial against over 500 alleged gang leaders",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=2oAqcmsNAN8"
-   },
-   "2wQd3jBklPk": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-05T01:50:25+00:00",
-    "title": "FULL SPEECH: President Trump Delivers Historic Signing & Speech to Reagan Defense Forum - 12/04/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=2wQd3jBklPk"
    },
    "344IbovyCUA": {
     "channel": "The Daily Wire",
@@ -1213,9 +1199,9 @@
    },
    "kHulCIchhr8": {
     "channel": "The White House",
-    "next": "2026-12-05T01:50:28+00:00",
+    "next": "2026-12-05T03:15:27+00:00",
     "title": "President Trump Delivers Remarks to the Reagan National Defense Forum",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=kHulCIchhr8"
    },
    "lBmFMnJ7oQ4": {
@@ -1234,9 +1220,9 @@
    },
    "s3GIiXMKOcg": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-05T01:50:31+00:00",
+    "next": "2026-12-05T02:35:27+00:00",
     "title": "President Trump Breaks Ground at TSMC in Phoenix, Arizona - 12/04/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=s3GIiXMKOcg"
    }
   }
