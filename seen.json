@@ -1162,20 +1162,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=WmPMM2U3EeU"
    },
-   "X3i4R-mxOOs": {
-    "channel": "Timcast IRL",
-    "next": "2026-12-05T04:00:26+00:00",
-    "title": "USAID Docs Allege Campaign To SILENCE Conservatives | Timcast IRL",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=X3i4R-mxOOs"
-   },
-   "awIWGTspA4E": {
-    "channel": "C-SPAN",
-    "next": "2026-12-05T03:55:39+00:00",
-    "title": "President Trump Keynote Address at Reagan National Defense Forum",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=awIWGTspA4E"
-   },
    "iyIrDYx79UI": {
     "channel": "C-SPAN",
     "next": "2026-12-05T04:25:35+00:00",
@@ -1192,9 +1178,9 @@
    },
    "s3GIiXMKOcg": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-05T04:00:27+00:00",
+    "next": "2026-12-05T06:40:46+00:00",
     "title": "President Trump Breaks Ground at TSMC in Phoenix, Arizona - 12/04/26",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=s3GIiXMKOcg"
    }
   }
