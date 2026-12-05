@@ -1167,6 +1167,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=IN9sp0HELlI"
    },
+   "Uzg9IY0B_f8": {
+    "channel": "Washington Post",
+    "next": "2026-12-05T23:15:32+00:00",
+    "title": "A teen\u2019s neighbor was trapped under a 5,000-pound SUV. He saved his life.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Uzg9IY0B_f8"
+   },
    "_rFVUblNCpY": {
     "channel": "Guardian News",
     "next": "2026-12-06T04:05:34+00:00",
@@ -19256,6 +19263,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Honoring Rudy Giuliani, America\u2019s Mayor, with the Presidential Medal of Freedom"
+ },
+ "ytv:Uzg9IY0B_f8": {
+  "first_seen": "2026-12-05T23:05:32+00:00",
+  "source": "yt-transcripts",
+  "title": "A teen\u2019s neighbor was trapped under a 5,000-pound SUV. He saved his life."
  },
  "ytv:V-d7DfsMYkc": {
   "first_seen": "2026-11-23T22:30:30+00:00",
