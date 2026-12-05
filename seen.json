@@ -1132,6 +1132,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "0rmhTO25U9U": {
+    "channel": "The Tim Dillon Show",
+    "next": "2026-12-05T16:15:24+00:00",
+    "title": "Warren Buffett, MAHA, & The Disappearing Uncrustables | The Tim Dillon Show #524",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=0rmhTO25U9U"
+   },
    "Crj_QKkNabA": {
     "channel": "The White House",
     "next": "2026-12-05T16:20:35+00:00",
@@ -1148,9 +1155,9 @@
    },
    "oJ7KnB2FCtM": {
     "channel": "The White House",
-    "next": "2026-12-05T16:05:22+00:00",
+    "next": "2026-12-05T17:25:24+00:00",
     "title": "America's Next Big Build Starts Now Thanks to the Bipartisan American Affordability and Jobs Act",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=oJ7KnB2FCtM"
    }
   }
@@ -13020,6 +13027,11 @@
   "source": "yt-transcripts",
   "title": "Nvidia SKYROCKETS after worst week since 2008"
  },
+ "ytv:0rmhTO25U9U": {
+  "first_seen": "2026-12-05T16:05:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Warren Buffett, MAHA, & The Disappearing Uncrustables | The Tim Dillon Show #524"
+ },
  "ytv:0rwTqRIkZoo": {
   "first_seen": "2026-12-05T03:15:23+00:00",
   "source": "yt-transcripts",
@@ -13999,6 +14011,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "The Nvidia CEO Situation: What You Need to Know Now | The 8:30"
+ },
+ "ytv:5qybYDwD5_Y": {
+  "first_seen": "2026-12-05T16:05:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Matt Walsh Reviews the 2026 Dating Scene"
  },
  "ytv:5rerLTwRJ1w": {
   "first_seen": "2026-12-04T19:10:31+00:00",
@@ -14985,6 +15002,11 @@
   "source": "yt-transcripts",
   "title": "The First Member of NELK Gets Married & Bendadonnn Gets ARRESTED!"
  },
+ "ytv:B4M7gI1YPIc": {
+  "first_seen": "2026-12-05T16:05:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Celo's Markus Franke Unveils the Onchain FX Alliance on CoinDesk Live"
+ },
  "ytv:B6-poym6-Q0": {
   "first_seen": "2026-11-25T10:15:24+00:00",
   "source": "yt-transcripts",
@@ -15659,6 +15681,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Expert DISCLOSES what could TRIGGER Iranian military action"
+ },
+ "ytv:Eer2GBPti7w": {
+  "first_seen": "2026-12-05T16:05:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Hope that history degree wasn't expensive"
  },
  "ytv:Egx--3_coGk": {
   "first_seen": "2026-12-03T18:45:23+00:00",
@@ -23440,6 +23467,11 @@
   "source": "yt-transcripts",
   "title": "President Trump answers question on Jensen Huang"
  },
+ "ytv:pxbC84DDz8o": {
+  "first_seen": "2026-12-05T16:05:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump SHUTS DOWN Kaitlin Collins Over Jensen Huang Question"
+ },
  "ytv:pxsDDWHnKis": {
   "first_seen": "2026-11-30T15:20:36+00:00",
   "source": "yt-transcripts",
@@ -24134,6 +24166,11 @@
   "first_seen": "2026-11-25T15:10:25+00:00",
   "source": "yt-transcripts",
   "title": "GTA VI: Gaming's billion-dollar bet"
+ },
+ "ytv:tVNaGPaLjis": {
+  "first_seen": "2026-12-05T16:05:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Can America Legally BAN Mosques?"
  },
  "ytv:tWgAXlvHMDQ": {
   "first_seen": "2026-12-03T15:45:30+00:00",
