@@ -1253,6 +1253,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=uQSzQIr7ih4"
    },
+   "usW_Iw7sGt8": {
+    "channel": "C-SPAN",
+    "next": "2026-12-05T00:20:25+00:00",
+    "title": "Washington Today (12-4-26): John Bolton sentenced to 6 months in prison in classified materials case",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=usW_Iw7sGt8"
+   },
    "wxpj-bCFesw": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-05T01:05:36+00:00",
@@ -16982,6 +16989,11 @@
   "source": "yt-transcripts",
   "title": "'BIG WIN': Russian diesel deal DEFENDED"
  },
+ "ytv:Kq6XmI4w7L4": {
+  "first_seen": "2026-12-05T00:10:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Hugging Face CEO: Three AI Labs Each Have as Much Compute as China"
+ },
  "ytv:KtVpt0gZhtg": {
   "first_seen": "2026-12-03T12:55:22+00:00",
   "source": "yt-transcripts",
@@ -24251,6 +24263,11 @@
   "first_seen": "2026-11-24T08:00:43+00:00",
   "source": "yt-transcripts",
   "title": "'I'm going to be a better CEO': Jensen Huang rejoins Nvidia after Trump intervention"
+ },
+ "ytv:usW_Iw7sGt8": {
+  "first_seen": "2026-12-05T00:10:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Washington Today (12-4-26): John Bolton sentenced to 6 months in prison in classified materials case"
  },
  "ytv:usz4Sql_VMg": {
   "first_seen": "2026-11-25T16:20:26+00:00",
