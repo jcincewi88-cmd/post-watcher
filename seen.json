@@ -1139,6 +1139,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=5nuH_rXMBN4"
    },
+   "6tI8kFHOLfw": {
+    "channel": "The New York Times",
+    "next": "2026-12-05T21:50:21+00:00",
+    "title": "Small Plane Drops Revolutionary Pamphlets Over Havana",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=6tI8kFHOLfw"
+   },
    "Crj_QKkNabA": {
     "channel": "The White House",
     "next": "2026-12-06T02:25:33+00:00",
@@ -1148,9 +1155,9 @@
    },
    "DEXEQxsBTcI": {
     "channel": "The White House",
-    "next": "2026-12-05T21:35:32+00:00",
+    "next": "2026-12-05T22:20:21+00:00",
     "title": "TSMC Groundbreaking",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=DEXEQxsBTcI"
    },
    "IN9sp0HELlI": {
@@ -14274,6 +14281,11 @@
   "first_seen": "2026-11-27T23:10:23+00:00",
   "source": "yt-transcripts",
   "title": "Who's REALLY paying for 'buy now, pay later' plans?"
+ },
+ "ytv:6tI8kFHOLfw": {
+  "first_seen": "2026-12-05T21:40:21+00:00",
+  "source": "yt-transcripts",
+  "title": "Small Plane Drops Revolutionary Pamphlets Over Havana"
  },
  "ytv:6xkPXzcQEiY": {
   "first_seen": "2026-11-28T22:30:28+00:00",
