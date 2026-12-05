@@ -1141,13 +1141,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=2oAqcmsNAN8"
    },
-   "344IbovyCUA": {
-    "channel": "The Daily Wire",
-    "next": "2026-12-05T04:50:22+00:00",
-    "title": "JD Vance Has a Plan. Knowles Loves It. Shapiro Despises It.",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=344IbovyCUA"
-   },
    "W9CGOwWZ3bE": {
     "channel": "The Daily Wire",
     "next": "2026-12-05T07:05:35+00:00",
@@ -13808,6 +13801,11 @@
   "source": "yt-transcripts",
   "title": "\u201cI Just Sold Everything\u201d - WTF Happened To Crypto?!"
  },
+ "ytv:4cseJmx4Rbg": {
+  "first_seen": "2026-12-05T04:50:36+00:00",
+  "source": "yt-transcripts",
+  "title": "BREAKING: Mike Waltz named new White House press secretary"
+ },
  "ytv:4dN302jGCoM": {
   "first_seen": "2026-12-04T22:05:32+00:00",
   "source": "yt-transcripts",
@@ -21232,6 +21230,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "First Lady Melania Trump welcomes official 2026 White House Christmas Tree is HERE"
+ },
+ "ytv:fJUq1-nWsnE": {
+  "first_seen": "2026-12-05T04:50:36+00:00",
+  "source": "yt-transcripts",
+  "title": "BREAKING: Trump names Michael Waltz as White House press secretary"
  },
  "ytv:fKVF63y6-sE": {
   "first_seen": "2026-12-02T11:55:22+00:00",
