@@ -1146,6 +1146,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=Crj_QKkNabA"
    },
+   "DEXEQxsBTcI": {
+    "channel": "The White House",
+    "next": "2026-12-05T21:10:49+00:00",
+    "title": "TSMC Groundbreaking",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=DEXEQxsBTcI"
+   },
    "IN9sp0HELlI": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-05T23:30:33+00:00",
@@ -15492,6 +15499,11 @@
   "first_seen": "2026-11-30T23:50:39+00:00",
   "source": "yt-transcripts",
   "title": "Careful, you might be racist!"
+ },
+ "ytv:DEXEQxsBTcI": {
+  "first_seen": "2026-12-05T21:00:49+00:00",
+  "source": "yt-transcripts",
+  "title": "TSMC Groundbreaking"
  },
  "ytv:DHc4T8eEU6k": {
   "first_seen": "2026-11-26T18:15:32+00:00",
