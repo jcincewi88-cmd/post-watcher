@@ -1162,6 +1162,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=344IbovyCUA"
    },
+   "JxMjFeuXS3w": {
+    "channel": "All-In Podcast",
+    "next": "2026-12-05T01:00:38+00:00",
+    "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=JxMjFeuXS3w"
+   },
    "Trkyz_dItp8": {
     "channel": "Yahoo Finance",
     "next": "2026-12-05T03:45:20+00:00",
@@ -1238,13 +1245,6 @@
     "title": "President Trump Participates in a Groundbreaking Ceremony at TSMC in Phoenix, AZ",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=mygLtBKgP-w"
-   },
-   "uQSzQIr7ih4": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-05T00:50:36+00:00",
-    "title": "LIVE: President Trump Delivers Remarks to the Reagan National Defense Forum - 12/04/26",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=uQSzQIr7ih4"
    },
    "wxpj-bCFesw": {
     "channel": "LiveNOW from FOX",
@@ -16784,6 +16784,11 @@
   "first_seen": "2026-12-03T11:10:38+00:00",
   "source": "yt-transcripts",
   "title": "America 250: Lissa Muscatine on Hillary Clinton"
+ },
+ "ytv:JxMjFeuXS3w": {
+  "first_seen": "2026-12-05T00:50:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy"
  },
  "ytv:JxhL8UYc_Ac": {
   "first_seen": "2026-12-03T00:55:29+00:00",
