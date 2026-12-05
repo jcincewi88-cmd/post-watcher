@@ -1148,9 +1148,9 @@
    },
    "IN9sp0HELlI": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-05T18:10:33+00:00",
+    "next": "2026-12-05T23:30:33+00:00",
     "title": "LIVE NEWS: Fort Hood shooter execution, US-Iran F-16 crash latest, Hegseth remarks 1PM ET & more",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=IN9sp0HELlI"
    },
    "_rFVUblNCpY": {
@@ -1169,9 +1169,9 @@
    },
    "we2PjaAd0S0": {
     "channel": "Guardian News",
-    "next": "2026-12-05T18:10:23+00:00",
+    "next": "2026-12-05T18:50:33+00:00",
     "title": "CCTV shows Russian drone strike on people next to Christmas tree in Ukraine",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=we2PjaAd0S0"
    }
   }
