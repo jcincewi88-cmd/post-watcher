@@ -1160,13 +1160,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=DEXEQxsBTcI"
    },
-   "IN9sp0HELlI": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-05T23:30:33+00:00",
-    "title": "LIVE NEWS: Fort Hood shooter execution, US-Iran F-16 crash latest, Hegseth remarks 1PM ET & more",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=IN9sp0HELlI"
-   },
    "Uzg9IY0B_f8": {
     "channel": "Washington Post",
     "next": "2026-12-05T23:35:38+00:00",
@@ -22728,6 +22721,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Is GTA VI the last of its kind?"
+ },
+ "ytv:kwsPwcMrFdc": {
+  "first_seen": "2026-12-05T23:30:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Journalists Describe Nidal Hasan Execution at Fort Hood"
  },
  "ytv:kyNupwRvHOE": {
   "first_seen": "2026-11-23T22:30:30+00:00",
