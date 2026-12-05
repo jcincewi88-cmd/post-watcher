@@ -1204,13 +1204,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=awIWGTspA4E"
    },
-   "fmB8aO6hEuo": {
-    "channel": "Fox Business",
-    "next": "2026-12-05T01:05:36+00:00",
-    "title": "WATCH LIVE: Trump delivers remarks at TSMC groundbreaking in Phoenix",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=fmB8aO6hEuo"
-   },
    "iyIrDYx79UI": {
     "channel": "C-SPAN",
     "next": "2026-12-05T01:40:43+00:00",
@@ -1220,9 +1213,9 @@
    },
    "kHulCIchhr8": {
     "channel": "The White House",
-    "next": "2026-12-05T01:05:29+00:00",
+    "next": "2026-12-05T01:50:28+00:00",
     "title": "President Trump Delivers Remarks to the Reagan National Defense Forum",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=kHulCIchhr8"
    },
    "lBmFMnJ7oQ4": {
@@ -1232,26 +1225,12 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=lBmFMnJ7oQ4"
    },
-   "mF2dHCkkGRs": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-05T01:05:36+00:00",
-    "title": "\ud83d\udea8 The US labor market shrunk in November.",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=mF2dHCkkGRs"
-   },
    "mygLtBKgP-w": {
     "channel": "The White House",
     "next": "2026-12-05T02:25:41+00:00",
     "title": "President Trump Participates in a Groundbreaking Ceremony at TSMC in Phoenix, AZ",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=mygLtBKgP-w"
-   },
-   "wxpj-bCFesw": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-05T01:05:36+00:00",
-    "title": "LIVE NEWS: Trump heads to PHX, US-Iran war, Tracking storms, Trump arch latest & more",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=wxpj-bCFesw"
    }
   }
  },
@@ -19995,6 +19974,11 @@
   "source": "yt-transcripts",
   "title": "Lo-Fi Winning Beats to Pass the Gravy to"
  },
+ "ytv:ZxaHaprZLmM": {
+  "first_seen": "2026-12-05T01:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "This is Why You Become an Electrician \ud83e\udd2f"
+ },
  "ytv:ZxuxJ6sxFaI": {
   "first_seen": "2026-12-03T15:45:30+00:00",
   "source": "yt-transcripts",
@@ -20159,6 +20143,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Trump ABANDONS Americans To West Bank Terror"
+ },
+ "ytv:_rCN5cZWadU": {
+  "first_seen": "2026-12-05T01:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Huang won't 'last very long' at Nvidia, China expert says"
  },
  "ytv:_tcNgo12Luk": {
   "first_seen": "2026-12-04T22:45:31+00:00",
@@ -24319,6 +24308,11 @@
   "first_seen": "2026-11-24T15:15:42+00:00",
   "source": "yt-transcripts",
   "title": "Should we ban teenagers from Vinted and eBay? | FT #shorts"
+ },
+ "ytv:v-O3o6N1dzY": {
+  "first_seen": "2026-12-05T01:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Charlie Hurt: You can\u2019t get down the street in NYC due to shoppers"
  },
  "ytv:v0B8-cmAA-8": {
   "first_seen": "2026-11-24T01:35:19+00:00",
