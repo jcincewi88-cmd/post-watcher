@@ -5884,6 +5884,11 @@
   "source": "openai-all",
   "title": "Joint statement on transition to post-quantum cryptography Company Dec 2, 2026"
  },
+ "https://openai.com/index/joint-statement-recent-advances-cryptography": {
+  "first_seen": "2026-12-05T17:25:21+00:00",
+  "source": "openai-all",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography Security Dec 5, 2026"
+ },
  "https://openai.com/index/jukebox": {
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
@@ -10028,6 +10033,11 @@
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "anthropic-news",
   "title": "Jay kreps appointed to board of directors"
+ },
+ "https://www.anthropic.com/news/joint-statement-cryptography": {
+  "first_seen": "2026-12-05T17:25:21+00:00",
+  "source": "anthropic-news",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
  },
  "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
   "first_seen": "2026-12-03T03:21:07+00:00",
@@ -16123,6 +16133,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "the top regret of dying people"
+ },
+ "ytv:GlylPE1zI_I": {
+  "first_seen": "2026-12-05T17:25:21+00:00",
+  "source": "yt-transcripts",
+  "title": "Ben Shapiro and Michael Knowles Debate the JD Vance Speech"
  },
  "ytv:GnuMMcjNyUo": {
   "first_seen": "2026-11-24T01:35:19+00:00",
