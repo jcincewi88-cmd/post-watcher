@@ -1049,6 +1049,11 @@
   "source": "crec",
   "title": "Congressional Record for Dec 3, 2026"
  },
+ "CREC-2026-12-04": {
+  "first_seen": "2026-12-05T07:20:26+00:00",
+  "source": "crec",
+  "title": "Congressional Record for Dec 4, 2026"
+ },
  "__meta__": {
   "seeded": [
    "anthropic",
