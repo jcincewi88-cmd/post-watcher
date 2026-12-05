@@ -1141,9 +1141,9 @@
    },
    "oJ7KnB2FCtM": {
     "channel": "The White House",
-    "next": "2026-12-05T15:05:20+00:00",
+    "next": "2026-12-05T15:25:22+00:00",
     "title": "America's Next Big Build Starts Now Thanks to the Bipartisan American Affordability and Jobs Act",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=oJ7KnB2FCtM"
    }
   }
@@ -17577,6 +17577,11 @@
   "first_seen": "2026-12-02T21:55:30+00:00",
   "source": "yt-transcripts",
   "title": "A true masterpiece of our age"
+ },
+ "ytv:O0-xEbUOoiY": {
+  "first_seen": "2026-12-05T15:05:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Gavin Newsom reflects on his relationship with Warren Buffett"
  },
  "ytv:O1Y00FNbr2o": {
   "first_seen": "2026-12-01T01:15:29+00:00",
