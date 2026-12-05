@@ -1138,6 +1138,13 @@
     "title": "LIVE NEWS: Fort Hood shooter execution, US-Iran F-16 crash latest, Hegseth remarks 1PM ET & more",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=IN9sp0HELlI"
+   },
+   "oJ7KnB2FCtM": {
+    "channel": "The White House",
+    "next": "2026-12-05T15:05:20+00:00",
+    "title": "America's Next Big Build Starts Now Thanks to the Bipartisan American Affordability and Jobs Act",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=oJ7KnB2FCtM"
    }
   }
  },
@@ -23040,6 +23047,11 @@
   "first_seen": "2026-12-03T14:15:35+00:00",
   "source": "yt-transcripts",
   "title": "NSA Issues URGENT Warning About AI, It's Getting SERIOUS"
+ },
+ "ytv:oJ7KnB2FCtM": {
+  "first_seen": "2026-12-05T14:55:20+00:00",
+  "source": "yt-transcripts",
+  "title": "America's Next Big Build Starts Now Thanks to the Bipartisan American Affordability and Jobs Act"
  },
  "ytv:oNRpihv95Es": {
   "first_seen": "2026-12-03T17:10:33+00:00",
