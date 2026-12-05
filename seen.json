@@ -1155,6 +1155,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=2oAqcmsNAN8"
    },
+   "2wQd3jBklPk": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-05T01:50:25+00:00",
+    "title": "FULL SPEECH: President Trump Delivers Historic Signing & Speech to Reagan Defense Forum - 12/04/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=2wQd3jBklPk"
+   },
    "344IbovyCUA": {
     "channel": "The Daily Wire",
     "next": "2026-12-05T02:05:29+00:00",
@@ -1189,13 +1196,6 @@
     "title": "USAID Docs Allege Campaign To SILENCE Conservatives | Timcast IRL",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=X3i4R-mxOOs"
-   },
-   "a-IWXnHuxcI": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-05T01:35:21+00:00",
-    "title": "President Trump Renames San Diego Peak to John Wayne Peak After Recent Controversy - 12/04/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=a-IWXnHuxcI"
    },
    "awIWGTspA4E": {
     "channel": "C-SPAN",
@@ -13510,6 +13510,11 @@
   "first_seen": "2026-11-25T21:50:25+00:00",
   "source": "yt-transcripts",
   "title": "'WALLS ARE CLOSING IN' on Ilhan Omar, former acting ICE director warns"
+ },
+ "ytv:2wQd3jBklPk": {
+  "first_seen": "2026-12-05T01:40:25+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL SPEECH: President Trump Delivers Historic Signing & Speech to Reagan Defense Forum - 12/04/26"
  },
  "ytv:2wRoYSOD8Lg": {
   "first_seen": "2026-11-23T22:30:30+00:00",
