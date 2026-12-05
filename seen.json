@@ -1143,23 +1143,23 @@
    },
    "20f5kpAxugU": {
     "channel": "Guardian News",
-    "next": "2026-12-04T23:55:31+00:00",
+    "next": "2026-12-05T05:20:34+00:00",
     "title": "Cubans brave the sea and the authorities to scavenge goods from a sunken ship",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=20f5kpAxugU"
    },
    "2oAqcmsNAN8": {
     "channel": "Washington Post",
-    "next": "2026-12-04T23:55:41+00:00",
+    "next": "2026-12-05T00:20:34+00:00",
     "title": "El Salvador holds mass trial against over 500 alleged gang leaders",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=2oAqcmsNAN8"
    },
    "344IbovyCUA": {
     "channel": "The Daily Wire",
-    "next": "2026-12-05T00:00:25+00:00",
+    "next": "2026-12-05T00:40:34+00:00",
     "title": "JD Vance Has a Plan. Knowles Loves It. Shapiro Despises It.",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=344IbovyCUA"
    },
    "FlcAl585eKY": {
@@ -1182,13 +1182,6 @@
     "title": "Congressional hearings shouldn\u2019t be this entertaining",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=W9CGOwWZ3bE"
-   },
-   "WMlw-5jlAt0": {
-    "channel": "The White House",
-    "next": "2026-12-04T23:55:31+00:00",
-    "title": "President Trump Participates in the TSMC Groundbreaking Ceremony",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=WMlw-5jlAt0"
    },
    "WmPMM2U3EeU": {
     "channel": "VirtualBacon",
@@ -21549,6 +21542,11 @@
   "source": "yt-transcripts",
   "title": "'BAIT AND SWITCH': Mamdani faces backlash over proposed delivery bill"
  },
+ "ytv:gzQnsGgIE8Y": {
+  "first_seen": "2026-12-05T00:00:34+00:00",
+  "source": "yt-transcripts",
+  "title": "San Antonio officials investigate ICE-involved shooting"
+ },
  "ytv:h-SxxSYa_kM": {
   "first_seen": "2026-12-04T19:55:29+00:00",
   "source": "yt-transcripts",
@@ -22318,6 +22316,11 @@
   "first_seen": "2026-12-04T10:40:25+00:00",
   "source": "yt-transcripts",
   "title": "Huang's economic influence is shaping how tough senators are on him, expert says"
+ },
+ "ytv:kjDFPgRJrDs": {
+  "first_seen": "2026-12-05T00:00:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Bill Maher: I Don't Just Want to Observe, I Want to Be Part of the Story"
  },
  "ytv:knoQn0yrp4g": {
   "first_seen": "2026-11-26T21:35:25+00:00",
