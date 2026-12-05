@@ -1134,9 +1134,9 @@
   "yt_pending": {
    "5nuH_rXMBN4": {
     "channel": "The New York Times",
-    "next": "2026-12-05T20:10:36+00:00",
+    "next": "2026-12-05T20:55:24+00:00",
     "title": "Man Is Pulled From Train Tracks Moments Before Train Crosses",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=5nuH_rXMBN4"
    },
    "Crj_QKkNabA": {
@@ -1145,6 +1145,13 @@
     "title": "President Trump Gaggles with Press Upon Arrival at Joint Base Andrews, MD, Dec 5, 2026",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=Crj_QKkNabA"
+   },
+   "FO54szc3oEw": {
+    "channel": "Danny Jones",
+    "next": "2026-12-05T20:25:24+00:00",
+    "title": "Why You Get a Prescription - Not a Diagnosis.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=FO54szc3oEw"
    },
    "IN9sp0HELlI": {
     "channel": "LiveNOW from FOX",
@@ -1169,16 +1176,16 @@
    },
    "oJ7KnB2FCtM": {
     "channel": "The White House",
-    "next": "2026-12-05T20:10:35+00:00",
+    "next": "2026-12-06T01:35:24+00:00",
     "title": "America's Next Big Build Starts Now Thanks to the Bipartisan American Affordability and Jobs Act",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=oJ7KnB2FCtM"
    },
    "we2PjaAd0S0": {
     "channel": "Guardian News",
-    "next": "2026-12-05T20:15:22+00:00",
+    "next": "2026-12-05T22:55:24+00:00",
     "title": "CCTV shows Russian drone strike on people next to Christmas tree in Ukraine",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=we2PjaAd0S0"
    }
   }
@@ -15912,6 +15919,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "WHEN TO *NOT* TRUST YOUR THOUGHTS"
+ },
+ "ytv:FO54szc3oEw": {
+  "first_seen": "2026-12-05T20:15:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Why You Get a Prescription - Not a Diagnosis."
  },
  "ytv:FOgX6ERWPLA": {
   "first_seen": "2026-12-02T17:15:30+00:00",
