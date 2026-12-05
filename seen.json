@@ -1157,9 +1157,9 @@
    },
    "344IbovyCUA": {
     "channel": "The Daily Wire",
-    "next": "2026-12-05T00:40:34+00:00",
+    "next": "2026-12-05T02:05:29+00:00",
     "title": "JD Vance Has a Plan. Knowles Loves It. Shapiro Despises It.",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=344IbovyCUA"
    },
    "Trkyz_dItp8": {
@@ -1213,9 +1213,9 @@
    },
    "kHulCIchhr8": {
     "channel": "The White House",
-    "next": "2026-12-05T00:40:35+00:00",
+    "next": "2026-12-05T01:05:29+00:00",
     "title": "President Trump Delivers Remarks to the Reagan National Defense Forum",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=kHulCIchhr8"
    },
    "lBmFMnJ7oQ4": {
@@ -1245,13 +1245,6 @@
     "title": "LIVE: President Trump Delivers Remarks to the Reagan National Defense Forum - 12/04/26",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=uQSzQIr7ih4"
-   },
-   "usW_Iw7sGt8": {
-    "channel": "C-SPAN",
-    "next": "2026-12-05T00:40:43+00:00",
-    "title": "Washington Today (12-4-26): John Bolton sentenced to 6 months in prison in classified materials case",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=usW_Iw7sGt8"
    },
    "wxpj-bCFesw": {
     "channel": "LiveNOW from FOX",
@@ -17261,6 +17254,11 @@
   "first_seen": "2026-11-25T15:05:33+00:00",
   "source": "yt-transcripts",
   "title": "'DANGEROUS AND URGENT': Professor details TOXIC danger behind planned army explosion"
+ },
+ "ytv:M1L4guqWo_c": {
+  "first_seen": "2026-12-05T00:45:29+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Becomes First President to Speak at Reagan National Defense Forum - 12/04/26"
  },
  "ytv:M1yVmYLFZ8o": {
   "first_seen": "2026-12-03T23:50:32+00:00",
