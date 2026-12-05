@@ -1150,9 +1150,9 @@
    },
    "344IbovyCUA": {
     "channel": "The Daily Wire",
-    "next": "2026-12-05T02:05:29+00:00",
+    "next": "2026-12-05T04:50:22+00:00",
     "title": "JD Vance Has a Plan. Knowles Loves It. Shapiro Despises It.",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=344IbovyCUA"
    },
    "Trkyz_dItp8": {
@@ -23341,6 +23341,11 @@
   "first_seen": "2026-12-04T15:30:28+00:00",
   "source": "yt-transcripts",
   "title": "Officer shot in Minneapolis after suspected car break-in, manhunt for shooter underway"
+ },
+ "ytv:ps4IvvFRHsg": {
+  "first_seen": "2026-12-05T02:10:22+00:00",
+  "source": "yt-transcripts",
+  "title": "NEW: Pilot rescued after F-16 jet goes down near Strait of Hormuz"
  },
  "ytv:ptR23sdDDEQ": {
   "first_seen": "2026-11-24T01:35:19+00:00",
