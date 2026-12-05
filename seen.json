@@ -1131,7 +1131,15 @@
    "UCwWhs_6x42TyRM4Wstoq8HA",
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
-  "yt_pending": {}
+  "yt_pending": {
+   "IN9sp0HELlI": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-05T13:00:30+00:00",
+    "title": "LIVE NEWS: Fort Hood shooter execution, US-Iran F-16 crash latest, Hegseth remarks 1PM ET & more",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=IN9sp0HELlI"
+   }
+  }
  },
  "http://karpathy.github.io/2015/11/14/ai/": {
   "first_seen": "2026-11-21T02:20:18+00:00",
@@ -16417,6 +16425,11 @@
   "first_seen": "2026-12-02T00:25:42+00:00",
   "source": "yt-transcripts",
   "title": "Washington Today (12-1-26): Sen. Schumer elected Maj Ldr | Nvidia CEO Huang goes before House Cmtes"
+ },
+ "ytv:IN9sp0HELlI": {
+  "first_seen": "2026-12-05T12:50:30+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE NEWS: Fort Hood shooter execution, US-Iran F-16 crash latest, Hegseth remarks 1PM ET & more"
  },
  "ytv:INS-UJjmgg8": {
   "first_seen": "2026-12-04T20:00:50+00:00",
