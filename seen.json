@@ -1132,6 +1132,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "5nuH_rXMBN4": {
+    "channel": "The New York Times",
+    "next": "2026-12-05T19:50:32+00:00",
+    "title": "Man Is Pulled From Train Tracks Moments Before Train Crosses",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=5nuH_rXMBN4"
+   },
    "Crj_QKkNabA": {
     "channel": "The White House",
     "next": "2026-12-05T21:05:27+00:00",
@@ -14033,6 +14040,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "The Nvidia CEO Situation: What You Need to Know Now | The 8:30"
+ },
+ "ytv:5nuH_rXMBN4": {
+  "first_seen": "2026-12-05T19:40:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Man Is Pulled From Train Tracks Moments Before Train Crosses"
  },
  "ytv:5qybYDwD5_Y": {
   "first_seen": "2026-12-05T16:05:24+00:00",
