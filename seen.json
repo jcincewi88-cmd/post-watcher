@@ -1231,6 +1231,13 @@
     "title": "President Trump Participates in a Groundbreaking Ceremony at TSMC in Phoenix, AZ",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=mygLtBKgP-w"
+   },
+   "s3GIiXMKOcg": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-05T01:25:28+00:00",
+    "title": "President Trump Breaks Ground at TSMC in Phoenix, Arizona - 12/04/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=s3GIiXMKOcg"
    }
   }
  },
@@ -15319,6 +15326,11 @@
   "source": "yt-transcripts",
   "title": "Uh Oh, Crypto Holders.. It All Comes Down To This!"
  },
+ "ytv:CkDL1EU1yM4": {
+  "first_seen": "2026-12-05T01:15:28+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Speaks on Great Economic Success During His Second Term - 12/04/26"
+ },
  "ytv:Cl2zPJH4HNA": {
   "first_seen": "2026-11-25T13:35:24+00:00",
   "source": "yt-transcripts",
@@ -23768,6 +23780,11 @@
   "first_seen": "2026-11-28T22:05:27+00:00",
   "source": "yt-transcripts",
   "title": "Can't forget the land acknowledgment"
+ },
+ "ytv:s3GIiXMKOcg": {
+  "first_seen": "2026-12-05T01:15:28+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Breaks Ground at TSMC in Phoenix, Arizona - 12/04/26"
  },
  "ytv:s3Kwlh0NJdU": {
   "first_seen": "2026-12-03T08:35:24+00:00",
