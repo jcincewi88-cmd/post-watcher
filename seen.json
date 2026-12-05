@@ -1132,6 +1132,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "Crj_QKkNabA": {
+    "channel": "The White House",
+    "next": "2026-12-05T16:00:26+00:00",
+    "title": "President Trump Gaggles with Press Upon Arrival at Joint Base Andrews, MD, Dec 5, 2026",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Crj_QKkNabA"
+   },
    "IN9sp0HELlI": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-05T18:10:33+00:00",
@@ -12913,6 +12920,11 @@
   "source": "yt-transcripts",
   "title": "Forgive Student Loan INTEREST, PAY BACK the Principal #shorts"
  },
+ "ytv:0KIjpYn2RE4": {
+  "first_seen": "2026-12-05T15:50:26+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Participates in a Library Tour, Dec. 4, 2026"
+ },
  "ytv:0NDJTW67P6Y": {
   "first_seen": "2026-12-01T19:10:30+00:00",
   "source": "yt-transcripts",
@@ -15332,6 +15344,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "How a little-known court system in Louisiana churns out thousands of evictions"
+ },
+ "ytv:Crj_QKkNabA": {
+  "first_seen": "2026-12-05T15:50:26+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Gaggles with Press Upon Arrival at Joint Base Andrews, MD, Dec 5, 2026"
  },
  "ytv:Ct6tMWFUKCI": {
   "first_seen": "2026-11-26T20:35:25+00:00",
