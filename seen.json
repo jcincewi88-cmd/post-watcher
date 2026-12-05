@@ -1150,9 +1150,9 @@
    },
    "2oAqcmsNAN8": {
     "channel": "Washington Post",
-    "next": "2026-12-05T00:20:34+00:00",
+    "next": "2026-12-05T01:00:43+00:00",
     "title": "El Salvador holds mass trial against over 500 alleged gang leaders",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=2oAqcmsNAN8"
    },
    "344IbovyCUA": {
@@ -1220,9 +1220,9 @@
    },
    "iyIrDYx79UI": {
     "channel": "C-SPAN",
-    "next": "2026-12-05T00:20:25+00:00",
+    "next": "2026-12-05T01:40:43+00:00",
     "title": "Trump participates in groundbreaking at chip manufacturer",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=iyIrDYx79UI"
    },
    "lBmFMnJ7oQ4": {
@@ -1255,9 +1255,9 @@
    },
    "usW_Iw7sGt8": {
     "channel": "C-SPAN",
-    "next": "2026-12-05T00:20:25+00:00",
+    "next": "2026-12-05T00:40:43+00:00",
     "title": "Washington Today (12-4-26): John Bolton sentenced to 6 months in prison in classified materials case",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=usW_Iw7sGt8"
    },
    "wxpj-bCFesw": {
@@ -17348,6 +17348,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "\"Cops need body cams to DEFEND themselves!\""
+ },
+ "ytv:MYiGOzBCiuc": {
+  "first_seen": "2026-12-05T00:20:43+00:00",
+  "source": "yt-transcripts",
+  "title": "The government is offering children $1,000. So why are so many #TrumpAccounts unclaimed? #investing"
  },
  "ytv:M_IVMSEKEKs": {
   "first_seen": "2026-12-01T19:10:30+00:00",
