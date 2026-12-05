@@ -1134,9 +1134,9 @@
   "yt_pending": {
    "0rmhTO25U9U": {
     "channel": "The Tim Dillon Show",
-    "next": "2026-12-05T17:20:26+00:00",
+    "next": "2026-12-05T18:40:41+00:00",
     "title": "Warren Buffett, MAHA, & The Disappearing Uncrustables | The Tim Dillon Show #524",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=0rmhTO25U9U"
    },
    "Crj_QKkNabA": {
@@ -1152,6 +1152,13 @@
     "title": "LIVE NEWS: Fort Hood shooter execution, US-Iran F-16 crash latest, Hegseth remarks 1PM ET & more",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=IN9sp0HELlI"
+   },
+   "_rFVUblNCpY": {
+    "channel": "Guardian News",
+    "next": "2026-12-05T17:30:41+00:00",
+    "title": "CCTV shows Russian drone strike on people next to Christmas tree in Ukraine",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=_rFVUblNCpY"
    },
    "oJ7KnB2FCtM": {
     "channel": "The White House",
@@ -20276,6 +20283,11 @@
   "first_seen": "2026-12-05T01:10:28+00:00",
   "source": "yt-transcripts",
   "title": "Huang won't 'last very long' at Nvidia, China expert says"
+ },
+ "ytv:_rFVUblNCpY": {
+  "first_seen": "2026-12-05T17:20:41+00:00",
+  "source": "yt-transcripts",
+  "title": "CCTV shows Russian drone strike on people next to Christmas tree in Ukraine"
  },
  "ytv:_tcNgo12Luk": {
   "first_seen": "2026-12-04T22:45:31+00:00",
