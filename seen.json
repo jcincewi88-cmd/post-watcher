@@ -1166,6 +1166,13 @@
     "title": "America's Next Big Build Starts Now Thanks to the Bipartisan American Affordability and Jobs Act",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=oJ7KnB2FCtM"
+   },
+   "we2PjaAd0S0": {
+    "channel": "Guardian News",
+    "next": "2026-12-05T17:50:21+00:00",
+    "title": "CCTV shows Russian drone strike on people next to Christmas tree in Ukraine",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=we2PjaAd0S0"
    }
   }
  },
@@ -24828,6 +24835,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Bryan Johnson: \u201cPeople really want me to die\u201d | The Axios Show"
+ },
+ "ytv:we2PjaAd0S0": {
+  "first_seen": "2026-12-05T17:40:21+00:00",
+  "source": "yt-transcripts",
+  "title": "CCTV shows Russian drone strike on people next to Christmas tree in Ukraine"
  },
  "ytv:weclfF5o3-E": {
   "first_seen": "2026-12-02T20:10:25+00:00",
