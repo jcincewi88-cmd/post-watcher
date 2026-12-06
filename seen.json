@@ -1183,9 +1183,9 @@
    },
    "D1G7MMopa0Y": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T08:05:37+00:00",
+    "next": "2026-12-06T10:50:39+00:00",
     "title": "Senate Hearing Cold Open - SNL",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=D1G7MMopa0Y"
    },
    "DbSUDAKR-l4": {
@@ -1211,9 +1211,9 @@
    },
    "JtvCN8Eg9fU": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T08:05:37+00:00",
+    "next": "2026-12-06T10:50:39+00:00",
     "title": "elizabeth warren has some questions for jensen huang",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=JtvCN8Eg9fU"
    },
    "K55dRfTeCuE": {
@@ -1232,9 +1232,9 @@
    },
    "PqCgYcQoI3Y": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T08:05:35+00:00",
+    "next": "2026-12-06T08:50:39+00:00",
     "title": "Vogue/Are You In Love? - Don Toliver",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=PqCgYcQoI3Y"
    },
    "Q02QK9u_6AE": {
@@ -1258,6 +1258,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=TRJknMX2IQs"
    },
+   "UjcKP0T7L54": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T08:20:39+00:00",
+    "title": "E85 - Don Toliver",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=UjcKP0T7L54"
+   },
    "Uzg9IY0B_f8": {
     "channel": "Washington Post",
     "next": "2026-12-06T09:50:31+00:00",
@@ -1274,9 +1281,9 @@
    },
    "aKvSHLM0IYM": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T08:05:39+00:00",
+    "next": "2026-12-06T09:30:39+00:00",
     "title": "Horse Girl's Dream - SNL",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=aKvSHLM0IYM"
    },
    "ebVruzbEZW0": {
@@ -1295,9 +1302,9 @@
    },
    "gfye80D7Lb0": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T08:05:35+00:00",
+    "next": "2026-12-06T08:50:39+00:00",
     "title": "Amazon Holiday Gift Ad",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=gfye80D7Lb0"
    },
    "lbB779Nto6E": {
@@ -1316,9 +1323,9 @@
    },
    "rFdQfDTmZoo": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T08:05:37+00:00",
+    "next": "2026-12-06T10:50:39+00:00",
     "title": "amanda seyfried\u2019s monologue!",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=rFdQfDTmZoo"
    },
    "u3zR0XhTT6w": {
@@ -19438,6 +19445,11 @@
   "first_seen": "2026-12-01T00:25:22+00:00",
   "source": "yt-transcripts",
   "title": "Why Speed Is the New Moat in AI, According to Notable Capital's Jeff Richards"
+ },
+ "ytv:UjcKP0T7L54": {
+  "first_seen": "2026-12-06T08:10:39+00:00",
+  "source": "yt-transcripts",
+  "title": "E85 - Don Toliver"
  },
  "ytv:Ujn4bX5t3n4": {
   "first_seen": "2026-11-23T22:30:30+00:00",
