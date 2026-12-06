@@ -1160,13 +1160,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=75WfK140OiA"
    },
-   "9_JHJjugXLU": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-06T16:40:43+00:00",
-    "title": "a rite of passage",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=9_JHJjugXLU"
-   },
    "CztMjqaMt_k": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T17:20:52+00:00",
@@ -1265,13 +1258,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=dr9lJJQsC_Y"
    },
-   "ebVruzbEZW0": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-06T16:40:43+00:00",
-    "title": "A Touch of Class - SNL",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=ebVruzbEZW0"
-   },
    "g7wngQRSQrk": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T17:30:38+00:00",
@@ -1327,13 +1313,6 @@
     "title": "peak middle school",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=yy50uq9yJ9I"
-   },
-   "zJjKnPNgeXk": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-06T16:40:43+00:00",
-    "title": "Bubbie - SNL",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=zJjKnPNgeXk"
    }
   }
  },
@@ -17601,6 +17580,11 @@
   "first_seen": "2026-12-02T17:10:38+00:00",
   "source": "yt-transcripts",
   "title": "Trump PRAISES Schumer As Van Hollen BENDS THE KNEE"
+ },
+ "ytv:Ljl6WNVGwzg": {
+  "first_seen": "2026-12-06T16:40:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Chuck Schumer explains how he arrived at the decision to announce his retirement in 2028. #news"
  },
  "ytv:Lk9f4pOEwqE": {
   "first_seen": "2026-12-02T16:30:34+00:00",
