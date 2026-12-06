@@ -1216,6 +1216,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Q02QK9u_6AE"
    },
+   "QHolmp3EapM": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-06T17:20:40+00:00",
+    "title": "LIVE Providence Baptist Church on RSBN- Sunday Morning Worship 12/6/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=QHolmp3EapM"
+   },
    "TRJknMX2IQs": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T17:50:38+00:00",
@@ -18570,6 +18577,11 @@
   "first_seen": "2026-12-04T18:35:26+00:00",
   "source": "yt-transcripts",
   "title": "Carla Sands Tackles the Hard-Hitting Issues Facing America Today - 12/04/26"
+ },
+ "ytv:QHolmp3EapM": {
+  "first_seen": "2026-12-06T17:10:40+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE Providence Baptist Church on RSBN- Sunday Morning Worship 12/6/26"
  },
  "ytv:QIfcye7AXWU": {
   "first_seen": "2026-11-25T01:50:23+00:00",
