@@ -1246,9 +1246,9 @@
    },
    "_dLWzbyPTHA": {
     "channel": "Face the Nation",
-    "next": "2026-12-06T16:05:23+00:00",
+    "next": "2026-12-06T16:25:41+00:00",
     "title": "Full interview: Reps. Brian Fitzpatrick, Michael McCaul, Don Bacon and Mike Turner",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=_dLWzbyPTHA"
    },
    "aKvSHLM0IYM": {
@@ -1302,9 +1302,9 @@
    },
    "sBtB4YtmNig": {
     "channel": "C-SPAN",
-    "next": "2026-12-06T16:05:33+00:00",
+    "next": "2026-12-06T17:25:41+00:00",
     "title": "Sen. Chuck Schumer (D-NY) Announces Retirement",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=sBtB4YtmNig"
    },
    "u3zR0XhTT6w": {
@@ -16341,6 +16341,11 @@
   "first_seen": "2026-12-01T00:50:23+00:00",
   "source": "yt-transcripts",
   "title": "AI singularity has ARRIVED and is ACCELERATING, engineering professor warns"
+ },
+ "ytv:GJVYrwmleEo": {
+  "first_seen": "2026-12-06T16:05:41+00:00",
+  "source": "yt-transcripts",
+  "title": "AI Will TRANSFORM Human DNA, We're Entering a NEW ERA"
  },
  "ytv:GLZ5cV1h3H8": {
   "first_seen": "2026-11-23T22:30:30+00:00",
