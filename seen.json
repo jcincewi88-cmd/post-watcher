@@ -1146,11 +1146,18 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=6tI8kFHOLfw"
    },
+   "9_JHJjugXLU": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T06:10:45+00:00",
+    "title": "a rite of passage",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=9_JHJjugXLU"
+   },
    "D1G7MMopa0Y": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T06:00:40+00:00",
+    "next": "2026-12-06T06:40:45+00:00",
     "title": "Senate Hearing Cold Open - SNL",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=D1G7MMopa0Y"
    },
    "DEXEQxsBTcI": {
@@ -1176,9 +1183,9 @@
    },
    "JtvCN8Eg9fU": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T06:00:40+00:00",
+    "next": "2026-12-06T06:40:45+00:00",
     "title": "elizabeth warren has some questions for jensen huang",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=JtvCN8Eg9fU"
    },
    "NfLY9V5zfRY": {
@@ -1218,16 +1225,16 @@
    },
    "p9B_w6KetCM": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T06:00:37+00:00",
+    "next": "2026-12-06T06:20:45+00:00",
     "title": "Middle School Concert Rehearsal - SNL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=p9B_w6KetCM"
    },
    "rFdQfDTmZoo": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T06:00:40+00:00",
+    "next": "2026-12-06T06:40:45+00:00",
     "title": "amanda seyfried\u2019s monologue!",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=rFdQfDTmZoo"
    }
   }
@@ -14876,6 +14883,11 @@
   "first_seen": "2026-11-28T13:20:25+00:00",
   "source": "yt-transcripts",
   "title": "DEGREE DISASTER: Half of new grads face a HARSH job reality"
+ },
+ "ytv:9_JHJjugXLU": {
+  "first_seen": "2026-12-06T06:00:45+00:00",
+  "source": "yt-transcripts",
+  "title": "a rite of passage"
  },
  "ytv:9_nFLPKhOtU": {
   "first_seen": "2026-12-01T19:00:47+00:00",
