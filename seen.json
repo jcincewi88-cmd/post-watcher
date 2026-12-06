@@ -1132,19 +1132,12 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "3trMIWbTwLM": {
+   "7Wy8wMDGdPA": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T18:05:41+00:00",
-    "title": "Don Toliver: Vogue/Are You In Love? (Live) - SNL",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=3trMIWbTwLM"
-   },
-   "6sngk4Zn-mc": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-06T18:05:41+00:00",
-    "title": "sit back and enjoy your flight",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=6sngk4Zn-mc"
+    "next": "2026-12-06T18:20:44+00:00",
+    "title": "you\u2019re watching market talk",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=7Wy8wMDGdPA"
    },
    "DYfAx3z7SdE": {
     "channel": "Saturday Night Live",
@@ -1159,6 +1152,13 @@
     "title": "she\u2019s got a whole new look",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=Fb-8A83D5rU"
+   },
+   "GdL_aIB8NKk": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T18:20:44+00:00",
+    "title": "Market Talk - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=GdL_aIB8NKk"
    },
    "MuWoxi1AY_A": {
     "channel": "Saturday Night Live",
@@ -14457,6 +14457,11 @@
   "source": "yt-transcripts",
   "title": "Daniel Kokotajlo Reveals Who Is The Most DANGEROUS Person In AI"
  },
+ "ytv:7HN0go_CWQA": {
+  "first_seen": "2026-12-06T18:10:44+00:00",
+  "source": "yt-transcripts",
+  "title": "The Biggest Democrat Lie"
+ },
  "ytv:7Hn4xPovBxA": {
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
@@ -14506,6 +14511,11 @@
   "first_seen": "2026-12-02T17:15:30+00:00",
   "source": "yt-transcripts",
   "title": "Huang touts new Nvidia tech, software before surprise GTC appearance #shorts"
+ },
+ "ytv:7Wy8wMDGdPA": {
+  "first_seen": "2026-12-06T18:10:44+00:00",
+  "source": "yt-transcripts",
+  "title": "you\u2019re watching market talk"
  },
  "ytv:7XjBQqVKNaM": {
   "first_seen": "2026-11-27T15:45:29+00:00",
@@ -16381,6 +16391,11 @@
   "first_seen": "2026-11-25T20:10:30+00:00",
   "source": "yt-transcripts",
   "title": "Zelensky and Hungary's Magyar play volleyball"
+ },
+ "ytv:GdL_aIB8NKk": {
+  "first_seen": "2026-12-06T18:10:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Market Talk - SNL"
  },
  "ytv:GhhXjEXTD88": {
   "first_seen": "2026-12-01T23:30:40+00:00",
