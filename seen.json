@@ -1258,6 +1258,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=aKvSHLM0IYM"
    },
+   "dr9lJJQsC_Y": {
+    "channel": "Fox Business",
+    "next": "2026-12-06T13:25:43+00:00",
+    "title": "WATCH LIVE: Chuck Schumer announces retirement",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=dr9lJJQsC_Y"
+   },
    "ebVruzbEZW0": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T16:40:43+00:00",
@@ -1309,9 +1316,9 @@
    },
    "yQJoUINCuVk": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T13:10:44+00:00",
+    "next": "2026-12-06T18:35:43+00:00",
     "title": "she tried",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=yQJoUINCuVk"
    },
    "zJjKnPNgeXk": {
@@ -15928,6 +15935,11 @@
   "source": "yt-transcripts",
   "title": "The Research Firm That Covered the Anthropic S1 in Real Time Using AI Agents"
  },
+ "ytv:ER1-s4WyO6g": {
+  "first_seen": "2026-12-06T13:15:43+00:00",
+  "source": "yt-transcripts",
+  "title": "US EXPANSION: Italian gunmaker INVESTS $150 million into American manufacturing plants"
+ },
  "ytv:ERWrOjP58pU": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -17697,6 +17709,11 @@
   "first_seen": "2026-11-24T16:05:25+00:00",
   "source": "yt-transcripts",
   "title": "What does \u201cresponsible\u201d seafood even mean?"
+ },
+ "ytv:MLOOF_2K5Vg": {
+  "first_seen": "2026-12-06T13:15:43+00:00",
+  "source": "yt-transcripts",
+  "title": "After a Russian Strike That Damaged Ukraine\u2019s National Opera"
  },
  "ytv:MLRV6kYoX5U": {
   "first_seen": "2026-11-25T05:25:25+00:00",
@@ -21492,6 +21509,11 @@
   "first_seen": "2026-11-30T15:10:33+00:00",
   "source": "yt-transcripts",
   "title": "CoinDesk Live at Binance Blockchain Week Day 1 | Replay"
+ },
+ "ytv:dr9lJJQsC_Y": {
+  "first_seen": "2026-12-06T13:15:43+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: Chuck Schumer announces retirement"
  },
  "ytv:ds9X_AGLE5I": {
   "first_seen": "2026-12-04T01:10:40+00:00",
@@ -25982,6 +26004,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "The Missing Scientists Case and the Time Travel Conspiracy"
+ },
+ "ytv:zPxhRSTuTy8": {
+  "first_seen": "2026-12-06T13:15:43+00:00",
+  "source": "yt-transcripts",
+  "title": "This Week in Unnecessary Censorship"
  },
  "ytv:zTF6aH142PU": {
   "first_seen": "2026-12-04T14:10:42+00:00",
