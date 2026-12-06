@@ -1174,33 +1174,12 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=CztMjqaMt_k"
    },
-   "D1G7MMopa0Y": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-06T16:15:39+00:00",
-    "title": "Senate Hearing Cold Open - SNL",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=D1G7MMopa0Y"
-   },
    "DbSUDAKR-l4": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T17:30:38+00:00",
     "title": "Ghost Stories - SNL",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=DbSUDAKR-l4"
-   },
-   "HKoPz-eqgKo": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-06T16:15:39+00:00",
-    "title": "caught red-handed",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=HKoPz-eqgKo"
-   },
-   "JtvCN8Eg9fU": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-06T16:15:39+00:00",
-    "title": "elizabeth warren has some questions for jensen huang",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=JtvCN8Eg9fU"
    },
    "K55dRfTeCuE": {
     "channel": "Saturday Night Live",
@@ -1222,6 +1201,13 @@
     "title": "beauty is pain",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Q02QK9u_6AE"
+   },
+   "RA9dxwta-7E": {
+    "channel": "The Daily Show",
+    "next": "2026-12-06T16:25:39+00:00",
+    "title": "Who would\u2019ve thought it would take this long for Trump\u2019s crypto to collapse? #DailyShow #Trump",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=RA9dxwta-7E"
    },
    "TRJknMX2IQs": {
     "channel": "Saturday Night Live",
@@ -1285,20 +1271,6 @@
     "title": "Amazon Holiday Gift Ad",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=gfye80D7Lb0"
-   },
-   "lbB779Nto6E": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-06T16:15:39+00:00",
-    "title": "Amanda Seyfried Monologue - SNL",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=lbB779Nto6E"
-   },
-   "rFdQfDTmZoo": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-06T16:15:39+00:00",
-    "title": "amanda seyfried\u2019s monologue!",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=rFdQfDTmZoo"
    },
    "sBtB4YtmNig": {
     "channel": "C-SPAN",
@@ -15462,6 +15434,11 @@
   "source": "yt-transcripts",
   "title": "Hakeem Jeffries WON'T COMMIT To Iran War Shutdown Fight"
  },
+ "ytv:C4nnkk5mGrU": {
+  "first_seen": "2026-12-06T16:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "BNB Chain's Thomas Chen on Why Over Half of Tokenized Equities Trade on BNB"
+ },
  "ytv:C5dc-rod9y8": {
   "first_seen": "2026-12-05T16:25:20+00:00",
   "source": "yt-transcripts",
@@ -18756,6 +18733,11 @@
   "first_seen": "2026-12-01T23:40:33+00:00",
   "source": "yt-transcripts",
   "title": "Legendary investor Warren Buffett dies at age 96"
+ },
+ "ytv:RA9dxwta-7E": {
+  "first_seen": "2026-12-06T16:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Who would\u2019ve thought it would take this long for Trump\u2019s crypto to collapse? #DailyShow #Trump"
  },
  "ytv:RAqCaZ0LxSQ": {
   "first_seen": "2026-11-25T01:30:26+00:00",
