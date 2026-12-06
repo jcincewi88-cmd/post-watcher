@@ -1253,9 +1253,9 @@
    },
    "aKvSHLM0IYM": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T12:15:27+00:00",
+    "next": "2026-12-06T17:35:31+00:00",
     "title": "Horse Girl's Dream - SNL",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=aKvSHLM0IYM"
    },
    "ebVruzbEZW0": {
@@ -23530,6 +23530,11 @@
   "first_seen": "2026-11-24T13:55:20+00:00",
   "source": "yt-transcripts",
   "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
+ },
+ "ytv:nXj41d8tJlE": {
+  "first_seen": "2026-12-06T12:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Independent Journalist Kayla Schrader | This Past Weekend w/ Theo Von #699"
  },
  "ytv:nZN5rNs_W74": {
   "first_seen": "2026-12-04T12:45:33+00:00",
