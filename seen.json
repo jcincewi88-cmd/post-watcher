@@ -1223,6 +1223,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=rFxXfGRK1f8"
    },
+   "u0rJoqmTXf4": {
+    "channel": "Face the Nation",
+    "next": "2026-12-06T18:40:46+00:00",
+    "title": "AG Todd Blanche says he's seen \"no evidence\" Nvidia's Jensen Huang has been offered a pardon",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=u0rJoqmTXf4"
+   },
    "u3zR0XhTT6w": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T18:50:36+00:00",
@@ -13908,6 +13915,11 @@
   "source": "yt-transcripts",
   "title": "The Man Who Predicted The Last Crash WARNS A Recession Starts If These 2 Fail! | Steve Eisman"
  },
+ "ytv:4Uq9L1oS-gY": {
+  "first_seen": "2026-12-06T18:30:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Hugging Face CEO Clement Delangue says Nvidia scandal \"feels like almost like a smear campaign\""
+ },
  "ytv:4XVIaiVXxRg": {
   "first_seen": "2026-11-29T19:15:28+00:00",
   "source": "yt-transcripts",
@@ -24908,6 +24920,11 @@
   "source": "yt-transcripts",
   "title": "\"This Level of Savings Is Really Dramatic\" Gov. DeSantis on Projected Amendment 3 Savings - 12/02/26"
  },
+ "ytv:u0rJoqmTXf4": {
+  "first_seen": "2026-12-06T18:30:46+00:00",
+  "source": "yt-transcripts",
+  "title": "AG Todd Blanche says he's seen \"no evidence\" Nvidia's Jensen Huang has been offered a pardon"
+ },
  "ytv:u2ETvZSD4bo": {
   "first_seen": "2026-12-01T14:45:31+00:00",
   "source": "yt-transcripts",
@@ -25077,6 +25094,11 @@
   "first_seen": "2026-11-25T11:20:22+00:00",
   "source": "yt-transcripts",
   "title": "Miranda Devine: Newsom showed his TRUE COLORS"
+ },
+ "ytv:uo3aXM7QIpg": {
+  "first_seen": "2026-12-06T18:30:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Mark Warner says there are \"ongoing FBI investigations\" involving Alice Huang"
  },
  "ytv:uoaWZOC63Kw": {
   "first_seen": "2026-12-02T15:15:33+00:00",
