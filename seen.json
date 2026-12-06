@@ -1244,6 +1244,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=XPI_F2PEhWw"
    },
+   "_dLWzbyPTHA": {
+    "channel": "Face the Nation",
+    "next": "2026-12-06T16:05:23+00:00",
+    "title": "Full interview: Reps. Brian Fitzpatrick, Michael McCaul, Don Bacon and Mike Turner",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=_dLWzbyPTHA"
+   },
    "aKvSHLM0IYM": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T17:35:31+00:00",
@@ -20674,6 +20681,11 @@
   "first_seen": "2026-11-24T22:50:25+00:00",
   "source": "yt-transcripts",
   "title": "Massive Global Outage\ud83d\udea8178 Hit as Markets Crash\ud83d\udcc9"
+ },
+ "ytv:_dLWzbyPTHA": {
+  "first_seen": "2026-12-06T15:55:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Full interview: Reps. Brian Fitzpatrick, Michael McCaul, Don Bacon and Mike Turner"
  },
  "ytv:_dOANeJ0zPs": {
   "first_seen": "2026-11-24T15:10:28+00:00",
