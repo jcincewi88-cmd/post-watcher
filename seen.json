@@ -1174,13 +1174,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=My6-3Lnk6IE"
    },
-   "QHolmp3EapM": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-06T19:45:37+00:00",
-    "title": "LIVE Providence Baptist Church on RSBN- Sunday Morning Worship 12/6/26",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=QHolmp3EapM"
-   },
    "XAziRxL4HZ4": {
     "channel": "Face the Nation",
     "next": "2026-12-06T19:50:40+00:00",
@@ -15191,6 +15184,11 @@
   "first_seen": "2026-12-05T20:05:37+00:00",
   "source": "yt-transcripts",
   "title": "Sen. Rick Scott on '28: I'm going to look at what's the best thing I can do to help this country is."
+ },
+ "ytv:B-hJ_AbN-HA": {
+  "first_seen": "2026-12-06T19:50:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Thousands march across Brooklyn Bridge to demand justice for Chinese chef killed on subway"
  },
  "ytv:B1Qt8gWPlQI": {
   "first_seen": "2026-11-23T22:30:30+00:00",
