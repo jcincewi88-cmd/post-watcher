@@ -1148,9 +1148,9 @@
    },
    "DYfAx3z7SdE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T18:05:35+00:00",
+    "next": "2026-12-06T18:45:35+00:00",
     "title": "legos vs. dress pants",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=DYfAx3z7SdE"
    },
    "Fb-8A83D5rU": {
@@ -1204,16 +1204,16 @@
    },
    "YiOlznlMEwM": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T18:05:35+00:00",
+    "next": "2026-12-06T18:45:35+00:00",
     "title": "\u2018tis the season",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=YiOlznlMEwM"
    },
    "buXpG7KaD7Y": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T18:05:35+00:00",
+    "next": "2026-12-06T18:45:35+00:00",
     "title": "Amanda Seyfried\u2019s photoshoot bts! \ud83d\udcf8",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=buXpG7KaD7Y"
    },
    "dr9lJJQsC_Y": {
@@ -15436,6 +15436,11 @@
   "first_seen": "2026-11-25T15:57:06+00:00",
   "source": "yt-transcripts",
   "title": "Zohran Mamdani Traded 1,100 Officers for 30 Unarmed Civilians #shorts"
+ },
+ "ytv:CITDo6nQy2o": {
+  "first_seen": "2026-12-06T18:05:35+00:00",
+  "source": "yt-transcripts",
+  "title": "How Demand for Gold Is Fueling Tuberculosis"
  },
  "ytv:CJgD_Um_yU4": {
   "first_seen": "2026-11-25T01:50:23+00:00",
