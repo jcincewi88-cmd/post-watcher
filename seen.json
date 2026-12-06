@@ -1160,6 +1160,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=75WfK140OiA"
    },
+   "DYfAx3z7SdE": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T17:40:37+00:00",
+    "title": "legos vs. dress pants",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=DYfAx3z7SdE"
+   },
    "DbSUDAKR-l4": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T17:30:38+00:00",
@@ -1230,12 +1237,26 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=Xt4zEhQYa-Y"
    },
+   "YiOlznlMEwM": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T17:40:37+00:00",
+    "title": "\u2018tis the season",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=YiOlznlMEwM"
+   },
    "aKvSHLM0IYM": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T17:35:31+00:00",
     "title": "Horse Girl's Dream - SNL",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=aKvSHLM0IYM"
+   },
+   "buXpG7KaD7Y": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T17:40:37+00:00",
+    "title": "Amanda Seyfried\u2019s photoshoot bts! \ud83d\udcf8",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=buXpG7KaD7Y"
    },
    "dr9lJJQsC_Y": {
     "channel": "Fox Business",
@@ -1264,13 +1285,6 @@
     "title": "kennedy and warren team up",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=rFxXfGRK1f8"
-   },
-   "sBtB4YtmNig": {
-    "channel": "C-SPAN",
-    "next": "2026-12-06T17:25:41+00:00",
-    "title": "Sen. Chuck Schumer (D-NY) Announces Retirement",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=sBtB4YtmNig"
    },
    "u3zR0XhTT6w": {
     "channel": "Saturday Night Live",
@@ -15762,6 +15776,11 @@
   "source": "yt-transcripts",
   "title": "\u2018ENEMY\u2019: GOP lawmaker says we \u2018CANNOT\u2019 let China use US technology"
  },
+ "ytv:DYfAx3z7SdE": {
+  "first_seen": "2026-12-06T17:30:37+00:00",
+  "source": "yt-transcripts",
+  "title": "legos vs. dress pants"
+ },
  "ytv:D_5wQO8KkT4": {
   "first_seen": "2026-11-26T03:15:23+00:00",
   "source": "yt-transcripts",
@@ -20257,6 +20276,11 @@
   "source": "yt-transcripts",
   "title": "Mike ERUPTS About Jay-Z \ud83d\ude21\ud83d\udd25"
  },
+ "ytv:YiOlznlMEwM": {
+  "first_seen": "2026-12-06T17:30:37+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018tis the season"
+ },
  "ytv:YiXWeiXOLkA": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -21141,6 +21165,11 @@
   "first_seen": "2026-12-01T15:00:43+00:00",
   "source": "yt-transcripts",
   "title": "Stephen Miller urges Republicans to work overtime before Democrats take control of Congress"
+ },
+ "ytv:buXpG7KaD7Y": {
+  "first_seen": "2026-12-06T17:30:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Amanda Seyfried\u2019s photoshoot bts! \ud83d\udcf8"
  },
  "ytv:bvQ2kR5-9YI": {
   "first_seen": "2026-11-24T19:10:29+00:00",
