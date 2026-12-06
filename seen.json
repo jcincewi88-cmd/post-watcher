@@ -1188,13 +1188,6 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=QHolmp3EapM"
    },
-   "TRJknMX2IQs": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-06T17:50:38+00:00",
-    "title": "Flight Announcement - SNL",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=TRJknMX2IQs"
-   },
    "UjcKP0T7L54": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T18:50:36+00:00",
@@ -20578,6 +20571,11 @@
   "first_seen": "2026-11-26T17:05:36+00:00",
   "source": "yt-transcripts",
   "title": "Lo-Fi Winning Beats to Pass the Gravy to"
+ },
+ "ytv:Zu-EGMTgn34": {
+  "first_seen": "2026-12-06T17:55:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Krystal Reacts to Jensen Huang\u2019s Testimony"
  },
  "ytv:ZxaHaprZLmM": {
   "first_seen": "2026-12-05T01:10:28+00:00",
