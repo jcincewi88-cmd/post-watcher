@@ -1162,16 +1162,16 @@
    },
    "CztMjqaMt_k": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T06:40:46+00:00",
+    "next": "2026-12-06T07:05:37+00:00",
     "title": "Weekend Update: Trump Celebrates Spain\u2019s Far-Right Election Win, Jensen Huang Attends Senate Hearing",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=CztMjqaMt_k"
    },
    "D1G7MMopa0Y": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T06:40:45+00:00",
+    "next": "2026-12-06T08:05:37+00:00",
     "title": "Senate Hearing Cold Open - SNL",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=D1G7MMopa0Y"
    },
    "DEXEQxsBTcI": {
@@ -1180,6 +1180,13 @@
     "title": "TSMC Groundbreaking",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=DEXEQxsBTcI"
+   },
+   "DbSUDAKR-l4": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T06:55:37+00:00",
+    "title": "Ghost Stories - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=DbSUDAKR-l4"
    },
    "FTCrGVmoj7I": {
     "channel": "Washington Post",
@@ -1197,10 +1204,17 @@
    },
    "JtvCN8Eg9fU": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T06:40:45+00:00",
+    "next": "2026-12-06T08:05:37+00:00",
     "title": "elizabeth warren has some questions for jensen huang",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=JtvCN8Eg9fU"
+   },
+   "K55dRfTeCuE": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T06:55:37+00:00",
+    "title": "legos and dress pants swing by the desk",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=K55dRfTeCuE"
    },
    "NfLY9V5zfRY": {
     "channel": "Saturday Night Live",
@@ -1211,9 +1225,9 @@
    },
    "Q02QK9u_6AE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T06:40:46+00:00",
+    "next": "2026-12-06T07:05:37+00:00",
     "title": "beauty is pain",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Q02QK9u_6AE"
    },
    "RgvES5zyiAM": {
@@ -1232,9 +1246,9 @@
    },
    "XPI_F2PEhWw": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T06:40:46+00:00",
+    "next": "2026-12-06T07:05:37+00:00",
     "title": "new phone new bubbie",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=XPI_F2PEhWw"
    },
    "ebVruzbEZW0": {
@@ -1243,6 +1257,13 @@
     "title": "A Touch of Class - SNL",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=ebVruzbEZW0"
+   },
+   "g7wngQRSQrk": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T06:55:37+00:00",
+    "title": "weekend update!",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=g7wngQRSQrk"
    },
    "lbB779Nto6E": {
     "channel": "Saturday Night Live",
@@ -1260,9 +1281,9 @@
    },
    "rFdQfDTmZoo": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T06:40:45+00:00",
+    "next": "2026-12-06T08:05:37+00:00",
     "title": "amanda seyfried\u2019s monologue!",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=rFdQfDTmZoo"
    },
    "zJjKnPNgeXk": {
@@ -15704,6 +15725,11 @@
   "source": "yt-transcripts",
   "title": "Do Pop Stars Even Need to Write Their Own Songs?"
  },
+ "ytv:DbSUDAKR-l4": {
+  "first_seen": "2026-12-06T06:45:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Ghost Stories - SNL"
+ },
  "ytv:Ddt4UBDLqmk": {
   "first_seen": "2026-12-05T19:05:30+00:00",
   "source": "yt-transcripts",
@@ -17098,6 +17124,11 @@
   "first_seen": "2026-11-27T21:55:26+00:00",
   "source": "yt-transcripts",
   "title": "Elderly woman on mobility scooter appears to damage neighbour's Christmas lights"
+ },
+ "ytv:K55dRfTeCuE": {
+  "first_seen": "2026-12-06T06:45:37+00:00",
+  "source": "yt-transcripts",
+  "title": "legos and dress pants swing by the desk"
  },
  "ytv:K5t3ULrvDmY": {
   "first_seen": "2026-12-06T01:00:51+00:00",
@@ -21898,6 +21929,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "BlackRock\u2019s Bitcoin Bet Is Just Getting Started"
+ },
+ "ytv:g7wngQRSQrk": {
+  "first_seen": "2026-12-06T06:45:37+00:00",
+  "source": "yt-transcripts",
+  "title": "weekend update!"
  },
  "ytv:gC7e3sck6Ko": {
   "first_seen": "2026-12-01T22:25:29+00:00",
