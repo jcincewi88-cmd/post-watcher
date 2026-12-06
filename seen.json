@@ -1134,9 +1134,9 @@
   "yt_pending": {
    "5nuH_rXMBN4": {
     "channel": "The New York Times",
-    "next": "2026-12-06T01:00:41+00:00",
+    "next": "2026-12-06T06:20:51+00:00",
     "title": "Man Is Pulled From Train Tracks Moments Before Train Crosses",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=5nuH_rXMBN4"
    },
    "6tI8kFHOLfw": {
@@ -16983,6 +16983,11 @@
   "first_seen": "2026-11-27T21:55:26+00:00",
   "source": "yt-transcripts",
   "title": "Elderly woman on mobility scooter appears to damage neighbour's Christmas lights"
+ },
+ "ytv:K5t3ULrvDmY": {
+  "first_seen": "2026-12-06T01:00:51+00:00",
+  "source": "yt-transcripts",
+  "title": "Survivors and victims\u2019 families speak out after Nidal Hasan\u2019s execution"
  },
  "ytv:KAIk-I0aqqo": {
   "first_seen": "2026-12-02T21:00:43+00:00",
