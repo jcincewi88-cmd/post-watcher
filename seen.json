@@ -1232,10 +1232,17 @@
    },
    "RgvES5zyiAM": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T06:55:43+00:00",
+    "next": "2026-12-06T08:20:53+00:00",
     "title": "Amazon Holiday Gift Ad - SNL",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=RgvES5zyiAM"
+   },
+   "TRJknMX2IQs": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T07:10:53+00:00",
+    "title": "Flight Announcement - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=TRJknMX2IQs"
    },
    "Uzg9IY0B_f8": {
     "channel": "Washington Post",
@@ -19156,6 +19163,11 @@
   "first_seen": "2026-12-01T18:45:31+00:00",
   "source": "yt-transcripts",
   "title": "Scott Jennings ADMITS Trump Political Poison For 2028"
+ },
+ "ytv:TRJknMX2IQs": {
+  "first_seen": "2026-12-06T07:00:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Flight Announcement - SNL"
  },
  "ytv:TRwObjldAp4": {
   "first_seen": "2026-11-25T01:50:23+00:00",
