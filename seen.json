@@ -1160,6 +1160,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=DEXEQxsBTcI"
    },
+   "FTCrGVmoj7I": {
+    "channel": "Washington Post",
+    "next": "2026-12-06T00:50:25+00:00",
+    "title": "34 women set world record for the largest head-up vertical formation skydive",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=FTCrGVmoj7I"
+   },
    "Uzg9IY0B_f8": {
     "channel": "Washington Post",
     "next": "2026-12-06T01:45:27+00:00",
@@ -15966,6 +15973,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "GTA VI Is Finally Out: Here\u2019s How Big It Could Get"
+ },
+ "ytv:FTCrGVmoj7I": {
+  "first_seen": "2026-12-06T00:40:25+00:00",
+  "source": "yt-transcripts",
+  "title": "34 women set world record for the largest head-up vertical formation skydive"
  },
  "ytv:FTNvNY3WJwA": {
   "first_seen": "2026-12-03T17:15:42+00:00",
