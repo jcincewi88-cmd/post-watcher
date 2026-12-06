@@ -1181,6 +1181,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=QHolmp3EapM"
    },
+   "XAziRxL4HZ4": {
+    "channel": "Face the Nation",
+    "next": "2026-12-06T19:25:44+00:00",
+    "title": "Face the Nation: Delangue, GOP lawmaker panel",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=XAziRxL4HZ4"
+   },
    "Xt4zEhQYa-Y": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T21:40:48+00:00",
@@ -13477,6 +13484,11 @@
   "source": "yt-transcripts",
   "title": "This has never happened in 100 years"
  },
+ "ytv:2RZnf5xblpo": {
+  "first_seen": "2026-12-06T19:15:44+00:00",
+  "source": "yt-transcripts",
+  "title": "The Details That Make \u2018Widow\u2019s Bay\u2019 Great TV"
+ },
  "ytv:2StIv1cRB9c": {
   "first_seen": "2026-11-25T23:15:29+00:00",
   "source": "yt-transcripts",
@@ -14986,6 +14998,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Bitcoin ETFs Set Records That Will Never Be Broken"
+ },
+ "ytv:9m26R0GLZQ4": {
+  "first_seen": "2026-12-06T19:15:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Rachel Maddow on how residents of Social Circle, GA, fought against Trump\u2019s detention center and won"
  },
  "ytv:9mD_oqtyUYA": {
   "first_seen": "2026-12-03T16:20:42+00:00",
@@ -19921,6 +19938,11 @@
   "first_seen": "2026-11-30T18:20:36+00:00",
   "source": "yt-transcripts",
   "title": "White House Hologram Christmas Tree"
+ },
+ "ytv:XAziRxL4HZ4": {
+  "first_seen": "2026-12-06T19:15:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Face the Nation: Delangue, GOP lawmaker panel"
  },
  "ytv:XB9RdYkKtFM": {
   "first_seen": "2026-11-27T17:20:25+00:00",
