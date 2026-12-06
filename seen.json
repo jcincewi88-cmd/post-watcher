@@ -1202,13 +1202,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=YiOlznlMEwM"
    },
-   "Yne1W1bjhic": {
-    "channel": "Face the Nation",
-    "next": "2026-12-06T19:20:48+00:00",
-    "title": "GOP lawmaker says midterms \"woke up a lot of the Republicans\" about White House relationship",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=Yne1W1bjhic"
-   },
    "buXpG7KaD7Y": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T20:05:35+00:00",
@@ -17373,6 +17366,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "CAN WE PREVENT DEMENTIA?"
+ },
+ "ytv:L00687VfRPA": {
+  "first_seen": "2026-12-06T19:25:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Israeli airstrike kills Hamas' military chief in Gaza"
  },
  "ytv:L09r7_A8PpQ": {
   "first_seen": "2026-12-05T18:30:45+00:00",
