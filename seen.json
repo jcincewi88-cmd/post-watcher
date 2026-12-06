@@ -1169,9 +1169,9 @@
    },
    "HKoPz-eqgKo": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T05:45:29+00:00",
+    "next": "2026-12-06T06:05:43+00:00",
     "title": "caught red-handed",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=HKoPz-eqgKo"
    },
    "JtvCN8Eg9fU": {
@@ -1187,6 +1187,13 @@
     "title": "Saturday Night Live Monologue Live Stream",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=NfLY9V5zfRY"
+   },
+   "RgvES5zyiAM": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T05:55:43+00:00",
+    "title": "Amazon Holiday Gift Ad - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=RgvES5zyiAM"
    },
    "Uzg9IY0B_f8": {
     "channel": "Washington Post",
@@ -1204,9 +1211,9 @@
    },
    "lbB779Nto6E": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T05:45:29+00:00",
+    "next": "2026-12-06T06:05:43+00:00",
     "title": "Amanda Seyfried Monologue - SNL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=lbB779Nto6E"
    },
    "rFdQfDTmZoo": {
@@ -18657,6 +18664,11 @@
   "first_seen": "2026-11-30T14:55:23+00:00",
   "source": "yt-transcripts",
   "title": "This one surgery could save your life"
+ },
+ "ytv:RgvES5zyiAM": {
+  "first_seen": "2026-12-06T05:45:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Amazon Holiday Gift Ad - SNL"
  },
  "ytv:RhS21SM6MeU": {
   "first_seen": "2026-11-27T19:20:33+00:00",
