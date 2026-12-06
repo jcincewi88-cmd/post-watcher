@@ -1225,9 +1225,9 @@
    },
    "PqCgYcQoI3Y": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T10:15:36+00:00",
+    "next": "2026-12-06T12:55:41+00:00",
     "title": "Vogue/Are You In Love? - Don Toliver",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=PqCgYcQoI3Y"
    },
    "Q02QK9u_6AE": {
@@ -1288,9 +1288,9 @@
    },
    "gfye80D7Lb0": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T10:15:36+00:00",
+    "next": "2026-12-06T12:55:41+00:00",
     "title": "Amazon Holiday Gift Ad",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=gfye80D7Lb0"
    },
    "lbB779Nto6E": {
@@ -16776,6 +16776,11 @@
   "first_seen": "2026-11-27T14:45:32+00:00",
   "source": "yt-transcripts",
   "title": "\u2018STATUS QUO\u2019: Trump has kept everyone on their toes, Retired Navy SEAL says"
+ },
+ "ytv:I9XoRV2zqi8": {
+  "first_seen": "2026-12-06T10:15:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Gavin Newsom says Democrats should welcome tech leaders back"
  },
  "ytv:I9Yz2OJNJJM": {
   "first_seen": "2026-12-03T15:50:24+00:00",
