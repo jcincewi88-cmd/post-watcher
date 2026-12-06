@@ -1167,6 +1167,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=FTCrGVmoj7I"
    },
+   "HKoPz-eqgKo": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T05:45:29+00:00",
+    "title": "caught red-handed",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=HKoPz-eqgKo"
+   },
    "JtvCN8Eg9fU": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T05:40:34+00:00",
@@ -1194,6 +1201,13 @@
     "title": "happy hanukkah!",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=fQBIw-7ZQyo"
+   },
+   "lbB779Nto6E": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T05:45:29+00:00",
+    "title": "Amanda Seyfried Monologue - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=lbB779Nto6E"
    },
    "rFdQfDTmZoo": {
     "channel": "Saturday Night Live",
@@ -16409,6 +16423,11 @@
   "source": "yt-transcripts",
   "title": "Vance and his son serve Thanksgiving lunch to troops"
  },
+ "ytv:HKoPz-eqgKo": {
+  "first_seen": "2026-12-06T05:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "caught red-handed"
+ },
  "ytv:HNAMjiEPWF4": {
   "first_seen": "2026-12-02T12:15:34+00:00",
   "source": "yt-transcripts",
@@ -22953,6 +22972,11 @@
   "first_seen": "2026-11-26T15:15:27+00:00",
   "source": "yt-transcripts",
   "title": "What Democratic control of Congress means for Canada"
+ },
+ "ytv:lbB779Nto6E": {
+  "first_seen": "2026-12-06T05:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Amanda Seyfried Monologue - SNL"
  },
  "ytv:lcj6jPfuGKY": {
   "first_seen": "2026-12-01T22:25:29+00:00",
