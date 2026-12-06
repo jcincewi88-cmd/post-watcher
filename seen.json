@@ -1181,12 +1181,33 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=DbSUDAKR-l4"
    },
+   "Fb-8A83D5rU": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T16:30:40+00:00",
+    "title": "she\u2019s got a whole new look",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Fb-8A83D5rU"
+   },
    "K55dRfTeCuE": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T17:30:38+00:00",
     "title": "legos and dress pants swing by the desk",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=K55dRfTeCuE"
+   },
+   "MuWoxi1AY_A": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T16:30:40+00:00",
+    "title": "this week on update",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=MuWoxi1AY_A"
+   },
+   "My6-3Lnk6IE": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T16:30:40+00:00",
+    "title": "bubbie 2.0",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=My6-3Lnk6IE"
    },
    "PqCgYcQoI3Y": {
     "channel": "Saturday Night Live",
@@ -1271,6 +1292,13 @@
     "title": "Amazon Holiday Gift Ad",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=gfye80D7Lb0"
+   },
+   "rFxXfGRK1f8": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T16:30:40+00:00",
+    "title": "kennedy and warren team up",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=rFxXfGRK1f8"
    },
    "sBtB4YtmNig": {
     "channel": "C-SPAN",
@@ -16214,6 +16242,11 @@
   "source": "yt-transcripts",
   "title": "Logan Paul HATES Golf \ud83e\udd2c\u26f3\ufe0f"
  },
+ "ytv:Fb-8A83D5rU": {
+  "first_seen": "2026-12-06T16:20:40+00:00",
+  "source": "yt-transcripts",
+  "title": "she\u2019s got a whole new look"
+ },
  "ytv:FhXYFBB0vmQ": {
   "first_seen": "2026-12-05T20:05:37+00:00",
   "source": "yt-transcripts",
@@ -17824,10 +17857,20 @@
   "source": "yt-transcripts",
   "title": "Nelk Boys React and Tell All About the Internet Invitational!"
  },
+ "ytv:MuWoxi1AY_A": {
+  "first_seen": "2026-12-06T16:20:40+00:00",
+  "source": "yt-transcripts",
+  "title": "this week on update"
+ },
  "ytv:MvK-vFVO5rs": {
   "first_seen": "2026-12-01T15:55:33+00:00",
   "source": "yt-transcripts",
   "title": "Gov. DeSantis Reveals Massive Holiday Plans to Celebrate Florida's Culture - 11/30/26"
+ },
+ "ytv:My6-3Lnk6IE": {
+  "first_seen": "2026-12-06T16:20:40+00:00",
+  "source": "yt-transcripts",
+  "title": "bubbie 2.0"
  },
  "ytv:N1XtjvJxjK0": {
   "first_seen": "2026-12-01T02:05:22+00:00",
@@ -18573,6 +18616,11 @@
   "first_seen": "2026-12-01T14:45:31+00:00",
   "source": "yt-transcripts",
   "title": "The great British sell-off | FT #shorts"
+ },
+ "ytv:QRb2RKiSq7o": {
+  "first_seen": "2026-12-06T16:20:40+00:00",
+  "source": "yt-transcripts",
+  "title": "It's time someone said it"
  },
  "ytv:QSS-f4lxlDE": {
   "first_seen": "2026-11-25T16:25:28+00:00",
@@ -24343,6 +24391,11 @@
   "first_seen": "2026-12-06T05:30:34+00:00",
   "source": "yt-transcripts",
   "title": "amanda seyfried\u2019s monologue!"
+ },
+ "ytv:rFxXfGRK1f8": {
+  "first_seen": "2026-12-06T16:20:40+00:00",
+  "source": "yt-transcripts",
+  "title": "kennedy and warren team up"
  },
  "ytv:rGPYY2yqNqg": {
   "first_seen": "2026-11-28T11:15:27+00:00",
