@@ -1169,9 +1169,9 @@
    },
    "FTCrGVmoj7I": {
     "channel": "Washington Post",
-    "next": "2026-12-06T06:05:24+00:00",
+    "next": "2026-12-06T11:25:34+00:00",
     "title": "34 women set world record for the largest head-up vertical formation skydive",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=FTCrGVmoj7I"
    },
    "HKoPz-eqgKo": {
@@ -1209,6 +1209,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Uzg9IY0B_f8"
    },
+   "ebVruzbEZW0": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T06:15:34+00:00",
+    "title": "A Touch of Class - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ebVruzbEZW0"
+   },
    "fQBIw-7ZQyo": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T06:35:22+00:00",
@@ -1236,6 +1243,13 @@
     "title": "amanda seyfried\u2019s monologue!",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=rFdQfDTmZoo"
+   },
+   "zJjKnPNgeXk": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T06:15:34+00:00",
+    "title": "Bubbie - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=zJjKnPNgeXk"
    }
   }
  },
@@ -21499,6 +21513,11 @@
   "source": "yt-transcripts",
   "title": "Enjoying the \"all natural\" turkey"
  },
+ "ytv:ebVruzbEZW0": {
+  "first_seen": "2026-12-06T06:05:34+00:00",
+  "source": "yt-transcripts",
+  "title": "A Touch of Class - SNL"
+ },
  "ytv:ebvBQ7Rdr6Y": {
   "first_seen": "2026-11-27T16:40:29+00:00",
   "source": "yt-transcripts",
@@ -25743,6 +25762,11 @@
   "first_seen": "2026-12-04T20:10:29+00:00",
   "source": "yt-transcripts",
   "title": "The Question Rubio Refuses to Answer"
+ },
+ "ytv:zJjKnPNgeXk": {
+  "first_seen": "2026-12-06T06:05:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Bubbie - SNL"
  },
  "ytv:zK4TsUWXg58": {
   "first_seen": "2026-11-24T01:35:19+00:00",
