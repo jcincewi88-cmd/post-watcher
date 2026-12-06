@@ -1302,9 +1302,9 @@
    },
    "ws7C-c2UOEo": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-06T13:05:41+00:00",
+    "next": "2026-12-06T13:50:35+00:00",
     "title": "TOP STORIES: Chuck Schumer to retire, Ft. Hood shooter executed, Luigi Mangione apologizes",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=ws7C-c2UOEo"
    },
    "yQJoUINCuVk": {
@@ -25512,6 +25512,11 @@
   "first_seen": "2026-11-24T23:00:38+00:00",
   "source": "yt-transcripts",
   "title": "OMAR FILES UNSEALED: Search warrant documents from raid RELEASED"
+ },
+ "ytv:xONHaGCn7gw": {
+  "first_seen": "2026-12-06T13:10:35+00:00",
+  "source": "yt-transcripts",
+  "title": "I use baby talk on my cat. My daughter won\u2019t visit with grandkid if I keep doing that."
  },
  "ytv:xPZZ-MHQ6cg": {
   "first_seen": "2026-12-02T21:50:30+00:00",
