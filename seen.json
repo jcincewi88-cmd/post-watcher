@@ -1139,6 +1139,20 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=1i9vLXa3cok"
    },
+   "3trMIWbTwLM": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T07:35:39+00:00",
+    "title": "Don Toliver: Vogue/Are You In Love? (Live) - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=3trMIWbTwLM"
+   },
+   "6sngk4Zn-mc": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T07:35:39+00:00",
+    "title": "sit back and enjoy your flight",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=6sngk4Zn-mc"
+   },
    "6tI8kFHOLfw": {
     "channel": "The New York Times",
     "next": "2026-12-06T08:25:33+00:00",
@@ -1260,9 +1274,9 @@
    },
    "aKvSHLM0IYM": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T07:25:31+00:00",
+    "next": "2026-12-06T08:05:39+00:00",
     "title": "Horse Girl's Dream - SNL",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=aKvSHLM0IYM"
    },
    "ebVruzbEZW0": {
@@ -13859,6 +13873,11 @@
   "source": "yt-transcripts",
   "title": "CoinDesk Live at Binance Blockchain Week Day 1"
  },
+ "ytv:3trMIWbTwLM": {
+  "first_seen": "2026-12-06T07:25:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Don Toliver: Vogue/Are You In Love? (Live) - SNL"
+ },
  "ytv:3tzsuxfHeAU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -14403,6 +14422,11 @@
   "first_seen": "2026-11-27T23:10:23+00:00",
   "source": "yt-transcripts",
   "title": "Who's REALLY paying for 'buy now, pay later' plans?"
+ },
+ "ytv:6sngk4Zn-mc": {
+  "first_seen": "2026-12-06T07:25:39+00:00",
+  "source": "yt-transcripts",
+  "title": "sit back and enjoy your flight"
  },
  "ytv:6tI8kFHOLfw": {
   "first_seen": "2026-12-05T21:40:21+00:00",
