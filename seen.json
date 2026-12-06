@@ -1176,9 +1176,9 @@
    },
    "CztMjqaMt_k": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T07:50:32+00:00",
+    "next": "2026-12-06T09:10:39+00:00",
     "title": "Weekend Update: Trump Celebrates Spain\u2019s Far-Right Election Win, Jensen Huang Attends Senate Hearing",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=CztMjqaMt_k"
    },
    "D1G7MMopa0Y": {
@@ -1187,13 +1187,6 @@
     "title": "Senate Hearing Cold Open - SNL",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=D1G7MMopa0Y"
-   },
-   "DEXEQxsBTcI": {
-    "channel": "The White House",
-    "next": "2026-12-06T07:50:27+00:00",
-    "title": "TSMC Groundbreaking",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=DEXEQxsBTcI"
    },
    "DbSUDAKR-l4": {
     "channel": "Saturday Night Live",
@@ -1246,9 +1239,9 @@
    },
    "Q02QK9u_6AE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T07:50:32+00:00",
+    "next": "2026-12-06T09:10:39+00:00",
     "title": "beauty is pain",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=Q02QK9u_6AE"
    },
    "RgvES5zyiAM": {
@@ -1274,9 +1267,9 @@
    },
    "XPI_F2PEhWw": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T07:50:32+00:00",
+    "next": "2026-12-06T09:10:39+00:00",
     "title": "new phone new bubbie",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=XPI_F2PEhWw"
    },
    "aKvSHLM0IYM": {
@@ -1327,6 +1320,13 @@
     "title": "amanda seyfried\u2019s monologue!",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=rFdQfDTmZoo"
+   },
+   "yQJoUINCuVk": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T08:00:39+00:00",
+    "title": "she tried",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=yQJoUINCuVk"
    },
    "zJjKnPNgeXk": {
     "channel": "Saturday Night Live",
@@ -25741,6 +25741,11 @@
   "first_seen": "2026-11-23T23:15:31+00:00",
   "source": "yt-transcripts",
   "title": "How America Actually Beats China \ud83d\ude33"
+ },
+ "ytv:yQJoUINCuVk": {
+  "first_seen": "2026-12-06T07:50:39+00:00",
+  "source": "yt-transcripts",
+  "title": "she tried"
  },
  "ytv:yS7RRN-nsho": {
   "first_seen": "2026-12-03T18:15:23+00:00",
