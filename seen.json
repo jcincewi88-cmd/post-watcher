@@ -1132,12 +1132,26 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "1i9vLXa3cok": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T06:45:40+00:00",
+    "title": "Weekend Update: Dress Pants & LEGOs on Competing as Christmas Gifts - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=1i9vLXa3cok"
+   },
    "6tI8kFHOLfw": {
     "channel": "The New York Times",
     "next": "2026-12-06T08:25:33+00:00",
     "title": "Small Plane Drops Revolutionary Pamphlets Over Havana",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=6tI8kFHOLfw"
+   },
+   "75WfK140OiA": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T06:45:40+00:00",
+    "title": "Horse Girl\u2019s Dream",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=75WfK140OiA"
    },
    "9_JHJjugXLU": {
     "channel": "Saturday Night Live",
@@ -1229,13 +1243,6 @@
     "title": "A Touch of Class - SNL",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=ebVruzbEZW0"
-   },
-   "fQBIw-7ZQyo": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-06T06:35:22+00:00",
-    "title": "happy hanukkah!",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=fQBIw-7ZQyo"
    },
    "lbB779Nto6E": {
     "channel": "Saturday Night Live",
@@ -13327,6 +13334,11 @@
   "source": "yt-transcripts",
   "title": "Here\u2019s Why Cremation Is Wrong"
  },
+ "ytv:1i9vLXa3cok": {
+  "first_seen": "2026-12-06T06:35:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Weekend Update: Dress Pants & LEGOs on Competing as Christmas Gifts - SNL"
+ },
  "ytv:1j1Cxofx15I": {
   "first_seen": "2026-12-01T19:35:30+00:00",
   "source": "yt-transcripts",
@@ -14401,6 +14413,11 @@
   "first_seen": "2026-12-01T17:55:26+00:00",
   "source": "yt-transcripts",
   "title": "Israeli settlers attack Palestinian church in occupied West Bank"
+ },
+ "ytv:75WfK140OiA": {
+  "first_seen": "2026-12-06T06:35:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Horse Girl\u2019s Dream"
  },
  "ytv:75zAEcopwCk": {
   "first_seen": "2026-11-23T22:30:30+00:00",
