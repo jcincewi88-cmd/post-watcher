@@ -1134,23 +1134,23 @@
   "yt_pending": {
    "1i9vLXa3cok": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T07:55:37+00:00",
+    "next": "2026-12-06T09:20:41+00:00",
     "title": "Weekend Update: Dress Pants & LEGOs on Competing as Christmas Gifts - SNL",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=1i9vLXa3cok"
    },
    "3trMIWbTwLM": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T08:00:35+00:00",
+    "next": "2026-12-06T08:40:41+00:00",
     "title": "Don Toliver: Vogue/Are You In Love? (Live) - SNL",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=3trMIWbTwLM"
    },
    "6sngk4Zn-mc": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T08:00:35+00:00",
+    "next": "2026-12-06T08:40:41+00:00",
     "title": "sit back and enjoy your flight",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=6sngk4Zn-mc"
    },
    "6tI8kFHOLfw": {
@@ -1162,9 +1162,9 @@
    },
    "75WfK140OiA": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T07:55:37+00:00",
+    "next": "2026-12-06T09:20:41+00:00",
     "title": "Horse Girl\u2019s Dream",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=75WfK140OiA"
    },
    "9_JHJjugXLU": {
@@ -1190,9 +1190,9 @@
    },
    "DbSUDAKR-l4": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T08:00:37+00:00",
+    "next": "2026-12-06T09:20:41+00:00",
     "title": "Ghost Stories - SNL",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=DbSUDAKR-l4"
    },
    "FTCrGVmoj7I": {
@@ -1218,9 +1218,9 @@
    },
    "K55dRfTeCuE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T08:00:37+00:00",
+    "next": "2026-12-06T09:20:41+00:00",
     "title": "legos and dress pants swing by the desk",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=K55dRfTeCuE"
    },
    "NfLY9V5zfRY": {
@@ -1288,9 +1288,9 @@
    },
    "g7wngQRSQrk": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T08:00:37+00:00",
+    "next": "2026-12-06T09:20:41+00:00",
     "title": "weekend update!",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=g7wngQRSQrk"
    },
    "gfye80D7Lb0": {
@@ -1321,11 +1321,18 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=rFdQfDTmZoo"
    },
+   "u3zR0XhTT6w": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T08:10:41+00:00",
+    "title": "Don Toliver: E85 (Live) - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=u3zR0XhTT6w"
+   },
    "yQJoUINCuVk": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T08:00:39+00:00",
+    "next": "2026-12-06T08:20:41+00:00",
     "title": "she tried",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=yQJoUINCuVk"
    },
    "zJjKnPNgeXk": {
@@ -24816,6 +24823,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "\"I WORRY ABOUT WHAT'S COMING...\""
+ },
+ "ytv:u3zR0XhTT6w": {
+  "first_seen": "2026-12-06T08:00:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Don Toliver: E85 (Live) - SNL"
  },
  "ytv:u5pWES5LGOM": {
   "first_seen": "2026-11-30T17:10:32+00:00",
