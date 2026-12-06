@@ -1237,6 +1237,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=NfLY9V5zfRY"
    },
+   "PqCgYcQoI3Y": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T07:40:36+00:00",
+    "title": "Vogue/Are You In Love? - Don Toliver",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=PqCgYcQoI3Y"
+   },
    "Q02QK9u_6AE": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T07:50:32+00:00",
@@ -1292,6 +1299,13 @@
     "title": "weekend update!",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=g7wngQRSQrk"
+   },
+   "gfye80D7Lb0": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T07:40:36+00:00",
+    "title": "Amazon Holiday Gift Ad",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=gfye80D7Lb0"
    },
    "lbB779Nto6E": {
     "channel": "Saturday Night Live",
@@ -18398,6 +18412,11 @@
   "source": "yt-transcripts",
   "title": "Sen. Chuck Schumer Elected Senate Majority Leader"
  },
+ "ytv:PqCgYcQoI3Y": {
+  "first_seen": "2026-12-06T07:30:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Vogue/Are You In Love? - Don Toliver"
+ },
  "ytv:PrfoEtkGmYM": {
   "first_seen": "2026-11-29T15:55:19+00:00",
   "source": "yt-transcripts",
@@ -22082,6 +22101,11 @@
   "first_seen": "2026-11-29T17:35:23+00:00",
   "source": "yt-transcripts",
   "title": "Golfers return to East Potomac course after storm despite Trump comments"
+ },
+ "ytv:gfye80D7Lb0": {
+  "first_seen": "2026-12-06T07:30:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Amazon Holiday Gift Ad"
  },
  "ytv:gh8yj07nnp0": {
   "first_seen": "2026-12-04T20:35:28+00:00",
