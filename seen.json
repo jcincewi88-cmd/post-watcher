@@ -1162,9 +1162,9 @@
    },
    "NfLY9V5zfRY": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T05:15:31+00:00",
+    "next": "2026-12-06T05:55:36+00:00",
     "title": "Saturday Night Live Monologue Live Stream",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=NfLY9V5zfRY"
    },
    "Uzg9IY0B_f8": {
@@ -24102,6 +24102,11 @@
   "first_seen": "2026-11-29T17:20:39+00:00",
   "source": "yt-transcripts",
   "title": "Britain's welfare system under FIRE as 1 MILLION remain outside work, education"
+ },
+ "ytv:rb5ZHBJb83k": {
+  "first_seen": "2026-12-06T05:15:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Are bonds back in the conversation?"
  },
  "ytv:rcTq8ia17E4": {
   "first_seen": "2026-11-24T21:20:37+00:00",
