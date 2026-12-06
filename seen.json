@@ -1141,9 +1141,9 @@
    },
    "DYfAx3z7SdE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T20:05:35+00:00",
+    "next": "2026-12-06T22:45:38+00:00",
     "title": "legos vs. dress pants",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=DYfAx3z7SdE"
    },
    "Fb-8A83D5rU": {
@@ -1183,16 +1183,16 @@
    },
    "YiOlznlMEwM": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T20:05:35+00:00",
+    "next": "2026-12-06T22:45:38+00:00",
     "title": "\u2018tis the season",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=YiOlznlMEwM"
    },
    "buXpG7KaD7Y": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T20:05:35+00:00",
+    "next": "2026-12-06T22:45:38+00:00",
     "title": "Amanda Seyfried\u2019s photoshoot bts! \ud83d\udcf8",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=buXpG7KaD7Y"
    },
    "rFxXfGRK1f8": {
@@ -17863,6 +17863,11 @@
   "source": "yt-transcripts",
   "title": "Why Katseye is facing gnarly times"
  },
+ "ytv:NJL603W0Nak": {
+  "first_seen": "2026-12-06T20:05:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Tucker on Gen Z"
+ },
  "ytv:NJpCpKSvhuY": {
   "first_seen": "2026-12-01T14:15:22+00:00",
   "source": "yt-transcripts",
@@ -20547,6 +20552,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "\u2018ENERGY REALITY\u2019: Climate talks COLLAPSE as fossil fuel fight turns bitter"
+ },
+ "ytv:ZdNEHv5yFbU": {
+  "first_seen": "2026-12-06T20:05:38+00:00",
+  "source": "yt-transcripts",
+  "title": "How One Acid Trip Broke His Brain."
  },
  "ytv:Zdoi2EnfspU": {
   "first_seen": "2026-12-02T01:15:30+00:00",
