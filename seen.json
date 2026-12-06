@@ -1134,9 +1134,9 @@
   "yt_pending": {
    "1i9vLXa3cok": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T12:05:37+00:00",
+    "next": "2026-12-06T17:30:38+00:00",
     "title": "Weekend Update: Dress Pants & LEGOs on Competing as Christmas Gifts - SNL",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=1i9vLXa3cok"
    },
    "3trMIWbTwLM": {
@@ -1155,9 +1155,9 @@
    },
    "75WfK140OiA": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T12:05:37+00:00",
+    "next": "2026-12-06T17:30:38+00:00",
     "title": "Horse Girl\u2019s Dream",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=75WfK140OiA"
    },
    "9_JHJjugXLU": {
@@ -1183,9 +1183,9 @@
    },
    "DbSUDAKR-l4": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T12:05:37+00:00",
+    "next": "2026-12-06T17:30:38+00:00",
     "title": "Ghost Stories - SNL",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=DbSUDAKR-l4"
    },
    "HKoPz-eqgKo": {
@@ -1204,9 +1204,9 @@
    },
    "K55dRfTeCuE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T12:05:37+00:00",
+    "next": "2026-12-06T17:30:38+00:00",
     "title": "legos and dress pants swing by the desk",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=K55dRfTeCuE"
    },
    "NfLY9V5zfRY": {
@@ -1267,9 +1267,9 @@
    },
    "g7wngQRSQrk": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-06T12:05:37+00:00",
+    "next": "2026-12-06T17:30:38+00:00",
     "title": "weekend update!",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=g7wngQRSQrk"
    },
    "gfye80D7Lb0": {
@@ -14221,6 +14221,11 @@
   "source": "yt-transcripts",
   "title": "US can\u2019t win AI race without Jensen Huang as Nvidia CEO: Faulkender"
  },
+ "ytv:5uUCaE8ch6o": {
+  "first_seen": "2026-12-06T12:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "New York Senator Chuck Schumer has announced he will not seek re-election in 2028. #news"
+ },
  "ytv:5wDJoMX5obc": {
   "first_seen": "2026-11-25T13:05:27+00:00",
   "source": "yt-transcripts",
@@ -15765,6 +15770,11 @@
   "first_seen": "2026-12-05T19:05:30+00:00",
   "source": "yt-transcripts",
   "title": "Former Amex CEO recounts his relationship with the great Warren Buffett"
+ },
+ "ytv:De_na6VQNQU": {
+  "first_seen": "2026-12-06T12:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Chuck Schumer to retire in 2028"
  },
  "ytv:DeeaZPNcw7k": {
   "first_seen": "2026-11-24T01:35:19+00:00",
