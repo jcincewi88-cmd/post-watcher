@@ -1300,6 +1300,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=u3zR0XhTT6w"
    },
+   "ws7C-c2UOEo": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-06T12:45:24+00:00",
+    "title": "TOP STORIES: Chuck Schumer to retire, Ft. Hood shooter executed, Luigi Mangione apologizes",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ws7C-c2UOEo"
+   },
    "yQJoUINCuVk": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T13:10:44+00:00",
@@ -25395,6 +25402,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Steiny Regrets Netanyahu Podcast \ud83d\ude31\ud83d\udd25"
+ },
+ "ytv:ws7C-c2UOEo": {
+  "first_seen": "2026-12-06T12:35:24+00:00",
+  "source": "yt-transcripts",
+  "title": "TOP STORIES: Chuck Schumer to retire, Ft. Hood shooter executed, Luigi Mangione apologizes"
  },
  "ytv:wt3b8on0MUc": {
   "first_seen": "2026-12-02T19:05:35+00:00",
