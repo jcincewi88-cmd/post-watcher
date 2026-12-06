@@ -1160,6 +1160,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=FTCrGVmoj7I"
    },
+   "NfLY9V5zfRY": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T04:50:37+00:00",
+    "title": "Saturday Night Live Monologue Live Stream",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=NfLY9V5zfRY"
+   },
    "Uzg9IY0B_f8": {
     "channel": "Washington Post",
     "next": "2026-12-06T09:50:31+00:00",
@@ -17710,6 +17717,11 @@
   "first_seen": "2026-12-03T14:55:30+00:00",
   "source": "yt-transcripts",
   "title": "'ARE YOU CORRUPT OR DUMB?' GOP senator blasts Jensen Huang's testimony"
+ },
+ "ytv:NfLY9V5zfRY": {
+  "first_seen": "2026-12-06T04:40:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Saturday Night Live Monologue Live Stream"
  },
  "ytv:NhQ2Io_XB0A": {
   "first_seen": "2026-11-25T01:50:23+00:00",
