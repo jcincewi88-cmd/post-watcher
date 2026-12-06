@@ -1132,6 +1132,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "68j6bvaiLsk": {
+    "channel": "Washington Post",
+    "next": "2026-12-06T19:00:39+00:00",
+    "title": "\u2018I\u2019m not going to be a lifer\u2019: Senator Chuck Schumer won\u2019t run in 2028",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=68j6bvaiLsk"
+   },
    "7Wy8wMDGdPA": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T19:25:35+00:00",
@@ -1181,13 +1188,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=QHolmp3EapM"
    },
-   "UjcKP0T7L54": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-06T18:50:36+00:00",
-    "title": "E85 - Don Toliver",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=UjcKP0T7L54"
-   },
    "Xt4zEhQYa-Y": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T19:00:34+00:00",
@@ -1202,6 +1202,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=YiOlznlMEwM"
    },
+   "Yne1W1bjhic": {
+    "channel": "Face the Nation",
+    "next": "2026-12-06T19:00:39+00:00",
+    "title": "GOP lawmaker says midterms \"woke up a lot of the Republicans\" about White House relationship",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Yne1W1bjhic"
+   },
    "buXpG7KaD7Y": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T20:05:35+00:00",
@@ -1215,13 +1222,6 @@
     "title": "kennedy and warren team up",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=rFxXfGRK1f8"
-   },
-   "u3zR0XhTT6w": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-06T18:50:36+00:00",
-    "title": "Don Toliver: E85 (Live) - SNL",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=u3zR0XhTT6w"
    },
    "ws7C-c2UOEo": {
     "channel": "LiveNOW from FOX",
@@ -14194,6 +14194,11 @@
   "source": "yt-transcripts",
   "title": "AI Solves IMPOSSIBLE Math Problem, This is NEXT LEVEL"
  },
+ "ytv:68j6bvaiLsk": {
+  "first_seen": "2026-12-06T18:50:39+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018I\u2019m not going to be a lifer\u2019: Senator Chuck Schumer won\u2019t run in 2028"
+ },
  "ytv:68tU8Xuwews": {
   "first_seen": "2026-11-25T19:10:28+00:00",
   "source": "yt-transcripts",
@@ -20258,6 +20263,11 @@
   "first_seen": "2026-11-30T17:15:41+00:00",
   "source": "yt-transcripts",
   "title": "Josh Johnson & Ronny Chieng Celebrate 30 F**king Years of Correspondent Comedy | The Daily Show"
+ },
+ "ytv:Yne1W1bjhic": {
+  "first_seen": "2026-12-06T18:50:39+00:00",
+  "source": "yt-transcripts",
+  "title": "GOP lawmaker says midterms \"woke up a lot of the Republicans\" about White House relationship"
  },
  "ytv:Ypjt46dreYI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
