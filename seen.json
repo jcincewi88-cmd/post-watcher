@@ -1216,6 +1216,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=lbB779Nto6E"
    },
+   "p9B_w6KetCM": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T06:00:37+00:00",
+    "title": "Middle School Concert Rehearsal - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=p9B_w6KetCM"
+   },
    "rFdQfDTmZoo": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T06:00:40+00:00",
@@ -23614,6 +23621,11 @@
   "first_seen": "2026-12-02T23:05:28+00:00",
   "source": "yt-transcripts",
   "title": "House Speaker Johnson (R-LA) booed during annual Christmas tree lighting at the U.S. Capitol"
+ },
+ "ytv:p9B_w6KetCM": {
+  "first_seen": "2026-12-06T05:50:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Middle School Concert Rehearsal - SNL"
  },
  "ytv:pAvZjdqulxY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
