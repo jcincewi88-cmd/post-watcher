@@ -1146,6 +1146,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=9_JHJjugXLU"
    },
+   "CztMjqaMt_k": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T06:40:46+00:00",
+    "title": "Weekend Update: Trump Celebrates Spain\u2019s Far-Right Election Win, Jensen Huang Attends Senate Hearing",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=CztMjqaMt_k"
+   },
    "D1G7MMopa0Y": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T06:40:45+00:00",
@@ -1188,6 +1195,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=NfLY9V5zfRY"
    },
+   "Q02QK9u_6AE": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T06:40:46+00:00",
+    "title": "beauty is pain",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Q02QK9u_6AE"
+   },
    "RgvES5zyiAM": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T06:55:43+00:00",
@@ -1201,6 +1215,13 @@
     "title": "A teen\u2019s neighbor was trapped under a 5,000-pound SUV. He saved his life.",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Uzg9IY0B_f8"
+   },
+   "XPI_F2PEhWw": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T06:40:46+00:00",
+    "title": "new phone new bubbie",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=XPI_F2PEhWw"
    },
    "ebVruzbEZW0": {
     "channel": "Saturday Night Live",
@@ -15556,6 +15577,11 @@
   "source": "yt-transcripts",
   "title": "$5 BILLION NVIDIA SPY OPERATION"
  },
+ "ytv:CztMjqaMt_k": {
+  "first_seen": "2026-12-06T06:30:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Weekend Update: Trump Celebrates Spain\u2019s Far-Right Election Win, Jensen Huang Attends Senate Hearing"
+ },
  "ytv:D-6TN8CYSy4": {
   "first_seen": "2026-12-05T01:05:26+00:00",
   "source": "yt-transcripts",
@@ -18331,6 +18357,11 @@
   "source": "yt-transcripts",
   "title": "President Trump and the First Lady Participate in the 2026 National Christmas Tree Lighting"
  },
+ "ytv:Q02QK9u_6AE": {
+  "first_seen": "2026-12-06T06:30:46+00:00",
+  "source": "yt-transcripts",
+  "title": "beauty is pain"
+ },
  "ytv:Q0NfwN-oN2U": {
   "first_seen": "2026-12-01T16:30:50+00:00",
   "source": "yt-transcripts",
@@ -19770,6 +19801,11 @@
   "first_seen": "2026-12-03T01:20:31+00:00",
   "source": "yt-transcripts",
   "title": "WATCH: Speaker Johnson hosts annual Capitol Christmas Tree lighting ceremony"
+ },
+ "ytv:XPI_F2PEhWw": {
+  "first_seen": "2026-12-06T06:30:46+00:00",
+  "source": "yt-transcripts",
+  "title": "new phone new bubbie"
  },
  "ytv:XPLS5_T51no": {
   "first_seen": "2026-11-24T01:20:21+00:00",
