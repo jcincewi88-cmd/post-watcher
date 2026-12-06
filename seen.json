@@ -1174,13 +1174,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=My6-3Lnk6IE"
    },
-   "XAziRxL4HZ4": {
-    "channel": "Face the Nation",
-    "next": "2026-12-06T19:50:40+00:00",
-    "title": "Face the Nation: Delangue, GOP lawmaker panel",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=XAziRxL4HZ4"
-   },
    "Xt4zEhQYa-Y": {
     "channel": "Saturday Night Live",
     "next": "2026-12-06T21:40:48+00:00",
@@ -24814,6 +24807,11 @@
   "first_seen": "2026-11-27T16:15:31+00:00",
   "source": "yt-transcripts",
   "title": "The biohacking trend is ruining @OfficialLewisBlack\u2019s favorite part of getting older: dying!"
+ },
+ "ytv:tCd8O27iRdI": {
+  "first_seen": "2026-12-06T19:55:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Aerials show tornado destruction in Arkansas as severe weather hits southern US"
  },
  "ytv:tDymx-h3kYM": {
   "first_seen": "2026-11-24T15:20:25+00:00",
