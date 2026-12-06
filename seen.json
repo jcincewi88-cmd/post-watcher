@@ -1173,13 +1173,6 @@
     "title": "happy hanukkah!",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=fQBIw-7ZQyo"
-   },
-   "we2PjaAd0S0": {
-    "channel": "Guardian News",
-    "next": "2026-12-06T04:20:47+00:00",
-    "title": "CCTV shows Russian drone strike on people next to Christmas tree in Ukraine",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=we2PjaAd0S0"
    }
   }
  },
@@ -23032,6 +23025,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "FULL: Trump, first lady speak with troops on Thanksgiving, take questions from reporters"
+ },
+ "ytv:mRyf91w5FeM": {
+  "first_seen": "2026-12-06T04:25:20+00:00",
+  "source": "yt-transcripts",
+  "title": "Fort Hood Shooter Is Executed by Firing Squad"
  },
  "ytv:mSop_NV22YM": {
   "first_seen": "2026-11-24T01:35:19+00:00",
