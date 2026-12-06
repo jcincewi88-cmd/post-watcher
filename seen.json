@@ -1146,6 +1146,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=6tI8kFHOLfw"
    },
+   "D1G7MMopa0Y": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T05:40:34+00:00",
+    "title": "Senate Hearing Cold Open - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=D1G7MMopa0Y"
+   },
    "DEXEQxsBTcI": {
     "channel": "The White House",
     "next": "2026-12-06T07:50:27+00:00",
@@ -1159,6 +1166,13 @@
     "title": "34 women set world record for the largest head-up vertical formation skydive",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=FTCrGVmoj7I"
+   },
+   "JtvCN8Eg9fU": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T05:40:34+00:00",
+    "title": "elizabeth warren has some questions for jensen huang",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=JtvCN8Eg9fU"
    },
    "NfLY9V5zfRY": {
     "channel": "Saturday Night Live",
@@ -1180,6 +1194,13 @@
     "title": "happy hanukkah!",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=fQBIw-7ZQyo"
+   },
+   "rFdQfDTmZoo": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-06T05:40:34+00:00",
+    "title": "amanda seyfried\u2019s monologue!",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=rFdQfDTmZoo"
    }
   }
  },
@@ -15493,6 +15514,11 @@
   "source": "yt-transcripts",
   "title": "\"We Win... They Will Never Win\" President Trump Sends Message to America's Enemies - 12/04/26"
  },
+ "ytv:D1G7MMopa0Y": {
+  "first_seen": "2026-12-06T05:30:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Senate Hearing Cold Open - SNL"
+ },
  "ytv:D5F2Ee0i8WQ": {
   "first_seen": "2026-12-02T22:20:32+00:00",
   "source": "yt-transcripts",
@@ -16927,6 +16953,11 @@
   "first_seen": "2026-11-24T22:05:27+00:00",
   "source": "yt-transcripts",
   "title": "Anthropic closes below its $83 IPO price less than a week later from its debut."
+ },
+ "ytv:JtvCN8Eg9fU": {
+  "first_seen": "2026-12-06T05:30:34+00:00",
+  "source": "yt-transcripts",
+  "title": "elizabeth warren has some questions for jensen huang"
  },
  "ytv:JvITwG5mdcg": {
   "first_seen": "2026-12-03T11:10:38+00:00",
@@ -24027,6 +24058,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "New bio alert for Jensen Huang. \ud83d\udca5"
+ },
+ "ytv:rFdQfDTmZoo": {
+  "first_seen": "2026-12-06T05:30:34+00:00",
+  "source": "yt-transcripts",
+  "title": "amanda seyfried\u2019s monologue!"
  },
  "ytv:rGPYY2yqNqg": {
   "first_seen": "2026-11-28T11:15:27+00:00",
