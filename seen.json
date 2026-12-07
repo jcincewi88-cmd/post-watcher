@@ -1139,6 +1139,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=-EvR0V2Eyos"
    },
+   "4Re8sZaFwoE": {
+    "channel": "C-SPAN",
+    "next": "2026-12-07T21:15:27+00:00",
+    "title": "First Images from NASA's Nancy Grace Roman Space Telescope",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=4Re8sZaFwoE"
+   },
    "8QqK8Meq8_8": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-07T21:10:45+00:00",
@@ -1223,6 +1230,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=XxTvJbD2w8Y"
    },
+   "Z1jzJI4SIGM": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-07T21:15:27+00:00",
+    "title": "Secretary Burgum Delivers Emotional Remarks at Pearl Harbor Ceremony - 12/07/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Z1jzJI4SIGM"
+   },
    "cc5OmT72ndM": {
     "channel": "Matt Walsh",
     "next": "2026-12-07T21:20:31+00:00",
@@ -1264,6 +1278,13 @@
     "title": "Words can't describe",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=mBLUmwj3jlk"
+   },
+   "zHmsMvuVXBg": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-07T21:15:27+00:00",
+    "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=zHmsMvuVXBg"
    }
   }
  },
@@ -12212,6 +12233,11 @@
   "source": "sec-speech",
   "title": "Remarks at the Stanford University Private Capital Roundtable"
  },
+ "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-aicpa-conference-120726": {
+  "first_seen": "2026-12-07T21:05:27+00:00",
+  "source": "sec-speech",
+  "title": "Statement in Connection With the 2026 AICPA Conference on Current SEC and PCAOB Developments"
+ },
  "https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326": {
   "first_seen": "2026-12-03T20:20:32+00:00",
   "source": "sec-speech",
@@ -14006,6 +14032,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "The Original Avengers Were Native American \ud83e\udd2f"
+ },
+ "ytv:4Re8sZaFwoE": {
+  "first_seen": "2026-12-07T21:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "First Images from NASA's Nancy Grace Roman Space Telescope"
  },
  "ytv:4S37ylEaWUM": {
   "first_seen": "2026-12-03T19:55:34+00:00",
@@ -17527,6 +17558,11 @@
   "source": "yt-transcripts",
   "title": "How Athletes Continue To Compete In Their 70s, 80s, And 90s"
  },
+ "ytv:KU4-_xpfWQ4": {
+  "first_seen": "2026-12-07T21:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "'CRASH AND BURN': The DEVASTATING risk behind Dems' far-left agenda"
+ },
  "ytv:KUFH9tV0ht4": {
   "first_seen": "2026-12-04T19:30:36+00:00",
   "source": "yt-transcripts",
@@ -20537,6 +20573,11 @@
   "source": "yt-transcripts",
   "title": "really great work here"
  },
+ "ytv:Xjm4bSDFldw": {
+  "first_seen": "2026-12-07T21:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Schumer retires: Could AOC take his Senate seat?"
+ },
  "ytv:XkZquffTuY4": {
   "first_seen": "2026-11-27T20:05:27+00:00",
   "source": "yt-transcripts",
@@ -20841,6 +20882,11 @@
   "first_seen": "2026-12-02T19:25:22+00:00",
   "source": "yt-transcripts",
   "title": "MAKE SPAIN GREAT AGAIN \ud83d\udde3\ufe0f\ud83c\uddea\ud83c\uddf8\ud83e\udd85"
+ },
+ "ytv:Z1jzJI4SIGM": {
+  "first_seen": "2026-12-07T21:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Secretary Burgum Delivers Emotional Remarks at Pearl Harbor Ceremony - 12/07/26"
  },
  "ytv:Z5-MLwVi2ZU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -22981,6 +23027,11 @@
   "first_seen": "2026-12-05T23:15:38+00:00",
   "source": "yt-transcripts",
   "title": "Ex-Trump housing chief issues STARK warning as first-time buyer age tops 40"
+ },
+ "ytv:hSliLM0wwZE": {
+  "first_seen": "2026-12-07T21:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "John Morgan: Here's the exact amount of money he says makes you financially safe."
  },
  "ytv:hUEGmSbt5as": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -26856,6 +26907,11 @@
   "first_seen": "2026-12-02T17:30:48+00:00",
   "source": "yt-transcripts",
   "title": "Andrew Dismukes Tells Amanda Seyfried About His Documentary Experience - SNL"
+ },
+ "ytv:zHmsMvuVXBg": {
+  "first_seen": "2026-12-07T21:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)"
  },
  "ytv:zIsl7Q6nhFs": {
   "first_seen": "2026-11-23T22:30:30+00:00",
