@@ -1132,6 +1132,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "4TqH-r8NZ0M": {
+    "channel": "Guardian News",
+    "next": "2026-12-07T11:10:39+00:00",
+    "title": "Fifth Parliamentary summit of the International Crimea Platform \u2013 watch live",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=4TqH-r8NZ0M"
+   },
    "ENMVsiFxucI": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-07T13:20:36+00:00",
@@ -13824,6 +13831,11 @@
   "first_seen": "2026-12-03T19:55:34+00:00",
   "source": "yt-transcripts",
   "title": "Elon Musk raises RED FLAGS as tech rivals issue JOINT security warning"
+ },
+ "ytv:4TqH-r8NZ0M": {
+  "first_seen": "2026-12-07T11:00:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Fifth Parliamentary summit of the International Crimea Platform \u2013 watch live"
  },
  "ytv:4Unch--PmW0": {
   "first_seen": "2026-11-23T22:30:30+00:00",
