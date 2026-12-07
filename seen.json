@@ -1174,6 +1174,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=YqVVAkf2mlY"
    },
+   "dk6NTFt21yc": {
+    "channel": "Face the Nation",
+    "next": "2026-12-07T14:05:27+00:00",
+    "title": "AG Todd Blanche, Sen. Mark Warner, more | Face the Nation Full Broadcast - Dec. 6, 2026",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=dk6NTFt21yc"
+   },
    "sIiB7yNhPK4": {
     "channel": "PBD Podcast",
     "next": "2026-12-07T14:10:47+00:00",
@@ -21662,6 +21669,11 @@
   "first_seen": "2026-11-24T23:20:27+00:00",
   "source": "yt-transcripts",
   "title": "LEAKED: Bibi Wants Tucker Gone"
+ },
+ "ytv:dk6NTFt21yc": {
+  "first_seen": "2026-12-07T13:55:27+00:00",
+  "source": "yt-transcripts",
+  "title": "AG Todd Blanche, Sen. Mark Warner, more | Face the Nation Full Broadcast - Dec. 6, 2026"
  },
  "ytv:dkdAuWBCd_Q": {
   "first_seen": "2026-11-26T18:00:55+00:00",
