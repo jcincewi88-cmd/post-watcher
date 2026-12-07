@@ -1195,12 +1195,26 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=YqVVAkf2mlY"
    },
+   "hPFt4Ur-H_A": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-07T17:00:39+00:00",
+    "title": "Bitcoin Live: Tuesday's Plan | VirtualBacon 9:00 AM ET",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=hPFt4Ur-H_A"
+   },
    "kVGVnDR_xTU": {
     "channel": "Financial Times",
     "next": "2026-12-07T17:15:20+00:00",
     "title": "The small Swedish town helping power the world | FT Energy Source",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=kVGVnDR_xTU"
+   },
+   "mBLUmwj3jlk": {
+    "channel": "Matt Walsh",
+    "next": "2026-12-07T17:00:39+00:00",
+    "title": "Words can't describe",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=mBLUmwj3jlk"
    },
    "sIiB7yNhPK4": {
     "channel": "PBD Podcast",
@@ -22606,6 +22620,11 @@
   "source": "yt-transcripts",
   "title": "Enron journalist: beware of the cult of personality in business | FT #shorts"
  },
+ "ytv:hPFt4Ur-H_A": {
+  "first_seen": "2026-12-07T16:50:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin Live: Tuesday's Plan | VirtualBacon 9:00 AM ET"
+ },
  "ytv:hPRa9eUPm_U": {
   "first_seen": "2026-12-05T23:15:38+00:00",
   "source": "yt-transcripts",
@@ -23640,6 +23659,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "FEMA: No lead detected following Iowa detonation"
+ },
+ "ytv:mBLUmwj3jlk": {
+  "first_seen": "2026-12-07T16:50:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Words can't describe"
  },
  "ytv:mCs7YURUHJo": {
   "first_seen": "2026-11-24T23:15:36+00:00",
