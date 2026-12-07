@@ -1134,9 +1134,9 @@
   "yt_pending": {
    "-4eCcqfn2QE": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-07T17:15:31+00:00",
+    "next": "2026-12-07T17:35:45+00:00",
     "title": "Alec Lace Dives Into the Rampant Crime in New York Under Mamdani - 12/07/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=-4eCcqfn2QE"
    },
    "-EvR0V2Eyos": {
@@ -1174,6 +1174,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=T5aK4ps_Q8s"
    },
+   "UL1Cg3UhCV8": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-07T17:25:45+00:00",
+    "title": "\"Autonomous & Robotic Capabilities Across the Joint Force\" Sec. Hegseth on New Age of War - 12/05/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=UL1Cg3UhCV8"
+   },
    "Uvk7JCvSgkM": {
     "channel": "Fox Business",
     "next": "2026-12-07T18:55:58+00:00",
@@ -1195,20 +1202,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=YqVVAkf2mlY"
    },
-   "ZY5A5rIg9n8": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-07T17:15:31+00:00",
-    "title": "Secretary Hegseth Details Recent Advancements in U.S. Military Presence Across the Globe - 12/05/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=ZY5A5rIg9n8"
-   },
-   "Zn6hXdsSwyA": {
-    "channel": "Breaking Points",
-    "next": "2026-12-07T17:15:31+00:00",
-    "title": "SCHUMER OUT: AOC Leans Senate, Abdul 4 President???",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=Zn6hXdsSwyA"
-   },
    "hPFt4Ur-H_A": {
     "channel": "VirtualBacon",
     "next": "2026-12-07T17:20:48+00:00",
@@ -1218,9 +1211,9 @@
    },
    "kVGVnDR_xTU": {
     "channel": "Financial Times",
-    "next": "2026-12-07T17:15:20+00:00",
+    "next": "2026-12-07T19:55:45+00:00",
     "title": "The small Swedish town helping power the world | FT Energy Source",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=kVGVnDR_xTU"
    },
    "mBLUmwj3jlk": {
@@ -12064,6 +12057,11 @@
   "source": "sec-press",
   "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications"
  },
+ "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently": {
+  "first_seen": "2026-12-07T17:15:45+00:00",
+  "source": "sec-press",
+  "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors"
+ },
  "https://www.sec.gov/newsroom/press-releases/2026-93-sec-publishes-updated-market-statistics-highlighting-increase-ipos-proceeds-raised": {
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "sec-press",
@@ -19598,6 +19596,11 @@
   "first_seen": "2026-12-01T17:25:29+00:00",
   "source": "yt-transcripts",
   "title": "Heated Exchange Over Passenger Reimbursement"
+ },
+ "ytv:UL1Cg3UhCV8": {
+  "first_seen": "2026-12-07T17:15:45+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Autonomous & Robotic Capabilities Across the Joint Force\" Sec. Hegseth on New Age of War - 12/05/26"
  },
  "ytv:UMonepWam8U": {
   "first_seen": "2026-12-03T20:35:28+00:00",
