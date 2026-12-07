@@ -1139,6 +1139,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=4TqH-r8NZ0M"
    },
+   "C3r7Koa1KPc": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-07T11:55:27+00:00",
+    "title": "WATCH LIVE: Pearl Harbor memorial, victims' names read to mark 85 years since attack",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=C3r7Koa1KPc"
+   },
    "ENMVsiFxucI": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-07T13:20:36+00:00",
@@ -1148,9 +1155,9 @@
    },
    "T5aK4ps_Q8s": {
     "channel": "Club Random Podcast",
-    "next": "2026-12-07T11:40:27+00:00",
+    "next": "2026-12-07T12:25:27+00:00",
     "title": "Linda Perry | Club Random with Bill Maher",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=T5aK4ps_Q8s"
    },
    "ZNk047sMs04": {
@@ -15368,6 +15375,11 @@
   "first_seen": "2026-11-30T17:10:32+00:00",
   "source": "yt-transcripts",
   "title": "'COMPLETE LIE': DSA leader UNEXPECTEDLY willing to work with Trump on healthcare"
+ },
+ "ytv:C3r7Koa1KPc": {
+  "first_seen": "2026-12-07T11:45:27+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: Pearl Harbor memorial, victims' names read to mark 85 years since attack"
  },
  "ytv:C48XWOO5EPI": {
   "first_seen": "2026-11-23T22:30:30+00:00",
