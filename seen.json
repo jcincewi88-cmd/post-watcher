@@ -1176,9 +1176,9 @@
    },
    "PQdtpVnKq6g": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-07T23:15:30+00:00",
+    "next": "2026-12-08T04:35:47+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=PQdtpVnKq6g"
    },
    "SBDRI_fRjyo": {
@@ -13643,6 +13643,11 @@
   "source": "yt-transcripts",
   "title": "WATCH: The Alec Lace Show | Guests: Sen. Eric Schmitt, Jack Brewer & Kimberly Fletcher - 12/3/26"
  },
+ "ytv:2_He_lBGw8w": {
+  "first_seen": "2026-12-07T23:15:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Want to become a better leader? #Microsoft #CEO Satya Nadella says this is key. #leadership #career"
+ },
  "ytv:2ay_9jfGrQk": {
   "first_seen": "2026-12-01T16:15:32+00:00",
   "source": "yt-transcripts",
@@ -16718,6 +16723,11 @@
   "source": "yt-transcripts",
   "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
  },
+ "ytv:H-F8LB2ABUw": {
+  "first_seen": "2026-12-07T23:15:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump presents Andy Garcia with Kennedy Center Honors medallion"
+ },
  "ytv:H-b9zHQ25O4": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -19777,6 +19787,11 @@
   "first_seen": "2026-12-04T17:05:29+00:00",
   "source": "yt-transcripts",
   "title": "Meet some of the biggest leaders on Forbes 30 Under 30 Hall of Shame list."
+ },
+ "ytv:TyULu4eJ1j4": {
+  "first_seen": "2026-12-07T23:15:47+00:00",
+  "source": "yt-transcripts",
+  "title": "This is a \u2018no-brainer\u2019 for Americans: OJ Oleka"
  },
  "ytv:TyZGpdp0sjU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
