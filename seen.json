@@ -1148,9 +1148,9 @@
    },
    "T5aK4ps_Q8s": {
     "channel": "Club Random Podcast",
-    "next": "2026-12-07T13:50:34+00:00",
+    "next": "2026-12-07T16:30:47+00:00",
     "title": "Linda Perry | Club Random with Bill Maher",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=T5aK4ps_Q8s"
    },
    "Uvk7JCvSgkM": {
@@ -1169,16 +1169,16 @@
    },
    "YqVVAkf2mlY": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-07T13:50:31+00:00",
+    "next": "2026-12-07T14:10:47+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=YqVVAkf2mlY"
    },
    "sIiB7yNhPK4": {
     "channel": "PBD Podcast",
-    "next": "2026-12-07T13:50:31+00:00",
+    "next": "2026-12-07T14:10:47+00:00",
     "title": "JD Vance & the GOP Civil War, Layoffs Surge 71% & Bitcoin Crashes | PBD #902",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=sIiB7yNhPK4"
    }
   }
