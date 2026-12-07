@@ -1155,9 +1155,9 @@
    },
    "OSlFERGHiWA": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-07T19:40:48+00:00",
+    "next": "2026-12-08T01:05:27+00:00",
     "title": "LIVE: Pearl Harbor anniversary, VP Vance fraud remarks, Schumer retirement, more top stories",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=OSlFERGHiWA"
    },
    "PQdtpVnKq6g": {
@@ -1204,9 +1204,9 @@
    },
    "XxTvJbD2w8Y": {
     "channel": "Business Insider",
-    "next": "2026-12-07T19:44:58+00:00",
+    "next": "2026-12-07T20:05:27+00:00",
     "title": "The Giant AI Data Centers Reshaping America's Energy Map | View From Above",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=XxTvJbD2w8Y"
    },
    "hPFt4Ur-H_A": {
@@ -1215,6 +1215,13 @@
     "title": "Bitcoin Live: Tuesday's Plan | VirtualBacon 9:00 AM ET",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=hPFt4Ur-H_A"
+   },
+   "jn-UZYos23Y": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-07T19:55:27+00:00",
+    "title": "FULL EVENT: Vice President Vance Delivers Huge Anti-Healthcare Fraud Announcement - 12/07/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=jn-UZYos23Y"
    },
    "kVGVnDR_xTU": {
     "channel": "Financial Times",
@@ -16747,6 +16754,11 @@
   "source": "yt-transcripts",
   "title": "Why a Perfectly Correct Smart Contract Can Still Process Stolen Crypto"
  },
+ "ytv:HIAOCB3TK-Q": {
+  "first_seen": "2026-12-07T19:45:27+00:00",
+  "source": "yt-transcripts",
+  "title": "FEAR Meter Breaks!\ud83d\udea8 @GarethSolowayProTrader Technical Analysis"
+ },
  "ytv:HKaDDdxOCjY": {
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
@@ -23316,6 +23328,11 @@
   "first_seen": "2026-11-25T21:40:24+00:00",
   "source": "yt-transcripts",
   "title": "Army detonates US stockpile of bomb-making chemicals in Iowa"
+ },
+ "ytv:jn-UZYos23Y": {
+  "first_seen": "2026-12-07T19:45:27+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: Vice President Vance Delivers Huge Anti-Healthcare Fraud Announcement - 12/07/26"
  },
  "ytv:jnRuf_FBSmQ": {
   "first_seen": "2026-11-24T01:35:19+00:00",
