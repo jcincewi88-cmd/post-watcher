@@ -1146,6 +1146,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=DYfAx3z7SdE"
    },
+   "ENMVsiFxucI": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-07T02:45:27+00:00",
+    "title": "LIVE: Vice President Vance Holds Anti-Fraud Press Conference - 12/07/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ENMVsiFxucI"
+   },
    "Fb-8A83D5rU": {
     "channel": "Saturday Night Live",
     "next": "2026-12-07T03:05:26+00:00",
@@ -15895,6 +15902,11 @@
   "source": "yt-transcripts",
   "title": "Three things to know about Anthropic's IPO"
  },
+ "ytv:ENMVsiFxucI": {
+  "first_seen": "2026-12-07T02:35:27+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: Vice President Vance Holds Anti-Fraud Press Conference - 12/07/26"
+ },
  "ytv:EP1eb4A6hkQ": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -20709,6 +20721,11 @@
   "first_seen": "2026-11-28T20:10:23+00:00",
   "source": "yt-transcripts",
   "title": "Ian's CRAZY Night in Hollywood with Ron Jeremy"
+ },
+ "ytv:_A2gOZ-AM5k": {
+  "first_seen": "2026-12-07T02:35:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Bipartisan American Affordability and Jobs Act of 2026 \ud83c\uddfa\ud83c\uddf8"
  },
  "ytv:_GICZNWwXrI": {
   "first_seen": "2026-12-04T20:45:31+00:00",
