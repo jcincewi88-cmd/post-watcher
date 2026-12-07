@@ -1216,6 +1216,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=XxTvJbD2w8Y"
    },
+   "d01NwTiySyc": {
+    "channel": "Washington Post",
+    "next": "2026-12-07T23:45:27+00:00",
+    "title": "Man arrested for assault after video released of him hitting 1-year-old girl at a mall",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=d01NwTiySyc"
+   },
    "hPFt4Ur-H_A": {
     "channel": "VirtualBacon",
     "next": "2026-12-08T03:35:29+00:00",
@@ -1243,6 +1250,13 @@
     "title": "Words can't describe",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=mBLUmwj3jlk"
+   },
+   "mZgzXcHN85Y": {
+    "channel": "C-SPAN",
+    "next": "2026-12-07T23:45:27+00:00",
+    "title": "Washington Today (12/7/26): Congress Faces Government Funding Deadline; Schumer Retirement Fallout",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=mZgzXcHN85Y"
    },
    "zHmsMvuVXBg": {
     "channel": "Yahoo Finance",
@@ -22078,6 +22092,11 @@
   "source": "yt-transcripts",
   "title": "WATCH LIVE: DOJ launches new crackdown on cyber scams targeting Americans"
  },
+ "ytv:d01NwTiySyc": {
+  "first_seen": "2026-12-07T23:35:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Man arrested for assault after video released of him hitting 1-year-old girl at a mall"
+ },
  "ytv:d0ndFlZOKU4": {
   "first_seen": "2026-12-03T16:55:29+00:00",
   "source": "yt-transcripts",
@@ -24247,6 +24266,11 @@
   "first_seen": "2026-11-30T17:45:39+00:00",
   "source": "yt-transcripts",
   "title": "Fort Hood shooter asks judge to halt execution"
+ },
+ "ytv:mZgzXcHN85Y": {
+  "first_seen": "2026-12-07T23:35:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Washington Today (12/7/26): Congress Faces Government Funding Deadline; Schumer Retirement Fallout"
  },
  "ytv:ma22JBgHQN4": {
   "first_seen": "2026-12-07T23:00:59+00:00",
