@@ -1246,9 +1246,9 @@
    },
    "dqLS6NyVyLw": {
     "channel": "VirtualBacon",
-    "next": "2026-12-07T21:30:39+00:00",
+    "next": "2026-12-07T21:50:49+00:00",
     "title": "He Co-Invented LLMs. Now He Says AI Needs Crypto | Illia Polosukhin Interview",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=dqLS6NyVyLw"
    },
    "hPFt4Ur-H_A": {
@@ -11952,6 +11952,11 @@
   "first_seen": "2026-12-04T14:50:31+00:00",
   "source": "cftc-press",
   "title": "CFTC Approves Final Rule Concerning Event Contracts Involving Enumerated Activities"
+ },
+ "https://www.cftc.gov/PressRoom/PressReleases/9335-26": {
+  "first_seen": "2026-12-07T21:30:49+00:00",
+  "source": "cftc-press",
+  "title": "CFTC Staff Extends Temporary No-Action Letter on Capital and Financial Reporting for Certain U.K. Nonbank Swap Dealers"
  },
  "https://www.cftc.gov/PressRoom/SpeechesTestimony/opagunewardena1": {
   "first_seen": "2026-11-25T06:45:34+00:00",
