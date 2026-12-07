@@ -1183,9 +1183,9 @@
    },
    "YqVVAkf2mlY": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-07T16:20:35+00:00",
+    "next": "2026-12-07T19:05:30+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=YqVVAkf2mlY"
    },
    "kVGVnDR_xTU": {
@@ -1197,9 +1197,9 @@
    },
    "sIiB7yNhPK4": {
     "channel": "PBD Podcast",
-    "next": "2026-12-07T16:20:35+00:00",
+    "next": "2026-12-07T19:05:30+00:00",
     "title": "JD Vance & the GOP Civil War, Layoffs Surge 71% & Bitcoin Crashes | PBD #902",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=sIiB7yNhPK4"
    }
   }
@@ -15228,6 +15228,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang & Chinese Spies - Tim Dillon Show"
+ },
+ "ytv:B2v3v_sGF9s": {
+  "first_seen": "2026-12-07T16:25:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Forget Bond\u2019s signature watch, Michael Kosta is banking on creating the next iconic Bond girl"
  },
  "ytv:B3teQRrEmVY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
