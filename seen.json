@@ -1148,9 +1148,9 @@
    },
    "T5aK4ps_Q8s": {
     "channel": "Club Random Podcast",
-    "next": "2026-12-07T11:15:29+00:00",
+    "next": "2026-12-07T11:40:27+00:00",
     "title": "Linda Perry | Club Random with Bill Maher",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=T5aK4ps_Q8s"
    },
    "ZNk047sMs04": {
@@ -21023,6 +21023,11 @@
   "first_seen": "2026-11-25T16:20:26+00:00",
   "source": "yt-transcripts",
   "title": "Dan Ives: Why China Market Access Is the Biggest Threat to Tech"
+ },
+ "ytv:b-Ex0nRlzJE": {
+  "first_seen": "2026-12-07T11:20:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Latest jobs report will send a signal to the fed, economist says"
  },
  "ytv:b-SMYAIGOpw": {
   "first_seen": "2026-11-29T10:00:38+00:00",
