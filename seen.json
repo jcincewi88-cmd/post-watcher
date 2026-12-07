@@ -1155,9 +1155,9 @@
    },
    "SBDRI_fRjyo": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-07T14:45:27+00:00",
+    "next": "2026-12-07T15:25:31+00:00",
     "title": "Weekend Update ft. Mikey Day and Marcello Hern\u00e1ndez - SNL",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=SBDRI_fRjyo"
    },
    "T5aK4ps_Q8s": {
@@ -13740,6 +13740,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Nelk Boys React to Clavicular ARREST and UFC 331!"
+ },
+ "ytv:3bfcOPmYklA": {
+  "first_seen": "2026-12-07T14:45:31+00:00",
+  "source": "yt-transcripts",
+  "title": "'UNBELIEVABLY PRIVILEGED': Defense attorney RIPS into Mangione's attempt to avoid life in prison"
  },
  "ytv:3bmPa60gAzo": {
   "first_seen": "2026-12-04T02:25:22+00:00",
