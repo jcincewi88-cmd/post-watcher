@@ -1188,6 +1188,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=YiOlznlMEwM"
    },
+   "ZNk047sMs04": {
+    "channel": "Tucker Carlson",
+    "next": "2026-12-07T02:20:29+00:00",
+    "title": "Tucker Carlson Interviews Iran\u2019s Foreign Minister Abbas Araghchi",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ZNk047sMs04"
+   },
    "buXpG7KaD7Y": {
     "channel": "Saturday Night Live",
     "next": "2026-12-07T04:10:29+00:00",
@@ -20512,6 +20519,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Nvidia shares soar after board reinstates Jensen Huang | FT #shorts"
+ },
+ "ytv:ZNk047sMs04": {
+  "first_seen": "2026-12-07T02:10:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Tucker Carlson Interviews Iran\u2019s Foreign Minister Abbas Araghchi"
  },
  "ytv:ZOMXbcMOPLg": {
   "first_seen": "2026-11-24T01:35:19+00:00",
