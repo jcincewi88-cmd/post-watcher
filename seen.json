@@ -1239,9 +1239,9 @@
    },
    "cc5OmT72ndM": {
     "channel": "Matt Walsh",
-    "next": "2026-12-07T20:35:39+00:00",
+    "next": "2026-12-07T21:20:31+00:00",
     "title": "The Problem Isn't \"Asian Hate.\" It's Black Violence | Ep. 1885",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=cc5OmT72ndM"
    },
    "hPFt4Ur-H_A": {
@@ -1260,9 +1260,9 @@
    },
    "k4sl-pJjRmA": {
     "channel": "Guardian News",
-    "next": "2026-12-07T20:35:39+00:00",
+    "next": "2026-12-07T21:20:31+00:00",
     "title": "French billionaire slapped as he arrives for corruption trial",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=k4sl-pJjRmA"
    },
    "kVGVnDR_xTU": {
@@ -15495,6 +15495,11 @@
   "first_seen": "2026-12-02T22:05:22+00:00",
   "source": "yt-transcripts",
   "title": "PBD Interviews an AI"
+ },
+ "ytv:B_vKwm69QFI": {
+  "first_seen": "2026-12-07T20:40:31+00:00",
+  "source": "yt-transcripts",
+  "title": "IShowSpeed wanted to be a streamer since he was 12."
  },
  "ytv:BeYGUrsGym4": {
   "first_seen": "2026-12-03T04:10:40+00:00",
