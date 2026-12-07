@@ -1132,13 +1132,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "-4eCcqfn2QE": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-07T18:20:46+00:00",
-    "title": "Alec Lace Dives Into the Rampant Crime in New York Under Mamdani - 12/07/26",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=-4eCcqfn2QE"
-   },
    "-EvR0V2Eyos": {
     "channel": "Fox Business",
     "next": "2026-12-07T18:55:58+00:00",
@@ -1169,9 +1162,9 @@
    },
    "PQdtpVnKq6g": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-07T18:25:22+00:00",
+    "next": "2026-12-07T19:05:25+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=PQdtpVnKq6g"
    },
    "SBDRI_fRjyo": {
@@ -15060,6 +15053,11 @@
   "first_seen": "2026-12-05T19:10:43+00:00",
   "source": "yt-transcripts",
   "title": "Hugging Face CEO says OpenAI agent hack makes him \"optimistic\""
+ },
+ "ytv:9d3utlOyYPU": {
+  "first_seen": "2026-12-07T18:25:25+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Strange New Behavior\" Pro Diver Warns What's Lurking 180 ft Deep | G.R. Tarr"
  },
  "ytv:9dWQNg68Ncw": {
   "first_seen": "2026-11-23T22:30:30+00:00",
