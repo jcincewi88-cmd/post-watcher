@@ -1155,10 +1155,17 @@
    },
    "JCHs71gkaVw": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-07T20:35:28+00:00",
+    "next": "2026-12-07T20:55:30+00:00",
     "title": "LIVE: President Trump Hosts Trump Kennedy Center Honors Medallion Ceremony - 12/07/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=JCHs71gkaVw"
+   },
+   "LrD9N_rpIFU": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-07T20:45:30+00:00",
+    "title": "bubbie got upgraded",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=LrD9N_rpIFU"
    },
    "OSlFERGHiWA": {
     "channel": "LiveNOW from FOX",
@@ -1169,16 +1176,23 @@
    },
    "PQdtpVnKq6g": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-07T20:30:37+00:00",
+    "next": "2026-12-07T23:15:30+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=PQdtpVnKq6g"
+   },
+   "RSqiVWeUizw": {
+    "channel": "Piers Morgan Uncensored",
+    "next": "2026-12-07T20:45:30+00:00",
+    "title": "\u201cF*** YOU!\u201d The Rise of \u2018Woke 2.0\u2019 + Ron Perlman Hits Back At His Critics & Elon Musk!",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=RSqiVWeUizw"
    },
    "ReuZWnfCscs": {
     "channel": "The White House",
-    "next": "2026-12-07T20:35:28+00:00",
+    "next": "2026-12-07T20:55:30+00:00",
     "title": "President Trump Hosts a Trump Kennedy Center Honors Medallion Ceremony",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=ReuZWnfCscs"
    },
    "SBDRI_fRjyo": {
@@ -17872,6 +17886,11 @@
   "source": "yt-transcripts",
   "title": "Can Anthropic\u2019s IPO Revive Investor Excitement for the AI Trade?"
  },
+ "ytv:LrD9N_rpIFU": {
+  "first_seen": "2026-12-07T20:35:30+00:00",
+  "source": "yt-transcripts",
+  "title": "bubbie got upgraded"
+ },
  "ytv:LtOz162KzKE": {
   "first_seen": "2026-11-30T18:20:36+00:00",
   "source": "yt-transcripts",
@@ -19167,6 +19186,11 @@
   "source": "yt-transcripts",
   "title": "Megyn Kelly Calls Taylor Swift \"Empty Inside\" After Travis Kelce Marriage"
  },
+ "ytv:RSqiVWeUizw": {
+  "first_seen": "2026-12-07T20:35:30+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cF*** YOU!\u201d The Rise of \u2018Woke 2.0\u2019 + Ron Perlman Hits Back At His Critics & Elon Musk!"
+ },
  "ytv:RTmRWa4ykCY": {
   "first_seen": "2026-12-03T05:10:28+00:00",
   "source": "yt-transcripts",
@@ -19326,6 +19350,11 @@
   "first_seen": "2026-12-03T23:10:27+00:00",
   "source": "yt-transcripts",
   "title": "Recapping Nvidia CEO Jensen Huang's Senate testimony"
+ },
+ "ytv:SFrR3IjzvrA": {
+  "first_seen": "2026-12-07T20:35:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Should Catholic Priests Be Allowed to Marry?"
  },
  "ytv:SGBssZBpbrI": {
   "first_seen": "2026-11-29T01:15:28+00:00",
