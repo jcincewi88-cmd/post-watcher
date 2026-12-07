@@ -1211,9 +1211,9 @@
    },
    "XxTvJbD2w8Y": {
     "channel": "Business Insider",
-    "next": "2026-12-07T22:15:30+00:00",
+    "next": "2026-12-08T01:00:41+00:00",
     "title": "The Giant AI Data Centers Reshaping America's Energy Map | View From Above",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=XxTvJbD2w8Y"
    },
    "hPFt4Ur-H_A": {
@@ -1246,9 +1246,9 @@
    },
    "zHmsMvuVXBg": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-07T22:20:29+00:00",
+    "next": "2026-12-07T23:40:41+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=zHmsMvuVXBg"
    }
   }
@@ -19268,6 +19268,11 @@
   "source": "yt-transcripts",
   "title": "Will Jensen Return to NVIDIA | Kalshi, Mercor, Fractile: Mega-Rounds Continue"
  },
+ "ytv:RZzeUJ6F8KM": {
+  "first_seen": "2026-12-07T22:20:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Could Nvidias Filing Trigger a 30% Rally"
+ },
  "ytv:R_HWpkANkEs": {
   "first_seen": "2026-12-04T11:10:39+00:00",
   "source": "yt-transcripts",
@@ -26992,6 +26997,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "We Are In Uncharted Territory"
+ },
+ "ytv:zN23FeOJQzI": {
+  "first_seen": "2026-12-07T22:20:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Tesla Is in a Complicated Spot After SpaceX Merger Talks Fall Through"
  },
  "ytv:zNo9ci06uFI": {
   "first_seen": "2026-12-07T22:15:29+00:00",
