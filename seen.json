@@ -1134,9 +1134,9 @@
   "yt_pending": {
    "-4eCcqfn2QE": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-07T17:35:45+00:00",
+    "next": "2026-12-07T18:20:46+00:00",
     "title": "Alec Lace Dives Into the Rampant Crime in New York Under Mamdani - 12/07/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=-4eCcqfn2QE"
    },
    "-EvR0V2Eyos": {
@@ -1201,13 +1201,6 @@
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=YqVVAkf2mlY"
-   },
-   "_2wsuSTrv3Q": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-07T17:40:45+00:00",
-    "title": "FULL EVENT: Secretary of War Hegseth Delivers Keynote at Reagan National Defense Forum - 12/05/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=_2wsuSTrv3Q"
    },
    "hPFt4Ur-H_A": {
     "channel": "VirtualBacon",
@@ -13363,6 +13356,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Russian Sex Spy: I Was Trained To Control A Man's Mind With Sex! | John Kiriakou & Aliia Roza"
+ },
+ "ytv:1n8DJZ6jR_Q": {
+  "first_seen": "2026-12-07T17:40:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Ms. United States Michelle Myers on New York Crime, Blue Texas, & More - 12/07/26"
  },
  "ytv:1nqcmKZflhw": {
   "first_seen": "2026-11-24T01:35:19+00:00",
