@@ -1146,20 +1146,6 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=-xzOu3_0fZk"
    },
-   "4Re8sZaFwoE": {
-    "channel": "C-SPAN",
-    "next": "2026-12-07T21:35:32+00:00",
-    "title": "First Images from NASA's Nancy Grace Roman Space Telescope",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=4Re8sZaFwoE"
-   },
-   "8QqK8Meq8_8": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-07T21:35:32+00:00",
-    "title": "FULL EVENT: President Trump Celebrates 2026 Kennedy Center Honors Recipients - 12/07/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=8QqK8Meq8_8"
-   },
    "Gav0q_wD_8c": {
     "channel": "Guardian News",
     "next": "2026-12-07T22:14:58+00:00",
@@ -1187,13 +1173,6 @@
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=PQdtpVnKq6g"
-   },
-   "ReuZWnfCscs": {
-    "channel": "The White House",
-    "next": "2026-12-07T21:35:30+00:00",
-    "title": "President Trump Hosts a Trump Kennedy Center Honors Medallion Ceremony",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=ReuZWnfCscs"
    },
    "SBDRI_fRjyo": {
     "channel": "Saturday Night Live",
@@ -1225,9 +1204,9 @@
    },
    "XjAvEc-zsdo": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-07T21:35:39+00:00",
+    "next": "2026-12-08T00:20:29+00:00",
     "title": "really great work here",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=XjAvEc-zsdo"
    },
    "XxTvJbD2w8Y": {
@@ -1236,13 +1215,6 @@
     "title": "The Giant AI Data Centers Reshaping America's Energy Map | View From Above",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=XxTvJbD2w8Y"
-   },
-   "Z1jzJI4SIGM": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-07T21:35:32+00:00",
-    "title": "Secretary Burgum Delivers Emotional Remarks at Pearl Harbor Ceremony - 12/07/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=Z1jzJI4SIGM"
    },
    "dqLS6NyVyLw": {
     "channel": "VirtualBacon",
@@ -1281,9 +1253,9 @@
    },
    "zHmsMvuVXBg": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-07T21:35:32+00:00",
+    "next": "2026-12-07T22:20:29+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=zHmsMvuVXBg"
    }
   }
@@ -23433,6 +23405,11 @@
   "source": "yt-transcripts",
   "title": "Agents Will Change SaaS FOREVER"
  },
+ "ytv:jFh9C3cXtcA": {
+  "first_seen": "2026-12-07T21:40:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Blanche defends using TikTok settlement funds for Trump's construction projects"
+ },
  "ytv:jFzYkttmc-s": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -25477,6 +25454,11 @@
   "first_seen": "2026-11-26T15:10:29+00:00",
   "source": "yt-transcripts",
   "title": "Being single can be a gift. Here\u2019s how to embrace it."
+ },
+ "ytv:sPCyplvj2BU": {
+  "first_seen": "2026-12-07T21:40:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Chuck Schumer\u2019s Retiring in 2028"
  },
  "ytv:sQwtFtalBGw": {
   "first_seen": "2026-11-24T01:05:22+00:00",
