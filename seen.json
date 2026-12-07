@@ -1174,13 +1174,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=T5aK4ps_Q8s"
    },
-   "UL1Cg3UhCV8": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-07T17:25:45+00:00",
-    "title": "\"Autonomous & Robotic Capabilities Across the Joint Force\" Sec. Hegseth on New Age of War - 12/05/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=UL1Cg3UhCV8"
-   },
    "UpR4i8y0IIo": {
     "channel": "Yahoo Finance",
     "next": "2026-12-07T17:35:23+00:00",
@@ -1208,6 +1201,13 @@
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=YqVVAkf2mlY"
+   },
+   "_2wsuSTrv3Q": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-07T17:40:45+00:00",
+    "title": "FULL EVENT: Secretary of War Hegseth Delivers Keynote at Reagan National Defense Forum - 12/05/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=_2wsuSTrv3Q"
    },
    "hPFt4Ur-H_A": {
     "channel": "VirtualBacon",
@@ -18344,6 +18344,11 @@
   "source": "yt-transcripts",
   "title": "NJ shooting: officer, 2 children killed"
  },
+ "ytv:OoMAl0QPIxs": {
+  "first_seen": "2026-12-07T17:30:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Toria Brooke Previews Massive G20 Conference & Worldwide Elections in 2027 - 12/07/26"
+ },
  "ytv:OoxyJyKnkd4": {
   "first_seen": "2026-12-03T21:10:28+00:00",
   "source": "yt-transcripts",
@@ -18528,6 +18533,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Thanksgiving turkeys unveiled ahead of White House pardon"
+ },
+ "ytv:PKikBY9h5JA": {
+  "first_seen": "2026-12-07T17:30:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Jason Calacanis: The \u201cBank of Jensen\u201d Is Back in Business"
  },
  "ytv:PNmTMJZStXo": {
   "first_seen": "2026-12-01T18:50:31+00:00",
@@ -20908,6 +20918,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Behind the Sketch: Dru Can See Everything"
+ },
+ "ytv:_2wsuSTrv3Q": {
+  "first_seen": "2026-12-07T17:30:45+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: Secretary of War Hegseth Delivers Keynote at Reagan National Defense Forum - 12/05/26"
  },
  "ytv:_4aXTGiiCp0": {
   "first_seen": "2026-11-24T01:35:19+00:00",
