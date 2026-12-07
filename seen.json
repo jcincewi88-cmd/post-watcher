@@ -1260,9 +1260,9 @@
    },
    "zHmsMvuVXBg": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-07T23:40:41+00:00",
+    "next": "2026-12-08T02:25:23+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=zHmsMvuVXBg"
    }
   }
@@ -17651,6 +17651,11 @@
   "first_seen": "2026-12-02T18:25:21+00:00",
   "source": "yt-transcripts",
   "title": "What Bitcoin holders can learn from Warren Buffett"
+ },
+ "ytv:KhpEscb6EUw": {
+  "first_seen": "2026-12-07T23:45:23+00:00",
+  "source": "yt-transcripts",
+  "title": "What's going to make Iran BLINK?"
  },
  "ytv:KjH4LES6KZE": {
   "first_seen": "2026-12-02T20:40:25+00:00",
