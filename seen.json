@@ -1202,6 +1202,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=WFsfh1M02W8"
    },
+   "XjAvEc-zsdo": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-07T19:00:30+00:00",
+    "title": "really great work here",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=XjAvEc-zsdo"
+   },
    "YqVVAkf2mlY": {
     "channel": "Yahoo Finance",
     "next": "2026-12-07T19:05:30+00:00",
@@ -20383,6 +20390,11 @@
   "first_seen": "2026-11-30T17:20:33+00:00",
   "source": "yt-transcripts",
   "title": "Rodrigo Duterte pleads not guilty at ICC trial"
+ },
+ "ytv:XjAvEc-zsdo": {
+  "first_seen": "2026-12-07T18:50:30+00:00",
+  "source": "yt-transcripts",
+  "title": "really great work here"
  },
  "ytv:XkZquffTuY4": {
   "first_seen": "2026-11-27T20:05:27+00:00",
