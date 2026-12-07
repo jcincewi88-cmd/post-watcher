@@ -1146,6 +1146,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=ENMVsiFxucI"
    },
+   "T5aK4ps_Q8s": {
+    "channel": "Club Random Podcast",
+    "next": "2026-12-07T11:15:29+00:00",
+    "title": "Linda Perry | Club Random with Bill Maher",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=T5aK4ps_Q8s"
+   },
    "ZNk047sMs04": {
     "channel": "Tucker Carlson",
     "next": "2026-12-07T12:55:21+00:00",
@@ -19166,6 +19173,11 @@
   "first_seen": "2026-12-04T00:50:40+00:00",
   "source": "yt-transcripts",
   "title": "Bitcoin CRASHES As AI Fears EXPLODE | Timcast IRL"
+ },
+ "ytv:T5aK4ps_Q8s": {
+  "first_seen": "2026-12-07T11:05:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Linda Perry | Club Random with Bill Maher"
  },
  "ytv:T8ztNGTZXr4": {
   "first_seen": "2026-12-03T20:35:28+00:00",
