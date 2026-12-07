@@ -1148,16 +1148,16 @@
    },
    "4Re8sZaFwoE": {
     "channel": "C-SPAN",
-    "next": "2026-12-07T21:15:27+00:00",
+    "next": "2026-12-07T21:35:32+00:00",
     "title": "First Images from NASA's Nancy Grace Roman Space Telescope",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=4Re8sZaFwoE"
    },
    "8QqK8Meq8_8": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-07T21:10:45+00:00",
+    "next": "2026-12-07T21:35:32+00:00",
     "title": "FULL EVENT: President Trump Celebrates 2026 Kennedy Center Honors Recipients - 12/07/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=8QqK8Meq8_8"
    },
    "Gav0q_wD_8c": {
@@ -1169,9 +1169,9 @@
    },
    "LrD9N_rpIFU": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-07T21:15:30+00:00",
+    "next": "2026-12-07T21:55:32+00:00",
     "title": "bubbie got upgraded",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=LrD9N_rpIFU"
    },
    "OSlFERGHiWA": {
@@ -1239,9 +1239,9 @@
    },
    "Z1jzJI4SIGM": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-07T21:15:27+00:00",
+    "next": "2026-12-07T21:35:32+00:00",
     "title": "Secretary Burgum Delivers Emotional Remarks at Pearl Harbor Ceremony - 12/07/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Z1jzJI4SIGM"
    },
    "cc5OmT72ndM": {
@@ -1281,9 +1281,9 @@
    },
    "zHmsMvuVXBg": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-07T21:15:27+00:00",
+    "next": "2026-12-07T21:35:32+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=zHmsMvuVXBg"
    }
   }
