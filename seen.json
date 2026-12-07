@@ -1197,9 +1197,9 @@
    },
    "XjAvEc-zsdo": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-07T20:14:58+00:00",
+    "next": "2026-12-07T21:35:39+00:00",
     "title": "really great work here",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=XjAvEc-zsdo"
    },
    "XxTvJbD2w8Y": {
@@ -1211,9 +1211,9 @@
    },
    "cc5OmT72ndM": {
     "channel": "Matt Walsh",
-    "next": "2026-12-07T20:15:32+00:00",
+    "next": "2026-12-07T20:35:39+00:00",
     "title": "The Problem Isn't \"Asian Hate.\" It's Black Violence | Ep. 1885",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=cc5OmT72ndM"
    },
    "hPFt4Ur-H_A": {
@@ -1232,9 +1232,9 @@
    },
    "k4sl-pJjRmA": {
     "channel": "Guardian News",
-    "next": "2026-12-07T20:10:47+00:00",
+    "next": "2026-12-07T20:35:39+00:00",
     "title": "French billionaire slapped as he arrives for corruption trial",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=k4sl-pJjRmA"
    },
    "kVGVnDR_xTU": {
@@ -12912,6 +12912,11 @@
   "first_seen": "2026-12-03T19:35:32+00:00",
   "source": "yt-transcripts",
   "title": "Nvidia CEO's contentious Senate hearing in three minutes"
+ },
+ "ytv:-iocagLdmFI": {
+  "first_seen": "2026-12-07T20:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "This is the state of race relations in this country"
  },
  "ytv:-iyZ3O5fnGI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
