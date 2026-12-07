@@ -1139,6 +1139,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=-EvR0V2Eyos"
    },
+   "8QqK8Meq8_8": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-07T21:10:45+00:00",
+    "title": "FULL EVENT: President Trump Celebrates 2026 Kennedy Center Honors Recipients - 12/07/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=8QqK8Meq8_8"
+   },
    "Gav0q_wD_8c": {
     "channel": "Guardian News",
     "next": "2026-12-07T22:14:58+00:00",
@@ -14845,6 +14852,11 @@
   "source": "yt-transcripts",
   "title": "What moderate Democrats plan to do with their new power"
  },
+ "ytv:8QqK8Meq8_8": {
+  "first_seen": "2026-12-07T21:00:45+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: President Trump Celebrates 2026 Kennedy Center Honors Recipients - 12/07/26"
+ },
  "ytv:8R_AOgry-mI": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -23995,6 +24007,11 @@
   "source": "yt-transcripts",
   "title": "Quentin Tarantino | Club Random Classics with Bill Maher"
  },
+ "ytv:lvfgM5rztBE": {
+  "first_seen": "2026-12-07T21:00:45+00:00",
+  "source": "yt-transcripts",
+  "title": "David Mamet & Barbara Mandrell Receive Kennedy Center Honors From President Trump - 12/07/26"
+ },
  "ytv:lyjJOWjIcnw": {
   "first_seen": "2026-11-30T17:25:28+00:00",
   "source": "yt-transcripts",
@@ -26439,6 +26456,11 @@
   "first_seen": "2026-12-03T10:40:41+00:00",
   "source": "yt-transcripts",
   "title": "FAA FUNDING FIGHT: Sean Duffy faces congressional pushback over $50 billion request"
+ },
+ "ytv:x_SiNB_iD3E": {
+  "first_seen": "2026-12-07T21:00:45+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Honors Paul Anka, David Foster, & Andy Garcia With Kennedy Center Awards - 12/07/26"
  },
  "ytv:x_iD6rni888": {
   "first_seen": "2026-11-24T01:35:19+00:00",
