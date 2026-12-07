@@ -1139,6 +1139,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=-EvR0V2Eyos"
    },
+   "-xzOu3_0fZk": {
+    "channel": "Washington Post",
+    "next": "2026-12-07T21:20:29+00:00",
+    "title": "Two runners stop to help marathoner who collapsed near finish line",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=-xzOu3_0fZk"
+   },
    "4Re8sZaFwoE": {
     "channel": "C-SPAN",
     "next": "2026-12-07T21:15:27+00:00",
@@ -1250,13 +1257,6 @@
     "title": "Bitcoin Live: Tuesday's Plan | VirtualBacon 9:00 AM ET",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=hPFt4Ur-H_A"
-   },
-   "jn-UZYos23Y": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-07T21:05:28+00:00",
-    "title": "FULL EVENT: Vice President Vance Delivers Huge Anti-Healthcare Fraud Announcement - 12/07/26",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=jn-UZYos23Y"
    },
    "k4sl-pJjRmA": {
     "channel": "Guardian News",
@@ -13012,6 +13012,11 @@
   "first_seen": "2026-12-04T22:40:25+00:00",
   "source": "yt-transcripts",
   "title": "Meet the original"
+ },
+ "ytv:-xzOu3_0fZk": {
+  "first_seen": "2026-12-07T21:10:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Two runners stop to help marathoner who collapsed near finish line"
  },
  "ytv:-yIQdQvb50k": {
   "first_seen": "2026-11-23T22:30:30+00:00",
