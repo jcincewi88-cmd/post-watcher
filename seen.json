@@ -1209,6 +1209,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=XxTvJbD2w8Y"
    },
+   "hMNusT6Zzlg": {
+    "channel": "CoinDesk",
+    "next": "2026-12-07T20:05:20+00:00",
+    "title": "Quantum Fears Sent BTC to Two-Year Low Near $40K; Why ZCash Is the \u2018Best Performing\u2019 in 2026",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=hMNusT6Zzlg"
+   },
    "hPFt4Ur-H_A": {
     "channel": "VirtualBacon",
     "next": "2026-12-07T22:14:58+00:00",
@@ -20574,6 +20581,11 @@
   "source": "yt-transcripts",
   "title": "Jeffries on healthcare areas where he thinks Democrats could \"explore coming together\" with Trump"
  },
+ "ytv:YQfXqRfno3M": {
+  "first_seen": "2026-12-07T19:55:20+00:00",
+  "source": "yt-transcripts",
+  "title": "Ethereum Enters War Mode Tomorrow\ud83d\udd25Banks Can't Keep Up?"
+ },
  "ytv:YRB4FhNCA5k": {
   "first_seen": "2026-11-25T15:57:06+00:00",
   "source": "yt-transcripts",
@@ -22853,6 +22865,11 @@
   "first_seen": "2026-12-03T15:05:37+00:00",
   "source": "yt-transcripts",
   "title": "'ARE YOU CORRUPT OR DUMB': GOP sen floats BRUTAL question for Jensen Huang #shorts"
+ },
+ "ytv:hMNusT6Zzlg": {
+  "first_seen": "2026-12-07T19:55:20+00:00",
+  "source": "yt-transcripts",
+  "title": "Quantum Fears Sent BTC to Two-Year Low Near $40K; Why ZCash Is the \u2018Best Performing\u2019 in 2026"
  },
  "ytv:hMxHd1NsFzk": {
   "first_seen": "2026-12-03T11:10:38+00:00",
