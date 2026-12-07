@@ -1134,9 +1134,9 @@
   "yt_pending": {
    "-EvR0V2Eyos": {
     "channel": "Fox Business",
-    "next": "2026-12-07T14:05:34+00:00",
+    "next": "2026-12-07T14:50:39+00:00",
     "title": "WATCH LIVE: JD Vance holds anti-fraud press conference",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=-EvR0V2Eyos"
    },
    "C3r7Koa1KPc": {
@@ -1145,6 +1145,13 @@
     "title": "WATCH LIVE: Pearl Harbor memorial, victims' names read to mark 85 years since attack",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=C3r7Koa1KPc"
+   },
+   "SBDRI_fRjyo": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-07T14:20:39+00:00",
+    "title": "Weekend Update ft. Mikey Day and Marcello Hern\u00e1ndez - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=SBDRI_fRjyo"
    },
    "T5aK4ps_Q8s": {
     "channel": "Club Random Podcast",
@@ -1155,16 +1162,16 @@
    },
    "Uvk7JCvSgkM": {
     "channel": "Fox Business",
-    "next": "2026-12-07T14:05:34+00:00",
+    "next": "2026-12-07T14:50:39+00:00",
     "title": "WATCH LIVE: 85th Pearl Harbor remembrance ceremony from Washington, DC",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=Uvk7JCvSgkM"
    },
    "WFsfh1M02W8": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-07T14:05:34+00:00",
+    "next": "2026-12-07T14:50:39+00:00",
     "title": "President Trump Returns to JBA Following Successful West Coast Trip - 12/05/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=WFsfh1M02W8"
    },
    "YqVVAkf2mlY": {
@@ -18999,6 +19006,11 @@
   "first_seen": "2026-11-27T20:10:30+00:00",
   "source": "yt-transcripts",
   "title": "PacSun's CEO says 2 million shoppers will walk into her stores on Black Friday | Sozzi Unleashed"
+ },
+ "ytv:SBDRI_fRjyo": {
+  "first_seen": "2026-12-07T14:10:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Weekend Update ft. Mikey Day and Marcello Hern\u00e1ndez - SNL"
  },
  "ytv:SBoOLUsTg3Y": {
   "first_seen": "2026-11-24T22:50:25+00:00",
