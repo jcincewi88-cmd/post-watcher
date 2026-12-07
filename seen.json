@@ -1134,9 +1134,9 @@
   "yt_pending": {
    "-EvR0V2Eyos": {
     "channel": "Fox Business",
-    "next": "2026-12-07T14:50:39+00:00",
+    "next": "2026-12-07T16:15:33+00:00",
     "title": "WATCH LIVE: JD Vance holds anti-fraud press conference",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=-EvR0V2Eyos"
    },
    "C3r7Koa1KPc": {
@@ -1148,9 +1148,9 @@
    },
    "OSlFERGHiWA": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-07T14:50:33+00:00",
+    "next": "2026-12-07T15:35:33+00:00",
     "title": "LIVE: Pearl Harbor anniversary, VP Vance fraud remarks, Schumer retirement, more top stories",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=OSlFERGHiWA"
    },
    "SBDRI_fRjyo": {
@@ -1169,16 +1169,16 @@
    },
    "Uvk7JCvSgkM": {
     "channel": "Fox Business",
-    "next": "2026-12-07T14:50:39+00:00",
+    "next": "2026-12-07T16:15:33+00:00",
     "title": "WATCH LIVE: 85th Pearl Harbor remembrance ceremony from Washington, DC",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=Uvk7JCvSgkM"
    },
    "WFsfh1M02W8": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-07T14:50:39+00:00",
+    "next": "2026-12-07T16:15:33+00:00",
     "title": "President Trump Returns to JBA Following Successful West Coast Trip - 12/05/26",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=WFsfh1M02W8"
    },
    "YqVVAkf2mlY": {
@@ -15925,6 +15925,11 @@
   "first_seen": "2026-11-29T19:15:28+00:00",
   "source": "yt-transcripts",
   "title": "They Set Off a Nuke and Never Warned Anyone \ud83d\ude33"
+ },
+ "ytv:EIcpTn-N10w": {
+  "first_seen": "2026-12-07T14:55:33+00:00",
+  "source": "yt-transcripts",
+  "title": "The FT\u2019s best books of the year | FT #shorts"
  },
  "ytv:EM0PDXPC4dc": {
   "first_seen": "2026-11-23T22:30:30+00:00",
