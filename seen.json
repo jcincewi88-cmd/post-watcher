@@ -1139,13 +1139,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=C3r7Koa1KPc"
    },
-   "ENMVsiFxucI": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-07T13:20:36+00:00",
-    "title": "LIVE: Vice President Vance Holds Anti-Fraud Press Conference - 12/07/26",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=ENMVsiFxucI"
-   },
    "T5aK4ps_Q8s": {
     "channel": "Club Random Podcast",
     "next": "2026-12-07T13:50:34+00:00",
@@ -25976,6 +25969,11 @@
   "first_seen": "2026-11-28T20:45:21+00:00",
   "source": "yt-transcripts",
   "title": "$6B a year would buy nearly 10% of all XRP"
+ },
+ "ytv:y8LBHJTQRdM": {
+  "first_seen": "2026-12-07T13:25:31+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Tours Reagan Library & Speaks with Press - 12/04/26"
  },
  "ytv:y9yii5yVf_E": {
   "first_seen": "2026-11-30T15:10:33+00:00",
