@@ -1134,9 +1134,9 @@
   "yt_pending": {
    "C3r7Koa1KPc": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-07T13:05:22+00:00",
+    "next": "2026-12-07T14:25:24+00:00",
     "title": "WATCH LIVE: Pearl Harbor memorial, victims' names read to mark 85 years since attack",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=C3r7Koa1KPc"
    },
    "ENMVsiFxucI": {
@@ -21056,6 +21056,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Altcoin Long Setups I\u2019m Taking While the Market Panics"
+ },
+ "ytv:b7rQnJ8W15k": {
+  "first_seen": "2026-12-07T13:05:24+00:00",
+  "source": "yt-transcripts",
+  "title": "SCHUMER BOWS OUT: Senate dem leader announces his political exit"
  },
  "ytv:b95371SPyZg": {
   "first_seen": "2026-11-25T01:50:23+00:00",
