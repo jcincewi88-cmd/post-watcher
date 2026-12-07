@@ -1183,9 +1183,9 @@
    },
    "UpR4i8y0IIo": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-07T20:05:31+00:00",
+    "next": "2026-12-07T22:45:32+00:00",
     "title": "Mark Zuckerberg says Meta\u2019s Muse Charm is now shipping.",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=UpR4i8y0IIo"
    },
    "WFsfh1M02W8": {
@@ -1204,17 +1204,17 @@
    },
    "XxTvJbD2w8Y": {
     "channel": "Business Insider",
-    "next": "2026-12-07T20:05:27+00:00",
+    "next": "2026-12-07T20:45:32+00:00",
     "title": "The Giant AI Data Centers Reshaping America's Energy Map | View From Above",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=XxTvJbD2w8Y"
    },
-   "hMNusT6Zzlg": {
-    "channel": "CoinDesk",
-    "next": "2026-12-07T20:05:20+00:00",
-    "title": "Quantum Fears Sent BTC to Two-Year Low Near $40K; Why ZCash Is the \u2018Best Performing\u2019 in 2026",
+   "cc5OmT72ndM": {
+    "channel": "Matt Walsh",
+    "next": "2026-12-07T20:15:32+00:00",
+    "title": "The Problem Isn't \"Asian Hate.\" It's Black Violence | Ep. 1885",
     "tries": 1,
-    "url": "https://www.youtube.com/watch?v=hMNusT6Zzlg"
+    "url": "https://www.youtube.com/watch?v=cc5OmT72ndM"
    },
    "hPFt4Ur-H_A": {
     "channel": "VirtualBacon",
@@ -21767,6 +21767,11 @@
   "first_seen": "2026-11-28T01:15:26+00:00",
   "source": "yt-transcripts",
   "title": "This was 'VERY CLEVER' of El-Sayed: Joel Pollak #shorts"
+ },
+ "ytv:cc5OmT72ndM": {
+  "first_seen": "2026-12-07T20:05:32+00:00",
+  "source": "yt-transcripts",
+  "title": "The Problem Isn't \"Asian Hate.\" It's Black Violence | Ep. 1885"
  },
  "ytv:cejF1EOB5Bs": {
   "first_seen": "2026-11-24T22:50:25+00:00",
