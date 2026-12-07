@@ -1148,9 +1148,9 @@
    },
    "Gav0q_wD_8c": {
     "channel": "Guardian News",
-    "next": "2026-12-07T17:20:48+00:00",
+    "next": "2026-12-07T18:05:23+00:00",
     "title": "Wes Streeting delivers update on Ukraine in the House of Commons \u2013 watch live",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=Gav0q_wD_8c"
    },
    "OSlFERGHiWA": {
@@ -1181,6 +1181,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=UL1Cg3UhCV8"
    },
+   "UpR4i8y0IIo": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-07T17:35:23+00:00",
+    "title": "Mark Zuckerberg says Meta\u2019s Muse Charm is now shipping.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=UpR4i8y0IIo"
+   },
    "Uvk7JCvSgkM": {
     "channel": "Fox Business",
     "next": "2026-12-07T18:55:58+00:00",
@@ -1204,9 +1211,9 @@
    },
    "hPFt4Ur-H_A": {
     "channel": "VirtualBacon",
-    "next": "2026-12-07T17:20:48+00:00",
+    "next": "2026-12-07T18:05:23+00:00",
     "title": "Bitcoin Live: Tuesday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=hPFt4Ur-H_A"
    },
    "kVGVnDR_xTU": {
@@ -1218,9 +1225,9 @@
    },
    "mBLUmwj3jlk": {
     "channel": "Matt Walsh",
-    "next": "2026-12-07T17:20:48+00:00",
+    "next": "2026-12-07T18:05:23+00:00",
     "title": "Words can't describe",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=mBLUmwj3jlk"
    },
    "sIiB7yNhPK4": {
@@ -19567,6 +19574,11 @@
   "source": "yt-transcripts",
   "title": "Army DEFIES COURT: WILL EXPLODE TOXIC LEAD In Iowa"
  },
+ "ytv:UF7KT_ejO_8": {
+  "first_seen": "2026-12-07T17:25:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Chief Justice Asks Hypothetical Question About Sacrificing Children"
+ },
  "ytv:UG84NoEtt9o": {
   "first_seen": "2026-11-25T04:45:27+00:00",
   "source": "yt-transcripts",
@@ -19711,6 +19723,11 @@
   "first_seen": "2026-11-25T11:25:24+00:00",
   "source": "yt-transcripts",
   "title": "My boyfriend said he needed a few months to propose. I\u2019ve been waiting over a year."
+ },
+ "ytv:UpR4i8y0IIo": {
+  "first_seen": "2026-12-07T17:25:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Mark Zuckerberg says Meta\u2019s Muse Charm is now shipping."
  },
  "ytv:Uq_dCRWdypA": {
   "first_seen": "2026-12-03T19:55:34+00:00",
