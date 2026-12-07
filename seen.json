@@ -1167,12 +1167,19 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=WFsfh1M02W8"
    },
-   "jeTymkDyDjI": {
-    "channel": "Guardian News",
-    "next": "2026-12-07T13:35:31+00:00",
-    "title": "Israel\u2019s Eisenkot announces he can form government and oust Netanyahu",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=jeTymkDyDjI"
+   "YqVVAkf2mlY": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-07T13:50:31+00:00",
+    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=YqVVAkf2mlY"
+   },
+   "sIiB7yNhPK4": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-07T13:50:31+00:00",
+    "title": "JD Vance & the GOP Civil War, Layoffs Surge 71% & Bitcoin Crashes | PBD #902",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=sIiB7yNhPK4"
    }
   }
  },
@@ -20351,6 +20358,11 @@
   "source": "yt-transcripts",
   "title": "Huang to face congressional HEAT over China chips"
  },
+ "ytv:YqVVAkf2mlY": {
+  "first_seen": "2026-12-07T13:40:31+00:00",
+  "source": "yt-transcripts",
+  "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
+ },
  "ytv:YtHawqI57_w": {
   "first_seen": "2026-12-02T21:05:29+00:00",
   "source": "yt-transcripts",
@@ -24780,6 +24792,11 @@
   "first_seen": "2026-11-30T16:10:35+00:00",
   "source": "yt-transcripts",
   "title": "Men have been naming women\u2019s organs after themselves, like some sort of Clitstopher Columbus"
+ },
+ "ytv:sIiB7yNhPK4": {
+  "first_seen": "2026-12-07T13:40:31+00:00",
+  "source": "yt-transcripts",
+  "title": "JD Vance & the GOP Civil War, Layoffs Surge 71% & Bitcoin Crashes | PBD #902"
  },
  "ytv:sJJ2dme_ePw": {
   "first_seen": "2026-12-02T01:35:32+00:00",
