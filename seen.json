@@ -1074,7 +1074,8 @@
    "yt-transcripts"
   ],
   "warned": [
-   "usmint"
+   "usmint",
+   "xai"
   ],
   "yt_channels": [
    "UC0p5jTq6Xx_DosDFxVXnWaQ",
@@ -20770,6 +20771,11 @@
   "first_seen": "2026-12-03T15:45:30+00:00",
   "source": "yt-transcripts",
   "title": "Elon Musk Forgot to Mention This #shorts"
+ },
+ "ytv:ZyqM4muIjxY": {
+  "first_seen": "2026-12-07T15:31:20+00:00",
+  "source": "yt-transcripts",
+  "title": "U.S. military: American aircraft mistakenly targeted F-16 fighter jet"
  },
  "ytv:ZyvL3qJvKro": {
   "first_seen": "2026-11-28T22:30:28+00:00",
