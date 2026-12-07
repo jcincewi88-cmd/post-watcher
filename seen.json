@@ -1141,16 +1141,16 @@
    },
    "8OaQVX6aV4Y": {
     "channel": "The White House",
-    "next": "2026-12-07T19:20:27+00:00",
+    "next": "2026-12-07T20:54:58+00:00",
     "title": "Vice President JD Vance Holds a Fraud Task Force Press Conference, Dec. 7, 2026",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=8OaQVX6aV4Y"
    },
    "Gav0q_wD_8c": {
     "channel": "Guardian News",
-    "next": "2026-12-07T19:30:31+00:00",
+    "next": "2026-12-07T22:14:58+00:00",
     "title": "Wes Streeting delivers update on Ukraine in the House of Commons \u2013 watch live",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=Gav0q_wD_8c"
    },
    "OSlFERGHiWA": {
@@ -1169,9 +1169,9 @@
    },
    "SBDRI_fRjyo": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-07T19:25:40+00:00",
+    "next": "2026-12-08T00:54:58+00:00",
     "title": "Weekend Update ft. Mikey Day and Marcello Hern\u00e1ndez - SNL",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=SBDRI_fRjyo"
    },
    "T5aK4ps_Q8s": {
@@ -1197,16 +1197,23 @@
    },
    "XjAvEc-zsdo": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-07T19:20:55+00:00",
+    "next": "2026-12-07T20:14:58+00:00",
     "title": "really great work here",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=XjAvEc-zsdo"
+   },
+   "XxTvJbD2w8Y": {
+    "channel": "Business Insider",
+    "next": "2026-12-07T19:44:58+00:00",
+    "title": "The Giant AI Data Centers Reshaping America's Energy Map | View From Above",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=XxTvJbD2w8Y"
    },
    "hPFt4Ur-H_A": {
     "channel": "VirtualBacon",
-    "next": "2026-12-07T19:30:31+00:00",
+    "next": "2026-12-07T22:14:58+00:00",
     "title": "Bitcoin Live: Tuesday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=hPFt4Ur-H_A"
    },
    "kVGVnDR_xTU": {
@@ -1218,9 +1225,9 @@
    },
    "mBLUmwj3jlk": {
     "channel": "Matt Walsh",
-    "next": "2026-12-07T19:30:31+00:00",
+    "next": "2026-12-07T22:14:58+00:00",
     "title": "Words can't describe",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=mBLUmwj3jlk"
    }
   }
@@ -12140,6 +12147,11 @@
   "source": "sec-speech",
   "title": "Closing Remarks at Roundtable on Machine-Understandable Data in the Age of Super Intelligence"
  },
+ "https://www.sec.gov/newsroom/speeches-statements/atkins-statement-commencement-overnight-trading-120726-statement-commencement-overnight-trading-us-exchanges": {
+  "first_seen": "2026-12-07T19:34:58+00:00",
+  "source": "sec-speech",
+  "title": "Statement on the Commencement of Overnight Trading on U.S. Exchanges"
+ },
  "https://www.sec.gov/newsroom/speeches-statements/atkins-statement-cross-trading-10-09-2026-statement-proposed-amendments-investment-company-cross-trading": {
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "sec-speech",
@@ -13924,6 +13936,11 @@
   "first_seen": "2026-12-02T15:40:42+00:00",
   "source": "yt-transcripts",
   "title": "NEVER JOIN FREE WIFI!"
+ },
+ "ytv:4IYJnyQbHmY": {
+  "first_seen": "2026-12-07T19:34:58+00:00",
+  "source": "yt-transcripts",
+  "title": "Is AI Leading Stocks Into a Bear Market?"
  },
  "ytv:4Mr9A3V4zXo": {
   "first_seen": "2026-11-24T19:30:42+00:00",
@@ -20440,6 +20457,11 @@
   "source": "yt-transcripts",
   "title": "How much American AI tech has China got hold of?"
  },
+ "ytv:XxTvJbD2w8Y": {
+  "first_seen": "2026-12-07T19:34:58+00:00",
+  "source": "yt-transcripts",
+  "title": "The Giant AI Data Centers Reshaping America's Energy Map | View From Above"
+ },
  "ytv:XyKHaBBDqkQ": {
   "first_seen": "2026-12-02T01:40:32+00:00",
   "source": "yt-transcripts",
@@ -21484,6 +21506,11 @@
   "first_seen": "2026-11-26T20:15:24+00:00",
   "source": "yt-transcripts",
   "title": "How Iran Really Beat Trump."
+ },
+ "ytv:bVuQfDjC9Q0": {
+  "first_seen": "2026-12-07T19:34:58+00:00",
+  "source": "yt-transcripts",
+  "title": "Is Elon Musk Right About What\u2019s Next and Wrong About When?"
  },
  "ytv:bW9fCf8Hkpg": {
   "first_seen": "2026-11-27T23:10:23+00:00",
