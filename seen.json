@@ -1183,9 +1183,9 @@
    },
    "YqVVAkf2mlY": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-07T14:55:34+00:00",
+    "next": "2026-12-07T16:20:35+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=YqVVAkf2mlY"
    },
    "f6NRZLjPVMs": {
@@ -1204,9 +1204,9 @@
    },
    "sIiB7yNhPK4": {
     "channel": "PBD Podcast",
-    "next": "2026-12-07T14:55:34+00:00",
+    "next": "2026-12-07T16:20:35+00:00",
     "title": "JD Vance & the GOP Civil War, Layoffs Surge 71% & Bitcoin Crashes | PBD #902",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=sIiB7yNhPK4"
    }
   }
