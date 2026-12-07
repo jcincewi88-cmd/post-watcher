@@ -1155,9 +1155,9 @@
    },
    "SBDRI_fRjyo": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-07T15:25:31+00:00",
+    "next": "2026-12-07T16:45:37+00:00",
     "title": "Weekend Update ft. Mikey Day and Marcello Hern\u00e1ndez - SNL",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=SBDRI_fRjyo"
    },
    "T5aK4ps_Q8s": {
@@ -23480,6 +23480,11 @@
   "first_seen": "2026-12-02T11:55:22+00:00",
   "source": "yt-transcripts",
   "title": "Could AI Break Cryptography Before Quantum Computers? Justin Drake says 'Yes'"
+ },
+ "ytv:lXzKPovuvFU": {
+  "first_seen": "2026-12-07T15:25:37+00:00",
+  "source": "yt-transcripts",
+  "title": "BACKFIRE: Economist dismantles FATAL logic behind AOC's housing proposal"
  },
  "ytv:lY4zW4Fo5p4": {
   "first_seen": "2026-12-02T18:20:33+00:00",
