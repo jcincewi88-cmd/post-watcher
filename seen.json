@@ -1132,6 +1132,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "-EvR0V2Eyos": {
+    "channel": "Fox Business",
+    "next": "2026-12-07T13:45:21+00:00",
+    "title": "WATCH LIVE: JD Vance holds anti-fraud press conference",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=-EvR0V2Eyos"
+   },
    "C3r7Koa1KPc": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-07T14:25:24+00:00",
@@ -1145,6 +1152,20 @@
     "title": "Linda Perry | Club Random with Bill Maher",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=T5aK4ps_Q8s"
+   },
+   "Uvk7JCvSgkM": {
+    "channel": "Fox Business",
+    "next": "2026-12-07T13:45:21+00:00",
+    "title": "WATCH LIVE: 85th Pearl Harbor remembrance ceremony from Washington, DC",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Uvk7JCvSgkM"
+   },
+   "WFsfh1M02W8": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-07T13:45:21+00:00",
+    "title": "President Trump Returns to JBA Following Successful West Coast Trip - 12/05/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=WFsfh1M02W8"
    },
    "jeTymkDyDjI": {
     "channel": "Guardian News",
@@ -12695,6 +12716,11 @@
   "source": "yt-transcripts",
   "title": "What sent #Nvidia's stock soaring $950 billion in a single day? #JensenHuang #AI #firsttrade"
  },
+ "ytv:-EvR0V2Eyos": {
+  "first_seen": "2026-12-07T13:35:21+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: JD Vance holds anti-fraud press conference"
+ },
  "ytv:-G9oWQJdbMU": {
   "first_seen": "2026-12-02T19:15:34+00:00",
   "source": "yt-transcripts",
@@ -19555,6 +19581,11 @@
   "source": "yt-transcripts",
   "title": "Jensen OUT as Nvidia CEO: \"Spy\" Scandal, Export Restrictions, Market Impact"
  },
+ "ytv:Uvk7JCvSgkM": {
+  "first_seen": "2026-12-07T13:35:21+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: 85th Pearl Harbor remembrance ceremony from Washington, DC"
+ },
  "ytv:UwUBFcsXFEc": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -19804,6 +19835,11 @@
   "first_seen": "2026-12-01T21:25:25+00:00",
   "source": "yt-transcripts",
   "title": "\"Is the Supreme Court going to choose to arm more killers?\""
+ },
+ "ytv:WFsfh1M02W8": {
+  "first_seen": "2026-12-07T13:35:21+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Returns to JBA Following Successful West Coast Trip - 12/05/26"
  },
  "ytv:WJL2Ta9ZNDg": {
   "first_seen": "2026-11-23T22:30:30+00:00",
