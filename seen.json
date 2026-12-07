@@ -1225,16 +1225,23 @@
    },
    "jn-UZYos23Y": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-07T19:55:27+00:00",
+    "next": "2026-12-07T20:20:47+00:00",
     "title": "FULL EVENT: Vice President Vance Delivers Huge Anti-Healthcare Fraud Announcement - 12/07/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=jn-UZYos23Y"
+   },
+   "k4sl-pJjRmA": {
+    "channel": "Guardian News",
+    "next": "2026-12-07T20:10:47+00:00",
+    "title": "French billionaire slapped as he arrives for corruption trial",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=k4sl-pJjRmA"
    },
    "kVGVnDR_xTU": {
     "channel": "Financial Times",
-    "next": "2026-12-07T19:55:45+00:00",
+    "next": "2026-12-08T01:20:47+00:00",
     "title": "The small Swedish town helping power the world | FT Energy Source",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=kVGVnDR_xTU"
    },
    "mBLUmwj3jlk": {
@@ -22161,6 +22168,11 @@
   "source": "yt-transcripts",
   "title": "Rep. Mast Says Contradiction between NVIDIA CEO and General Counsel"
  },
+ "ytv:eL0nAszgnE8": {
+  "first_seen": "2026-12-07T20:00:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Waltz on Trump offering him the White House press secretary job"
+ },
  "ytv:eL4JATet7x4": {
   "first_seen": "2026-12-07T13:20:28+00:00",
   "source": "yt-transcripts",
@@ -23440,6 +23452,11 @@
   "first_seen": "2026-11-29T20:00:48+00:00",
   "source": "yt-transcripts",
   "title": "Why Tesla\u2019s \u2018Best Product Ever\u2019 Failed"
+ },
+ "ytv:k4sl-pJjRmA": {
+  "first_seen": "2026-12-07T20:00:47+00:00",
+  "source": "yt-transcripts",
+  "title": "French billionaire slapped as he arrives for corruption trial"
  },
  "ytv:k7BBghwlqVc": {
   "first_seen": "2026-11-25T14:00:46+00:00",
