@@ -1074,8 +1074,7 @@
    "yt-transcripts"
   ],
   "warned": [
-   "usmint",
-   "xai"
+   "usmint"
   ],
   "yt_channels": [
    "UC0p5jTq6Xx_DosDFxVXnWaQ",
@@ -1149,9 +1148,9 @@
    },
    "OSlFERGHiWA": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-07T15:35:33+00:00",
+    "next": "2026-12-07T16:55:36+00:00",
     "title": "LIVE: Pearl Harbor anniversary, VP Vance fraud remarks, Schumer retirement, more top stories",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=OSlFERGHiWA"
    },
    "SBDRI_fRjyo": {
