@@ -1146,6 +1146,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=-EvR0V2Eyos"
    },
+   "8OaQVX6aV4Y": {
+    "channel": "The White House",
+    "next": "2026-12-07T18:10:52+00:00",
+    "title": "Vice President JD Vance Holds a Fraud Task Force Press Conference, Dec. 7, 2026",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=8OaQVX6aV4Y"
+   },
    "Gav0q_wD_8c": {
     "channel": "Guardian News",
     "next": "2026-12-07T18:05:23+00:00",
@@ -1183,9 +1190,9 @@
    },
    "UpR4i8y0IIo": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-07T17:55:29+00:00",
+    "next": "2026-12-07T18:40:52+00:00",
     "title": "Mark Zuckerberg says Meta\u2019s Muse Charm is now shipping.",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=UpR4i8y0IIo"
    },
    "Uvk7JCvSgkM": {
@@ -12069,6 +12076,11 @@
   "source": "sec-press",
   "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors"
  },
+ "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme": {
+  "first_seen": "2026-12-07T18:00:52+00:00",
+  "source": "sec-press",
+  "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme"
+ },
  "https://www.sec.gov/newsroom/press-releases/2026-93-sec-publishes-updated-market-statistics-highlighting-increase-ipos-proceeds-raised": {
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "sec-press",
@@ -14783,6 +14795,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "What did China gain from the Apec summit? | FT #shorts"
+ },
+ "ytv:8OaQVX6aV4Y": {
+  "first_seen": "2026-12-07T18:00:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Vice President JD Vance Holds a Fraud Task Force Press Conference, Dec. 7, 2026"
  },
  "ytv:8Oij3FeOeH4": {
   "first_seen": "2026-11-30T11:10:25+00:00",
@@ -18208,6 +18225,11 @@
   "first_seen": "2026-12-04T23:10:22+00:00",
   "source": "yt-transcripts",
   "title": "How to Get Eaten by a Great White (Tutorial) \ud83e\udd2f"
+ },
+ "ytv:OAZShnfKYbs": {
+  "first_seen": "2026-12-07T18:00:52+00:00",
+  "source": "yt-transcripts",
+  "title": "CUTTING RED TAPE: Trump's federal permitting OVERHAUL takes shape"
  },
  "ytv:OAg6_i-ECQU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
