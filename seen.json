@@ -1188,6 +1188,20 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=YqVVAkf2mlY"
    },
+   "f6NRZLjPVMs": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-07T14:50:29+00:00",
+    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=f6NRZLjPVMs"
+   },
+   "kVGVnDR_xTU": {
+    "channel": "Financial Times",
+    "next": "2026-12-07T14:50:29+00:00",
+    "title": "The small Swedish town helping power the world | FT Energy Source",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=kVGVnDR_xTU"
+   },
    "sIiB7yNhPK4": {
     "channel": "PBD Podcast",
     "next": "2026-12-07T14:55:34+00:00",
@@ -19902,6 +19916,11 @@
   "source": "yt-transcripts",
   "title": "If you prefer cake over pie, you're wrong"
  },
+ "ytv:WMD5MZKv2qY": {
+  "first_seen": "2026-12-07T14:40:29+00:00",
+  "source": "yt-transcripts",
+  "title": "The truth about \"Shrink-flation\""
+ },
  "ytv:WMMf29bpxOs": {
   "first_seen": "2026-11-25T18:45:24+00:00",
   "source": "yt-transcripts",
@@ -22017,6 +22036,11 @@
   "source": "yt-transcripts",
   "title": "Gallego to Huang: \"You sold out your country\""
  },
+ "ytv:f6NRZLjPVMs": {
+  "first_seen": "2026-12-07T14:40:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)"
+ },
  "ytv:fA0pJkfirps": {
   "first_seen": "2026-12-03T17:10:33+00:00",
   "source": "yt-transcripts",
@@ -23156,6 +23180,11 @@
   "first_seen": "2026-11-25T17:30:35+00:00",
   "source": "yt-transcripts",
   "title": "Could AI or BlackRock Kill Bitcoin? #bitcoin #crypto #shorts"
+ },
+ "ytv:kVGVnDR_xTU": {
+  "first_seen": "2026-12-07T14:40:29+00:00",
+  "source": "yt-transcripts",
+  "title": "The small Swedish town helping power the world | FT Energy Source"
  },
  "ytv:kW1_1-W-jHs": {
   "first_seen": "2026-12-03T22:40:29+00:00",
