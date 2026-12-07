@@ -1181,13 +1181,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=SBDRI_fRjyo"
    },
-   "T5aK4ps_Q8s": {
-    "channel": "Club Random Podcast",
-    "next": "2026-12-07T21:50:55+00:00",
-    "title": "Linda Perry | Club Random with Bill Maher",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=T5aK4ps_Q8s"
-   },
    "UpR4i8y0IIo": {
     "channel": "Yahoo Finance",
     "next": "2026-12-07T22:45:32+00:00",
@@ -1215,13 +1208,6 @@
     "title": "The Giant AI Data Centers Reshaping America's Energy Map | View From Above",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=XxTvJbD2w8Y"
-   },
-   "dqLS6NyVyLw": {
-    "channel": "VirtualBacon",
-    "next": "2026-12-07T21:50:49+00:00",
-    "title": "He Co-Invented LLMs. Now He Says AI Needs Crypto | Illia Polosukhin Interview",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=dqLS6NyVyLw"
    },
    "hPFt4Ur-H_A": {
     "channel": "VirtualBacon",
@@ -22500,6 +22486,11 @@
   "source": "yt-transcripts",
   "title": "Mike Rowe: It\u2019s still a scramble for skilled labor"
  },
+ "ytv:ezCGrjCYcpA": {
+  "first_seen": "2026-12-07T21:55:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Iran\u2019s Foreign Minister Responds to US Threats"
+ },
  "ytv:ezkQTR31xn8": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -26979,6 +26970,11 @@
   "first_seen": "2026-12-06T13:15:43+00:00",
   "source": "yt-transcripts",
   "title": "This Week in Unnecessary Censorship"
+ },
+ "ytv:zRiB1XOdyaw": {
+  "first_seen": "2026-12-07T21:55:27+00:00",
+  "source": "yt-transcripts",
+  "title": "The Goal is NOT a Long and Healthy Life - Tim Dillon"
  },
  "ytv:zTF6aH142PU": {
   "first_seen": "2026-12-04T14:10:42+00:00",
