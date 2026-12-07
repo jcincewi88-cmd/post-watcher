@@ -1146,6 +1146,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=C3r7Koa1KPc"
    },
+   "Gav0q_wD_8c": {
+    "channel": "Guardian News",
+    "next": "2026-12-07T16:55:40+00:00",
+    "title": "Wes Streeting delivers update on Ukraine in the House of Commons \u2013 watch live",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Gav0q_wD_8c"
+   },
    "OSlFERGHiWA": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-07T16:55:36+00:00",
@@ -1155,9 +1162,9 @@
    },
    "SBDRI_fRjyo": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-07T16:45:37+00:00",
+    "next": "2026-12-07T19:25:40+00:00",
     "title": "Weekend Update ft. Mikey Day and Marcello Hern\u00e1ndez - SNL",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=SBDRI_fRjyo"
    },
    "T5aK4ps_Q8s": {
@@ -16439,6 +16446,11 @@
   "source": "yt-transcripts",
   "title": "3 killed, 2 injured after shooting in Florida bar parking lot"
  },
+ "ytv:Gav0q_wD_8c": {
+  "first_seen": "2026-12-07T16:45:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Wes Streeting delivers update on Ukraine in the House of Commons \u2013 watch live"
+ },
  "ytv:Gb7J2CD0e_o": {
   "first_seen": "2026-12-04T01:30:36+00:00",
   "source": "yt-transcripts",
@@ -16553,6 +16565,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Inside Moscow Nearly 5 Years Into the War"
+ },
+ "ytv:H4fxdnf2hd8": {
+  "first_seen": "2026-12-07T16:45:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Will AOC be Schumer's successor?"
  },
  "ytv:H4q9Xyh1J6Y": {
   "first_seen": "2026-11-24T01:35:19+00:00",
