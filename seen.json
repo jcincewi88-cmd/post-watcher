@@ -1141,9 +1141,9 @@
    },
    "-xzOu3_0fZk": {
     "channel": "Washington Post",
-    "next": "2026-12-07T21:20:29+00:00",
+    "next": "2026-12-07T21:40:39+00:00",
     "title": "Two runners stop to help marathoner who collapsed near finish line",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=-xzOu3_0fZk"
    },
    "4Re8sZaFwoE": {
@@ -1244,12 +1244,12 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=Z1jzJI4SIGM"
    },
-   "cc5OmT72ndM": {
-    "channel": "Matt Walsh",
-    "next": "2026-12-07T21:20:31+00:00",
-    "title": "The Problem Isn't \"Asian Hate.\" It's Black Violence | Ep. 1885",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=cc5OmT72ndM"
+   "dqLS6NyVyLw": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-07T21:30:39+00:00",
+    "title": "He Co-Invented LLMs. Now He Says AI Needs Crypto | Illia Polosukhin Interview",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=dqLS6NyVyLw"
    },
    "hPFt4Ur-H_A": {
     "channel": "VirtualBacon",
@@ -1260,9 +1260,9 @@
    },
    "k4sl-pJjRmA": {
     "channel": "Guardian News",
-    "next": "2026-12-07T21:20:31+00:00",
+    "next": "2026-12-07T22:40:39+00:00",
     "title": "French billionaire slapped as he arrives for corruption trial",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=k4sl-pJjRmA"
    },
    "kVGVnDR_xTU": {
@@ -12913,6 +12913,11 @@
   "source": "yt-transcripts",
   "title": "Plane drops pro-democracy leaflets over Havana, defying Cuban government"
  },
+ "ytv:-Ou18_ASzvU": {
+  "first_seen": "2026-12-07T21:20:39+00:00",
+  "source": "yt-transcripts",
+  "title": "The Prison Yard Rule That Made Him Question Islam \ud83d\ude33"
+ },
  "ytv:-Pf0oYvGc1I": {
   "first_seen": "2026-11-25T07:20:29+00:00",
   "source": "yt-transcripts",
@@ -17192,6 +17197,11 @@
   "first_seen": "2026-12-01T13:15:25+00:00",
   "source": "yt-transcripts",
   "title": "'GIVE THEM NO WINS': Trump gets BLISTERING warning over Dems"
+ },
+ "ytv:IgbaMOBZsRs": {
+  "first_seen": "2026-12-07T21:20:39+00:00",
+  "source": "yt-transcripts",
+  "title": "What happens when you let #robots clean your apartment? #AI #tech #innovation #robotics"
  },
  "ytv:IhadoD7FkJQ": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -22207,6 +22217,11 @@
   "first_seen": "2026-11-30T15:10:33+00:00",
   "source": "yt-transcripts",
   "title": "CoinDesk Live at Binance Blockchain Week Day 1 | Replay"
+ },
+ "ytv:dqLS6NyVyLw": {
+  "first_seen": "2026-12-07T21:20:39+00:00",
+  "source": "yt-transcripts",
+  "title": "He Co-Invented LLMs. Now He Says AI Needs Crypto | Illia Polosukhin Interview"
  },
  "ytv:dr9lJJQsC_Y": {
   "first_seen": "2026-12-06T13:15:43+00:00",
