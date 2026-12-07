@@ -1139,13 +1139,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=-EvR0V2Eyos"
    },
-   "8OaQVX6aV4Y": {
-    "channel": "The White House",
-    "next": "2026-12-07T20:54:58+00:00",
-    "title": "Vice President JD Vance Holds a Fraud Task Force Press Conference, Dec. 7, 2026",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=8OaQVX6aV4Y"
-   },
    "Gav0q_wD_8c": {
     "channel": "Guardian News",
     "next": "2026-12-07T22:14:58+00:00",
@@ -1153,18 +1146,11 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=Gav0q_wD_8c"
    },
-   "JCHs71gkaVw": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-07T20:55:30+00:00",
-    "title": "LIVE: President Trump Hosts Trump Kennedy Center Honors Medallion Ceremony - 12/07/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=JCHs71gkaVw"
-   },
    "LrD9N_rpIFU": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-07T20:45:30+00:00",
+    "next": "2026-12-07T21:15:30+00:00",
     "title": "bubbie got upgraded",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=LrD9N_rpIFU"
    },
    "OSlFERGHiWA": {
@@ -1181,18 +1167,11 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=PQdtpVnKq6g"
    },
-   "RSqiVWeUizw": {
-    "channel": "Piers Morgan Uncensored",
-    "next": "2026-12-07T20:45:30+00:00",
-    "title": "\u201cF*** YOU!\u201d The Rise of \u2018Woke 2.0\u2019 + Ron Perlman Hits Back At His Critics & Elon Musk!",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=RSqiVWeUizw"
-   },
    "ReuZWnfCscs": {
     "channel": "The White House",
-    "next": "2026-12-07T20:55:30+00:00",
+    "next": "2026-12-07T21:35:30+00:00",
     "title": "President Trump Hosts a Trump Kennedy Center Honors Medallion Ceremony",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=ReuZWnfCscs"
    },
    "SBDRI_fRjyo": {
@@ -1232,9 +1211,9 @@
    },
    "XxTvJbD2w8Y": {
     "channel": "Business Insider",
-    "next": "2026-12-07T20:45:32+00:00",
+    "next": "2026-12-07T22:15:30+00:00",
     "title": "The Giant AI Data Centers Reshaping America's Energy Map | View From Above",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=XxTvJbD2w8Y"
    },
    "cc5OmT72ndM": {
@@ -1278,13 +1257,6 @@
     "title": "Words can't describe",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=mBLUmwj3jlk"
-   },
-   "rVEEEbWZwdg": {
-    "channel": "Timcast IRL",
-    "next": "2026-12-07T20:45:22+00:00",
-    "title": "How Wealth Inequality Turns Resentment into Social Unrest #shorts",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=rVEEEbWZwdg"
    }
   }
  },
@@ -26647,6 +26619,11 @@
   "first_seen": "2026-12-03T20:05:40+00:00",
   "source": "yt-transcripts",
   "title": "Warren Buffett's Greatest SUPERPOWER"
+ },
+ "ytv:yLeWDAiDX3U": {
+  "first_seen": "2026-12-07T20:55:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump hosts Kennedy Center honorees at White House"
  },
  "ytv:yMIX0uebB0o": {
   "first_seen": "2026-12-05T02:35:24+00:00",
