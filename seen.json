@@ -1183,9 +1183,9 @@
    },
    "UpR4i8y0IIo": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-07T18:40:52+00:00",
+    "next": "2026-12-07T20:05:31+00:00",
     "title": "Mark Zuckerberg says Meta\u2019s Muse Charm is now shipping.",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=UpR4i8y0IIo"
    },
    "Uvk7JCvSgkM": {
@@ -20894,6 +20894,11 @@
   "source": "yt-transcripts",
   "title": "Bitcoin to $1 MILLION by 2036"
  },
+ "ytv:ZePfANV39h4": {
+  "first_seen": "2026-12-07T18:45:31+00:00",
+  "source": "yt-transcripts",
+  "title": "REVEALED: Secret NSA Plan To PAUSE ALL AI Encryption Research"
+ },
  "ytv:ZhauycRUMek": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -21478,6 +21483,11 @@
   "first_seen": "2026-11-25T04:45:27+00:00",
   "source": "yt-transcripts",
   "title": "Sam and The Pink Notes \u2013 Yellow Rambler"
+ },
+ "ytv:bgtArBJXPcQ": {
+  "first_seen": "2026-12-07T18:45:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Johnny Chang - \u201cThey Wanted to Know if I Could Pull the Trigger\u201d | SRS #363"
  },
  "ytv:bhXSJFllbBY": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -24568,6 +24578,11 @@
   "first_seen": "2026-12-05T02:10:22+00:00",
   "source": "yt-transcripts",
   "title": "NEW: Pilot rescued after F-16 jet goes down near Strait of Hormuz"
+ },
+ "ytv:pste8d6S-bA": {
+  "first_seen": "2026-12-07T18:45:31+00:00",
+  "source": "yt-transcripts",
+  "title": "it's our first time doing life"
  },
  "ytv:ptR23sdDDEQ": {
   "first_seen": "2026-11-24T01:35:19+00:00",
