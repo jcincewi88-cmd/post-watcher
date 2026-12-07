@@ -1153,11 +1153,18 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=8OaQVX6aV4Y"
    },
+   "EBrGGU2JRtc": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-07T18:20:31+00:00",
+    "title": "NRA's Joe Loporto Discusses Dangerous Policies in NY Hurting Gun Owners & Helping Crime - 12/07/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=EBrGGU2JRtc"
+   },
    "Gav0q_wD_8c": {
     "channel": "Guardian News",
-    "next": "2026-12-07T18:05:23+00:00",
+    "next": "2026-12-07T19:30:31+00:00",
     "title": "Wes Streeting delivers update on Ukraine in the House of Commons \u2013 watch live",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=Gav0q_wD_8c"
    },
    "OSlFERGHiWA": {
@@ -1218,9 +1225,9 @@
    },
    "hPFt4Ur-H_A": {
     "channel": "VirtualBacon",
-    "next": "2026-12-07T18:05:23+00:00",
+    "next": "2026-12-07T19:30:31+00:00",
     "title": "Bitcoin Live: Tuesday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=hPFt4Ur-H_A"
    },
    "kVGVnDR_xTU": {
@@ -1232,9 +1239,9 @@
    },
    "mBLUmwj3jlk": {
     "channel": "Matt Walsh",
-    "next": "2026-12-07T18:05:23+00:00",
+    "next": "2026-12-07T19:30:31+00:00",
     "title": "Words can't describe",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=mBLUmwj3jlk"
    },
    "sIiB7yNhPK4": {
@@ -15985,6 +15992,11 @@
   "first_seen": "2026-12-01T18:15:33+00:00",
   "source": "yt-transcripts",
   "title": "Joe Rogan Experience #2589 - Bobby Lee"
+ },
+ "ytv:EBrGGU2JRtc": {
+  "first_seen": "2026-12-07T18:10:31+00:00",
+  "source": "yt-transcripts",
+  "title": "NRA's Joe Loporto Discusses Dangerous Policies in NY Hurting Gun Owners & Helping Crime - 12/07/26"
  },
  "ytv:ECzhkH2sPQA": {
   "first_seen": "2026-12-01T21:40:51+00:00",
