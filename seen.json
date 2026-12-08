@@ -1223,9 +1223,9 @@
    },
    "kByOJAbHFqQ": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-08T20:41:05+00:00",
+    "next": "2026-12-09T02:05:26+00:00",
     "title": "TOP STORIES: AOC for Senate, Iran war latest, NASA moon base update",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=kByOJAbHFqQ"
    },
    "nIfg0JPcNqA": {
@@ -13778,6 +13778,11 @@
   "source": "yt-transcripts",
   "title": "Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare | Lex Fridman Podcast #504"
  },
+ "ytv:2kx3VIWnzEY": {
+  "first_seen": "2026-12-08T20:45:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Johnson pushes narrow funding bill to avert government shutdown"
+ },
  "ytv:2lV4pYnKt5I": {
   "first_seen": "2026-12-05T11:15:27+00:00",
   "source": "yt-transcripts",
@@ -18033,6 +18038,11 @@
   "source": "yt-transcripts",
   "title": "Hugging Face CEO: Three AI Labs Each Have as Much Compute as China"
  },
+ "ytv:KtS2mlU3_qY": {
+  "first_seen": "2026-12-08T20:45:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Justice Gorsuch Questions Voting Rights Organizations Attorney on Voter Eligibility"
+ },
  "ytv:KtVpt0gZhtg": {
   "first_seen": "2026-12-03T12:55:22+00:00",
   "source": "yt-transcripts",
@@ -18067,6 +18077,11 @@
   "first_seen": "2026-12-03T12:15:25+00:00",
   "source": "yt-transcripts",
   "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 10:30 AM ET"
+ },
+ "ytv:L5LwauVq1gM": {
+  "first_seen": "2026-12-08T20:45:26+00:00",
+  "source": "yt-transcripts",
+  "title": "AI Has Made the Future Uncertain #shorts"
  },
  "ytv:L6Vwq3tRBXI": {
   "first_seen": "2026-12-02T19:15:34+00:00",
@@ -20092,6 +20107,11 @@
   "first_seen": "2026-12-08T19:35:21+00:00",
   "source": "yt-transcripts",
   "title": "WATCH LIVE: First Lady Melania Trump visits Children\u2019s National Hospital"
+ },
+ "ytv:T4UkIsSaCTI": {
+  "first_seen": "2026-12-08T20:45:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Schumer on AOC: \"I think she'd make a great senator\""
  },
  "ytv:T4ufamhjYRo": {
   "first_seen": "2026-11-24T13:20:33+00:00",
@@ -22657,6 +22677,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "kurt and svetlana\u2019s love story"
+ },
+ "ytv:cn4GV05WkxE": {
+  "first_seen": "2026-12-08T20:45:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Johnson denies rift with Thune over government funding"
  },
  "ytv:coDR48NLmzA": {
   "first_seen": "2026-11-30T18:25:20+00:00",
@@ -26747,6 +26772,11 @@
   "first_seen": "2026-11-28T00:15:31+00:00",
   "source": "yt-transcripts",
   "title": "Trump Caused This Disaster\u2026"
+ },
+ "ytv:uJmst-AnnSo": {
+  "first_seen": "2026-12-08T20:45:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Per capita is a heck of a thing"
  },
  "ytv:uK3WcQCkR8c": {
   "first_seen": "2026-11-23T22:30:30+00:00",
