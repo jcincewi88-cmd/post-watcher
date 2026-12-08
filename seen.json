@@ -1160,9 +1160,9 @@
    },
    "LthSbTKK_Gs": {
     "channel": "Timcast IRL",
-    "next": "2026-12-08T19:20:34+00:00",
+    "next": "2026-12-08T19:40:34+00:00",
     "title": "TONIGHT: Tina Desovich & Adam Johnson (Lectern Guy) | Timcast IRL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=LthSbTKK_Gs"
    },
    "R-wGI07E840": {
@@ -1195,9 +1195,9 @@
    },
    "hZMLaCmQJkE": {
     "channel": "Shawn Ryan Show",
-    "next": "2026-12-08T19:20:34+00:00",
+    "next": "2026-12-08T19:40:34+00:00",
     "title": "The Most Terrifying Thing He Saw in Prison \ud83d\ude33",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=hZMLaCmQJkE"
    },
    "kByOJAbHFqQ": {
@@ -1209,9 +1209,9 @@
    },
    "nIfg0JPcNqA": {
     "channel": "Business Insider",
-    "next": "2026-12-08T19:20:33+00:00",
+    "next": "2026-12-08T20:00:34+00:00",
     "title": "How Porsche's $2 Billion Factory Paints 600 Cars A Day | AI In Action",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=nIfg0JPcNqA"
    },
    "pjnj1pdftDU": {
@@ -15987,6 +15987,11 @@
   "source": "yt-transcripts",
   "title": "\"We Win... They Will Never Win\" President Trump Sends Message to America's Enemies - 12/04/26"
  },
+ "ytv:D0VnH6Qt7Gk": {
+  "first_seen": "2026-12-08T19:20:34+00:00",
+  "source": "yt-transcripts",
+  "title": "'I'M REALLY WORRIED': JD Vance warns of censorship in the AI era"
+ },
  "ytv:D0tzaY_6OBA": {
   "first_seen": "2026-12-07T20:10:24+00:00",
   "source": "yt-transcripts",
@@ -16811,6 +16816,11 @@
   "first_seen": "2026-11-27T21:10:32+00:00",
   "source": "yt-transcripts",
   "title": "The Flight Medic Who Says He Met Jesus After a 140 MPH Bird Strike"
+ },
+ "ytv:GaM42-YpAO0": {
+  "first_seen": "2026-12-08T19:20:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Actor Ben McKenzie: Why Prediction Markets ARE BAD For Society"
  },
  "ytv:GacGWcyg5rE": {
   "first_seen": "2026-11-29T15:40:26+00:00",
@@ -25176,6 +25186,11 @@
   "first_seen": "2026-11-24T12:30:41+00:00",
   "source": "yt-transcripts",
   "title": "Crowdstrike CEO: AI Cyberattack Wave, Hyperspeed Hacks, & The Patching Problem"
+ },
+ "ytv:o7s776hceDw": {
+  "first_seen": "2026-12-08T19:20:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Scott Strauss & AG Uthmeier Reveal How Massive EBT Retail Fraud Scheme Operated - 12/08/26"
  },
  "ytv:oAd7ILHw4OA": {
   "first_seen": "2026-12-01T22:05:36+00:00",
