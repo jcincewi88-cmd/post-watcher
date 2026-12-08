@@ -1144,6 +1144,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=HdUaEyzwZtQ"
    },
+   "P9GHKN5Lx5Q": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-08T17:25:37+00:00",
+    "title": "FULL EVENT: President Trump & First Lady Speak to Press at Trump Kennedy Center Honors - 12/07/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=P9GHKN5Lx5Q"
+   },
    "R-wGI07E840": {
     "channel": "Yahoo Finance",
     "next": "2026-12-08T17:20:27+00:00",
@@ -18897,6 +18904,11 @@
   "source": "yt-transcripts",
   "title": "'THE BADDEST PLACE': Extreme explorer recalls what he encountered DEEP inside the Congo"
  },
+ "ytv:P9GHKN5Lx5Q": {
+  "first_seen": "2026-12-08T17:15:37+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: President Trump & First Lady Speak to Press at Trump Kennedy Center Honors - 12/07/26"
+ },
  "ytv:P9WyR_oUx04": {
   "first_seen": "2026-11-25T02:35:30+00:00",
   "source": "yt-transcripts",
@@ -20177,6 +20189,11 @@
   "source": "yt-transcripts",
   "title": "Lectures in History Podcast Kentucky and Slavery From Statehood to the Civil War"
  },
+ "ytv:UZ3zzBZ7jfE": {
+  "first_seen": "2026-12-08T17:15:37+00:00",
+  "source": "yt-transcripts",
+  "title": "\"We're Bringing His Entire Family From China\" President Trump on Family of Murdered NY Man - 12/7/26"
+ },
  "ytv:UZ8eYaAf08M": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -20626,6 +20643,11 @@
   "first_seen": "2026-11-25T18:45:24+00:00",
   "source": "yt-transcripts",
   "title": "XRP could go PARABOLIC from 86 cents to $10!"
+ },
+ "ytv:WTKL9e4UYlo": {
+  "first_seen": "2026-12-08T17:15:37+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Never Even Thought of It\" President Trump on Inviting Zelensky to the G20 Summit - 12/07/26"
  },
  "ytv:WUdpj1H8CyU": {
   "first_seen": "2026-11-25T01:50:23+00:00",
@@ -22477,6 +22499,11 @@
   "source": "yt-transcripts",
   "title": "After losing her ability to speak, a brain implant gave her a second chance"
  },
+ "ytv:dLmdwWxkeTI": {
+  "first_seen": "2026-12-08T17:15:37+00:00",
+  "source": "yt-transcripts",
+  "title": "AOC Says She Will Run for Senate in 2028"
+ },
  "ytv:dM--ynsYIYg": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -23736,6 +23763,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Former CIA Intelligence Officer Andrew Bustamante Wades In On The Nvidia Jensen Huang Scandal"
+ },
+ "ytv:iqG-yEblazQ": {
+  "first_seen": "2026-12-08T17:15:37+00:00",
+  "source": "yt-transcripts",
+  "title": "THREATENING: Trump raises potential troop withdrawals from Europe"
  },
  "ytv:iqJd_xUIY_A": {
   "first_seen": "2026-11-23T22:30:30+00:00",
