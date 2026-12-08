@@ -1168,9 +1168,9 @@
    },
    "LthSbTKK_Gs": {
     "channel": "Timcast IRL",
-    "next": "2026-12-08T21:45:37+00:00",
+    "next": "2026-12-09T00:30:28+00:00",
     "title": "TONIGHT: Tina Desovich & Adam Johnson (Lectern Guy) | Timcast IRL",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=LthSbTKK_Gs"
    },
    "R-wGI07E840": {
@@ -1203,9 +1203,9 @@
    },
    "hZMLaCmQJkE": {
     "channel": "Shawn Ryan Show",
-    "next": "2026-12-08T21:45:37+00:00",
+    "next": "2026-12-09T00:30:28+00:00",
     "title": "The Most Terrifying Thing He Saw in Prison \ud83d\ude33",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=hZMLaCmQJkE"
    },
    "kByOJAbHFqQ": {
@@ -27426,6 +27426,11 @@
   "first_seen": "2026-11-27T17:10:23+00:00",
   "source": "yt-transcripts",
   "title": "The REAL Reason JFK Created USAID"
+ },
+ "ytv:wqdJA85Ojw8": {
+  "first_seen": "2026-12-08T21:50:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Schumer tells Republicans to \"get their act together\" ahead of shutdown deadline"
  },
  "ytv:ws6DwkOR98I": {
   "first_seen": "2026-11-23T22:30:30+00:00",
