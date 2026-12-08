@@ -1221,6 +1221,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=kByOJAbHFqQ"
    },
+   "lKozuK8yqmc": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-08T21:10:43+00:00",
+    "title": "Megan Kohler Gives Latest Update on Ohio's Political Landscape Following Midterms - 12/08/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=lKozuK8yqmc"
+   },
    "nIfg0JPcNqA": {
     "channel": "Business Insider",
     "next": "2026-12-08T21:20:36+00:00",
@@ -20121,6 +20128,11 @@
   "source": "yt-transcripts",
   "title": "Linda Perry | Club Random with Bill Maher"
  },
+ "ytv:T7a9wi-j50U": {
+  "first_seen": "2026-12-08T21:00:43+00:00",
+  "source": "yt-transcripts",
+  "title": "#Meta is building an AI #datacenter that could use nearly as much power as NYC. What's at stake?"
+ },
  "ytv:T8ztNGTZXr4": {
   "first_seen": "2026-12-03T20:35:28+00:00",
   "source": "yt-transcripts",
@@ -24745,6 +24757,11 @@
   "first_seen": "2026-11-26T01:45:30+00:00",
   "source": "yt-transcripts",
   "title": "Hotter inflation puts the Fed in a BIND"
+ },
+ "ytv:lKozuK8yqmc": {
+  "first_seen": "2026-12-08T21:00:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Megan Kohler Gives Latest Update on Ohio's Political Landscape Following Midterms - 12/08/26"
  },
  "ytv:lMLEsEtJH7Q": {
   "first_seen": "2026-11-23T22:30:30+00:00",
