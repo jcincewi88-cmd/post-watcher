@@ -1139,16 +1139,16 @@
   "yt_pending": {
    "DPQzijbI2zo": {
     "channel": "VirtualBacon",
-    "next": "2026-12-08T18:21:05+00:00",
+    "next": "2026-12-08T19:05:26+00:00",
     "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=DPQzijbI2zo"
    },
    "HdUaEyzwZtQ": {
     "channel": "Guardian News",
-    "next": "2026-12-08T18:20:47+00:00",
+    "next": "2026-12-08T21:05:26+00:00",
     "title": "First far-right politician elected as German state premier since Nazi era",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=HdUaEyzwZtQ"
    },
    "R-wGI07E840": {
@@ -1185,13 +1185,6 @@
     "title": "TOP STORIES: AOC for Senate, Iran war latest, NASA moon base update",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=kByOJAbHFqQ"
-   },
-   "otuejGKZFfU": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-08T18:20:37+00:00",
-    "title": "Wall Street is paying to fix Bitcoin",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=otuejGKZFfU"
    },
    "pjnj1pdftDU": {
     "channel": "Right Side Broadcasting Network",
@@ -21630,6 +21623,11 @@
   "first_seen": "2026-12-07T17:30:45+00:00",
   "source": "yt-transcripts",
   "title": "FULL EVENT: Secretary of War Hegseth Delivers Keynote at Reagan National Defense Forum - 12/05/26"
+ },
+ "ytv:_3qtbUQ2mrA": {
+  "first_seen": "2026-12-08T18:25:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Bessent says Iran's economy is on brink of collapse"
  },
  "ytv:_4aXTGiiCp0": {
   "first_seen": "2026-11-24T01:35:19+00:00",
