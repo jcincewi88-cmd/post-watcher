@@ -1153,13 +1153,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=q4ap8bpRZfE"
    },
-   "rXotrkjHQEg": {
-    "channel": "Washington Post",
-    "next": "2026-12-08T11:10:25+00:00",
-    "title": "I racked up $50K in debt trying to be a good dad",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=rXotrkjHQEg"
-   },
    "z6pDk_AKD-Y": {
     "channel": "Shawn Ryan Show",
     "next": "2026-12-08T13:50:40+00:00",
@@ -13514,6 +13507,11 @@
   "source": "yt-transcripts",
   "title": "Florence Pugh on Dune: Part Three, Wardrobe Malfunction Before Kimmel & Avengers: Doomsday Spoilers"
  },
+ "ytv:2PtuBV8zehE": {
+  "first_seen": "2026-12-08T11:20:24+00:00",
+  "source": "yt-transcripts",
+  "title": "In Pursuit \u2013 America 250: NAME on George W. Bush"
+ },
  "ytv:2QH7N6cJ5Qo": {
   "first_seen": "2026-11-29T14:10:25+00:00",
   "source": "yt-transcripts",
@@ -24708,6 +24706,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Building the Virtual Analyst That Never Sleeps"
+ },
+ "ytv:oQ5IFL4yDT0": {
+  "first_seen": "2026-12-08T11:20:24+00:00",
+  "source": "yt-transcripts",
+  "title": "TAX HIKE PROPOSAL: Hochul seeks more than $3 billion annually for universal childcare"
  },
  "ytv:oQdZqZvHK4o": {
   "first_seen": "2026-11-27T15:05:22+00:00",
