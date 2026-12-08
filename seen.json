@@ -1153,6 +1153,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=q4ap8bpRZfE"
    },
+   "rXotrkjHQEg": {
+    "channel": "Washington Post",
+    "next": "2026-12-08T11:10:25+00:00",
+    "title": "I racked up $50K in debt trying to be a good dad",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=rXotrkjHQEg"
+   },
    "z6pDk_AKD-Y": {
     "channel": "Shawn Ryan Show",
     "next": "2026-12-08T13:50:40+00:00",
@@ -25451,6 +25458,11 @@
   "first_seen": "2026-11-23T22:40:34+00:00",
   "source": "yt-transcripts",
   "title": "Elon Musk stood by Jensen Huang when the chips were down"
+ },
+ "ytv:rXotrkjHQEg": {
+  "first_seen": "2026-12-08T11:10:25+00:00",
+  "source": "yt-transcripts",
+  "title": "I racked up $50K in debt trying to be a good dad"
  },
  "ytv:rZpTIZCPSTM": {
   "first_seen": "2026-11-29T17:20:39+00:00",
