@@ -8871,6 +8871,11 @@
   "source": "openai-all",
   "title": "Learning to play Minecraft with Video PreTraining"
  },
+ "https://openai.com/index/vulnerability-response-with-ai": {
+  "first_seen": "2026-12-08T20:20:27+00:00",
+  "source": "openai-all",
+  "title": "Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026"
+ },
  "https://openai.com/index/warp": {
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
