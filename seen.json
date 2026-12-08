@@ -1153,9 +1153,9 @@
    },
    "R-wGI07E840": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-08T17:20:27+00:00",
+    "next": "2026-12-08T22:40:31+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=R-wGI07E840"
    },
    "Y_W4AyHnJNw": {
@@ -1195,16 +1195,16 @@
    },
    "q9fjd17RCbM": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-08T17:20:27+00:00",
+    "next": "2026-12-08T22:40:31+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=q9fjd17RCbM"
    },
    "xyleqkQQA78": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-08T17:20:27+00:00",
+    "next": "2026-12-08T22:40:31+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=xyleqkQQA78"
    }
   }
@@ -17934,6 +17934,11 @@
   "source": "yt-transcripts",
   "title": "Bill Maher Tells Piers Morgan Obama Has Been The Best President Of His Lifetime"
  },
+ "ytv:LHBFvr_MMvU": {
+  "first_seen": "2026-12-08T17:20:31+00:00",
+  "source": "yt-transcripts",
+  "title": "From CEO to Fugitive: Saving Nissan & Escaping Japan | Carlos Ghosn | PBD Podcast #903"
+ },
  "ytv:LH_3AAxLXtk": {
   "first_seen": "2026-12-01T20:05:32+00:00",
   "source": "yt-transcripts",
@@ -27553,6 +27558,11 @@
   "first_seen": "2026-12-03T11:15:38+00:00",
   "source": "yt-transcripts",
   "title": "US MILITARY OFFICIALS GIVE UPDATE ON GAZA"
+ },
+ "ytv:zEOB9cdaj5M": {
+  "first_seen": "2026-12-08T17:20:31+00:00",
+  "source": "yt-transcripts",
+  "title": "They're happy he's dead"
  },
  "ytv:zFXxGsHd5eE": {
   "first_seen": "2026-11-25T01:50:23+00:00",
