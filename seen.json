@@ -1160,10 +1160,17 @@
    },
    "HdUaEyzwZtQ": {
     "channel": "Guardian News",
-    "next": "2026-12-08T21:05:26+00:00",
+    "next": "2026-12-09T02:25:26+00:00",
     "title": "First far-right politician elected as German state premier since Nazi era",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=HdUaEyzwZtQ"
+   },
+   "JDzcXotGBQs": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-08T21:15:26+00:00",
+    "title": "Matt Kane Joins Matthew Alvarez for an Exclusive RSBN Interview - 12/08/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=JDzcXotGBQs"
    },
    "LthSbTKK_Gs": {
     "channel": "Timcast IRL",
@@ -17633,6 +17640,11 @@
   "source": "yt-transcripts",
   "title": "'THIS IS VERY SMART': Why Dems are looking to influencers #shorts"
  },
+ "ytv:JDzcXotGBQs": {
+  "first_seen": "2026-12-08T21:05:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Matt Kane Joins Matthew Alvarez for an Exclusive RSBN Interview - 12/08/26"
+ },
  "ytv:JER3WbMBeik": {
   "first_seen": "2026-12-02T22:35:29+00:00",
   "source": "yt-transcripts",
@@ -21787,6 +21799,11 @@
   "first_seen": "2026-11-28T01:10:29+00:00",
   "source": "yt-transcripts",
   "title": "The UNTOLD STORY of Ian Crossland, From Ground Zero to the Super Bowl"
+ },
+ "ytv:ZjBdLnQ78kI": {
+  "first_seen": "2026-12-08T21:05:26+00:00",
+  "source": "yt-transcripts",
+  "title": "The Moment a Robbery Plan Fell Apart \ud83d\ude33"
  },
  "ytv:ZlxKpZ9-H8w": {
   "first_seen": "2026-12-04T23:10:22+00:00",
