@@ -1141,9 +1141,9 @@
    },
    "4-R_FQrLTXI": {
     "channel": "C-SPAN",
-    "next": "2026-12-08T04:00:38+00:00",
+    "next": "2026-12-08T06:45:29+00:00",
     "title": "Rep. Nancy Pelosi (D-CA) Farewell Address",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=4-R_FQrLTXI"
    },
    "6jGWQPYwF5U": {
@@ -1211,9 +1211,9 @@
    },
    "q4ap8bpRZfE": {
     "channel": "C-SPAN",
-    "next": "2026-12-08T04:00:38+00:00",
+    "next": "2026-12-08T06:45:29+00:00",
     "title": "Supreme Court Oral Argument on Proof-of-Citizenship Voting Requirements & Voter Roll Removals",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=q4ap8bpRZfE"
    },
    "z6pDk_AKD-Y": {
@@ -18184,6 +18184,11 @@
   "first_seen": "2026-12-06T16:20:40+00:00",
   "source": "yt-transcripts",
   "title": "this week on update"
+ },
+ "ytv:MurKnG9Nono": {
+  "first_seen": "2026-12-08T04:05:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Latest on government funding negotiations with deadline set for Friday"
  },
  "ytv:MvK-vFVO5rs": {
   "first_seen": "2026-12-01T15:55:33+00:00",
