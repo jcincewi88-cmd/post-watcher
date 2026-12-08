@@ -1154,9 +1154,9 @@
    },
    "EZbibiTTVX8": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-08T22:25:31+00:00",
+    "next": "2026-12-08T22:50:51+00:00",
     "title": "Sec. Mullin & AG Blanche on Illegal Immigrants, Cartel Operations, & Drug Trafficking - 12/08/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=EZbibiTTVX8"
    },
    "H-8343bq17M": {
@@ -1179,13 +1179,6 @@
     "title": "TONIGHT: Tina Desovich & Adam Johnson (Lectern Guy) | Timcast IRL",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=LthSbTKK_Gs"
-   },
-   "PDbfh-N6clo": {
-    "channel": "C-SPAN",
-    "next": "2026-12-08T22:30:24+00:00",
-    "title": "Sen. Amy Klobuchar Farewell Address",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=PDbfh-N6clo"
    },
    "R-wGI07E840": {
     "channel": "Yahoo Finance",
@@ -1215,13 +1208,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=_hTDPVAqa4o"
    },
-   "ejGG0p2n7Ks": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-08T22:25:31+00:00",
-    "title": "How All Facets of Government Contribute to Score a Historic Cartel Drug Bust - 12/08/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=ejGG0p2n7Ks"
-   },
    "fqP4ZtMRkbk": {
     "channel": "Guardian News",
     "next": "2026-12-09T01:35:48+00:00",
@@ -1235,13 +1221,6 @@
     "title": "The Most Terrifying Thing He Saw in Prison \ud83d\ude33",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=hZMLaCmQJkE"
-   },
-   "i3-eXnKReLA": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-08T22:30:31+00:00",
-    "title": "\"They Use Murder... As a Way of Doing Business\" Attorney Pirro on the Danger of Cartels - 12/08/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=i3-eXnKReLA"
    },
    "kByOJAbHFqQ": {
     "channel": "LiveNOW from FOX",
@@ -1744,6 +1723,11 @@
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "neuralink",
   "title": "Research"
+ },
+ "https://neuralink.com/updates/robotic-arm-embodiment/": {
+  "first_seen": "2026-12-08T22:30:51+00:00",
+  "source": "neuralink",
+  "title": "Dec 8, 2026 Engineering Robotic Arm Embodiment to Restore Physical Autonomy Our journey towards making robotic arm control feel as natural as moving your own arm."
  },
  "https://neuralink.com/updates/series-c-funding-round-announcement/": {
   "first_seen": "2026-11-21T00:05:17+00:00",
