@@ -1139,6 +1139,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=1j9ES0rJuzE"
    },
+   "HdUaEyzwZtQ": {
+    "channel": "Guardian News",
+    "next": "2026-12-08T15:50:24+00:00",
+    "title": "First far-right politician elected as German state premier since Nazi era",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=HdUaEyzwZtQ"
+   },
    "R-wGI07E840": {
     "channel": "Yahoo Finance",
     "next": "2026-12-08T17:20:27+00:00",
@@ -1155,9 +1162,9 @@
    },
    "Y_W4AyHnJNw": {
     "channel": "Guardian News",
-    "next": "2026-12-08T15:35:24+00:00",
+    "next": "2026-12-08T17:00:24+00:00",
     "title": "Moment boat explodes after running aground in Massachusetts",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=Y_W4AyHnJNw"
    },
    "_hTDPVAqa4o": {
@@ -17050,6 +17057,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Large blaze at Benghazi port after suspected drone attack on Russian warship"
+ },
+ "ytv:HdUaEyzwZtQ": {
+  "first_seen": "2026-12-08T15:40:24+00:00",
+  "source": "yt-transcripts",
+  "title": "First far-right politician elected as German state premier since Nazi era"
  },
  "ytv:HfGMOeiFKgw": {
   "first_seen": "2026-11-24T01:35:19+00:00",
