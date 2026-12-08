@@ -1162,9 +1162,9 @@
    },
    "pjnj1pdftDU": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-08T14:25:32+00:00",
+    "next": "2026-12-08T14:45:34+00:00",
     "title": "LIVE: AG Blanche Holds Press Conference on Disrupting Cartel Operations - 12/08/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=pjnj1pdftDU"
    },
    "q9fjd17RCbM": {
@@ -21637,6 +21637,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "EU officials reject Cop31 deal as it 'doesn't speak to reality of the climate crisis'"
+ },
+ "ytv:aFStt3Ghspg": {
+  "first_seen": "2026-12-08T14:25:34+00:00",
+  "source": "yt-transcripts",
+  "title": "AOC announces 2028 Senate run as market expert says don't 'underestimate' her"
  },
  "ytv:aHReP7ZrpZ8": {
   "first_seen": "2026-12-03T22:45:30+00:00",
