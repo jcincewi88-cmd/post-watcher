@@ -1139,9 +1139,9 @@
   "yt_pending": {
    "96he5xogM_c": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-08T20:05:35+00:00",
+    "next": "2026-12-08T20:50:30+00:00",
     "title": "Spend a Friday of sketch rehearsals with SNL cast member Grace Reiter! Presented by @T-Mobile",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=96he5xogM_c"
    },
    "DPQzijbI2zo": {
@@ -1185,13 +1185,6 @@
     "title": "The Jacky Liang Case Is Even Worse Than We Thought | Ep. 1886",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=SlRVD58OsoM"
-   },
-   "T3h0zKTW41w": {
-    "channel": "Fox Business",
-    "next": "2026-12-08T20:05:35+00:00",
-    "title": "WATCH LIVE: First Lady Melania Trump visits Children\u2019s National Hospital",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=T3h0zKTW41w"
    },
    "Y_W4AyHnJNw": {
     "channel": "Guardian News",
@@ -13923,6 +13916,11 @@
   "source": "yt-transcripts",
   "title": "'NO END IN SIGHT': US military action BACK on the table amid escalating Iran crisis"
  },
+ "ytv:3SN28ELBvdo": {
+  "first_seen": "2026-12-08T20:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "The Car That SHOOK the Supercar World"
+ },
  "ytv:3T868ghJyEk": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -14797,6 +14795,11 @@
   "first_seen": "2026-12-06T18:10:44+00:00",
   "source": "yt-transcripts",
   "title": "you\u2019re watching market talk"
+ },
+ "ytv:7XZSA8mgXVc": {
+  "first_seen": "2026-12-08T20:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "'I still go through by hand:' Australian PM Albanese on his personal AI use"
  },
  "ytv:7XjBQqVKNaM": {
   "first_seen": "2026-11-27T15:45:29+00:00",
@@ -16542,6 +16545,11 @@
   "first_seen": "2026-12-02T15:00:41+00:00",
   "source": "yt-transcripts",
   "title": "Mall Cop tells the truth about Mall Santa \ud83c\udf85\ud83c\udffb"
+ },
+ "ytv:FIV99PpnENM": {
+  "first_seen": "2026-12-08T20:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "\"If You Survive, I Pay You $250,000\""
  },
  "ytv:FKwnYCxF-gg": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -19767,6 +19775,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Bill Maher: 'I Was Too Embarrassed To Say I Wanted To Be a Comedian'"
+ },
+ "ytv:S0UKsU2d4zo": {
+  "first_seen": "2026-12-08T20:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "White House Communications Director Steven Cheung says he\u2019s leaving that role after the new year"
  },
  "ytv:S0dQIX9hkvI": {
   "first_seen": "2026-12-05T19:05:30+00:00",
