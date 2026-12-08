@@ -1146,12 +1146,33 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=5T5wWbM5jmk"
    },
+   "R-wGI07E840": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-08T12:05:23+00:00",
+    "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=R-wGI07E840"
+   },
    "q4ap8bpRZfE": {
     "channel": "C-SPAN",
     "next": "2026-12-08T12:10:32+00:00",
     "title": "Supreme Court Oral Argument on Proof-of-Citizenship Voting Requirements & Voter Roll Removals",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=q4ap8bpRZfE"
+   },
+   "q9fjd17RCbM": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-08T12:05:23+00:00",
+    "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=q9fjd17RCbM"
+   },
+   "xyleqkQQA78": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-08T12:05:23+00:00",
+    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=xyleqkQQA78"
    },
    "z6pDk_AKD-Y": {
     "channel": "Shawn Ryan Show",
@@ -19142,6 +19163,11 @@
   "source": "yt-transcripts",
   "title": "carnival conspiracy \u26f9\ud83c\udffe"
  },
+ "ytv:R-wGI07E840": {
+  "first_seen": "2026-12-08T11:55:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)"
+ },
  "ytv:R0Uwm7M06h8": {
   "first_seen": "2026-12-02T18:25:21+00:00",
   "source": "yt-transcripts",
@@ -25127,6 +25153,11 @@
   "source": "yt-transcripts",
   "title": "David Sacks: Who Risked Jail to Take Down Jensen Huang?"
  },
+ "ytv:q9fjd17RCbM": {
+  "first_seen": "2026-12-08T11:55:23+00:00",
+  "source": "yt-transcripts",
+  "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
+ },
  "ytv:qAiamrDLZZY": {
   "first_seen": "2026-11-24T17:10:29+00:00",
   "source": "yt-transcripts",
@@ -26866,6 +26897,11 @@
   "first_seen": "2026-12-03T16:20:42+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang: AI visionary, HR nightmare, and master of \u201cI don\u2019t recall\u201d #dailyshow"
+ },
+ "ytv:xyleqkQQA78": {
+  "first_seen": "2026-12-08T11:55:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Market Hang (12:30\u20131:30 p.m. ET)"
  },
  "ytv:xzjW7MZXacw": {
   "first_seen": "2026-11-30T23:05:20+00:00",
