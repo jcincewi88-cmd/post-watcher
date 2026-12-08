@@ -1148,9 +1148,9 @@
    },
    "UyrFyjc5xIQ": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-08T15:25:29+00:00",
+    "next": "2026-12-08T16:10:37+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=UyrFyjc5xIQ"
    },
    "Y_W4AyHnJNw": {
@@ -1183,16 +1183,16 @@
    },
    "kByOJAbHFqQ": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-08T15:25:40+00:00",
+    "next": "2026-12-08T15:50:37+00:00",
     "title": "TOP STORIES: AOC for Senate, Iran war latest, NASA moon base update",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=kByOJAbHFqQ"
    },
    "pjnj1pdftDU": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-08T15:30:24+00:00",
+    "next": "2026-12-08T16:50:37+00:00",
     "title": "LIVE: AG Blanche Holds Press Conference on Disrupting Cartel Operations - 12/08/26",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=pjnj1pdftDU"
    },
    "q9fjd17RCbM": {
@@ -12076,6 +12076,11 @@
   "source": "sec-press",
   "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets"
  },
+ "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets": {
+  "first_seen": "2026-12-08T15:30:37+00:00",
+  "source": "sec-press",
+  "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets"
+ },
  "https://www.sec.gov/newsroom/press-releases/2026-93-sec-publishes-updated-market-statistics-highlighting-increase-ipos-proceeds-raised": {
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "sec-press",
@@ -12120,6 +12125,11 @@
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "sec-speech",
   "title": "Statement on the Commission\u2019s Approval of a Proposed Rule Change to Permit the Listing of Binary Options Overlying Key Performance Indicators"
+ },
+ "https://www.sec.gov/newsroom/speeches-statements/atkins-120826-statement-proposed-amendments-broker-dealer-financial-responsibility-rules-applied-crypto-assets": {
+  "first_seen": "2026-12-08T15:30:37+00:00",
+  "source": "sec-speech",
+  "title": "Statement on Proposed Amendments to Broker-Dealer Financial Responsibility Rules as Applied to Crypto Assets"
  },
  "https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326": {
   "first_seen": "2026-12-03T14:50:26+00:00",
@@ -12260,6 +12270,11 @@
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "sec-speech",
   "title": "Statement on Proposing Release for Executive Compensation Disclosure Reform"
+ },
+ "https://www.sec.gov/newsroom/speeches-statements/uyeda-statement-proposed-amendments-financial-responsibility-120726-statement-proposed-amendments-financial-responsibility-rules-broker-dealers": {
+  "first_seen": "2026-12-08T15:30:37+00:00",
+  "source": "sec-speech",
+  "title": "Statement on Proposed Amendments to Financial Responsibility Rules for Broker-Dealers"
  },
  "https://www.sec.gov/newsroom/speeches-statements/uyeda-statement-small-entity-definitions-110426": {
   "first_seen": "2026-11-20T20:33:39+00:00",
