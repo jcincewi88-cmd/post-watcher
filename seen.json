@@ -1251,9 +1251,9 @@
    },
    "vJ_CDf7uB5Q": {
     "channel": "Washington Post",
-    "next": "2026-12-08T21:25:38+00:00",
+    "next": "2026-12-08T21:50:32+00:00",
     "title": "Scientists map world\u2019s largest tropical marine forest off Brazil\u2019s coast",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=vJ_CDf7uB5Q"
    },
    "xyleqkQQA78": {
@@ -15214,6 +15214,11 @@
   "first_seen": "2026-12-05T14:50:28+00:00",
   "source": "yt-transcripts",
   "title": "Fort Hood shooting survivor speaks ahead of execution"
+ },
+ "ytv:8uSjD2v-Trs": {
+  "first_seen": "2026-12-08T21:30:32+00:00",
+  "source": "yt-transcripts",
+  "title": "To control AI, two senators found common ground"
  },
  "ytv:8uXQ3h05QVc": {
   "first_seen": "2026-11-26T23:10:24+00:00",
