@@ -1148,9 +1148,9 @@
    },
    "UyrFyjc5xIQ": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-08T15:05:24+00:00",
+    "next": "2026-12-08T15:25:29+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=UyrFyjc5xIQ"
    },
    "Y_W4AyHnJNw": {
@@ -1176,9 +1176,9 @@
    },
    "gVrnxKQqTrk": {
     "channel": "Fox Business",
-    "next": "2026-12-08T15:05:27+00:00",
+    "next": "2026-12-08T15:45:29+00:00",
     "title": "WATCH LIVE: Treasury Secretary Bessent details Operation Economic Outcast",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=gVrnxKQqTrk"
    },
    "pjnj1pdftDU": {
@@ -17604,6 +17604,11 @@
   "source": "yt-transcripts",
   "title": "Army holds press conference after detonation in Iowa"
  },
+ "ytv:KJBqxfYdtqA": {
+  "first_seen": "2026-12-08T15:05:29+00:00",
+  "source": "yt-transcripts",
+  "title": "How Amanda Seyfried Pulled Off \u2018You Can See Everything\u2019"
+ },
  "ytv:KKLKY-zkYIs": {
   "first_seen": "2026-12-04T20:45:31+00:00",
   "source": "yt-transcripts",
@@ -21968,6 +21973,11 @@
   "first_seen": "2026-12-07T18:45:31+00:00",
   "source": "yt-transcripts",
   "title": "Johnny Chang - \u201cThey Wanted to Know if I Could Pull the Trigger\u201d | SRS #363"
+ },
+ "ytv:bhLIeZMmrpQ": {
+  "first_seen": "2026-12-08T15:05:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Alexandria Ocasio-Cortez declares she will run to fill Chuck Schumer's Senate seat"
  },
  "ytv:bhXSJFllbBY": {
   "first_seen": "2026-11-24T01:35:19+00:00",
