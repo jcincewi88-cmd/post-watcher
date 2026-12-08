@@ -1140,9 +1140,9 @@
   "yt_pending": {
    "96he5xogM_c": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-08T22:10:32+00:00",
+    "next": "2026-12-09T00:55:31+00:00",
     "title": "Spend a Friday of sketch rehearsals with SNL cast member Grace Reiter! Presented by @T-Mobile",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=96he5xogM_c"
    },
    "DPQzijbI2zo": {
@@ -1151,6 +1151,13 @@
     "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:00 AM ET",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=DPQzijbI2zo"
+   },
+   "EZbibiTTVX8": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-08T22:25:31+00:00",
+    "title": "Sec. Mullin & AG Blanche on Illegal Immigrants, Cartel Operations, & Drug Trafficking - 12/08/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=EZbibiTTVX8"
    },
    "H-8343bq17M": {
     "channel": "Saturday Night Live",
@@ -1182,9 +1189,9 @@
    },
    "SnXUhsVI1TU": {
     "channel": "Washington Post",
-    "next": "2026-12-08T22:15:26+00:00",
+    "next": "2026-12-08T22:35:31+00:00",
     "title": "THAT NIGHT | An Animated Documentary Short Presented by The Washington Post Freedom Desk",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=SnXUhsVI1TU"
    },
    "Y_W4AyHnJNw": {
@@ -1200,6 +1207,13 @@
     "title": "Lisa Nandy gives statement in parliament about social media ban \u2013 watch live",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=_hTDPVAqa4o"
+   },
+   "ejGG0p2n7Ks": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-08T22:25:31+00:00",
+    "title": "How All Facets of Government Contribute to Score a Historic Cartel Drug Bust - 12/08/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ejGG0p2n7Ks"
    },
    "fqP4ZtMRkbk": {
     "channel": "Guardian News",
@@ -16429,6 +16443,11 @@
   "source": "yt-transcripts",
   "title": "JENSEN IS BACK...NOW WHAT?"
  },
+ "ytv:EZbibiTTVX8": {
+  "first_seen": "2026-12-08T22:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Sec. Mullin & AG Blanche on Illegal Immigrants, Cartel Operations, & Drug Trafficking - 12/08/26"
+ },
  "ytv:EbqQXUfli-A": {
   "first_seen": "2026-12-08T15:25:28+00:00",
   "source": "yt-transcripts",
@@ -21334,6 +21353,11 @@
   "source": "yt-transcripts",
   "title": "GTA 6 Launching on Solana Next?\ud83d\ude80Yat Siu INTERVIEW"
  },
+ "ytv:Y4nVTE5TbXI": {
+  "first_seen": "2026-12-08T22:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "How China DOMINATED the Electric Car Industry"
+ },
  "ytv:Y5LQ3tCw6Hc": {
   "first_seen": "2026-12-03T21:50:24+00:00",
   "source": "yt-transcripts",
@@ -23243,6 +23267,11 @@
   "first_seen": "2026-12-08T21:45:25+00:00",
   "source": "yt-transcripts",
   "title": "AG Blanche Details the Steps Pres. Trump Has Taken to Counter Cartels' Dangerous Actions - 12/08/26"
+ },
+ "ytv:ejGG0p2n7Ks": {
+  "first_seen": "2026-12-08T22:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "How All Facets of Government Contribute to Score a Historic Cartel Drug Bust - 12/08/26"
  },
  "ytv:ejgk5qDSPZI": {
   "first_seen": "2026-11-30T18:20:36+00:00",
@@ -27768,6 +27797,11 @@
   "first_seen": "2026-12-01T17:10:36+00:00",
   "source": "yt-transcripts",
   "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
+ },
+ "ytv:y1a3_sic0tU": {
+  "first_seen": "2026-12-08T22:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Is The Bitcoin Bottom In?"
  },
  "ytv:y1ddFl5ZMSk": {
   "first_seen": "2026-12-03T23:20:24+00:00",
