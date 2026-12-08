@@ -1139,9 +1139,9 @@
   "yt_pending": {
    "96he5xogM_c": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-08T19:45:21+00:00",
+    "next": "2026-12-08T20:05:35+00:00",
     "title": "Spend a Friday of sketch rehearsals with SNL cast member Grace Reiter! Presented by @T-Mobile",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=96he5xogM_c"
    },
    "DPQzijbI2zo": {
@@ -1167,9 +1167,9 @@
    },
    "LthSbTKK_Gs": {
     "channel": "Timcast IRL",
-    "next": "2026-12-08T19:40:34+00:00",
+    "next": "2026-12-08T20:25:35+00:00",
     "title": "TONIGHT: Tina Desovich & Adam Johnson (Lectern Guy) | Timcast IRL",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=LthSbTKK_Gs"
    },
    "R-wGI07E840": {
@@ -1181,16 +1181,23 @@
    },
    "T3h0zKTW41w": {
     "channel": "Fox Business",
-    "next": "2026-12-08T19:45:21+00:00",
+    "next": "2026-12-08T20:05:35+00:00",
     "title": "WATCH LIVE: First Lady Melania Trump visits Children\u2019s National Hospital",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=T3h0zKTW41w"
+   },
+   "TngUG0obbO0": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-08T19:55:35+00:00",
+    "title": "Congressional Candidate Blake Miguez Discusses His Ongoing Runoff Election in Louisiana - 12/08/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=TngUG0obbO0"
    },
    "Y_W4AyHnJNw": {
     "channel": "Guardian News",
-    "next": "2026-12-08T19:40:47+00:00",
+    "next": "2026-12-09T01:05:35+00:00",
     "title": "Moment boat explodes after running aground in Massachusetts",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=Y_W4AyHnJNw"
    },
    "_hTDPVAqa4o": {
@@ -1209,9 +1216,9 @@
    },
    "hZMLaCmQJkE": {
     "channel": "Shawn Ryan Show",
-    "next": "2026-12-08T19:40:34+00:00",
+    "next": "2026-12-08T20:25:35+00:00",
     "title": "The Most Terrifying Thing He Saw in Prison \ud83d\ude33",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=hZMLaCmQJkE"
    },
    "kByOJAbHFqQ": {
@@ -13766,6 +13773,11 @@
   "source": "yt-transcripts",
   "title": "'DUMBEST SMART GUY': GOP lawmaker HAMMERS Huang over testimony"
  },
+ "ytv:2mBhx4aYoAY": {
+  "first_seen": "2026-12-08T19:45:35+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: AG Uthmeier Announces Arrests in Multi-Circuit Benefits Fraud Scheme - 12/08/26"
+ },
  "ytv:2n3a7iyCd3w": {
   "first_seen": "2026-11-26T06:15:22+00:00",
   "source": "yt-transcripts",
@@ -17101,6 +17113,11 @@
   "source": "yt-transcripts",
   "title": "Top retail CEO REFUSES price hikes while upgrading holiday products #shorts"
  },
+ "ytv:HPFFEYbrvJk": {
+  "first_seen": "2026-12-08T19:45:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Kennedy Center Honors move to arena after Trump closes performing arts center"
+ },
  "ytv:HPTLKx8Eh-w": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -20175,6 +20192,11 @@
   "first_seen": "2026-12-03T18:05:24+00:00",
   "source": "yt-transcripts",
   "title": "Bitcoin just broke something"
+ },
+ "ytv:TngUG0obbO0": {
+  "first_seen": "2026-12-08T19:45:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Congressional Candidate Blake Miguez Discusses His Ongoing Runoff Election in Louisiana - 12/08/26"
  },
  "ytv:ToFyQz7QgOk": {
   "first_seen": "2026-11-29T20:45:23+00:00",
@@ -23385,6 +23407,11 @@
   "first_seen": "2026-11-26T10:15:31+00:00",
   "source": "yt-transcripts",
   "title": "Gordon Chang: This is just common sense"
+ },
+ "ytv:g12maOivQEk": {
+  "first_seen": "2026-12-08T19:45:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Algorand Saving Banks?\ud83c\udfe6A.I. Threat Increases\ud83d\udea8CEO INTERVIEW"
  },
  "ytv:g1dDQJmhego": {
   "first_seen": "2026-12-05T16:15:32+00:00",
