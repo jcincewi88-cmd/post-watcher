@@ -1180,13 +1180,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=LthSbTKK_Gs"
    },
-   "R-wGI07E840": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-08T22:40:31+00:00",
-    "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=R-wGI07E840"
-   },
    "SnXUhsVI1TU": {
     "channel": "Washington Post",
     "next": "2026-12-08T23:20:30+00:00",
@@ -1242,20 +1235,6 @@
     "title": "LIVE: AG Blanche Holds Press Conference on Disrupting Cartel Operations - 12/08/26",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=pjnj1pdftDU"
-   },
-   "q9fjd17RCbM": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-08T22:40:31+00:00",
-    "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=q9fjd17RCbM"
-   },
-   "xyleqkQQA78": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-08T22:40:31+00:00",
-    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=xyleqkQQA78"
    }
   }
  },
@@ -24228,6 +24207,11 @@
   "first_seen": "2026-12-02T18:10:33+00:00",
   "source": "yt-transcripts",
   "title": "How Gov. DeSantis Has Saved Floridians 10 Billion Dollars Over His Eight Successful Years - 12/02/26"
+ },
+ "ytv:inyZ8a61FRs": {
+  "first_seen": "2026-12-08T22:45:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Did Chuck Schumer just discover the concept of \u201cretirement?\u201d #DailyShow #ChuckSchumer #JonStewart"
  },
  "ytv:ipgYd6Zyric": {
   "first_seen": "2026-11-25T01:50:23+00:00",
