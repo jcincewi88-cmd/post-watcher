@@ -1173,13 +1173,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=LthSbTKK_Gs"
    },
-   "SnXUhsVI1TU": {
-    "channel": "Washington Post",
-    "next": "2026-12-08T23:20:30+00:00",
-    "title": "THAT NIGHT | An Animated Documentary Short Presented by The Washington Post Freedom Desk",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=SnXUhsVI1TU"
-   },
    "Y_W4AyHnJNw": {
     "channel": "Guardian News",
     "next": "2026-12-09T01:05:35+00:00",
@@ -21332,6 +21325,11 @@
   "first_seen": "2026-11-30T15:40:30+00:00",
   "source": "yt-transcripts",
   "title": "No Wonder DOGE Fired them! #shorts"
+ },
+ "ytv:Xr9XDgZQLV8": {
+  "first_seen": "2026-12-08T23:20:32+00:00",
+  "source": "yt-transcripts",
+  "title": "THE RIGHT TO GAMBLE IS NOT THE RIGHT TO EXPLOIT"
  },
  "ytv:XsI2_-GCBPI": {
   "first_seen": "2026-11-28T17:10:38+00:00",
