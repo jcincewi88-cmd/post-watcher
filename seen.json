@@ -1174,13 +1174,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=PQdtpVnKq6g"
    },
-   "SBDRI_fRjyo": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-08T00:54:58+00:00",
-    "title": "Weekend Update ft. Mikey Day and Marcello Hern\u00e1ndez - SNL",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=SBDRI_fRjyo"
-   },
    "UpR4i8y0IIo": {
     "channel": "Yahoo Finance",
     "next": "2026-12-08T04:05:32+00:00",
@@ -1204,9 +1197,9 @@
    },
    "d01NwTiySyc": {
     "channel": "Washington Post",
-    "next": "2026-12-08T00:50:29+00:00",
+    "next": "2026-12-08T02:15:22+00:00",
     "title": "Man arrested for assault after video released of him hitting 1-year-old girl at a mall",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=d01NwTiySyc"
    },
    "hPFt4Ur-H_A": {
@@ -1236,13 +1229,6 @@
     "title": "Words can't describe",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=mBLUmwj3jlk"
-   },
-   "mZgzXcHN85Y": {
-    "channel": "C-SPAN",
-    "next": "2026-12-08T00:50:29+00:00",
-    "title": "Washington Today (12/7/26): Congress Faces Government Funding Deadline; Schumer Retirement Fallout",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=mZgzXcHN85Y"
    },
    "zHmsMvuVXBg": {
     "channel": "Yahoo Finance",
@@ -19402,6 +19388,11 @@
   "first_seen": "2026-11-24T22:50:25+00:00",
   "source": "yt-transcripts",
   "title": "Crypto Reckoning\ud83d\udcc9Coinbase INTERVIEW Kara Calvert\ud83d\udea8"
+ },
+ "ytv:SCu0tqKqshQ": {
+  "first_seen": "2026-12-08T00:55:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Iran\u2019s Foreign Minister on Assassination Threats"
  },
  "ytv:SD6yKHp_-n8": {
   "first_seen": "2026-11-26T13:40:35+00:00",
