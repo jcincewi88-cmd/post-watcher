@@ -1141,9 +1141,9 @@
    },
    "4-R_FQrLTXI": {
     "channel": "C-SPAN",
-    "next": "2026-12-08T02:40:37+00:00",
+    "next": "2026-12-08T04:00:38+00:00",
     "title": "Rep. Nancy Pelosi (D-CA) Farewell Address",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=4-R_FQrLTXI"
    },
    "6jGWQPYwF5U": {
@@ -1232,9 +1232,9 @@
    },
    "q4ap8bpRZfE": {
     "channel": "C-SPAN",
-    "next": "2026-12-08T02:40:37+00:00",
+    "next": "2026-12-08T04:00:38+00:00",
     "title": "Supreme Court Oral Argument on Proof-of-Citizenship Voting Requirements & Voter Roll Removals",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=q4ap8bpRZfE"
    }
   }
@@ -25693,6 +25693,11 @@
   "first_seen": "2026-12-03T18:20:38+00:00",
   "source": "yt-transcripts",
   "title": "\u2018I\u2019m a preacher, but your sins are not why we\u2019re here\u2019: Warnock says Huang shouldn\u2019t be Nvidia CEO"
+ },
+ "ytv:sfS6KdZaHDk": {
+  "first_seen": "2026-12-08T02:40:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Cleveland Guardians pitchers convicted in gambling conspiracy"
  },
  "ytv:si9ZF3OdWEo": {
   "first_seen": "2026-12-01T18:15:33+00:00",
