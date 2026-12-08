@@ -1132,13 +1132,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "-xzOu3_0fZk": {
-    "channel": "Washington Post",
-    "next": "2026-12-08T07:55:25+00:00",
-    "title": "Two runners stop to help marathoner who collapsed near finish line",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=-xzOu3_0fZk"
-   },
    "4-R_FQrLTXI": {
     "channel": "C-SPAN",
     "next": "2026-12-08T12:10:32+00:00",
@@ -26435,6 +26428,11 @@
   "first_seen": "2026-12-04T16:50:28+00:00",
   "source": "yt-transcripts",
   "title": "Elko New Market police chief killed in Minneapolis after confronting car burglar"
+ },
+ "ytv:wEIHGGYTYs4": {
+  "first_seen": "2026-12-08T08:00:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Are your finances ready for a cyber attack? | FT #shorts"
  },
  "ytv:wERaU2Nu2oU": {
   "first_seen": "2026-12-08T02:20:28+00:00",
