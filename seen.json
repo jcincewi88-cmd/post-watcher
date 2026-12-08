@@ -1189,9 +1189,9 @@
    },
    "SnXUhsVI1TU": {
     "channel": "Washington Post",
-    "next": "2026-12-08T22:35:31+00:00",
+    "next": "2026-12-08T23:20:30+00:00",
     "title": "THAT NIGHT | An Animated Documentary Short Presented by The Washington Post Freedom Desk",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=SnXUhsVI1TU"
    },
    "Y_W4AyHnJNw": {
@@ -17173,6 +17173,11 @@
   "first_seen": "2026-12-01T13:05:28+00:00",
   "source": "yt-transcripts",
   "title": "Why a Perfectly Correct Smart Contract Can Still Process Stolen Crypto"
+ },
+ "ytv:HHeKcI2p9aY": {
+  "first_seen": "2026-12-08T22:40:30+00:00",
+  "source": "yt-transcripts",
+  "title": "DHS Secretary Mullin announces progress of Operation Hydra"
  },
  "ytv:HIAOCB3TK-Q": {
   "first_seen": "2026-12-07T19:45:27+00:00",
