@@ -1139,6 +1139,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=4-R_FQrLTXI"
    },
+   "5T5wWbM5jmk": {
+    "channel": "Guardian News",
+    "next": "2026-12-08T11:00:32+00:00",
+    "title": "Volodymyr Zelenskyy speaks at press conference in Helsinki \u2013 watch live",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=5T5wWbM5jmk"
+   },
    "q4ap8bpRZfE": {
     "channel": "C-SPAN",
     "next": "2026-12-08T12:10:32+00:00",
@@ -14149,6 +14156,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Jensen is BACK: Trump Enshrines TOO BIG TO FAIL"
+ },
+ "ytv:5T5wWbM5jmk": {
+  "first_seen": "2026-12-08T10:50:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Volodymyr Zelenskyy speaks at press conference in Helsinki \u2013 watch live"
  },
  "ytv:5TiHlIF3ySY": {
   "first_seen": "2026-12-02T15:40:42+00:00",
