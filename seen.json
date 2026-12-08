@@ -1167,9 +1167,9 @@
    },
    "JDzcXotGBQs": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-08T21:15:26+00:00",
+    "next": "2026-12-08T21:35:38+00:00",
     "title": "Matt Kane Joins Matthew Alvarez for an Exclusive RSBN Interview - 12/08/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=JDzcXotGBQs"
    },
    "LthSbTKK_Gs": {
@@ -1255,6 +1255,13 @@
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=q9fjd17RCbM"
+   },
+   "vJ_CDf7uB5Q": {
+    "channel": "Washington Post",
+    "next": "2026-12-08T21:25:38+00:00",
+    "title": "Scientists map world\u2019s largest tropical marine forest off Brazil\u2019s coast",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=vJ_CDf7uB5Q"
    },
    "xyleqkQQA78": {
     "channel": "Yahoo Finance",
@@ -14765,6 +14772,11 @@
   "source": "yt-transcripts",
   "title": "Daniel Kokotajlo Reveals Who Is The Most DANGEROUS Person In AI"
  },
+ "ytv:7GMoZBshBno": {
+  "first_seen": "2026-12-08T21:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "How are investors playing AI regulation?"
+ },
  "ytv:7HN0go_CWQA": {
   "first_seen": "2026-12-06T18:10:44+00:00",
   "source": "yt-transcripts",
@@ -17244,6 +17256,11 @@
   "first_seen": "2026-12-02T05:35:28+00:00",
   "source": "yt-transcripts",
   "title": "\u2018PREPOSTEROUS AND DESTRUCTIVE\u2019: Steve Forbes slams potential Fed rate hike"
+ },
+ "ytv:H_0uaXX1ceY": {
+  "first_seen": "2026-12-08T21:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "You're a better parent when you say no to what you can't afford"
  },
  "ytv:H_12X81TfDQ": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -20099,6 +20116,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Democratic governors\u2019 2028 picks"
+ },
+ "ytv:SzRA7tHuqI0": {
+  "first_seen": "2026-12-08T21:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "At P. Terry's, the employees will eventually own everything"
  },
  "ytv:T0z0qF6J4uA": {
   "first_seen": "2026-12-01T03:15:37+00:00",
@@ -24345,6 +24367,11 @@
   "source": "yt-transcripts",
   "title": "\u201cWe Shat the Bed.\u201d Nick Offerman Is Angry at His Generation"
  },
+ "ytv:jodgw2yVpI4": {
+  "first_seen": "2026-12-08T21:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "White House Comms Director Steven Cheung resigns"
+ },
  "ytv:jpReQZjiIXU": {
   "first_seen": "2026-11-27T14:15:33+00:00",
   "source": "yt-transcripts",
@@ -24934,6 +24961,11 @@
   "first_seen": "2026-11-30T17:25:28+00:00",
   "source": "yt-transcripts",
   "title": "Hilarious concept"
+ },
+ "ytv:lzKD39bfPrY": {
+  "first_seen": "2026-12-08T21:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Protesters across U.S. Virgin Islands demand ongoing blackouts be addressed"
  },
  "ytv:m-0tDxvHyZQ": {
   "first_seen": "2026-12-07T17:05:31+00:00",
@@ -27044,6 +27076,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Elliot Page is their runner up"
+ },
+ "ytv:vJ_CDf7uB5Q": {
+  "first_seen": "2026-12-08T21:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Scientists map world\u2019s largest tropical marine forest off Brazil\u2019s coast"
  },
  "ytv:vLb-zqTxSiI": {
   "first_seen": "2026-11-26T21:10:45+00:00",
