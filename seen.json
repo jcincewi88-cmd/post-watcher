@@ -1144,6 +1144,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=DPQzijbI2zo"
    },
+   "H-8343bq17M": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-08T19:10:33+00:00",
+    "title": "jacob knows a lot about hanukkah",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=H-8343bq17M"
+   },
    "HdUaEyzwZtQ": {
     "channel": "Guardian News",
     "next": "2026-12-08T21:05:26+00:00",
@@ -1188,9 +1195,9 @@
    },
    "nIfg0JPcNqA": {
     "channel": "Business Insider",
-    "next": "2026-12-08T18:55:47+00:00",
+    "next": "2026-12-08T19:20:33+00:00",
     "title": "How Porsche's $2 Billion Factory Paints 600 Cars A Day | AI In Action",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=nIfg0JPcNqA"
    },
    "pjnj1pdftDU": {
@@ -11366,6 +11373,11 @@
   "source": "anthropic",
   "title": "Natural language autoencoders"
  },
+ "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data": {
+  "first_seen": "2026-12-08T19:00:33+00:00",
+  "source": "anthropic",
+  "title": "Using Claude to find a new dwarf planet candidate in public telescope data"
+ },
  "https://www.anthropic.com/research/next-generation-constitutional-classifiers": {
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "anthropic",
@@ -16871,6 +16883,11 @@
   "source": "yt-transcripts",
   "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
  },
+ "ytv:H-8343bq17M": {
+  "first_seen": "2026-12-08T19:00:33+00:00",
+  "source": "yt-transcripts",
+  "title": "jacob knows a lot about hanukkah"
+ },
  "ytv:H-F8LB2ABUw": {
   "first_seen": "2026-12-07T23:15:47+00:00",
   "source": "yt-transcripts",
@@ -18120,6 +18137,11 @@
   "first_seen": "2026-12-02T17:10:38+00:00",
   "source": "yt-transcripts",
   "title": "Trump PRAISES Schumer As Van Hollen BENDS THE KNEE"
+ },
+ "ytv:LiJ6_jvJk7Y": {
+  "first_seen": "2026-12-08T19:00:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Michael Waltz nails President Trump's America First agenda every time"
  },
  "ytv:LiYZSVSopMM": {
   "first_seen": "2026-12-08T14:50:24+00:00",
