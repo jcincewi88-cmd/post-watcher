@@ -1186,6 +1186,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=kByOJAbHFqQ"
    },
+   "nIfg0JPcNqA": {
+    "channel": "Business Insider",
+    "next": "2026-12-08T18:55:47+00:00",
+    "title": "How Porsche's $2 Billion Factory Paints 600 Cars A Day | AI In Action",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=nIfg0JPcNqA"
+   },
    "pjnj1pdftDU": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-08T19:35:23+00:00",
@@ -19029,6 +19036,11 @@
   "source": "yt-transcripts",
   "title": "I think plus-ones are silly. Should we let our wedding guests have them?"
  },
+ "ytv:PSawKTXrZ2Y": {
+  "first_seen": "2026-12-08T18:45:47+00:00",
+  "source": "yt-transcripts",
+  "title": "\"They Were Scamming on the SPAM\" AG Uthmeier Announces Arrests in EBT Fraud Across Florida - 12/8/26"
+ },
  "ytv:PTsweOcSGRM": {
   "first_seen": "2026-11-26T11:05:22+00:00",
   "source": "yt-transcripts",
@@ -24928,6 +24940,11 @@
   "first_seen": "2026-12-04T14:25:36+00:00",
   "source": "yt-transcripts",
   "title": "Not Every Illegal Immigrant Is a CRIMINAL"
+ },
+ "ytv:nIfg0JPcNqA": {
+  "first_seen": "2026-12-08T18:45:47+00:00",
+  "source": "yt-transcripts",
+  "title": "How Porsche's $2 Billion Factory Paints 600 Cars A Day | AI In Action"
  },
  "ytv:nKSsFZrrPYU": {
   "first_seen": "2026-11-28T22:30:28+00:00",
