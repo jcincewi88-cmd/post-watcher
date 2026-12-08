@@ -1134,17 +1134,10 @@
   "yt_pending": {
    "1j9ES0rJuzE": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-08T14:10:27+00:00",
+    "next": "2026-12-08T14:50:27+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=1j9ES0rJuzE"
-   },
-   "2A5qjOTTrfQ": {
-    "channel": "Breaking Points",
-    "next": "2026-12-08T14:05:28+00:00",
-    "title": "BREAKING: AOC RUNS FOR NY SENATE, 2028 LEFT LANE WIDE OPEN",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=2A5qjOTTrfQ"
    },
    "R-wGI07E840": {
     "channel": "Yahoo Finance",
@@ -1155,9 +1148,9 @@
    },
    "_hTDPVAqa4o": {
     "channel": "Guardian News",
-    "next": "2026-12-08T14:05:28+00:00",
+    "next": "2026-12-08T14:20:27+00:00",
     "title": "Lisa Nandy gives statement in parliament about social media ban \u2013 watch live",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=_hTDPVAqa4o"
    },
    "q9fjd17RCbM": {
