@@ -1141,10 +1141,17 @@
    },
    "HdUaEyzwZtQ": {
     "channel": "Guardian News",
-    "next": "2026-12-08T15:50:24+00:00",
+    "next": "2026-12-08T16:10:40+00:00",
     "title": "First far-right politician elected as German state premier since Nazi era",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=HdUaEyzwZtQ"
+   },
+   "PHPguChcNdQ": {
+    "channel": "C-SPAN",
+    "next": "2026-12-08T16:00:40+00:00",
+    "title": "Treasury Secretary Scott Bessent: \"We have proven to the world that it can live without Iranian oil\"",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=PHPguChcNdQ"
    },
    "R-wGI07E840": {
     "channel": "Yahoo Finance",
@@ -1190,9 +1197,9 @@
    },
    "kByOJAbHFqQ": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-08T15:50:37+00:00",
+    "next": "2026-12-08T16:30:40+00:00",
     "title": "TOP STORIES: AOC for Senate, Iran war latest, NASA moon base update",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=kByOJAbHFqQ"
    },
    "pjnj1pdftDU": {
@@ -18923,6 +18930,11 @@
   "source": "yt-transcripts",
   "title": "Bill Gates: Epstein friendship was \u201ca huge mistake\u201d | The Economist"
  },
+ "ytv:PHPguChcNdQ": {
+  "first_seen": "2026-12-08T15:50:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Treasury Secretary Scott Bessent: \"We have proven to the world that it can live without Iranian oil\""
+ },
  "ytv:PJiTAvZdAXs": {
   "first_seen": "2026-11-23T23:40:25+00:00",
   "source": "yt-transcripts",
@@ -22847,6 +22859,11 @@
   "first_seen": "2026-12-02T19:35:30+00:00",
   "source": "yt-transcripts",
   "title": "'COMPLETE MORON': Khanna DENIES trading, his filings tell a VERY DIFFERENT story"
+ },
+ "ytv:ex-zpCly9oc": {
+  "first_seen": "2026-12-08T15:50:40+00:00",
+  "source": "yt-transcripts",
+  "title": "ECONOMIC CRISIS: Iran's currency PLUNGES to record low"
  },
  "ytv:exOIsy7WUiY": {
   "first_seen": "2026-11-24T01:35:19+00:00",
