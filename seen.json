@@ -1139,9 +1139,9 @@
   "yt_pending": {
    "DPQzijbI2zo": {
     "channel": "VirtualBacon",
-    "next": "2026-12-08T19:05:26+00:00",
+    "next": "2026-12-08T20:25:29+00:00",
     "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=DPQzijbI2zo"
    },
    "H-8343bq17M": {
@@ -27392,6 +27392,11 @@
   "first_seen": "2026-12-03T16:20:42+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang: AI visionary, HR nightmare, and master of \u201cI don\u2019t recall\u201d #dailyshow"
+ },
+ "ytv:xxr745SOZoc": {
+  "first_seen": "2026-12-08T19:05:29+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cWe Have Sharia Law GHETTOS!\u201d Why 'Far-Right' Nationalists Are Winning in Europe | With Owen Jones"
  },
  "ytv:xyleqkQQA78": {
   "first_seen": "2026-12-08T11:55:23+00:00",
