@@ -1139,6 +1139,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=R-wGI07E840"
    },
+   "YFhbG_SGHoM": {
+    "channel": "Bankless",
+    "next": "2026-12-08T13:20:24+00:00",
+    "title": "Bitcoin Competes With AI. Pearl Is Betting on It.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=YFhbG_SGHoM"
+   },
    "q9fjd17RCbM": {
     "channel": "Yahoo Finance",
     "next": "2026-12-08T13:10:36+00:00",
@@ -20786,6 +20793,11 @@
   "first_seen": "2026-11-29T16:05:27+00:00",
   "source": "yt-transcripts",
   "title": "If RFK Jr. wasn\u2019t behind a podium, he\u2019d get arrested by airport security @RonnyChieng"
+ },
+ "ytv:YFhbG_SGHoM": {
+  "first_seen": "2026-12-08T13:10:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin Competes With AI. Pearl Is Betting on It."
  },
  "ytv:YGMLlWA97MM": {
   "first_seen": "2026-11-28T16:05:24+00:00",
