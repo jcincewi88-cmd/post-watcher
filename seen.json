@@ -1186,13 +1186,6 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=T3h0zKTW41w"
    },
-   "TngUG0obbO0": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-08T19:55:35+00:00",
-    "title": "Congressional Candidate Blake Miguez Discusses His Ongoing Runoff Election in Louisiana - 12/08/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=TngUG0obbO0"
-   },
    "Y_W4AyHnJNw": {
     "channel": "Guardian News",
     "next": "2026-12-09T01:05:35+00:00",
@@ -15812,6 +15805,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Why Tech Workers Are Flocking To NYC"
+ },
+ "ytv:C8IT6eGCrbM": {
+  "first_seen": "2026-12-08T19:55:54+00:00",
+  "source": "yt-transcripts",
+  "title": "Ryan BLASTS Fetterman for Touting Iranian FOOD SHORTAGES as SUCCESS"
  },
  "ytv:CEESyTZ5OhY": {
   "first_seen": "2026-12-01T14:15:22+00:00",
