@@ -1172,13 +1172,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=fqP4ZtMRkbk"
    },
-   "gVrnxKQqTrk": {
-    "channel": "Fox Business",
-    "next": "2026-12-08T17:05:39+00:00",
-    "title": "WATCH LIVE: Treasury Secretary Bessent details Operation Economic Outcast",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=gVrnxKQqTrk"
-   },
    "kByOJAbHFqQ": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-08T17:55:28+00:00",
@@ -12124,6 +12117,11 @@
   "source": "sec-press",
   "title": "Press Release Archive"
  },
+ "https://www.sec.gov/newsroom/speeches-statements/abero-remarks-blockchain-association-120826": {
+  "first_seen": "2026-12-08T17:10:24+00:00",
+  "source": "sec-speech",
+  "title": "What Changes When Lending Moves Onchain?"
+ },
  "https://www.sec.gov/newsroom/speeches-statements/atkins-101326-statement-commissions-approval-proposed-rule-change-permit-listing-binary-options-overlying-key": {
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "sec-speech",
@@ -15349,6 +15347,11 @@
   "source": "yt-transcripts",
   "title": "who had one?"
  },
+ "ytv:Aa1agWTpbBk": {
+  "first_seen": "2026-12-08T17:10:24+00:00",
+  "source": "yt-transcripts",
+  "title": "This 19-year-old started his business in his parents' basement"
+ },
  "ytv:Abn7Y2z9HvA": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -17428,6 +17431,11 @@
   "first_seen": "2026-11-24T05:05:33+00:00",
   "source": "yt-transcripts",
   "title": "President Trump claims he convinced Nvidia to bring back Jensen Huang"
+ },
+ "ytv:JD2y-fzF_mA": {
+  "first_seen": "2026-12-08T17:10:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Ryan Grim REVEALS Dem Plot To CAVE On Iran War Funding"
  },
  "ytv:JD6PUhMCwZk": {
   "first_seen": "2026-11-30T21:15:39+00:00",
