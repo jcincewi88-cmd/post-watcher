@@ -1054,6 +1054,11 @@
   "source": "crec",
   "title": "Congressional Record for Dec 4, 2026"
  },
+ "CREC-2026-12-07": {
+  "first_seen": "2026-12-08T16:35:28+00:00",
+  "source": "crec",
+  "title": "Congressional Record for Dec 7, 2026"
+ },
  "__meta__": {
   "seeded": [
    "anthropic",
@@ -1176,9 +1181,9 @@
    },
    "kByOJAbHFqQ": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-08T16:30:40+00:00",
+    "next": "2026-12-08T17:55:28+00:00",
     "title": "TOP STORIES: AOC for Senate, Iran war latest, NASA moon base update",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=kByOJAbHFqQ"
    },
    "pjnj1pdftDU": {
