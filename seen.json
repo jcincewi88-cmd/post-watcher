@@ -1154,9 +1154,9 @@
    },
    "H-8343bq17M": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-08T21:35:48+00:00",
+    "next": "2026-12-09T00:20:25+00:00",
     "title": "jacob knows a lot about hanukkah",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=H-8343bq17M"
    },
    "HdUaEyzwZtQ": {
@@ -19631,6 +19631,11 @@
   "first_seen": "2026-12-02T18:25:21+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang's message on AI at GTC: \"Always safety and security first.\""
+ },
+ "ytv:R3zYUanIbeI": {
+  "first_seen": "2026-12-08T21:40:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Lululemon is reportedly exiting the footwear business"
  },
  "ytv:R4QttzkeNoc": {
   "first_seen": "2026-12-06T20:35:25+00:00",
