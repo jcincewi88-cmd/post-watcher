@@ -1137,6 +1137,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "96he5xogM_c": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-08T19:45:21+00:00",
+    "title": "Spend a Friday of sketch rehearsals with SNL cast member Grace Reiter! Presented by @T-Mobile",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=96he5xogM_c"
+   },
    "DPQzijbI2zo": {
     "channel": "VirtualBacon",
     "next": "2026-12-08T20:25:29+00:00",
@@ -1146,9 +1153,9 @@
    },
    "H-8343bq17M": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-08T19:30:34+00:00",
+    "next": "2026-12-08T20:15:21+00:00",
     "title": "jacob knows a lot about hanukkah",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=H-8343bq17M"
    },
    "HdUaEyzwZtQ": {
@@ -1171,6 +1178,13 @@
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=R-wGI07E840"
+   },
+   "T3h0zKTW41w": {
+    "channel": "Fox Business",
+    "next": "2026-12-08T19:45:21+00:00",
+    "title": "WATCH LIVE: First Lady Melania Trump visits Children\u2019s National Hospital",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=T3h0zKTW41w"
    },
    "Y_W4AyHnJNw": {
     "channel": "Guardian News",
@@ -13322,6 +13336,11 @@
   "source": "yt-transcripts",
   "title": "NBC pulled this ad off the air. Here's the story of the little girl shown at the end."
  },
+ "ytv:1Edxsl2feDk": {
+  "first_seen": "2026-12-08T19:35:21+00:00",
+  "source": "yt-transcripts",
+  "title": "Gen Jack Keane: Here's what I think will REALLY happen"
+ },
  "ytv:1FKSiQ8s4bY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -14106,6 +14125,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "The Original Avengers Were Native American \ud83e\udd2f"
+ },
+ "ytv:4RFcrOpyLUY": {
+  "first_seen": "2026-12-08T19:35:21+00:00",
+  "source": "yt-transcripts",
+  "title": "Why I Want to Short Pepe"
  },
  "ytv:4Re8sZaFwoE": {
   "first_seen": "2026-12-07T21:05:27+00:00",
@@ -15181,6 +15205,11 @@
   "first_seen": "2026-11-24T17:55:24+00:00",
   "source": "yt-transcripts",
   "title": "Trump officials lay out explosive detonation plan"
+ },
+ "ytv:96he5xogM_c": {
+  "first_seen": "2026-12-08T19:35:21+00:00",
+  "source": "yt-transcripts",
+  "title": "Spend a Friday of sketch rehearsals with SNL cast member Grace Reiter! Presented by @T-Mobile"
  },
  "ytv:97EIKJ0L80o": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -19976,6 +20005,11 @@
   "first_seen": "2026-12-05T17:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Fort Hood officials provide briefing ahead of execution by firing squad"
+ },
+ "ytv:T3h0zKTW41w": {
+  "first_seen": "2026-12-08T19:35:21+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: First Lady Melania Trump visits Children\u2019s National Hospital"
  },
  "ytv:T4ufamhjYRo": {
   "first_seen": "2026-11-24T13:20:33+00:00",
