@@ -1139,12 +1139,26 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=1j9ES0rJuzE"
    },
+   "2A5qjOTTrfQ": {
+    "channel": "Breaking Points",
+    "next": "2026-12-08T14:05:28+00:00",
+    "title": "BREAKING: AOC RUNS FOR NY SENATE, 2028 LEFT LANE WIDE OPEN",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=2A5qjOTTrfQ"
+   },
    "R-wGI07E840": {
     "channel": "Yahoo Finance",
     "next": "2026-12-08T14:35:38+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=R-wGI07E840"
+   },
+   "_hTDPVAqa4o": {
+    "channel": "Guardian News",
+    "next": "2026-12-08T14:05:28+00:00",
+    "title": "Lisa Nandy gives statement in parliament about social media ban \u2013 watch live",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=_hTDPVAqa4o"
    },
    "q9fjd17RCbM": {
     "channel": "Yahoo Finance",
@@ -13472,6 +13486,11 @@
   "source": "yt-transcripts",
   "title": "Van Hollen: \"We've already changed business as usual\""
  },
+ "ytv:2A5qjOTTrfQ": {
+  "first_seen": "2026-12-08T14:05:28+00:00",
+  "source": "yt-transcripts",
+  "title": "BREAKING: AOC RUNS FOR NY SENATE, 2028 LEFT LANE WIDE OPEN"
+ },
  "ytv:2Au7Hh3YtJQ": {
   "first_seen": "2026-11-24T06:10:32+00:00",
   "source": "yt-transcripts",
@@ -21491,6 +21510,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "FULL EVENT: U.S. Army Holds Press Conference on Controversial Ammunition Plant Demolition - 11/24/26"
+ },
+ "ytv:_hTDPVAqa4o": {
+  "first_seen": "2026-12-08T14:05:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Lisa Nandy gives statement in parliament about social media ban \u2013 watch live"
  },
  "ytv:_hef8xdsZAE": {
   "first_seen": "2026-12-03T07:30:44+00:00",
