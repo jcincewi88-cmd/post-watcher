@@ -1132,18 +1132,11 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "1j9ES0rJuzE": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-08T16:15:24+00:00",
-    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=1j9ES0rJuzE"
-   },
    "HdUaEyzwZtQ": {
     "channel": "Guardian News",
-    "next": "2026-12-08T16:10:40+00:00",
+    "next": "2026-12-08T16:55:32+00:00",
     "title": "First far-right politician elected as German state premier since Nazi era",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=HdUaEyzwZtQ"
    },
    "PHPguChcNdQ": {
@@ -1159,13 +1152,6 @@
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=R-wGI07E840"
-   },
-   "UyrFyjc5xIQ": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-08T16:10:37+00:00",
-    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=UyrFyjc5xIQ"
    },
    "Y_W4AyHnJNw": {
     "channel": "Guardian News",
@@ -22154,6 +22140,11 @@
   "first_seen": "2026-11-24T14:35:34+00:00",
   "source": "yt-transcripts",
   "title": "Trump \"placed Nvidia's share price above all other concerns,\" lawmaker says of Huang's return"
+ },
+ "ytv:c9SgigRXtwg": {
+  "first_seen": "2026-12-08T16:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "These senators should\u2019ve cut Jensen Huang some slack. It\u2019s only like his 30th year at the company!"
  },
  "ytv:c9iBoul2PtE": {
   "first_seen": "2026-11-23T22:30:30+00:00",
