@@ -1139,6 +1139,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=-xzOu3_0fZk"
    },
+   "6jGWQPYwF5U": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-08T01:15:24+00:00",
+    "title": "State Department HACKED, Elon Says LETS GO MONARCHY",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=6jGWQPYwF5U"
+   },
    "Gav0q_wD_8c": {
     "channel": "Guardian News",
     "next": "2026-12-08T03:35:29+00:00",
@@ -1190,9 +1197,9 @@
    },
    "XxTvJbD2w8Y": {
     "channel": "Business Insider",
-    "next": "2026-12-08T01:00:41+00:00",
+    "next": "2026-12-08T06:25:24+00:00",
     "title": "The Giant AI Data Centers Reshaping America's Energy Map | View From Above",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=XxTvJbD2w8Y"
    },
    "d01NwTiySyc": {
@@ -14493,6 +14500,11 @@
   "first_seen": "2026-12-02T04:20:30+00:00",
   "source": "yt-transcripts",
   "title": "The MOST INSANE Phone Call a Landowner Ever Got \ud83d\ude02"
+ },
+ "ytv:6jGWQPYwF5U": {
+  "first_seen": "2026-12-08T01:05:24+00:00",
+  "source": "yt-transcripts",
+  "title": "State Department HACKED, Elon Says LETS GO MONARCHY"
  },
  "ytv:6q6ca41xMfY": {
   "first_seen": "2026-12-02T23:40:30+00:00",
