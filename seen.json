@@ -1144,13 +1144,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=HdUaEyzwZtQ"
    },
-   "P9GHKN5Lx5Q": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-08T17:25:37+00:00",
-    "title": "FULL EVENT: President Trump & First Lady Speak to Press at Trump Kennedy Center Honors - 12/07/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=P9GHKN5Lx5Q"
-   },
    "R-wGI07E840": {
     "channel": "Yahoo Finance",
     "next": "2026-12-08T22:40:31+00:00",
@@ -1174,9 +1167,9 @@
    },
    "fqP4ZtMRkbk": {
     "channel": "Guardian News",
-    "next": "2026-12-08T17:30:31+00:00",
+    "next": "2026-12-08T20:10:49+00:00",
     "title": "Incredible moment nine trapped bison rescued from swamp in Poland",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=fqP4ZtMRkbk"
    },
    "kByOJAbHFqQ": {
@@ -20118,6 +20111,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Army DEFIES COURT: WILL EXPLODE TOXIC LEAD In Iowa"
+ },
+ "ytv:UEl2hkAa538": {
+  "first_seen": "2026-12-08T17:30:49+00:00",
+  "source": "yt-transcripts",
+  "title": "THE UNKNOWN: Gingrich raises CRITICAL question about Mamdani"
  },
  "ytv:UF7KT_ejO_8": {
   "first_seen": "2026-12-07T17:25:23+00:00",
