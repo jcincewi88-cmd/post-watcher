@@ -1160,6 +1160,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=_hTDPVAqa4o"
    },
+   "gVrnxKQqTrk": {
+    "channel": "Fox Business",
+    "next": "2026-12-08T14:45:24+00:00",
+    "title": "WATCH LIVE: Treasury Secretary Bessent details Operation Economic Outcast",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=gVrnxKQqTrk"
+   },
    "pjnj1pdftDU": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-08T14:45:34+00:00",
@@ -13698,6 +13705,11 @@
   "source": "yt-transcripts",
   "title": "SKIMS is relaunching it's advent calendar. \ud83d\uddd3\ufe0f"
  },
+ "ytv:31rV6dgJH1g": {
+  "first_seen": "2026-12-08T14:35:24+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump and the First Lady Attend the 49th Annual Trump Kennedy Center Honors"
+ },
  "ytv:320ubxcXdh4": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -23097,6 +23109,11 @@
   "first_seen": "2026-12-02T17:05:29+00:00",
   "source": "yt-transcripts",
   "title": "AI Could Break Crypto Before Quantum Does"
+ },
+ "ytv:gVrnxKQqTrk": {
+  "first_seen": "2026-12-08T14:35:24+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: Treasury Secretary Bessent details Operation Economic Outcast"
  },
  "ytv:gYQt82qVU6o": {
   "first_seen": "2026-11-23T22:30:30+00:00",
