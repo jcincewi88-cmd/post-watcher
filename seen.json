@@ -1160,6 +1160,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=_hTDPVAqa4o"
    },
+   "fqP4ZtMRkbk": {
+    "channel": "Guardian News",
+    "next": "2026-12-08T15:00:24+00:00",
+    "title": "Incredible moment nine trapped bison rescued from swamp in Poland",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=fqP4ZtMRkbk"
+   },
    "gVrnxKQqTrk": {
     "channel": "Fox Business",
     "next": "2026-12-08T15:05:27+00:00",
@@ -1169,9 +1176,9 @@
    },
    "pjnj1pdftDU": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-08T14:45:34+00:00",
+    "next": "2026-12-08T15:30:24+00:00",
     "title": "LIVE: AG Blanche Holds Press Conference on Disrupting Cartel Operations - 12/08/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=pjnj1pdftDU"
    },
    "q9fjd17RCbM": {
@@ -17955,6 +17962,11 @@
   "source": "yt-transcripts",
   "title": "Trump PRAISES Schumer As Van Hollen BENDS THE KNEE"
  },
+ "ytv:LiYZSVSopMM": {
+  "first_seen": "2026-12-08T14:50:24+00:00",
+  "source": "yt-transcripts",
+  "title": "i get it \ud83d\ude34"
+ },
  "ytv:Ljl6WNVGwzg": {
   "first_seen": "2026-12-06T16:40:49+00:00",
   "source": "yt-transcripts",
@@ -22964,6 +22976,11 @@
   "first_seen": "2026-12-06T21:20:34+00:00",
   "source": "yt-transcripts",
   "title": "The Punishment for Losing to a Navy SEAL \ud83d\ude02"
+ },
+ "ytv:fqP4ZtMRkbk": {
+  "first_seen": "2026-12-08T14:50:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Incredible moment nine trapped bison rescued from swamp in Poland"
  },
  "ytv:fqaCfWzhg40": {
   "first_seen": "2026-11-30T21:05:25+00:00",
