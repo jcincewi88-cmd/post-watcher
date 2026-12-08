@@ -1132,13 +1132,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "-EvR0V2Eyos": {
-    "channel": "Fox Business",
-    "next": "2026-12-08T00:20:55+00:00",
-    "title": "WATCH LIVE: JD Vance holds anti-fraud press conference",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=-EvR0V2Eyos"
-   },
    "-xzOu3_0fZk": {
     "channel": "Washington Post",
     "next": "2026-12-08T02:35:24+00:00",
@@ -1195,18 +1188,11 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=UpR4i8y0IIo"
    },
-   "WFsfh1M02W8": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-08T00:20:55+00:00",
-    "title": "President Trump Returns to JBA Following Successful West Coast Trip - 12/05/26",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=WFsfh1M02W8"
-   },
    "XjAvEc-zsdo": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-08T00:20:29+00:00",
+    "next": "2026-12-08T05:45:27+00:00",
     "title": "really great work here",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=XjAvEc-zsdo"
    },
    "XxTvJbD2w8Y": {
@@ -23157,6 +23143,11 @@
   "source": "yt-transcripts",
   "title": "He just needed some time off to play gta6"
  },
+ "ytv:h_e6UWzEFYM": {
+  "first_seen": "2026-12-08T00:25:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Who Is Gadi Eisenkot?"
+ },
  "ytv:hepQZlJv3GA": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -24121,6 +24112,11 @@
   "first_seen": "2026-12-06T05:35:29+00:00",
   "source": "yt-transcripts",
   "title": "Amanda Seyfried Monologue - SNL"
+ },
+ "ytv:lc_xxZAf9Xw": {
+  "first_seen": "2026-12-08T00:25:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Why was the merger between Tesla and SpaceX called off? | FT #shorts"
  },
  "ytv:lcj6jPfuGKY": {
   "first_seen": "2026-12-01T22:25:29+00:00",
@@ -26056,6 +26052,11 @@
   "first_seen": "2026-11-25T11:20:22+00:00",
   "source": "yt-transcripts",
   "title": "Miranda Devine: Newsom showed his TRUE COLORS"
+ },
+ "ytv:unVaF9ZTQxs": {
+  "first_seen": "2026-12-08T00:25:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Cerebras Teamed Up With Nvidia After Years as a Rival"
  },
  "ytv:uo3aXM7QIpg": {
   "first_seen": "2026-12-06T18:30:46+00:00",
