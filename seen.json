@@ -1180,6 +1180,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Y_W4AyHnJNw"
    },
+   "YipKb3jkkuU": {
+    "channel": "Fox Business",
+    "next": "2026-12-09T00:05:24+00:00",
+    "title": "WATCH LIVE: Former House Speaker Nancy Pelosi delivers farewell address",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=YipKb3jkkuU"
+   },
    "_hTDPVAqa4o": {
     "channel": "Guardian News",
     "next": "2026-12-09T00:50:27+00:00",
@@ -21540,6 +21547,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "The Soviet's Plan to Wipe Out America"
+ },
+ "ytv:YipKb3jkkuU": {
+  "first_seen": "2026-12-08T23:55:24+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: Former House Speaker Nancy Pelosi delivers farewell address"
  },
  "ytv:YjTriVKrMnI": {
   "first_seen": "2026-12-05T15:20:31+00:00",
