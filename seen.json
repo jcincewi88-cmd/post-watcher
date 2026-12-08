@@ -1224,9 +1224,9 @@
    },
    "qWrvS1h9kiQ": {
     "channel": "Washington Post",
-    "next": "2026-12-08T23:35:23+00:00",
+    "next": "2026-12-09T00:15:26+00:00",
     "title": "9 European bison trapped in muddy swamp rescued by conservationists, fire fighters",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=qWrvS1h9kiQ"
    }
   }
@@ -22240,6 +22240,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "EU officials reject Cop31 deal as it 'doesn't speak to reality of the climate crisis'"
+ },
+ "ytv:aFP6FcEgSJM": {
+  "first_seen": "2026-12-08T23:35:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Why the Neocloud Build-Out May Have to Scale Back"
  },
  "ytv:aFStt3Ghspg": {
   "first_seen": "2026-12-08T14:25:34+00:00",
