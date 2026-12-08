@@ -1186,6 +1186,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=kByOJAbHFqQ"
    },
+   "otuejGKZFfU": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-08T18:20:37+00:00",
+    "title": "Wall Street is paying to fix Bitcoin",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=otuejGKZFfU"
+   },
    "pjnj1pdftDU": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-08T19:35:23+00:00",
@@ -25228,6 +25235,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "The Conan Advice Nick Offerman Uses When America Feels Broken"
+ },
+ "ytv:otuejGKZFfU": {
+  "first_seen": "2026-12-08T18:10:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Wall Street is paying to fix Bitcoin"
  },
  "ytv:ovPDc1fC1YQ": {
   "first_seen": "2026-11-25T09:45:23+00:00",
