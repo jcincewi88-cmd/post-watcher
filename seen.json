@@ -1208,6 +1208,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=hZMLaCmQJkE"
    },
+   "i3-eXnKReLA": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-08T22:05:28+00:00",
+    "title": "\"They Use Murder... As a Way of Doing Business\" Attorney Pirro on the Danger of Cartels - 12/08/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=i3-eXnKReLA"
+   },
    "kByOJAbHFqQ": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-09T02:05:26+00:00",
@@ -1235,13 +1242,6 @@
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=q9fjd17RCbM"
-   },
-   "vJ_CDf7uB5Q": {
-    "channel": "Washington Post",
-    "next": "2026-12-08T21:50:32+00:00",
-    "title": "Scientists map world\u2019s largest tropical marine forest off Brazil\u2019s coast",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=vJ_CDf7uB5Q"
    },
    "xyleqkQQA78": {
     "channel": "Yahoo Finance",
@@ -23996,6 +23996,11 @@
   "first_seen": "2026-11-24T01:10:26+00:00",
   "source": "yt-transcripts",
   "title": "'COIN OF THE REALM': Nvidia's chips in GLOBAL demand #shorts"
+ },
+ "ytv:i3-eXnKReLA": {
+  "first_seen": "2026-12-08T21:55:28+00:00",
+  "source": "yt-transcripts",
+  "title": "\"They Use Murder... As a Way of Doing Business\" Attorney Pirro on the Danger of Cartels - 12/08/26"
  },
  "ytv:i4QCGrLy2vY": {
   "first_seen": "2026-12-03T19:10:30+00:00",
