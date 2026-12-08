@@ -1139,9 +1139,9 @@
   "yt_pending": {
    "HdUaEyzwZtQ": {
     "channel": "Guardian News",
-    "next": "2026-12-08T16:55:32+00:00",
+    "next": "2026-12-08T18:20:47+00:00",
     "title": "First far-right politician elected as German state premier since Nazi era",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=HdUaEyzwZtQ"
    },
    "R-wGI07E840": {
@@ -1153,9 +1153,9 @@
    },
    "Y_W4AyHnJNw": {
     "channel": "Guardian News",
-    "next": "2026-12-08T17:00:24+00:00",
+    "next": "2026-12-08T19:40:47+00:00",
     "title": "Moment boat explodes after running aground in Massachusetts",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=Y_W4AyHnJNw"
    },
    "_hTDPVAqa4o": {
@@ -23863,6 +23863,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Chamath: The Market is BAD for Stocks Right Now"
+ },
+ "ytv:jIQBM36Tu7Q": {
+  "first_seen": "2026-12-08T17:00:47+00:00",
+  "source": "yt-transcripts",
+  "title": "BREAKING: AOC NOT Running For President, 2028 LEFT LANE WIDE OPEN"
  },
  "ytv:jISaFziJHjw": {
   "first_seen": "2026-12-02T17:30:48+00:00",
