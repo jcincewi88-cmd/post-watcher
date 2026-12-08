@@ -1134,9 +1134,9 @@
   "yt_pending": {
    "1j9ES0rJuzE": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-08T14:50:27+00:00",
+    "next": "2026-12-08T16:15:24+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=1j9ES0rJuzE"
    },
    "R-wGI07E840": {
@@ -1146,11 +1146,18 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=R-wGI07E840"
    },
+   "UyrFyjc5xIQ": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-08T15:05:24+00:00",
+    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=UyrFyjc5xIQ"
+   },
    "Y_W4AyHnJNw": {
     "channel": "Guardian News",
-    "next": "2026-12-08T14:53:15+00:00",
+    "next": "2026-12-08T15:35:24+00:00",
     "title": "Moment boat explodes after running aground in Massachusetts",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=Y_W4AyHnJNw"
    },
    "_hTDPVAqa4o": {
@@ -20197,6 +20204,11 @@
   "source": "yt-transcripts",
   "title": "A cancer vaccine made for you is just within reach"
  },
+ "ytv:UyrFyjc5xIQ": {
+  "first_seen": "2026-12-08T14:55:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)"
+ },
  "ytv:Uz4-pbK_NQ8": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -22911,6 +22923,11 @@
   "first_seen": "2026-12-04T13:45:32+00:00",
   "source": "yt-transcripts",
   "title": "LIVE: President Trump Participates in Arizona Semiconductor Groundbreaking Ceremony - 12/04/26"
+ },
+ "ytv:fbGwvwAGtbI": {
+  "first_seen": "2026-12-08T14:55:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. AOC Announces 2028 U.S. Senate Bid"
  },
  "ytv:fcEbQHqAlW4": {
   "first_seen": "2026-12-03T20:05:40+00:00",
