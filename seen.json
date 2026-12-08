@@ -1180,6 +1180,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=R-wGI07E840"
    },
+   "SnXUhsVI1TU": {
+    "channel": "Washington Post",
+    "next": "2026-12-08T22:15:26+00:00",
+    "title": "THAT NIGHT | An Animated Documentary Short Presented by The Washington Post Freedom Desk",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=SnXUhsVI1TU"
+   },
    "Y_W4AyHnJNw": {
     "channel": "Guardian News",
     "next": "2026-12-09T01:05:35+00:00",
@@ -20072,6 +20079,11 @@
   "source": "yt-transcripts",
   "title": "Why Jensen Huang\u2019s Return Won\u2019t Solve All of Nvidia\u2019s Problems"
  },
+ "ytv:SnXUhsVI1TU": {
+  "first_seen": "2026-12-08T22:05:26+00:00",
+  "source": "yt-transcripts",
+  "title": "THAT NIGHT | An Animated Documentary Short Presented by The Washington Post Freedom Desk"
+ },
  "ytv:So6ZMKM1XnM": {
   "first_seen": "2026-12-05T21:10:22+00:00",
   "source": "yt-transcripts",
@@ -20561,6 +20573,11 @@
   "first_seen": "2026-12-03T22:10:32+00:00",
   "source": "yt-transcripts",
   "title": "MASSIE: I DON'T THINK EPSTEIN KILLED HIMSELF"
+ },
+ "ytv:UlDVW5eEur8": {
+  "first_seen": "2026-12-08T22:05:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Iran\u2019s Foreign Minister: \u201cThat was a plot by Netanyahu\u201d"
  },
  "ytv:UlEXOB6pPjc": {
   "first_seen": "2026-11-25T01:50:23+00:00",
