@@ -1146,11 +1146,18 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=R-wGI07E840"
    },
+   "Y_W4AyHnJNw": {
+    "channel": "Guardian News",
+    "next": "2026-12-08T14:30:40+00:00",
+    "title": "Moment boat explodes after running aground in Massachusetts",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Y_W4AyHnJNw"
+   },
    "_hTDPVAqa4o": {
     "channel": "Guardian News",
-    "next": "2026-12-08T14:20:27+00:00",
+    "next": "2026-12-08T14:40:40+00:00",
     "title": "Lisa Nandy gives statement in parliament about social media ban \u2013 watch live",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=_hTDPVAqa4o"
    },
    "pjnj1pdftDU": {
@@ -17821,6 +17828,11 @@
   "source": "yt-transcripts",
   "title": "The wins keep stacking, & there's more to come \ud83c\uddfa\ud83c\uddf8"
  },
+ "ytv:LL0BCn7iyb4": {
+  "first_seen": "2026-12-08T14:20:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Michael Saylor's $27 Billion Bitcoin NIGHTMARE"
+ },
  "ytv:LOPbztZftWE": {
   "first_seen": "2026-11-24T17:30:28+00:00",
   "source": "yt-transcripts",
@@ -20910,6 +20922,11 @@
   "first_seen": "2026-12-03T21:55:29+00:00",
   "source": "yt-transcripts",
   "title": "Amanda Seyfried Is Bringing Her Talents to SNL"
+ },
+ "ytv:Y_W4AyHnJNw": {
+  "first_seen": "2026-12-08T14:20:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Moment boat explodes after running aground in Massachusetts"
  },
  "ytv:YaBdae2Hqjg": {
   "first_seen": "2026-11-26T15:10:29+00:00",
