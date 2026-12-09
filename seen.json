@@ -1159,9 +1159,9 @@
    },
    "1jhZ_4QF2nw": {
     "channel": "CoinDesk",
-    "next": "2026-12-09T19:45:28+00:00",
+    "next": "2026-12-09T20:05:35+00:00",
     "title": "LIVE: Fed Hikes 25bps; Kevin Warsh Speaks",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=1jhZ_4QF2nw"
    },
    "23OXcJKu754": {
@@ -1187,9 +1187,9 @@
    },
    "80F1lmAhyYg": {
     "channel": "Guardian News",
-    "next": "2026-12-09T19:40:41+00:00",
+    "next": "2026-12-09T20:25:35+00:00",
     "title": "'Apocalypse creature': Brazilian octopuses found living in plastic bottles",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=80F1lmAhyYg"
    },
    "96PQSfb1iwY": {
@@ -1215,9 +1215,9 @@
    },
    "I2qz963uPL4": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-09T19:40:35+00:00",
+    "next": "2026-12-10T01:05:35+00:00",
     "title": "Fed Chair Kevin Warsh Speaks After Latest Interest Rate Decision",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=I2qz963uPL4"
    },
    "JQVqrRwEUCA": {
@@ -1250,9 +1250,9 @@
    },
    "_6eP_ZWsLsY": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-09T19:40:41+00:00",
+    "next": "2026-12-09T20:05:35+00:00",
     "title": "The Fed raises interest rates",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=_6eP_ZWsLsY"
    },
    "_Gj9Don9nP8": {
@@ -1282,13 +1282,6 @@
     "title": "Robert De Niro Reveals Who He Dreams of Working With - SNL",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=fUXBg90Q3nQ"
-   },
-   "i1-ecs4cDd0": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-09T19:40:41+00:00",
-    "title": "A Potential Timeline for Hamas Demilitarization & Further Aid for Gaza - 12/09/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=i1-ecs4cDd0"
    },
    "nhWSb-KtutE": {
     "channel": "Yahoo Finance",
@@ -16465,6 +16458,11 @@
   "source": "yt-transcripts",
   "title": "Careful, you might be racist!"
  },
+ "ytv:DELu9y3kew0": {
+  "first_seen": "2026-12-09T19:45:35+00:00",
+  "source": "yt-transcripts",
+  "title": "VISIBLY DECLINING Trump Forgets Midterms ALREADY HAPPENED"
+ },
  "ytv:DEXEQxsBTcI": {
   "first_seen": "2026-12-05T21:00:49+00:00",
   "source": "yt-transcripts",
@@ -24994,6 +24992,11 @@
   "first_seen": "2026-12-04T16:30:49+00:00",
   "source": "yt-transcripts",
   "title": "President Trump on the MLB Lockout: \"Let them fight.\""
+ },
+ "ytv:iVyWhLaYElk": {
+  "first_seen": "2026-12-09T19:45:35+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Do Your F****** JOB!\" Dana White vs Eddie Hearn On Anthony Joshua vs Tyson Fury | Plus Ryan Garcia"
  },
  "ytv:iX0LXdXN4ok": {
   "first_seen": "2026-12-02T17:10:38+00:00",
