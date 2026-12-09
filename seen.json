@@ -1220,6 +1220,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=I2qz963uPL4"
    },
+   "LIEvw8UFfMA": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-09T19:00:23+00:00",
+    "title": "Fmr. White House Deputy Comms Director Roma Daravi on Improvements in D.C. - 12/09/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=LIEvw8UFfMA"
+   },
    "M9XJApeDRN8": {
     "channel": "Face the Nation",
     "next": "2026-12-09T20:35:37+00:00",
@@ -18595,6 +18602,11 @@
   "first_seen": "2026-12-01T20:05:32+00:00",
   "source": "yt-transcripts",
   "title": "What questions Jensen Huang will face before Congress."
+ },
+ "ytv:LIEvw8UFfMA": {
+  "first_seen": "2026-12-09T18:50:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Fmr. White House Deputy Comms Director Roma Daravi on Improvements in D.C. - 12/09/26"
  },
  "ytv:LIQXGtPzxBA": {
   "first_seen": "2026-11-27T15:20:44+00:00",
