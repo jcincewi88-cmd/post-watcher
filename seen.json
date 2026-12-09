@@ -1145,12 +1145,26 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=ZqrPE0IkQks"
    },
+   "_Gj9Don9nP8": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-09T12:32:54+00:00",
+    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=_Gj9Don9nP8"
+   },
    "eSrfQ_EzVFs": {
     "channel": "Guardian News",
     "next": "2026-12-09T13:40:38+00:00",
     "title": "PMQs: Andy Burnham takes questions in parliament \u2013 watch live",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=eSrfQ_EzVFs"
+   },
+   "nhWSb-KtutE": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-09T12:32:54+00:00",
+    "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=nhWSb-KtutE"
    },
    "oJcENOj6a4o": {
     "channel": "Bankless",
@@ -22156,6 +22170,11 @@
   "source": "yt-transcripts",
   "title": "\"Under the Trump Administration, the future will be forged and won by AMERICA.\" \ud83c\uddfa\ud83c\uddf8"
  },
+ "ytv:_Gj9Don9nP8": {
+  "first_seen": "2026-12-09T12:22:54+00:00",
+  "source": "yt-transcripts",
+  "title": "Market Hang (12:30\u20131:30 p.m. ET)"
+ },
  "ytv:_Gol-0KH44c": {
   "first_seen": "2026-12-03T23:10:27+00:00",
   "source": "yt-transcripts",
@@ -25640,6 +25659,11 @@
   "first_seen": "2026-11-24T17:15:28+00:00",
   "source": "yt-transcripts",
   "title": "Many people ignore these 'early red flags' in romance scams"
+ },
+ "ytv:nhWSb-KtutE": {
+  "first_seen": "2026-12-09T12:22:54+00:00",
+  "source": "yt-transcripts",
+  "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)"
  },
  "ytv:njkVoLo2Bvs": {
   "first_seen": "2026-11-24T01:35:19+00:00",
