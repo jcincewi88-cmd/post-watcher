@@ -1164,6 +1164,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=23OXcJKu754"
    },
+   "5tyu56wKKkw": {
+    "channel": "Fox Business",
+    "next": "2026-12-09T16:45:24+00:00",
+    "title": "WATCH LIVE: Funeral for slain Minnesota police Chief Craig Bell",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=5tyu56wKKkw"
+   },
    "667lL3zlBlA": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-09T18:55:32+00:00",
@@ -1208,9 +1215,9 @@
    },
    "M9XJApeDRN8": {
     "channel": "Face the Nation",
-    "next": "2026-12-09T16:30:33+00:00",
+    "next": "2026-12-09T17:55:24+00:00",
     "title": "Listen Live: Supreme Court weighs legality of Trump's \"third-country\" deportation policy",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=M9XJApeDRN8"
    },
    "_Gj9Don9nP8": {
@@ -1226,6 +1233,13 @@
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=nhWSb-KtutE"
+   },
+   "qxW_mCD2ueI": {
+    "channel": "The New York Times",
+    "next": "2026-12-09T16:45:24+00:00",
+    "title": "The Deadly Business of Fishing in Yemen",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=qxW_mCD2ueI"
    },
    "uheLkPRtJRg": {
     "channel": "LiveNOW from FOX",
@@ -14146,6 +14160,11 @@
   "source": "yt-transcripts",
   "title": "Anthropic Below IPO Price: The AI Meltdown Continues"
  },
+ "ytv:3z0_Iy3L0Qc": {
+  "first_seen": "2026-12-09T16:35:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Mitch McConnell (R-KY) Speaks on Senate Floor"
+ },
  "ytv:3zIf2zCVHxo": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -14550,6 +14569,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Rachel Maddow on whether our government has any mechanisms of accountability left intact"
+ },
+ "ytv:5tyu56wKKkw": {
+  "first_seen": "2026-12-09T16:35:24+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: Funeral for slain Minnesota police Chief Craig Bell"
  },
  "ytv:5uHEfAPuJz0": {
   "first_seen": "2026-11-24T20:35:23+00:00",
@@ -22601,6 +22625,11 @@
   "source": "yt-transcripts",
   "title": "Joe Rogan Experience #2574 - Francis Foster & Konstantin Kisin"
  },
+ "ytv:a5eLJH9xyNU": {
+  "first_seen": "2026-12-09T16:35:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Elon Musk says \u201csuperintelligence robots\u201d are the only way out of national debt. \ud83e\udd16"
+ },
  "ytv:a6nc8TRt4os": {
   "first_seen": "2026-12-03T16:10:23+00:00",
   "source": "yt-transcripts",
@@ -26715,6 +26744,11 @@
   "first_seen": "2026-11-30T20:45:50+00:00",
   "source": "yt-transcripts",
   "title": "Subramanyam slams Lutnick amid Nvidia scandal"
+ },
+ "ytv:qxW_mCD2ueI": {
+  "first_seen": "2026-12-09T16:35:24+00:00",
+  "source": "yt-transcripts",
+  "title": "The Deadly Business of Fishing in Yemen"
  },
  "ytv:qy4UT7Fq2bU": {
   "first_seen": "2026-11-27T18:10:25+00:00",
