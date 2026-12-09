@@ -1173,9 +1173,9 @@
    },
    "635u5KlCyZw": {
     "channel": "C-SPAN",
-    "next": "2026-12-09T17:05:27+00:00",
+    "next": "2026-12-09T17:25:28+00:00",
     "title": "AOC on Senate bid: \"I'm not quite ready to leave New York\"",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=635u5KlCyZw"
    },
    "667lL3zlBlA": {
@@ -21286,6 +21286,11 @@
   "first_seen": "2026-12-02T20:20:42+00:00",
   "source": "yt-transcripts",
   "title": "HHS Holds Panel on Making Healthcare More Affordable & Accessible to Americans - 12/01/26"
+ },
+ "ytv:W7oLxXzyEtw": {
+  "first_seen": "2026-12-09T17:05:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Pelosi: \"Here in the House beats the heart of American democracy\""
  },
  "ytv:W8qZXDzj2Bw": {
   "first_seen": "2026-11-23T22:30:30+00:00",
