@@ -1180,9 +1180,9 @@
    },
    "39Zy-2ybsaw": {
     "channel": "C-SPAN",
-    "next": "2026-12-09T21:25:22+00:00",
+    "next": "2026-12-09T21:45:31+00:00",
     "title": "Fed Chair News Conference",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=39Zy-2ybsaw"
    },
    "5tyu56wKKkw": {
@@ -1247,13 +1247,6 @@
     "title": "TONIGHT: Andrew Branca | Timcast IRL",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=JQVqrRwEUCA"
-   },
-   "OEILRtTu50Q": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-09T21:20:37+00:00",
-    "title": "Warsh didn't get an email from Trump",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=OEILRtTu50Q"
    },
    "SQhv_9A0Acs": {
     "channel": "C-SPAN",
@@ -26286,6 +26279,11 @@
   "source": "yt-transcripts",
   "title": "The Worst Prediction in Country Music History \ud83d\ude02"
  },
+ "ytv:mdISzm20qF0": {
+  "first_seen": "2026-12-09T21:25:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Logan Paul Responds to Haters \ud83d\ude24\ud83d\udd25"
+ },
  "ytv:mfLfu-p7Ybo": {
   "first_seen": "2026-11-25T18:45:24+00:00",
   "source": "yt-transcripts",
@@ -29615,6 +29613,11 @@
   "first_seen": "2026-12-06T21:10:41+00:00",
   "source": "yt-transcripts",
   "title": "\u2018SUPER BOWL MOMENT\u2019: Bath & Body Works celebrates 15th annual Candle Day"
+ },
+ "ytv:zsneVmKIFhY": {
+  "first_seen": "2026-12-09T21:25:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Lessons from South Korea for Ukraine"
  },
  "ytv:ztehiQoQncU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
