@@ -1143,6 +1143,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "0F2qpumYvt4": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-09T18:05:37+00:00",
+    "title": "\"Ukraine Would Not Exist If Not for the U.S.\" Sec. Rubio on Ukraine-U.S. Relations - 12/09/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=0F2qpumYvt4"
+   },
    "0R07hTur1-A": {
     "channel": "Guardian News",
     "next": "2026-12-09T18:20:35+00:00",
@@ -1229,23 +1236,23 @@
    },
    "M9XJApeDRN8": {
     "channel": "Face the Nation",
-    "next": "2026-12-09T17:55:24+00:00",
+    "next": "2026-12-09T20:35:37+00:00",
     "title": "Listen Live: Supreme Court weighs legality of Trump's \"third-country\" deportation policy",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=M9XJApeDRN8"
    },
    "SQhv_9A0Acs": {
     "channel": "C-SPAN",
-    "next": "2026-12-09T17:55:23+00:00",
+    "next": "2026-12-09T18:35:37+00:00",
     "title": "Secretary of State Marco Rubio Year-End Press Conference",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=SQhv_9A0Acs"
    },
    "TC0PBDYHqYo": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-09T17:55:23+00:00",
+    "next": "2026-12-09T18:35:37+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=TC0PBDYHqYo"
    },
    "_Gj9Don9nP8": {
@@ -1257,9 +1264,9 @@
    },
    "c-M9v1DWEU0": {
     "channel": "C-SPAN",
-    "next": "2026-12-09T17:55:23+00:00",
+    "next": "2026-12-09T18:35:37+00:00",
     "title": "Fed Chair News Conference",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=c-M9v1DWEU0"
    },
    "nhWSb-KtutE": {
@@ -13214,6 +13221,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Cop31 plenary continues following repeated delays - watch live"
+ },
+ "ytv:0F2qpumYvt4": {
+  "first_seen": "2026-12-09T17:55:37+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Ukraine Would Not Exist If Not for the U.S.\" Sec. Rubio on Ukraine-U.S. Relations - 12/09/26"
  },
  "ytv:0FbiWJgb89s": {
   "first_seen": "2026-11-23T22:30:30+00:00",
