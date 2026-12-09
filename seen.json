@@ -1236,16 +1236,16 @@
    },
    "SQhv_9A0Acs": {
     "channel": "C-SPAN",
-    "next": "2026-12-09T20:00:36+00:00",
+    "next": "2026-12-09T22:45:25+00:00",
     "title": "Secretary of State Marco Rubio Year-End Press Conference",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=SQhv_9A0Acs"
    },
    "TC0PBDYHqYo": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-09T20:00:36+00:00",
+    "next": "2026-12-09T22:45:25+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=TC0PBDYHqYo"
    },
    "_6eP_ZWsLsY": {
@@ -1264,9 +1264,9 @@
    },
    "c-M9v1DWEU0": {
     "channel": "C-SPAN",
-    "next": "2026-12-09T20:00:36+00:00",
+    "next": "2026-12-09T22:45:25+00:00",
     "title": "Fed Chair News Conference",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=c-M9v1DWEU0"
    },
    "eV_PPnb932s": {
@@ -1282,6 +1282,13 @@
     "title": "Robert De Niro Reveals Who He Dreams of Working With - SNL",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=fUXBg90Q3nQ"
+   },
+   "fypkwGq8bfI": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-09T20:15:25+00:00",
+    "title": "\"We Have People That Do Nothing But Work Sudan Portfolio\" Rubio on Various Foreign Policy - 12/09/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=fypkwGq8bfI"
    },
    "nhWSb-KtutE": {
     "channel": "Yahoo Finance",
@@ -8923,6 +8930,11 @@
   "source": "openai-all",
   "title": "Vijaye Raji to become CTO of Applications with acquisition of Statsig"
  },
+ "https://openai.com/index/violence-interventions-in-chatgpt": {
+  "first_seen": "2026-12-09T20:05:25+00:00",
+  "source": "openai-all",
+  "title": "Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026"
+ },
  "https://openai.com/index/virgin-atlantic": {
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
@@ -16448,6 +16460,11 @@
   "source": "yt-transcripts",
   "title": "Senate Hearing Cold Open - SNL"
  },
+ "ytv:D5-ihvCYPKI": {
+  "first_seen": "2026-12-09T20:05:25+00:00",
+  "source": "yt-transcripts",
+  "title": "'WE\u2019RE IN TROUBLE\u2019: Former senator sends WARNING if Schumer is \u2018pulled to the left\u2019"
+ },
  "ytv:D5F2Ee0i8WQ": {
   "first_seen": "2026-12-02T22:20:32+00:00",
   "source": "yt-transcripts",
@@ -18237,6 +18254,11 @@
   "first_seen": "2026-12-03T11:40:21+00:00",
   "source": "yt-transcripts",
   "title": "Bill Gates: Tech bosses have \u201cunprecedented\u201d power | The Economist"
+ },
+ "ytv:JnPqz0QjdkU": {
+  "first_seen": "2026-12-09T20:05:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Putin shows 'complete disregard' for international law, says Australian PM Albanese"
  },
  "ytv:JnS2u0XFsgw": {
   "first_seen": "2026-12-05T03:10:29+00:00",
@@ -21628,6 +21650,11 @@
   "source": "yt-transcripts",
   "title": "\"Never Even Thought of It\" President Trump on Inviting Zelensky to the G20 Summit - 12/07/26"
  },
+ "ytv:WU3EcguMa-U": {
+  "first_seen": "2026-12-09T20:05:25+00:00",
+  "source": "yt-transcripts",
+  "title": "PBD Thought He Could BEAT the Casino"
+ },
  "ytv:WUdpj1H8CyU": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -24428,6 +24455,11 @@
   "source": "yt-transcripts",
   "title": "Trump signs sweeping bipartisan permitting reform bill"
  },
+ "ytv:fypkwGq8bfI": {
+  "first_seen": "2026-12-09T20:05:25+00:00",
+  "source": "yt-transcripts",
+  "title": "\"We Have People That Do Nothing But Work Sudan Portfolio\" Rubio on Various Foreign Policy - 12/09/26"
+ },
  "ytv:g0a5CP3roR8": {
   "first_seen": "2026-11-26T10:15:31+00:00",
   "source": "yt-transcripts",
@@ -25802,6 +25834,11 @@
   "first_seen": "2026-11-27T17:50:26+00:00",
   "source": "yt-transcripts",
   "title": "Market Hang (12:30\u20131:30 p.m. ET)"
+ },
+ "ytv:lSlMXQ8LeVE": {
+  "first_seen": "2026-12-09T20:05:25+00:00",
+  "source": "yt-transcripts",
+  "title": "WHY DID FURY RETURN TO BOXING?"
  },
  "ytv:lU-OgK7LJX8": {
   "first_seen": "2026-11-28T20:10:23+00:00",
