@@ -1147,9 +1147,9 @@
    },
    "CSdD7JfjdYk": {
     "channel": "Face the Nation",
-    "next": "2026-12-09T01:30:36+00:00",
+    "next": "2026-12-09T02:55:21+00:00",
     "title": "Watch Live: Pelosi's farewell address to Congress",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=CSdD7JfjdYk"
    },
    "DPQzijbI2zo": {
@@ -16286,6 +16286,11 @@
   "first_seen": "2026-12-02T21:15:32+00:00",
   "source": "yt-transcripts",
   "title": "CHRISTMAS GIFT COME EARLY: White House energy official touts MASSIVE energy win"
+ },
+ "ytv:DiY_PJPqYmY": {
+  "first_seen": "2026-12-09T01:35:21+00:00",
+  "source": "yt-transcripts",
+  "title": "Pelosi bids farewell to Congress"
  },
  "ytv:DjBSn0WsnEw": {
   "first_seen": "2026-11-26T17:10:29+00:00",
