@@ -1180,6 +1180,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=_KbbfoFtWZU"
    },
+   "kRCBS29xK6I": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-09T14:20:32+00:00",
+    "title": "Zelenskyy Couldn't Believe This",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=kRCBS29xK6I"
+   },
    "nhWSb-KtutE": {
     "channel": "Yahoo Finance",
     "next": "2026-12-09T15:00:36+00:00",
@@ -24925,6 +24932,11 @@
   "first_seen": "2026-12-02T02:50:28+00:00",
   "source": "yt-transcripts",
   "title": "THURSDAY: Nvidia CEO Jensen Huang testifies before U.S. Senate"
+ },
+ "ytv:kRCBS29xK6I": {
+  "first_seen": "2026-12-09T14:20:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Zelenskyy Couldn't Believe This"
  },
  "ytv:kS5zc_ySyuw": {
   "first_seen": "2026-11-26T07:25:32+00:00",
