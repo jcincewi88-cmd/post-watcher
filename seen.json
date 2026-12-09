@@ -1138,13 +1138,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "96he5xogM_c": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-09T06:15:32+00:00",
-    "title": "Spend a Friday of sketch rehearsals with SNL cast member Grace Reiter! Presented by @T-Mobile",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=96he5xogM_c"
-   },
    "CSdD7JfjdYk": {
     "channel": "Face the Nation",
     "next": "2026-12-09T11:00:30+00:00",
@@ -26813,6 +26806,11 @@
   "first_seen": "2026-12-02T19:40:31+00:00",
   "source": "yt-transcripts",
   "title": "Why Both Russia and Ukraine Keep Targeting Bridges | WSJ"
+ },
+ "ytv:stNh1H6LlOY": {
+  "first_seen": "2026-12-09T06:15:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Nancy Pelosi signs off with emotional speech on House floor"
  },
  "ytv:swbLHAyGOD0": {
   "first_seen": "2026-11-25T14:25:28+00:00",
