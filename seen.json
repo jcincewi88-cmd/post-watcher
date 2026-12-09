@@ -1215,9 +1215,9 @@
    },
    "B-vmr_R-_aw": {
     "channel": "Paul Barron Network",
-    "next": "2026-12-09T20:55:29+00:00",
+    "next": "2026-12-10T02:20:37+00:00",
     "title": "Fed Rate Hike!\ud83d\udea8Kevin Warsh FOMC\ud83d\udd34LIVE!",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=B-vmr_R-_aw"
    },
    "GlCDNEO4MYw": {
@@ -1243,9 +1243,9 @@
    },
    "OEILRtTu50Q": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-09T21:00:28+00:00",
+    "next": "2026-12-09T21:20:37+00:00",
     "title": "Warsh didn't get an email from Trump",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=OEILRtTu50Q"
    },
    "SQhv_9A0Acs": {
@@ -1303,13 +1303,6 @@
     "title": "Robert De Niro Reveals Who He Dreams of Working With - SNL",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=fUXBg90Q3nQ"
-   },
-   "lgkmPuIjcsE": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-09T21:00:28+00:00",
-    "title": "FULL EVENT: Press Conference for Massive Orlando Fentanyl Takedown Operation - 12/09/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=lgkmPuIjcsE"
    },
    "nhWSb-KtutE": {
     "channel": "Yahoo Finance",
@@ -5220,6 +5213,11 @@
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
   "title": "From assistance to execution: How enterprises put AI to work"
+ },
+ "https://openai.com/index/how-much-water-and-electricity-does-ai-use": {
+  "first_seen": "2026-12-09T21:00:37+00:00",
+  "source": "openai-all",
+  "title": "How much water and electricity does AI use? Global Affairs Dec 9, 2026"
  },
  "https://openai.com/index/how-news-organizations-are-using-ai": {
   "first_seen": "2026-11-23T21:45:23+00:00",
@@ -18386,6 +18384,11 @@
   "source": "yt-transcripts",
   "title": "Extreme Mortman: Hanukkah: 8 Favorite Mentions By Presidents, First Ladies, Politicians, and Others"
  },
+ "ytv:Jz4_Mtti4gk": {
+  "first_seen": "2026-12-09T21:00:37+00:00",
+  "source": "yt-transcripts",
+  "title": "How a No-Waitlist Ad Led to Million-Dollar Bills"
+ },
  "ytv:K1_8vEaGAcU": {
   "first_seen": "2026-11-27T12:50:27+00:00",
   "source": "yt-transcripts",
@@ -25610,6 +25613,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Will Elon Run For President in 2028?"
+ },
+ "ytv:kK1fSIBcCRY": {
+  "first_seen": "2026-12-09T21:00:37+00:00",
+  "source": "yt-transcripts",
+  "title": "What's wrong with you?"
  },
  "ytv:kKG4dag6jhg": {
   "first_seen": "2026-11-24T17:40:30+00:00",
