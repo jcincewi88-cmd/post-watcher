@@ -1248,13 +1248,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=_6eP_ZWsLsY"
    },
-   "_Gj9Don9nP8": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-09T23:05:24+00:00",
-    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=_Gj9Don9nP8"
-   },
    "aWrlD3bCO3w": {
     "channel": "Saturday Night Live",
     "next": "2026-12-09T23:20:25+00:00",
@@ -1282,13 +1275,6 @@
     "title": "FULL EVENT: Secretary Rubio Holds an Information-Packed Press Conference - 12/09/26",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=iI-ogpThbTs"
-   },
-   "nhWSb-KtutE": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-09T23:05:24+00:00",
-    "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=nhWSb-KtutE"
    },
    "qxW_mCD2ueI": {
     "channel": "The New York Times",
@@ -16156,6 +16142,11 @@
   "source": "yt-transcripts",
   "title": "Local Officials Praise DeSantis's Efforts to Preserve the Environment in Florida - 12/08/26"
  },
+ "ytv:BgKSVVZUcPQ": {
+  "first_seen": "2026-12-09T23:05:25+00:00",
+  "source": "yt-transcripts",
+  "title": "The Prank That Made Shawn Ryan Pass Out \ud83d\ude02"
+ },
  "ytv:BhAzQ703yEI": {
   "first_seen": "2026-12-01T15:00:43+00:00",
   "source": "yt-transcripts",
@@ -20150,6 +20141,11 @@
   "first_seen": "2026-11-25T18:45:24+00:00",
   "source": "yt-transcripts",
   "title": "Most people will NEVER own 1,000 XRP"
+ },
+ "ytv:QCvXY5L2ZhY": {
+  "first_seen": "2026-12-09T23:05:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Navy Veteran testifies on allegedly abusive health care billing"
  },
  "ytv:QE8RUq-qiZI": {
   "first_seen": "2026-12-02T18:15:29+00:00",
