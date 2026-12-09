@@ -1059,6 +1059,11 @@
   "source": "crec",
   "title": "Congressional Record for Dec 7, 2026"
  },
+ "CREC-2026-12-08": {
+  "first_seen": "2026-12-09T15:50:33+00:00",
+  "source": "crec",
+  "title": "Congressional Record for Dec 8, 2026"
+ },
  "__meta__": {
   "seeded": [
    "anthropic",
@@ -1180,6 +1185,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=B-vmr_R-_aw"
    },
+   "G5jj7IO8ULw": {
+    "channel": "C-SPAN",
+    "next": "2026-12-09T16:00:33+00:00",
+    "title": "Rep. Jerry Nadler (D-NY) Farewell Address",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=G5jj7IO8ULw"
+   },
    "GlCDNEO4MYw": {
     "channel": "Yahoo Finance",
     "next": "2026-12-09T17:05:37+00:00",
@@ -1196,9 +1208,9 @@
    },
    "M9XJApeDRN8": {
     "channel": "Face the Nation",
-    "next": "2026-12-09T15:50:32+00:00",
+    "next": "2026-12-09T16:30:33+00:00",
     "title": "Listen Live: Supreme Court weighs legality of Trump's \"third-country\" deportation policy",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=M9XJApeDRN8"
    },
    "WP55KftSLJk": {
@@ -16948,6 +16960,11 @@
   "source": "yt-transcripts",
   "title": "noted!"
  },
+ "ytv:G5jj7IO8ULw": {
+  "first_seen": "2026-12-09T15:50:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Jerry Nadler (D-NY) Farewell Address"
+ },
  "ytv:G5w7EyF-aFQ": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -24842,6 +24859,11 @@
   "first_seen": "2026-12-04T21:10:29+00:00",
   "source": "yt-transcripts",
   "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)"
+ },
+ "ytv:jlJf_NXC-O4": {
+  "first_seen": "2026-12-09T15:50:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Christine Lagarde on the digital euro | FT #shorts"
  },
  "ytv:jlUBmphD2MY": {
   "first_seen": "2026-11-25T21:40:24+00:00",
