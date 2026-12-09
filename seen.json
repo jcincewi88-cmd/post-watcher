@@ -1157,6 +1157,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=0abvKtXETCA"
    },
+   "1jhZ_4QF2nw": {
+    "channel": "CoinDesk",
+    "next": "2026-12-09T19:45:28+00:00",
+    "title": "LIVE: Fed Hikes 25bps; Kevin Warsh Speaks",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=1jhZ_4QF2nw"
+   },
    "23OXcJKu754": {
     "channel": "Fox Business",
     "next": "2026-12-09T23:50:35+00:00",
@@ -1261,13 +1268,6 @@
     "title": "Fed Chair News Conference",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=c-M9v1DWEU0"
-   },
-   "eV6sfnAfUGE": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-09T19:35:28+00:00",
-    "title": "Secretary Rubio Provides Major Updates on Iran & Ukraine War Negotiations - 12/09/26",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=eV6sfnAfUGE"
    },
    "eV_PPnb932s": {
     "channel": "LiveNOW from FOX",
@@ -13649,6 +13649,11 @@
   "first_seen": "2026-12-08T13:35:34+00:00",
   "source": "yt-transcripts",
   "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
+ },
+ "ytv:1jhZ_4QF2nw": {
+  "first_seen": "2026-12-09T19:35:28+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: Fed Hikes 25bps; Kevin Warsh Speaks"
  },
  "ytv:1mDHHi398ig": {
   "first_seen": "2026-11-23T22:30:30+00:00",
