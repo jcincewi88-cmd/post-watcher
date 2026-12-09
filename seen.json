@@ -1173,16 +1173,16 @@
    },
    "39Zy-2ybsaw": {
     "channel": "C-SPAN",
-    "next": "2026-12-09T22:25:43+00:00",
+    "next": "2026-12-09T23:50:41+00:00",
     "title": "Fed Chair News Conference",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=39Zy-2ybsaw"
    },
    "4TkW96yJQi8": {
     "channel": "C-SPAN",
-    "next": "2026-12-09T22:30:33+00:00",
+    "next": "2026-12-09T23:10:41+00:00",
     "title": "Sen. Jeanne Shaheen Farewell Address",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=4TkW96yJQi8"
    },
    "635u5KlCyZw": {
@@ -14180,6 +14180,11 @@
   "source": "yt-transcripts",
   "title": "Sen. Ricketts suggest a subpoena of the Nvidia board"
  },
+ "ytv:3Zg9wKb-yow": {
+  "first_seen": "2026-12-09T22:30:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Mamdani calls on lawmakers to \u2018tax the rich to cut our costs\u2019"
+ },
  "ytv:3ZkDiDrxDeY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -24819,6 +24824,11 @@
   "first_seen": "2026-11-29T17:35:23+00:00",
   "source": "yt-transcripts",
   "title": "Golfers return to East Potomac course after storm despite Trump comments"
+ },
+ "ytv:gf3V4gpgUhA": {
+  "first_seen": "2026-12-09T22:30:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Larry Kudlow: STOP taking my money away"
  },
  "ytv:gfpJ01YobKM": {
   "first_seen": "2026-12-09T19:20:41+00:00",
