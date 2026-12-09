@@ -1194,6 +1194,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=YipKb3jkkuU"
    },
+   "ZqrPE0IkQks": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-09T02:25:30+00:00",
+    "title": "The One Rule You Can't Break in a California Prison \ud83d\ude33",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ZqrPE0IkQks"
+   },
    "hZMLaCmQJkE": {
     "channel": "Shawn Ryan Show",
     "next": "2026-12-09T05:50:30+00:00",
@@ -14281,6 +14288,11 @@
   "source": "yt-transcripts",
   "title": "TRUCKING REVOLUTION: Humble Robotics CEO PROJECTS up to 80% freight cost savings"
  },
+ "ytv:4vO2CfYzs_w": {
+  "first_seen": "2026-12-09T02:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "NYC Mayor Zohran Mamdani unveils 'tax the rich' proposal"
+ },
  "ytv:4xnZS1FQfRY": {
   "first_seen": "2026-11-24T13:15:25+00:00",
   "source": "yt-transcripts",
@@ -22030,6 +22042,11 @@
   "first_seen": "2026-11-26T17:05:36+00:00",
   "source": "yt-transcripts",
   "title": "Lo-Fi Winning Beats to Pass the Gravy to"
+ },
+ "ytv:ZqrPE0IkQks": {
+  "first_seen": "2026-12-09T02:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "The One Rule You Can't Break in a California Prison \ud83d\ude33"
  },
  "ytv:ZsML0cbkEAk": {
   "first_seen": "2026-12-08T09:20:36+00:00",
