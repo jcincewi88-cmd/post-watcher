@@ -1180,9 +1180,9 @@
    },
    "3dS-ygJQAvk": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-09T20:50:43+00:00",
+    "next": "2026-12-09T21:15:20+00:00",
     "title": "AG Uthmeier & Sheriff Blackmon Announce 35 Arrests in Fentanyl Takedown - 12/09/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=3dS-ygJQAvk"
    },
    "5tyu56wKKkw": {
@@ -1303,13 +1303,6 @@
     "title": "Robert De Niro Reveals Who He Dreams of Working With - SNL",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=fUXBg90Q3nQ"
-   },
-   "kHn6mB3LtN8": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-09T20:50:43+00:00",
-    "title": "\"One of the Largest Cases We've Ever Worked\" Sheriff Blackmon Reveals Scope of Operation - 12/09/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=kHn6mB3LtN8"
    },
    "lgkmPuIjcsE": {
     "channel": "Right Side Broadcasting Network",
@@ -29172,6 +29165,11 @@
   "first_seen": "2026-11-23T23:15:31+00:00",
   "source": "yt-transcripts",
   "title": "How America Actually Beats China \ud83d\ude33"
+ },
+ "ytv:yQ3NfZPtDKk": {
+  "first_seen": "2026-12-09T20:55:20+00:00",
+  "source": "yt-transcripts",
+  "title": "'NOT OUR FIGHT': KT McFarland says US doesn't belong in the middle of Houthi-Saudi conflict"
  },
  "ytv:yQJoUINCuVk": {
   "first_seen": "2026-12-06T07:50:39+00:00",
