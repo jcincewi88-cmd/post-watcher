@@ -1199,13 +1199,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=635u5KlCyZw"
    },
-   "7uzOqmDmeY8": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-09T21:30:25+00:00",
-    "title": "Fed raises interest rates to 4 25 percent",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=7uzOqmDmeY8"
-   },
    "80F1lmAhyYg": {
     "channel": "Guardian News",
     "next": "2026-12-09T21:50:27+00:00",
@@ -1262,13 +1255,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=TC0PBDYHqYo"
    },
-   "TUmhSOzZURE": {
-    "channel": "Matt Walsh",
-    "next": "2026-12-09T21:30:28+00:00",
-    "title": "This Is The Real Reason We've Allowed Black Teens To Destroy Our Cities | Ep. 1887",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=TUmhSOzZURE"
-   },
    "_6eP_ZWsLsY": {
     "channel": "Yahoo Finance",
     "next": "2026-12-09T22:10:28+00:00",
@@ -1292,9 +1278,9 @@
    },
    "dL5KS8eiQ80": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-09T21:30:28+00:00",
+    "next": "2026-12-09T22:50:53+00:00",
     "title": "two words",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=dL5KS8eiQ80"
    },
    "fUXBg90Q3nQ": {
@@ -1303,6 +1289,13 @@
     "title": "Robert De Niro Reveals Who He Dreams of Working With - SNL",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=fUXBg90Q3nQ"
+   },
+   "iI-ogpThbTs": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-09T21:40:53+00:00",
+    "title": "FULL EVENT: Secretary Rubio Holds an Information-Packed Press Conference - 12/09/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=iI-ogpThbTs"
    },
    "nhWSb-KtutE": {
     "channel": "Yahoo Finance",
@@ -25128,6 +25121,11 @@
   "first_seen": "2026-11-30T17:45:39+00:00",
   "source": "yt-transcripts",
   "title": "RUMORS FLY: AI Encryption Disaster COULD END INTERNET"
+ },
+ "ytv:iI-ogpThbTs": {
+  "first_seen": "2026-12-09T21:30:53+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: Secretary Rubio Holds an Information-Packed Press Conference - 12/09/26"
  },
  "ytv:iIKPd-YSBD8": {
   "first_seen": "2026-12-02T02:30:35+00:00",
