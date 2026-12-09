@@ -1180,6 +1180,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=LthSbTKK_Gs"
    },
+   "NuAmcVOmBfw": {
+    "channel": "C-SPAN",
+    "next": "2026-12-09T00:45:31+00:00",
+    "title": "Washington Today (12-8-26): House GOP moves CR to prevent gov't shutdown | Rep. AOC runs for Senate",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=NuAmcVOmBfw"
+   },
    "Y_W4AyHnJNw": {
     "channel": "Guardian News",
     "next": "2026-12-09T01:05:35+00:00",
@@ -1215,6 +1222,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=hZMLaCmQJkE"
    },
+   "k7TtWT2AN1U": {
+    "channel": "The New York Times",
+    "next": "2026-12-09T00:45:31+00:00",
+    "title": "The Far Right Takes Power in a German State, a First Since World War II",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=k7TtWT2AN1U"
+   },
    "kByOJAbHFqQ": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-09T02:05:26+00:00",
@@ -1228,6 +1242,13 @@
     "title": "How Porsche's $2 Billion Factory Paints 600 Cars A Day | AI In Action",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=nIfg0JPcNqA"
+   },
+   "p8iMXWDcFHI": {
+    "channel": "C-SPAN",
+    "next": "2026-12-09T00:45:31+00:00",
+    "title": "\"The absolute outpouring of support...has been absolutely astounding!\"",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=p8iMXWDcFHI"
    },
    "pjnj1pdftDU": {
     "channel": "Right Side Broadcasting Network",
@@ -13105,6 +13126,11 @@
   "source": "yt-transcripts",
   "title": "Video shows moment child narrowly escapes being hit by train"
  },
+ "ytv:06-zzBf0354": {
+  "first_seen": "2026-12-09T00:35:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Moment of Silence for Jacky Jie Cai Liang."
+ },
  "ytv:068qSuPysU8": {
   "first_seen": "2026-11-25T17:30:35+00:00",
   "source": "yt-transcripts",
@@ -14059,6 +14085,11 @@
   "first_seen": "2026-12-03T16:55:29+00:00",
   "source": "yt-transcripts",
   "title": "Rep. Massie: Republicans are AFRAID to BREAK with TRUMP"
+ },
+ "ytv:3tLah3b9STE": {
+  "first_seen": "2026-12-09T00:35:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Microsoft presses Congress on AI SAFETY as race for dominance heats up"
  },
  "ytv:3teCJO-xyqo": {
   "first_seen": "2026-11-28T03:20:36+00:00",
@@ -18874,6 +18905,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Why WashU\u2019s CIO Is Still Investing in China"
+ },
+ "ytv:NuAmcVOmBfw": {
+  "first_seen": "2026-12-09T00:35:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Washington Today (12-8-26): House GOP moves CR to prevent gov't shutdown | Rep. AOC runs for Senate"
  },
  "ytv:O-5_6yncSkc": {
   "first_seen": "2026-12-02T21:55:30+00:00",
@@ -24640,6 +24676,11 @@
   "source": "yt-transcripts",
   "title": "BoE's Bailey appears before UK parliament's Treasury Committee - watch live"
  },
+ "ytv:k7TtWT2AN1U": {
+  "first_seen": "2026-12-09T00:35:31+00:00",
+  "source": "yt-transcripts",
+  "title": "The Far Right Takes Power in a German State, a First Since World War II"
+ },
  "ytv:k89iZHMHTXo": {
   "first_seen": "2026-11-26T16:15:40+00:00",
   "source": "yt-transcripts",
@@ -25809,6 +25850,11 @@
   "first_seen": "2026-12-08T15:25:28+00:00",
   "source": "yt-transcripts",
   "title": "AOC, who had been seen as a potential 2028 presidential contender, announces Senate run"
+ },
+ "ytv:p8iMXWDcFHI": {
+  "first_seen": "2026-12-09T00:35:31+00:00",
+  "source": "yt-transcripts",
+  "title": "\"The absolute outpouring of support...has been absolutely astounding!\""
  },
  "ytv:p9B_w6KetCM": {
   "first_seen": "2026-12-06T05:50:37+00:00",
