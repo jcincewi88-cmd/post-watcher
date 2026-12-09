@@ -1164,6 +1164,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=23OXcJKu754"
    },
+   "4kB-4I3QAaM": {
+    "channel": "The New York Times",
+    "next": "2026-12-09T17:15:38+00:00",
+    "title": "How We Discovered What\u2019s Missing From the Epstein Files",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=4kB-4I3QAaM"
+   },
    "5tyu56wKKkw": {
     "channel": "Fox Business",
     "next": "2026-12-09T17:50:32+00:00",
@@ -1184,6 +1191,20 @@
     "title": "LIVE UPDATES: Supreme Court rules on Trump's immigration crackdown",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=667lL3zlBlA"
+   },
+   "6gJKyPYq448": {
+    "channel": "Fox Business",
+    "next": "2026-12-09T17:15:38+00:00",
+    "title": "'TERRIFIED': Mamdani makes STRIKING claim about Elon Musk and Jeff Bezos",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=6gJKyPYq448"
+   },
+   "8aCXtRKnA5o": {
+    "channel": "C-SPAN",
+    "next": "2026-12-09T17:15:38+00:00",
+    "title": "Pelosi on shattering the \"marble ceiling\"",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=8aCXtRKnA5o"
    },
    "9-Wq2Rs6pfY": {
     "channel": "Guardian News",
@@ -1206,6 +1227,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=B-vmr_R-_aw"
    },
+   "DeN9L2Nw6ow": {
+    "channel": "Breaking Points",
+    "next": "2026-12-09T17:15:38+00:00",
+    "title": "\"WHY JENSEN!?\" Jim Cramer FIGHTS TEARS Over Nvidia Fall From Grace",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=DeN9L2Nw6ow"
+   },
    "GlCDNEO4MYw": {
     "channel": "Yahoo Finance",
     "next": "2026-12-09T19:50:32+00:00",
@@ -1220,6 +1248,20 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=I2qz963uPL4"
    },
+   "KaIvdumBXqc": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-09T17:15:38+00:00",
+    "title": "Global M&A Trends: Will 2027 be a year of consolidation?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=KaIvdumBXqc"
+   },
+   "LKVmWLnv7ds": {
+    "channel": "The Daily Wire",
+    "next": "2026-12-09T17:15:38+00:00",
+    "title": "I become a socialist when I land on boardwalk",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=LKVmWLnv7ds"
+   },
    "M9XJApeDRN8": {
     "channel": "Face the Nation",
     "next": "2026-12-09T17:55:24+00:00",
@@ -1227,12 +1269,33 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=M9XJApeDRN8"
    },
+   "SQhv_9A0Acs": {
+    "channel": "C-SPAN",
+    "next": "2026-12-09T17:15:38+00:00",
+    "title": "Secretary of State Marco Rubio Year-End Press Conference",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=SQhv_9A0Acs"
+   },
+   "TC0PBDYHqYo": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-09T17:15:38+00:00",
+    "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=TC0PBDYHqYo"
+   },
    "_Gj9Don9nP8": {
     "channel": "Yahoo Finance",
     "next": "2026-12-09T17:41:00+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=_Gj9Don9nP8"
+   },
+   "c-M9v1DWEU0": {
+    "channel": "C-SPAN",
+    "next": "2026-12-09T17:15:38+00:00",
+    "title": "Fed Chair News Conference",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=c-M9v1DWEU0"
    },
    "nXYprDul_dQ": {
     "channel": "Right Side Broadcasting Network",
@@ -14359,6 +14422,11 @@
   "source": "yt-transcripts",
   "title": "Arm CEO RESPONDS to reports he was considered to succeed Nvidia\u2019s Jensen Huang"
  },
+ "ytv:4kB-4I3QAaM": {
+  "first_seen": "2026-12-09T17:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "How We Discovered What\u2019s Missing From the Epstein Files"
+ },
  "ytv:4o-OUQyXBz0": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -14803,6 +14871,11 @@
   "first_seen": "2026-11-26T19:15:40+00:00",
   "source": "yt-transcripts",
   "title": "\"Turtle Island\u201d author Sean Sherman on how to be an ally to Native Americans on Thanksgiving"
+ },
+ "ytv:6gJKyPYq448": {
+  "first_seen": "2026-12-09T17:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "'TERRIFIED': Mamdani makes STRIKING claim about Elon Musk and Jeff Bezos"
  },
  "ytv:6gaLmgDUUl0": {
   "first_seen": "2026-12-02T04:20:30+00:00",
@@ -15273,6 +15346,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang is BACK, what does this mean for the FUTRUE?"
+ },
+ "ytv:8aCXtRKnA5o": {
+  "first_seen": "2026-12-09T17:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Pelosi on shattering the \"marble ceiling\""
  },
  "ytv:8ahMVU2Rndw": {
   "first_seen": "2026-11-27T14:10:33+00:00",
@@ -16433,6 +16511,11 @@
   "first_seen": "2026-12-05T19:05:30+00:00",
   "source": "yt-transcripts",
   "title": "Former Amex CEO recounts his relationship with the great Warren Buffett"
+ },
+ "ytv:DeN9L2Nw6ow": {
+  "first_seen": "2026-12-09T17:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "\"WHY JENSEN!?\" Jim Cramer FIGHTS TEARS Over Nvidia Fall From Grace"
  },
  "ytv:De_na6VQNQU": {
   "first_seen": "2026-12-06T12:10:38+00:00",
@@ -18294,6 +18377,11 @@
   "source": "yt-transcripts",
   "title": "Nvidia brought him back, and its own investigation is still running | The 8:30"
  },
+ "ytv:KaIvdumBXqc": {
+  "first_seen": "2026-12-09T17:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Global M&A Trends: Will 2027 be a year of consolidation?"
+ },
  "ytv:KePWZoOkg6A": {
   "first_seen": "2026-12-08T18:55:31+00:00",
   "source": "yt-transcripts",
@@ -18503,6 +18591,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "He pays $0 for health insurance in Norway. Here's how he spends the rest of his income. #thepaycheck"
+ },
+ "ytv:LKVmWLnv7ds": {
+  "first_seen": "2026-12-09T17:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "I become a socialist when I land on boardwalk"
  },
  "ytv:LKcO1rUjY38": {
   "first_seen": "2026-12-02T16:15:31+00:00",
@@ -20369,6 +20462,11 @@
   "source": "yt-transcripts",
   "title": "SHORTS PBD CAR SOW SC"
  },
+ "ytv:SQhv_9A0Acs": {
+  "first_seen": "2026-12-09T17:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Secretary of State Marco Rubio Year-End Press Conference"
+ },
  "ytv:SSfLVJO2deE": {
   "first_seen": "2026-12-06T02:20:25+00:00",
   "source": "yt-transcripts",
@@ -20603,6 +20701,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Does taxing the rich actually work? | The Economist"
+ },
+ "ytv:TC0PBDYHqYo": {
+  "first_seen": "2026-12-09T17:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
  },
  "ytv:TC0Y9Rc80Ek": {
   "first_seen": "2026-12-01T20:17:36+00:00",
@@ -23073,6 +23176,11 @@
   "first_seen": "2026-11-24T19:10:29+00:00",
   "source": "yt-transcripts",
   "title": "This Trumper is all about treating women with respect & he has the T-shirt to prove it #TDS30 #2016"
+ },
+ "ytv:c-M9v1DWEU0": {
+  "first_seen": "2026-12-09T17:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Fed Chair News Conference"
  },
  "ytv:c-c5KaHd0Gs": {
   "first_seen": "2026-11-23T22:30:30+00:00",
