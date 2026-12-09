@@ -1159,6 +1159,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=DPQzijbI2zo"
    },
+   "GV1yA3uHLhk": {
+    "channel": "Washington Post",
+    "next": "2026-12-09T01:20:30+00:00",
+    "title": "This island is home to just three people and dozens of cats. All are growing old.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=GV1yA3uHLhk"
+   },
    "H-8343bq17M": {
     "channel": "Saturday Night Live",
     "next": "2026-12-09T05:45:22+00:00",
@@ -1194,18 +1201,11 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=NuAmcVOmBfw"
    },
-   "Y_W4AyHnJNw": {
-    "channel": "Guardian News",
-    "next": "2026-12-09T01:05:35+00:00",
-    "title": "Moment boat explodes after running aground in Massachusetts",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=Y_W4AyHnJNw"
-   },
    "YipKb3jkkuU": {
     "channel": "Fox Business",
-    "next": "2026-12-09T01:10:30+00:00",
+    "next": "2026-12-09T02:30:30+00:00",
     "title": "WATCH LIVE: Former House Speaker Nancy Pelosi delivers farewell address",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=YipKb3jkkuU"
    },
    "fqP4ZtMRkbk": {
@@ -16954,6 +16954,11 @@
   "source": "yt-transcripts",
   "title": "They failed"
  },
+ "ytv:GV1yA3uHLhk": {
+  "first_seen": "2026-12-09T01:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "This island is home to just three people and dozens of cats. All are growing old."
+ },
  "ytv:GWbY1kW28EM": {
   "first_seen": "2026-12-06T19:10:37+00:00",
   "source": "yt-transcripts",
@@ -28103,6 +28108,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Essentials: Cold & Heat Exposure for Metabolic Health | Dr. Susanna S\u00f8berg"
+ },
+ "ytv:yXJVJvokw-s": {
+  "first_seen": "2026-12-09T01:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "UFC Champion Chased Down the Man Who Hurt His Son \ud83d\ude33"
  },
  "ytv:yZ6h1CTY7V0": {
   "first_seen": "2026-12-03T01:50:33+00:00",
