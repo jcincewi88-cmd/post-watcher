@@ -1152,9 +1152,9 @@
    },
    "0abvKtXETCA": {
     "channel": "Face the Nation",
-    "next": "2026-12-09T19:30:41+00:00",
+    "next": "2026-12-09T19:50:41+00:00",
     "title": "Watch Live: Warsh holds news conference after Fed hikes interest rates",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=0abvKtXETCA"
    },
    "23OXcJKu754": {
@@ -1173,9 +1173,9 @@
    },
    "635u5KlCyZw": {
     "channel": "C-SPAN",
-    "next": "2026-12-09T19:25:30+00:00",
+    "next": "2026-12-09T22:10:41+00:00",
     "title": "AOC on Senate bid: \"I'm not quite ready to leave New York\"",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=635u5KlCyZw"
    },
    "80F1lmAhyYg": {
@@ -1215,9 +1215,9 @@
    },
    "JQVqrRwEUCA": {
     "channel": "Timcast IRL",
-    "next": "2026-12-09T19:30:41+00:00",
+    "next": "2026-12-09T19:50:41+00:00",
     "title": "TONIGHT: Andrew Branca | Timcast IRL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=JQVqrRwEUCA"
    },
    "M9XJApeDRN8": {
@@ -1241,12 +1241,12 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=TC0PBDYHqYo"
    },
-   "Zta8Gij5wT0": {
-    "channel": "Face the Nation",
-    "next": "2026-12-09T19:25:39+00:00",
-    "title": "Congress to vote on competing bills as lawmakers try to avoid government shutdown",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=Zta8Gij5wT0"
+   "_6eP_ZWsLsY": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-09T19:40:41+00:00",
+    "title": "The Fed raises interest rates",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=_6eP_ZWsLsY"
    },
    "_Gj9Don9nP8": {
     "channel": "Yahoo Finance",
@@ -1271,9 +1271,9 @@
    },
    "eV_PPnb932s": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-09T19:30:41+00:00",
+    "next": "2026-12-09T19:50:41+00:00",
     "title": "Secretary of State Marco Rubio holds end-of-year press conference",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=eV_PPnb932s"
    },
    "fUXBg90Q3nQ": {
@@ -1313,9 +1313,9 @@
    },
    "wg2i6DdUV-k": {
     "channel": "Fox Business",
-    "next": "2026-12-09T19:30:41+00:00",
+    "next": "2026-12-09T19:50:41+00:00",
     "title": "WATCH LIVE: Kevin Warsh announces final interest rate decision of 2026",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=wg2i6DdUV-k"
    }
   }
@@ -15580,6 +15580,11 @@
   "source": "yt-transcripts",
   "title": "Kudlow: What did Mr Huang know, and when did he know it?"
  },
+ "ytv:99VfAqhSpqc": {
+  "first_seen": "2026-12-09T19:30:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Moment of silence on House floor for Chinese immigrant chef killed in subway attack"
+ },
  "ytv:9A4FW46m4eY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -21435,6 +21440,11 @@
   "source": "yt-transcripts",
   "title": "she's got a point"
  },
+ "ytv:VsOxcUvlYLA": {
+  "first_seen": "2026-12-09T19:30:41+00:00",
+  "source": "yt-transcripts",
+  "title": "The Federal Reserve hiked interest rates by 25 basis points to 4% to 4.25%."
+ },
  "ytv:VspxVD-fHQo": {
   "first_seen": "2026-11-26T03:05:21+00:00",
   "source": "yt-transcripts",
@@ -22654,6 +22664,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang resigns as Nvidia CEO: what it means for the \u201cAI bubble\u201d | The Economist"
+ },
+ "ytv:_6eP_ZWsLsY": {
+  "first_seen": "2026-12-09T19:30:41+00:00",
+  "source": "yt-transcripts",
+  "title": "The Fed raises interest rates"
  },
  "ytv:_7cTOEEmH-I": {
   "first_seen": "2026-11-30T22:45:31+00:00",
