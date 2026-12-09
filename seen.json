@@ -1269,6 +1269,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=c-M9v1DWEU0"
    },
+   "dL5KS8eiQ80": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-09T20:25:32+00:00",
+    "title": "two words",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=dL5KS8eiQ80"
+   },
    "eV_PPnb932s": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-09T20:35:30+00:00",
@@ -1282,13 +1289,6 @@
     "title": "Robert De Niro Reveals Who He Dreams of Working With - SNL",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=fUXBg90Q3nQ"
-   },
-   "fypkwGq8bfI": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-09T20:15:25+00:00",
-    "title": "\"We Have People That Do Nothing But Work Sudan Portfolio\" Rubio on Various Foreign Policy - 12/09/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=fypkwGq8bfI"
    },
    "nhWSb-KtutE": {
     "channel": "Yahoo Finance",
@@ -13970,6 +13970,11 @@
   "source": "yt-transcripts",
   "title": "'WALLS ARE CLOSING IN' on Ilhan Omar, former acting ICE director warns"
  },
+ "ytv:2rtAUyibnG8": {
+  "first_seen": "2026-12-09T20:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "House passes short-term funding bill to avoid government shutdown"
+ },
  "ytv:2wQd3jBklPk": {
   "first_seen": "2026-12-05T01:40:25+00:00",
   "source": "yt-transcripts",
@@ -16079,6 +16084,11 @@
   "first_seen": "2026-12-03T04:10:40+00:00",
   "source": "yt-transcripts",
   "title": "FOX Business reflects on the life and legacy of legendary investor Warren Buffett"
+ },
+ "ytv:Bf6SQt7kvTA": {
+  "first_seen": "2026-12-09T20:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "How He Survived Being Mauled By A Bull Shark."
  },
  "ytv:BfpsK4_0f34": {
   "first_seen": "2026-12-09T15:15:40+00:00",
@@ -22105,6 +22115,11 @@
   "source": "yt-transcripts",
   "title": "The FT\u2019s books of the year | FT #shorts"
  },
+ "ytv:YNND-Chv6fo": {
+  "first_seen": "2026-12-09T20:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Marco Rubio responds to POLITICO's interview with President Zelenskyy"
+ },
  "ytv:YNUl4gqyOo0": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -23719,6 +23734,11 @@
   "first_seen": "2026-12-03T14:10:28+00:00",
   "source": "yt-transcripts",
   "title": "After losing her ability to speak, a brain implant gave her a second chance"
+ },
+ "ytv:dL5KS8eiQ80": {
+  "first_seen": "2026-12-09T20:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "two words"
  },
  "ytv:dLmdwWxkeTI": {
   "first_seen": "2026-12-08T17:15:37+00:00",
