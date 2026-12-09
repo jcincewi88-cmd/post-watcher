@@ -1166,9 +1166,9 @@
    },
    "1jhZ_4QF2nw": {
     "channel": "CoinDesk",
-    "next": "2026-12-09T20:50:25+00:00",
+    "next": "2026-12-09T22:10:28+00:00",
     "title": "LIVE: Fed Hikes 25bps; Kevin Warsh Speaks",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=1jhZ_4QF2nw"
    },
    "23OXcJKu754": {
@@ -1241,6 +1241,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=JQVqrRwEUCA"
    },
+   "OEILRtTu50Q": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-09T21:00:28+00:00",
+    "title": "Warsh didn't get an email from Trump",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=OEILRtTu50Q"
+   },
    "SQhv_9A0Acs": {
     "channel": "C-SPAN",
     "next": "2026-12-09T22:45:25+00:00",
@@ -1257,16 +1264,16 @@
    },
    "TUmhSOzZURE": {
     "channel": "Matt Walsh",
-    "next": "2026-12-09T20:50:27+00:00",
+    "next": "2026-12-09T21:30:28+00:00",
     "title": "This Is The Real Reason We've Allowed Black Teens To Destroy Our Cities | Ep. 1887",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=TUmhSOzZURE"
    },
    "_6eP_ZWsLsY": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-09T20:50:25+00:00",
+    "next": "2026-12-09T22:10:28+00:00",
     "title": "The Fed raises interest rates",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=_6eP_ZWsLsY"
    },
    "_Gj9Don9nP8": {
@@ -1285,9 +1292,9 @@
    },
    "dL5KS8eiQ80": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-09T20:45:33+00:00",
+    "next": "2026-12-09T21:30:28+00:00",
     "title": "two words",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=dL5KS8eiQ80"
    },
    "fUXBg90Q3nQ": {
@@ -1303,6 +1310,13 @@
     "title": "\"One of the Largest Cases We've Ever Worked\" Sheriff Blackmon Reveals Scope of Operation - 12/09/26",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=kHn6mB3LtN8"
+   },
+   "lgkmPuIjcsE": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-09T21:00:28+00:00",
+    "title": "FULL EVENT: Press Conference for Massive Orlando Fentanyl Takedown Operation - 12/09/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=lgkmPuIjcsE"
    },
    "nhWSb-KtutE": {
     "channel": "Yahoo Finance",
@@ -1331,13 +1345,6 @@
     "title": "WATCH LIVE: Kevin Warsh announces final interest rate decision of 2026",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=wg2i6DdUV-k"
-   },
-   "wvUt7M2Ju4A": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-09T20:45:29+00:00",
-    "title": "The Fed will be watching if policy is working on Wall Street and Main Street, Warsh says.",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=wvUt7M2Ju4A"
    }
   }
  },
@@ -19241,6 +19248,11 @@
   "source": "yt-transcripts",
   "title": "US trade rep explains Trump admin's NEWLY proposed TARIFFS"
  },
+ "ytv:N9QIqS9Xw8A": {
+  "first_seen": "2026-12-09T20:50:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Johnson: \"He doesn't tell me how to run the House\""
+ },
  "ytv:N9yVHDa-GHo": {
   "first_seen": "2026-12-06T21:15:22+00:00",
   "source": "yt-transcripts",
@@ -19490,6 +19502,11 @@
   "first_seen": "2026-12-01T05:20:25+00:00",
   "source": "yt-transcripts",
   "title": "'SUPERVILLAIN': Rep Brian Mast says China is the 'most serious national security issue'"
+ },
+ "ytv:OEILRtTu50Q": {
+  "first_seen": "2026-12-09T20:50:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Warsh didn't get an email from Trump"
  },
  "ytv:OHZKE2rAvVE": {
   "first_seen": "2026-12-02T15:15:33+00:00",
@@ -25381,6 +25398,11 @@
   "source": "yt-transcripts",
   "title": "Trump CRYPTO CRASHES As His Family Cashes In"
  },
+ "ytv:jb-qD5kAsQM": {
+  "first_seen": "2026-12-09T20:50:28+00:00",
+  "source": "yt-transcripts",
+  "title": "White House Press Secretary, Mike Waltz"
+ },
  "ytv:jdj3HPRXcds": {
   "first_seen": "2026-12-04T15:25:22+00:00",
   "source": "yt-transcripts",
@@ -25996,6 +26018,11 @@
   "source": "yt-transcripts",
   "title": "Amanda Seyfried Monologue - SNL"
  },
+ "ytv:lcGgqvGIfi8": {
+  "first_seen": "2026-12-09T20:50:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Thom Tillis Farewell Address"
+ },
  "ytv:lc_xxZAf9Xw": {
   "first_seen": "2026-12-08T00:25:27+00:00",
   "source": "yt-transcripts",
@@ -26010,6 +26037,11 @@
   "first_seen": "2026-12-04T11:15:39+00:00",
   "source": "yt-transcripts",
   "title": "\u2018UTTER HYPOCRISY\u2019: Omar gets PUSH BACK over Buffett remark"
+ },
+ "ytv:lgkmPuIjcsE": {
+  "first_seen": "2026-12-09T20:50:28+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: Press Conference for Massive Orlando Fentanyl Takedown Operation - 12/09/26"
  },
  "ytv:lhZkHr3fTFU": {
   "first_seen": "2026-12-03T15:15:32+00:00",
