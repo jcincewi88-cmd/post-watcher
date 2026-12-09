@@ -1194,9 +1194,9 @@
    },
    "80F1lmAhyYg": {
     "channel": "Guardian News",
-    "next": "2026-12-09T20:25:35+00:00",
+    "next": "2026-12-09T21:50:27+00:00",
     "title": "'Apocalypse creature': Brazilian octopuses found living in plastic bottles",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=80F1lmAhyYg"
    },
    "96PQSfb1iwY": {
@@ -1264,9 +1264,9 @@
    },
    "TUmhSOzZURE": {
     "channel": "Matt Walsh",
-    "next": "2026-12-09T20:30:25+00:00",
+    "next": "2026-12-09T20:50:27+00:00",
     "title": "This Is The Real Reason We've Allowed Black Teens To Destroy Our Cities | Ep. 1887",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=TUmhSOzZURE"
    },
    "_6eP_ZWsLsY": {
@@ -26085,6 +26085,11 @@
   "first_seen": "2026-12-04T14:25:36+00:00",
   "source": "yt-transcripts",
   "title": "\ud83d\udea8 The US labor market shrunk in November."
+ },
+ "ytv:mHoLUITGSRE": {
+  "first_seen": "2026-12-09T20:30:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Secy. Rubio on Conflicting Testimony over Putin's Stance on Ending the War with Ukraine"
  },
  "ytv:mI8ySf4zv90": {
   "first_seen": "2026-12-09T18:15:29+00:00",
