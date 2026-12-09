@@ -1171,6 +1171,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=5tyu56wKKkw"
    },
+   "635u5KlCyZw": {
+    "channel": "C-SPAN",
+    "next": "2026-12-09T17:05:27+00:00",
+    "title": "AOC on Senate bid: \"I'm not quite ready to leave New York\"",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=635u5KlCyZw"
+   },
    "667lL3zlBlA": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-09T18:55:32+00:00",
@@ -1194,9 +1201,9 @@
    },
    "B-vmr_R-_aw": {
     "channel": "Paul Barron Network",
-    "next": "2026-12-09T16:50:30+00:00",
+    "next": "2026-12-09T18:15:27+00:00",
     "title": "Fed Rate Hike!\ud83d\udea8Kevin Warsh FOMC\ud83d\udd34LIVE!",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=B-vmr_R-_aw"
    },
    "GlCDNEO4MYw": {
@@ -14627,6 +14634,11 @@
   "source": "yt-transcripts",
   "title": "AI Solves IMPOSSIBLE Math Problem, This is NEXT LEVEL"
  },
+ "ytv:635u5KlCyZw": {
+  "first_seen": "2026-12-09T16:55:27+00:00",
+  "source": "yt-transcripts",
+  "title": "AOC on Senate bid: \"I'm not quite ready to leave New York\""
+ },
  "ytv:667lL3zlBlA": {
   "first_seen": "2026-12-09T13:35:26+00:00",
   "source": "yt-transcripts",
@@ -22666,6 +22678,11 @@
   "first_seen": "2026-12-01T16:05:26+00:00",
   "source": "yt-transcripts",
   "title": "Elon Musk Warns Human Productivity Will VANISH in 5 Years, The Future is BLEAK"
+ },
+ "ytv:aCq1jYx-haU": {
+  "first_seen": "2026-12-09T16:55:27+00:00",
+  "source": "yt-transcripts",
+  "title": "BIG DISCONNECT: Treasury adviser spots MAJOR contradiction ahead of Fed's rate decision"
  },
  "ytv:aEjSPxEXc40": {
   "first_seen": "2026-11-24T01:35:19+00:00",
