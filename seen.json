@@ -1143,13 +1143,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "0F2qpumYvt4": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-09T18:05:37+00:00",
-    "title": "\"Ukraine Would Not Exist If Not for the U.S.\" Sec. Rubio on Ukraine-U.S. Relations - 12/09/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=0F2qpumYvt4"
-   },
    "0R07hTur1-A": {
     "channel": "Guardian News",
     "next": "2026-12-09T18:20:35+00:00",
@@ -1261,6 +1254,13 @@
     "title": "Fed Chair News Conference",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=c-M9v1DWEU0"
+   },
+   "k9x14Wz5kCo": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-09T18:20:25+00:00",
+    "title": "Secretary Rubio on AI Arms Race with China & Venezuela Economic Recovery - 12/09/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=k9x14Wz5kCo"
    },
    "nhWSb-KtutE": {
     "channel": "Yahoo Finance",
@@ -11430,6 +11430,11 @@
   "source": "anthropic",
   "title": "Migrating our Messages API to Rust"
  },
+ "https://www.anthropic.com/research/multi-agent-governance": {
+  "first_seen": "2026-12-09T18:10:25+00:00",
+  "source": "anthropic",
+  "title": "The political economy of multi-agent governance"
+ },
  "https://www.anthropic.com/research/multi-agent-research-system": {
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "anthropic",
@@ -15075,6 +15080,11 @@
   "source": "yt-transcripts",
   "title": "\u2018BIG MISTAKE\u2019: GOP senator warns against picking fights with Canada"
  },
+ "ytv:7fXC9cG4K_8": {
+  "first_seen": "2026-12-09T18:10:25+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cPlans Designed by Mossad\u2026\u201d"
+ },
  "ytv:7hjMLybinfc": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -18364,6 +18374,11 @@
   "first_seen": "2026-12-09T17:15:38+00:00",
   "source": "yt-transcripts",
   "title": "Global M&A Trends: Will 2027 be a year of consolidation?"
+ },
+ "ytv:Kc-htUsUbIo": {
+  "first_seen": "2026-12-09T18:10:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Sens. Bernie Sanders (I-VT) & Ron Wyden (D-OR) Announce Democratic Agenda on Affordable Health Care"
  },
  "ytv:KePWZoOkg6A": {
   "first_seen": "2026-12-08T18:55:31+00:00",
@@ -24715,6 +24730,11 @@
   "source": "yt-transcripts",
   "title": "President Trump on Democrats Being Scared of a Strong American Economy - 12/03/26"
  },
+ "ytv:i5sqDVaYEho": {
+  "first_seen": "2026-12-09T18:10:25+00:00",
+  "source": "yt-transcripts",
+  "title": "DEVASTATING: JD Plummets Against Rubio, Tied with DeSantis"
+ },
  "ytv:i5xL4EgIWYU": {
   "first_seen": "2026-11-25T21:10:27+00:00",
   "source": "yt-transcripts",
@@ -25219,6 +25239,11 @@
   "first_seen": "2026-12-05T23:15:38+00:00",
   "source": "yt-transcripts",
   "title": "\u2018Trump Mortgage\u2019 pitch: How one tax tweak could IMMEDIATELY slash loan rates by 1.5%"
+ },
+ "ytv:k9x14Wz5kCo": {
+  "first_seen": "2026-12-09T18:10:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Secretary Rubio on AI Arms Race with China & Venezuela Economic Recovery - 12/09/26"
  },
  "ytv:kAiFNM09czA": {
   "first_seen": "2026-11-23T22:30:30+00:00",
