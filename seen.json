@@ -1276,6 +1276,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=iI-ogpThbTs"
    },
+   "jzPzYeV7PWQ": {
+    "channel": "C-SPAN",
+    "next": "2026-12-09T23:20:23+00:00",
+    "title": "Sen. Bill Cassidy Farewell Address",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=jzPzYeV7PWQ"
+   },
    "qxW_mCD2ueI": {
     "channel": "The New York Times",
     "next": "2026-12-10T03:25:25+00:00",
@@ -22892,6 +22899,11 @@
   "source": "yt-transcripts",
   "title": "Jensen Huang resigns as Nvidia CEO: what it means for the \u201cAI bubble\u201d | The Economist"
  },
+ "ytv:_6KDyh2q47w": {
+  "first_seen": "2026-12-09T23:10:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Will the Democrats upend the electoral college? | The Economist"
+ },
  "ytv:_6eP_ZWsLsY": {
   "first_seen": "2026-12-09T19:30:41+00:00",
   "source": "yt-transcripts",
@@ -23921,6 +23933,11 @@
   "first_seen": "2026-12-09T20:15:32+00:00",
   "source": "yt-transcripts",
   "title": "two words"
+ },
+ "ytv:dLGqLU0OIIs": {
+  "first_seen": "2026-12-09T23:10:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Don't get hungry while fighting the rich"
  },
  "ytv:dLmdwWxkeTI": {
   "first_seen": "2026-12-08T17:15:37+00:00",
@@ -25626,6 +25643,11 @@
   "first_seen": "2026-12-04T00:15:36+00:00",
   "source": "yt-transcripts",
   "title": "What Jensen Huang's China Admission Could Cost Nvidia"
+ },
+ "ytv:jzPzYeV7PWQ": {
+  "first_seen": "2026-12-09T23:10:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Bill Cassidy Farewell Address"
  },
  "ytv:k-NKJOhkoBE": {
   "first_seen": "2026-12-01T23:20:35+00:00",
