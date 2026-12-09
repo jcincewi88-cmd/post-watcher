@@ -1147,9 +1147,9 @@
    },
    "23OXcJKu754": {
     "channel": "Fox Business",
-    "next": "2026-12-09T14:20:36+00:00",
+    "next": "2026-12-09T15:45:26+00:00",
     "title": "WATCH LIVE: Secretary of State Marco Rubio holds year-end press conference",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=23OXcJKu754"
    },
    "667lL3zlBlA": {
@@ -1158,6 +1158,13 @@
     "title": "LIVE UPDATES: Supreme Court rules on Trump's immigration crackdown",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=667lL3zlBlA"
+   },
+   "GlCDNEO4MYw": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-09T14:35:26+00:00",
+    "title": "SPECIAL COVERAGE: Fed interest rate decision and Fed Chairman Kevin Warsh\u2019s press conference",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=GlCDNEO4MYw"
    },
    "I2qz963uPL4": {
     "channel": "Yahoo Finance",
@@ -1180,13 +1187,6 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=_KbbfoFtWZU"
    },
-   "kRCBS29xK6I": {
-    "channel": "PBD Podcast",
-    "next": "2026-12-09T14:20:32+00:00",
-    "title": "Zelenskyy Couldn't Believe This",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=kRCBS29xK6I"
-   },
    "nhWSb-KtutE": {
     "channel": "Yahoo Finance",
     "next": "2026-12-09T15:00:36+00:00",
@@ -1196,9 +1196,9 @@
    },
    "uheLkPRtJRg": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-09T14:20:58+00:00",
+    "next": "2026-12-09T15:05:26+00:00",
     "title": "LIVE NEWS: SCOTUS rules on immigration crackdown, Govt. Shutdown latest, US-Iran conflict & more",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=uheLkPRtJRg"
    }
   }
@@ -17047,6 +17047,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "the top regret of dying people"
+ },
+ "ytv:GlCDNEO4MYw": {
+  "first_seen": "2026-12-09T14:25:26+00:00",
+  "source": "yt-transcripts",
+  "title": "SPECIAL COVERAGE: Fed interest rate decision and Fed Chairman Kevin Warsh\u2019s press conference"
  },
  "ytv:GlylPE1zI_I": {
   "first_seen": "2026-12-05T17:25:21+00:00",
