@@ -1143,13 +1143,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "-IgqJHZ0CJw": {
-    "channel": "Fox Business",
-    "next": "2026-12-09T21:45:27+00:00",
-    "title": "WATCH LIVE: Congressional leaders host menorah lighting",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=-IgqJHZ0CJw"
-   },
    "0R07hTur1-A": {
     "channel": "Guardian News",
     "next": "2026-12-10T02:30:35+00:00",
@@ -1180,9 +1173,9 @@
    },
    "39Zy-2ybsaw": {
     "channel": "C-SPAN",
-    "next": "2026-12-09T21:45:31+00:00",
+    "next": "2026-12-09T22:25:43+00:00",
     "title": "Fed Chair News Conference",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=39Zy-2ybsaw"
    },
    "5tyu56wKKkw": {
@@ -1292,9 +1285,9 @@
    },
    "iI-ogpThbTs": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-09T21:40:53+00:00",
+    "next": "2026-12-09T22:05:43+00:00",
     "title": "FULL EVENT: Secretary Rubio Holds an Information-Packed Press Conference - 12/09/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=iI-ogpThbTs"
    },
    "nhWSb-KtutE": {
@@ -13926,6 +13919,11 @@
   "first_seen": "2026-12-07T23:15:47+00:00",
   "source": "yt-transcripts",
   "title": "Want to become a better leader? #Microsoft #CEO Satya Nadella says this is key. #leadership #career"
+ },
+ "ytv:2alb2CY-hIQ": {
+  "first_seen": "2026-12-09T21:45:43+00:00",
+  "source": "yt-transcripts",
+  "title": "'NOT A GOOD LOOK': Kudlow exposes GLARING contradictions in Fed inflation research"
  },
  "ytv:2ay_9jfGrQk": {
   "first_seen": "2026-12-01T16:15:32+00:00",
