@@ -1152,6 +1152,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=JRst-1DzoEs"
    },
+   "W4zhHOdLJ1Y": {
+    "channel": "Guardian News",
+    "next": "2026-12-09T09:30:24+00:00",
+    "title": "Security minister Dan Jarvis launches national cyber plan \u2013 watch live",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=W4zhHOdLJ1Y"
+   },
    "ZqrPE0IkQks": {
     "channel": "Shawn Ryan Show",
     "next": "2026-12-09T13:05:27+00:00",
@@ -20996,6 +21003,11 @@
   "first_seen": "2026-11-25T16:10:33+00:00",
   "source": "yt-transcripts",
   "title": "A Palestinian American on Our Headlines"
+ },
+ "ytv:W4zhHOdLJ1Y": {
+  "first_seen": "2026-12-09T09:20:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Security minister Dan Jarvis launches national cyber plan \u2013 watch live"
  },
  "ytv:W5KQBxF_15s": {
   "first_seen": "2026-12-02T20:20:42+00:00",
