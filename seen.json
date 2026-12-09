@@ -1269,13 +1269,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=iI-ogpThbTs"
    },
-   "jzPzYeV7PWQ": {
-    "channel": "C-SPAN",
-    "next": "2026-12-09T23:40:30+00:00",
-    "title": "Sen. Bill Cassidy Farewell Address",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=jzPzYeV7PWQ"
-   },
    "qxW_mCD2ueI": {
     "channel": "The New York Times",
     "next": "2026-12-10T03:25:25+00:00",
@@ -24092,6 +24085,11 @@
   "source": "yt-transcripts",
   "title": "Trump believes I\u2019m the right CEO for Nvidia: Jensen Huang"
  },
+ "ytv:dsT6Vj8OQOY": {
+  "first_seen": "2026-12-09T23:40:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Mitch McConnell speaks on Senate floor for first time since hospitalization"
+ },
  "ytv:dshvOSFsGWg": {
   "first_seen": "2026-12-03T04:55:26+00:00",
   "source": "yt-transcripts",
@@ -25046,6 +25044,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "How Trump plans to combat China\u2019s control of minerals"
+ },
+ "ytv:hVqIrdbNbEA": {
+  "first_seen": "2026-12-09T23:40:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Cassidy on Trump impeachment vote: \"The best vote I ever took\""
  },
  "ytv:hWOglzMMPPY": {
   "first_seen": "2026-11-24T01:35:19+00:00",
