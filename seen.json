@@ -1159,6 +1159,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=667lL3zlBlA"
    },
+   "96PQSfb1iwY": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-09T14:40:33+00:00",
+    "title": "LIVE: Secretary Rubio Holds a Press Briefing at the State Department - 12/09/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=96PQSfb1iwY"
+   },
    "GlCDNEO4MYw": {
     "channel": "Yahoo Finance",
     "next": "2026-12-09T14:35:26+00:00",
@@ -1168,9 +1175,9 @@
    },
    "I2qz963uPL4": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-09T14:25:30+00:00",
+    "next": "2026-12-09T14:50:33+00:00",
     "title": "Fed Chair Kevin Warsh Speaks After Latest Interest Rate Decision",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=I2qz963uPL4"
    },
    "_Gj9Don9nP8": {
@@ -15297,6 +15304,11 @@
   "first_seen": "2026-11-24T17:55:24+00:00",
   "source": "yt-transcripts",
   "title": "Trump officials lay out explosive detonation plan"
+ },
+ "ytv:96PQSfb1iwY": {
+  "first_seen": "2026-12-09T14:30:33+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: Secretary Rubio Holds a Press Briefing at the State Department - 12/09/26"
  },
  "ytv:96he5xogM_c": {
   "first_seen": "2026-12-08T19:35:21+00:00",
