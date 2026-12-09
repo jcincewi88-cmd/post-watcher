@@ -1206,6 +1206,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=B-vmr_R-_aw"
    },
+   "DuYUPTDSJ9M": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-09T17:45:23+00:00",
+    "title": "Legendary Presidential Tenor Christopher Macchio Joins RSBN for Exclusive Interview - 12/09/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=DuYUPTDSJ9M"
+   },
    "GlCDNEO4MYw": {
     "channel": "Yahoo Finance",
     "next": "2026-12-09T19:50:32+00:00",
@@ -1229,16 +1236,16 @@
    },
    "SQhv_9A0Acs": {
     "channel": "C-SPAN",
-    "next": "2026-12-09T17:30:36+00:00",
+    "next": "2026-12-09T17:55:23+00:00",
     "title": "Secretary of State Marco Rubio Year-End Press Conference",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=SQhv_9A0Acs"
    },
    "TC0PBDYHqYo": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-09T17:30:36+00:00",
+    "next": "2026-12-09T17:55:23+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=TC0PBDYHqYo"
    },
    "_Gj9Don9nP8": {
@@ -1250,10 +1257,17 @@
    },
    "c-M9v1DWEU0": {
     "channel": "C-SPAN",
-    "next": "2026-12-09T17:30:36+00:00",
+    "next": "2026-12-09T17:55:23+00:00",
     "title": "Fed Chair News Conference",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=c-M9v1DWEU0"
+   },
+   "h7CFjLcOtRE": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-09T17:45:23+00:00",
+    "title": "Sen Mitch McConnell (R-KY) speaks on Senate floor",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=h7CFjLcOtRE"
    },
    "nhWSb-KtutE": {
     "channel": "Yahoo Finance",
@@ -15043,6 +15057,11 @@
   "source": "yt-transcripts",
   "title": "Nvidia's top lawyer testifies on Capitol Hill, Huang to testify publicly Thursday"
  },
+ "ytv:7cv6p-LplyU": {
+  "first_seen": "2026-12-09T17:35:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Pelosi in farewell speech: \"I'm proud of my wounds\""
+ },
  "ytv:7duhmu3oAEE": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -16532,6 +16551,11 @@
   "first_seen": "2026-11-30T16:05:25+00:00",
   "source": "yt-transcripts",
   "title": "Transportation Secretary Duffy Testifies on Air Traffic Control System"
+ },
+ "ytv:DuYUPTDSJ9M": {
+  "first_seen": "2026-12-09T17:35:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Legendary Presidential Tenor Christopher Macchio Joins RSBN for Exclusive Interview - 12/09/26"
  },
  "ytv:DvduqHvTn7M": {
   "first_seen": "2026-11-25T17:30:35+00:00",
@@ -18057,6 +18081,11 @@
   "first_seen": "2026-12-04T04:55:28+00:00",
   "source": "yt-transcripts",
   "title": "Venezuela opposition figure Edmundo Gonz\u00e1lez returns from exile"
+ },
+ "ytv:JY6O-4CAIq8": {
+  "first_seen": "2026-12-09T17:35:23+00:00",
+  "source": "yt-transcripts",
+  "title": "In the future, humans and AI will be \"one thing,\" Ejaaz Ahamadeen says."
  },
  "ytv:JYLatsvf9RA": {
   "first_seen": "2026-12-09T00:20:23+00:00",
@@ -24467,6 +24496,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Crypto Just Failed a Critical Bull Market Test! What's Next?"
+ },
+ "ytv:h7CFjLcOtRE": {
+  "first_seen": "2026-12-09T17:35:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen Mitch McConnell (R-KY) speaks on Senate floor"
  },
  "ytv:h8YHDgHAfhI": {
   "first_seen": "2026-12-03T23:10:27+00:00",
