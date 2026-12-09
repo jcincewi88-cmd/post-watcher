@@ -1138,6 +1138,20 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "I5jCVBlRdjM": {
+    "channel": "Washington Post",
+    "next": "2026-12-09T12:10:43+00:00",
+    "title": "Torture at a luxury hotel",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=I5jCVBlRdjM"
+   },
+   "PRFdklVpAbg": {
+    "channel": "Axios",
+    "next": "2026-12-09T12:10:43+00:00",
+    "title": "Inside our Wes Moore interview: AI, Trump and 2028",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=PRFdklVpAbg"
+   },
    "ZqrPE0IkQks": {
     "channel": "Shawn Ryan Show",
     "next": "2026-12-09T13:05:27+00:00",
@@ -17431,6 +17445,11 @@
   "source": "yt-transcripts",
   "title": "One US bank's money vs one day of XRP trading"
  },
+ "ytv:I5jCVBlRdjM": {
+  "first_seen": "2026-12-09T12:10:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Torture at a luxury hotel"
+ },
  "ytv:I69jVZFuHqU": {
   "first_seen": "2026-11-24T21:05:35+00:00",
   "source": "yt-transcripts",
@@ -19345,6 +19364,11 @@
   "first_seen": "2026-12-02T01:00:49+00:00",
   "source": "yt-transcripts",
   "title": "What did Nvidia\u2019s CEO tell a suspected Chinese spy? | FT #shorts"
+ },
+ "ytv:PRFdklVpAbg": {
+  "first_seen": "2026-12-09T12:10:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Inside our Wes Moore interview: AI, Trump and 2028"
  },
  "ytv:PReya3ugUj8": {
   "first_seen": "2026-11-24T22:50:25+00:00",
