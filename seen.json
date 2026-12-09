@@ -1138,6 +1138,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "23OXcJKu754": {
+    "channel": "Fox Business",
+    "next": "2026-12-09T13:10:35+00:00",
+    "title": "WATCH LIVE: Secretary of State Marco Rubio holds year-end press conference",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=23OXcJKu754"
+   },
    "ZqrPE0IkQks": {
     "channel": "Shawn Ryan Show",
     "next": "2026-12-09T13:05:27+00:00",
@@ -13535,6 +13542,11 @@
   "source": "yt-transcripts",
   "title": "FULL EVENT: President Trump Delivers Remarks Following Gov. Newsom's Clemency Decisions - 11/23/26"
  },
+ "ytv:23OXcJKu754": {
+  "first_seen": "2026-12-09T13:00:35+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: Secretary of State Marco Rubio holds year-end press conference"
+ },
  "ytv:24qPxkNQLUs": {
   "first_seen": "2026-11-30T00:25:20+00:00",
   "source": "yt-transcripts",
@@ -18439,6 +18451,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Can Anthropic\u2019s IPO Revive Investor Excitement for the AI Trade?"
+ },
+ "ytv:LnxUkCSt8Hg": {
+  "first_seen": "2026-12-09T13:00:35+00:00",
+  "source": "yt-transcripts",
+  "title": "'TIPPING POINT': Mamdani's tax crusade gets BRUTAL economic wake-up call"
  },
  "ytv:LrD9N_rpIFU": {
   "first_seen": "2026-12-07T20:35:30+00:00",
