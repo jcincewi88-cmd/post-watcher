@@ -1199,6 +1199,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=635u5KlCyZw"
    },
+   "7uzOqmDmeY8": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-09T21:30:25+00:00",
+    "title": "Fed raises interest rates to 4 25 percent",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=7uzOqmDmeY8"
+   },
    "80F1lmAhyYg": {
     "channel": "Guardian News",
     "next": "2026-12-09T21:50:27+00:00",
@@ -15284,6 +15291,11 @@
   "source": "yt-transcripts",
   "title": "Anthropic is the biggest winner from Jensen's Exit"
  },
+ "ytv:7uzOqmDmeY8": {
+  "first_seen": "2026-12-09T21:20:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Fed raises interest rates to 4 25 percent"
+ },
  "ytv:7z4b5DOKof4": {
   "first_seen": "2026-12-07T10:45:29+00:00",
   "source": "yt-transcripts",
@@ -17493,6 +17505,11 @@
   "first_seen": "2026-12-01T21:05:25+00:00",
   "source": "yt-transcripts",
   "title": "Full Metal Jacket Boot Camp in Real Life \ud83d\ude33"
+ },
+ "ytv:GrAMp1dij7g": {
+  "first_seen": "2026-12-09T21:20:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Kevin Warsh: \u201cMy first look isn\u2019t to what\u2019s happening in the stock market.\u201d"
  },
  "ytv:Gta2f-eD6mc": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -26853,6 +26870,11 @@
   "first_seen": "2026-12-02T23:05:28+00:00",
   "source": "yt-transcripts",
   "title": "House Speaker Johnson (R-LA) booed during annual Christmas tree lighting at the U.S. Capitol"
+ },
+ "ytv:p4wyKKpb2g8": {
+  "first_seen": "2026-12-09T21:20:25+00:00",
+  "source": "yt-transcripts",
+  "title": "NYC\u2019s $8 BILLION tax hike plan: Here's who really pays"
  },
  "ytv:p7rkxJaMYWc": {
   "first_seen": "2026-12-08T15:25:28+00:00",
