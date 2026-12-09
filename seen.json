@@ -1164,13 +1164,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=1jhZ_4QF2nw"
    },
-   "23OXcJKu754": {
-    "channel": "Fox Business",
-    "next": "2026-12-09T23:50:35+00:00",
-    "title": "WATCH LIVE: Secretary of State Marco Rubio holds year-end press conference",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=23OXcJKu754"
-   },
    "2cq4DHD4uk8": {
     "channel": "Washington Post",
     "next": "2026-12-10T00:00:27+00:00",
@@ -1180,9 +1173,9 @@
    },
    "39Zy-2ybsaw": {
     "channel": "C-SPAN",
-    "next": "2026-12-09T23:50:41+00:00",
+    "next": "2026-12-10T02:35:28+00:00",
     "title": "Fed Chair News Conference",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=39Zy-2ybsaw"
    },
    "635u5KlCyZw": {
@@ -1264,9 +1257,9 @@
    },
    "fUXBg90Q3nQ": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-09T23:50:35+00:00",
+    "next": "2026-12-10T05:15:28+00:00",
     "title": "Robert De Niro Reveals Who He Dreams of Working With - SNL",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=fUXBg90Q3nQ"
    },
    "iI-ogpThbTs": {
