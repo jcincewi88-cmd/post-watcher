@@ -1180,9 +1180,9 @@
    },
    "B-vmr_R-_aw": {
     "channel": "Paul Barron Network",
-    "next": "2026-12-09T16:05:37+00:00",
+    "next": "2026-12-09T16:50:30+00:00",
     "title": "Fed Rate Hike!\ud83d\udea8Kevin Warsh FOMC\ud83d\udd34LIVE!",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=B-vmr_R-_aw"
    },
    "GlCDNEO4MYw": {
@@ -21636,6 +21636,11 @@
   "source": "yt-transcripts",
   "title": "These goats are fighting wildfires by snacking on fire-prone brush"
  },
+ "ytv:XstL4xEKgzA": {
+  "first_seen": "2026-12-09T16:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "How Lululemon was MADE"
+ },
  "ytv:Xt4zEhQYa-Y": {
   "first_seen": "2026-12-06T16:25:19+00:00",
   "source": "yt-transcripts",
@@ -22310,6 +22315,11 @@
   "first_seen": "2026-12-02T18:25:21+00:00",
   "source": "yt-transcripts",
   "title": "Big tech's Trump mistake | The Economist"
+ },
+ "ytv:_0wUOn2Vhuw": {
+  "first_seen": "2026-12-09T16:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "\"I'M GOING TO KNOCK YOU OUT\""
  },
  "ytv:_19PHik8_Jg": {
   "first_seen": "2026-11-24T01:35:19+00:00",
