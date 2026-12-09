@@ -1159,6 +1159,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=ZqrPE0IkQks"
    },
+   "eSrfQ_EzVFs": {
+    "channel": "Guardian News",
+    "next": "2026-12-09T11:05:23+00:00",
+    "title": "PMQs: Andy Burnham takes questions in parliament \u2013 watch live",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=eSrfQ_EzVFs"
+   },
    "k7TtWT2AN1U": {
     "channel": "The New York Times",
     "next": "2026-12-09T11:30:24+00:00",
@@ -13195,6 +13202,11 @@
   "source": "yt-transcripts",
   "title": "How Feeding Squirrels Divides a Chicago Neighborhood"
  },
+ "ytv:0c-cIve_5sc": {
+  "first_seen": "2026-12-09T10:55:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Zelenskyy doesn\u2019t think Trump wants Ukraine to win"
+ },
  "ytv:0dHcmSo4bo0": {
   "first_seen": "2026-12-07T14:05:29+00:00",
   "source": "yt-transcripts",
@@ -23384,6 +23396,11 @@
   "first_seen": "2026-12-02T23:15:25+00:00",
   "source": "yt-transcripts",
   "title": "Larry Kudlow: US must maintain its lead in the AI superintelligence race"
+ },
+ "ytv:eSrfQ_EzVFs": {
+  "first_seen": "2026-12-09T10:55:23+00:00",
+  "source": "yt-transcripts",
+  "title": "PMQs: Andy Burnham takes questions in parliament \u2013 watch live"
  },
  "ytv:eT2-aAcYggU": {
   "first_seen": "2026-12-01T21:10:24+00:00",
