@@ -1079,8 +1079,7 @@
    "yt-transcripts"
   ],
   "warned": [
-   "usmint",
-   "yt-transcripts"
+   "usmint"
   ],
   "yt_channels": [
    "UC0p5jTq6Xx_DosDFxVXnWaQ",
@@ -16092,6 +16091,11 @@
   "first_seen": "2026-12-08T19:20:34+00:00",
   "source": "yt-transcripts",
   "title": "'I'M REALLY WORRIED': JD Vance warns of censorship in the AI era"
+ },
+ "ytv:D0YMY2IuxMM": {
+  "first_seen": "2026-12-09T07:35:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Can the UK high street reinvent itself? | FT #shorts"
  },
  "ytv:D0tzaY_6OBA": {
   "first_seen": "2026-12-07T20:10:24+00:00",
