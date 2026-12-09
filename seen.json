@@ -1145,9 +1145,9 @@
   "yt_pending": {
    "0R07hTur1-A": {
     "channel": "Guardian News",
-    "next": "2026-12-09T18:20:35+00:00",
+    "next": "2026-12-09T21:05:36+00:00",
     "title": "Thousands protests after far-right AfD takes power in German state",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=0R07hTur1-A"
    },
    "1ZMqrBFetI0": {
@@ -1261,6 +1261,13 @@
     "title": "Secretary Rubio Provides Major Updates on Iran & Ukraine War Negotiations - 12/09/26",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=eV6sfnAfUGE"
+   },
+   "fUXBg90Q3nQ": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-09T18:35:36+00:00",
+    "title": "Robert De Niro Reveals Who He Dreams of Working With - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=fUXBg90Q3nQ"
    },
    "nhWSb-KtutE": {
     "channel": "Yahoo Finance",
@@ -24155,6 +24162,11 @@
   "source": "yt-transcripts",
   "title": "AAA: Post-Thanksgiving travel rush peaks Sunday"
  },
+ "ytv:fUXBg90Q3nQ": {
+  "first_seen": "2026-12-09T18:25:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Robert De Niro Reveals Who He Dreams of Working With - SNL"
+ },
  "ytv:fW9EL9Al_k0": {
   "first_seen": "2026-11-24T21:35:19+00:00",
   "source": "yt-transcripts",
@@ -25674,6 +25686,11 @@
   "first_seen": "2026-12-01T11:55:21+00:00",
   "source": "yt-transcripts",
   "title": "Market Hang (12:30\u20131:30 p.m. ET)"
+ },
+ "ytv:l_bK8d5cq-Y": {
+  "first_seen": "2026-12-09T18:25:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Joe Rogan Experience #2594 - Luke Reagan"
  },
  "ytv:l_ii0Co_-so": {
   "first_seen": "2026-11-25T00:10:27+00:00",
@@ -28119,6 +28136,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "LIVE: California earthquake, NYC Thanksgiving parade, holiday weekend weather, more top stories"
+ },
+ "ytv:vsWIIUTTt2g": {
+  "first_seen": "2026-12-09T18:25:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Walmart's digital labels are raising concerns about pricing. #surveillancepricing"
  },
  "ytv:vsdZ31BEIow": {
   "first_seen": "2026-12-03T16:15:30+00:00",
