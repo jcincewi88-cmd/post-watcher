@@ -1250,9 +1250,9 @@
    },
    "Tosv22ke8XM": {
     "channel": "Washington Post",
-    "next": "2026-12-09T18:50:36+00:00",
+    "next": "2026-12-09T19:15:28+00:00",
     "title": "Princess Diana\u2019s \u2018revenge dress\u2019 sells for a record-breaking $7.2M at auction",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Tosv22ke8XM"
    },
    "Zta8Gij5wT0": {
@@ -1278,9 +1278,9 @@
    },
    "eV6sfnAfUGE": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-09T18:50:35+00:00",
+    "next": "2026-12-09T19:35:28+00:00",
     "title": "Secretary Rubio Provides Major Updates on Iran & Ukraine War Negotiations - 12/09/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=eV6sfnAfUGE"
    },
    "fUXBg90Q3nQ": {
@@ -26548,6 +26548,11 @@
   "source": "yt-transcripts",
   "title": "Middle School Concert Rehearsal - SNL"
  },
+ "ytv:pALjPSC-74s": {
+  "first_seen": "2026-12-09T18:55:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Johnson pushes ahead with House funding bill"
+ },
  "ytv:pAvZjdqulxY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -26817,6 +26822,11 @@
   "first_seen": "2026-12-03T15:30:48+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang enters Senate hearing room"
+ },
+ "ytv:q6mGnybhacs": {
+  "first_seen": "2026-12-09T18:55:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Thanks for pointing this out. Crazy"
  },
  "ytv:q8miqVUyh7w": {
   "first_seen": "2026-11-23T22:30:30+00:00",
