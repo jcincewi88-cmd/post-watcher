@@ -1171,6 +1171,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=23OXcJKu754"
    },
+   "2cq4DHD4uk8": {
+    "channel": "Washington Post",
+    "next": "2026-12-10T00:00:27+00:00",
+    "title": "Orphaned bear siblings released back into wild after months-long rehabilitation",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=2cq4DHD4uk8"
+   },
    "39Zy-2ybsaw": {
     "channel": "C-SPAN",
     "next": "2026-12-09T23:50:41+00:00",
@@ -13909,6 +13916,11 @@
   "first_seen": "2026-12-03T20:15:23+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang faced the Senate. Here is what we learned"
+ },
+ "ytv:2cq4DHD4uk8": {
+  "first_seen": "2026-12-09T23:50:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Orphaned bear siblings released back into wild after months-long rehabilitation"
  },
  "ytv:2dkpFoMvWtE": {
   "first_seen": "2026-12-01T16:10:32+00:00",
