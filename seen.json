@@ -1138,20 +1138,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "I5jCVBlRdjM": {
-    "channel": "Washington Post",
-    "next": "2026-12-09T12:10:43+00:00",
-    "title": "Torture at a luxury hotel",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=I5jCVBlRdjM"
-   },
-   "PRFdklVpAbg": {
-    "channel": "Axios",
-    "next": "2026-12-09T12:10:43+00:00",
-    "title": "Inside our Wes Moore interview: AI, Trump and 2028",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=PRFdklVpAbg"
-   },
    "ZqrPE0IkQks": {
     "channel": "Shawn Ryan Show",
     "next": "2026-12-09T13:05:27+00:00",
@@ -1161,16 +1147,16 @@
    },
    "eSrfQ_EzVFs": {
     "channel": "Guardian News",
-    "next": "2026-12-09T12:05:33+00:00",
+    "next": "2026-12-09T13:40:38+00:00",
     "title": "PMQs: Andy Burnham takes questions in parliament \u2013 watch live",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=eSrfQ_EzVFs"
    },
    "oJcENOj6a4o": {
     "channel": "Bankless",
-    "next": "2026-12-09T12:20:34+00:00",
+    "next": "2026-12-09T13:00:38+00:00",
     "title": "Freeze Satoshi's Coins? Bitcoin's Next Civil War Is Brewing",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=oJcENOj6a4o"
    }
   }
