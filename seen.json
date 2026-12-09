@@ -1234,18 +1234,11 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=JQVqrRwEUCA"
    },
-   "SQhv_9A0Acs": {
-    "channel": "C-SPAN",
-    "next": "2026-12-09T22:45:25+00:00",
-    "title": "Secretary of State Marco Rubio Year-End Press Conference",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=SQhv_9A0Acs"
-   },
    "TC0PBDYHqYo": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-09T22:45:25+00:00",
+    "next": "2026-12-10T04:05:30+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=TC0PBDYHqYo"
    },
    "_6eP_ZWsLsY": {
@@ -1268,13 +1261,6 @@
     "title": "robert de niro\u2019s 2002 monologue!",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=aWrlD3bCO3w"
-   },
-   "c-M9v1DWEU0": {
-    "channel": "C-SPAN",
-    "next": "2026-12-09T22:45:25+00:00",
-    "title": "Fed Chair News Conference",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=c-M9v1DWEU0"
    },
    "dL5KS8eiQ80": {
     "channel": "Saturday Night Live",
@@ -24805,6 +24791,11 @@
   "source": "yt-transcripts",
   "title": "Trump clears Syria to receive US military assistance"
  },
+ "ytv:gQTzNywnjrE": {
+  "first_seen": "2026-12-09T22:45:30+00:00",
+  "source": "yt-transcripts",
+  "title": "When Paul Anka heard Trump botch his song, he looked like someone put their hand on his prostate"
+ },
  "ytv:gRZ2orwTHY0": {
   "first_seen": "2026-12-02T17:05:29+00:00",
   "source": "yt-transcripts",
@@ -29019,6 +29010,11 @@
   "first_seen": "2026-12-09T14:15:30+00:00",
   "source": "yt-transcripts",
   "title": "Google shares 2026 Year in Search highlights"
+ },
+ "ytv:xSdWgTmmcG4": {
+  "first_seen": "2026-12-09T22:45:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Outgoing Sen. Cassidy on if he Regrets his Vote to Impeach President Trump After Jan. 6th"
  },
  "ytv:xTAzsMfCU1A": {
   "first_seen": "2026-11-27T20:20:32+00:00",
