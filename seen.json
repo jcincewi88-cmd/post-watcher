@@ -1152,9 +1152,9 @@
    },
    "0abvKtXETCA": {
     "channel": "Face the Nation",
-    "next": "2026-12-09T22:00:43+00:00",
+    "next": "2026-12-10T00:45:25+00:00",
     "title": "Watch Live: Warsh holds news conference after Fed hikes interest rates",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=0abvKtXETCA"
    },
    "1jhZ_4QF2nw": {
@@ -1184,13 +1184,6 @@
     "title": "Sen. Jeanne Shaheen Farewell Address",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=4TkW96yJQi8"
-   },
-   "5tyu56wKKkw": {
-    "channel": "Fox Business",
-    "next": "2026-12-09T22:00:41+00:00",
-    "title": "WATCH LIVE: Funeral for slain Minnesota police Chief Craig Bell",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=5tyu56wKKkw"
    },
    "635u5KlCyZw": {
     "channel": "C-SPAN",
@@ -1236,9 +1229,9 @@
    },
    "JQVqrRwEUCA": {
     "channel": "Timcast IRL",
-    "next": "2026-12-09T22:00:43+00:00",
+    "next": "2026-12-10T00:45:25+00:00",
     "title": "TONIGHT: Andrew Branca | Timcast IRL",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=JQVqrRwEUCA"
    },
    "SQhv_9A0Acs": {
@@ -1268,6 +1261,13 @@
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=_Gj9Don9nP8"
+   },
+   "aWrlD3bCO3w": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-09T22:15:25+00:00",
+    "title": "robert de niro\u2019s 2002 monologue!",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=aWrlD3bCO3w"
    },
    "c-M9v1DWEU0": {
     "channel": "C-SPAN",
@@ -1306,9 +1306,9 @@
    },
    "qxW_mCD2ueI": {
     "channel": "The New York Times",
-    "next": "2026-12-09T22:00:41+00:00",
+    "next": "2026-12-10T03:25:25+00:00",
     "title": "The Deadly Business of Fishing in Yemen",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=qxW_mCD2ueI"
    },
    "uheLkPRtJRg": {
@@ -1317,13 +1317,6 @@
     "title": "LIVE NEWS: SCOTUS rules on immigration crackdown, Govt. Shutdown latest, US-Iran conflict & more",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=uheLkPRtJRg"
-   },
-   "wg2i6DdUV-k": {
-    "channel": "Fox Business",
-    "next": "2026-12-09T22:00:43+00:00",
-    "title": "WATCH LIVE: Kevin Warsh announces final interest rate decision of 2026",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=wg2i6DdUV-k"
    }
   }
  },
@@ -21872,6 +21865,11 @@
   "source": "yt-transcripts",
   "title": "Is Bitcoin finally dead?"
  },
+ "ytv:WuhI5pwtoNg": {
+  "first_seen": "2026-12-09T22:05:25+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cCriminals don\u2019t do anything\u201d two weeks after Jacky Liang"
+ },
  "ytv:WxdtNIzqmro": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -23176,6 +23174,11 @@
   "first_seen": "2026-11-30T23:30:32+00:00",
   "source": "yt-transcripts",
   "title": "Anthropic CEO calls for SLOWER AI development"
+ },
+ "ytv:aWrlD3bCO3w": {
+  "first_seen": "2026-12-09T22:05:25+00:00",
+  "source": "yt-transcripts",
+  "title": "robert de niro\u2019s 2002 monologue!"
  },
  "ytv:aZc-8SgSQaw": {
   "first_seen": "2026-11-23T22:30:30+00:00",
