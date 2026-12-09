@@ -1145,9 +1145,9 @@
   "yt_pending": {
    "0R07hTur1-A": {
     "channel": "Guardian News",
-    "next": "2026-12-09T15:50:40+00:00",
+    "next": "2026-12-09T16:15:30+00:00",
     "title": "Thousands protests after far-right AfD takes power in German state",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=0R07hTur1-A"
    },
    "1ZMqrBFetI0": {
@@ -27239,6 +27239,11 @@
   "first_seen": "2026-12-05T16:05:24+00:00",
   "source": "yt-transcripts",
   "title": "Can America Legally BAN Mosques?"
+ },
+ "ytv:tVWLAlvJkTY": {
+  "first_seen": "2026-12-09T15:55:30+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: Gov. DeSantis Holds Press Conference on Everglades Restoration Efforts - 12/08/26"
  },
  "ytv:tWgAXlvHMDQ": {
   "first_seen": "2026-12-03T15:45:30+00:00",
