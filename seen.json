@@ -1229,17 +1229,24 @@
    },
    "SQhv_9A0Acs": {
     "channel": "C-SPAN",
-    "next": "2026-12-09T18:35:37+00:00",
+    "next": "2026-12-09T20:00:36+00:00",
     "title": "Secretary of State Marco Rubio Year-End Press Conference",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=SQhv_9A0Acs"
    },
    "TC0PBDYHqYo": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-09T18:35:37+00:00",
+    "next": "2026-12-09T20:00:36+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=TC0PBDYHqYo"
+   },
+   "Tosv22ke8XM": {
+    "channel": "Washington Post",
+    "next": "2026-12-09T18:50:36+00:00",
+    "title": "Princess Diana\u2019s \u2018revenge dress\u2019 sells for a record-breaking $7.2M at auction",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Tosv22ke8XM"
    },
    "_Gj9Don9nP8": {
     "channel": "Yahoo Finance",
@@ -1250,9 +1257,9 @@
    },
    "c-M9v1DWEU0": {
     "channel": "C-SPAN",
-    "next": "2026-12-09T18:35:37+00:00",
+    "next": "2026-12-09T20:00:36+00:00",
     "title": "Fed Chair News Conference",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=c-M9v1DWEU0"
    },
    "eV6sfnAfUGE": {
@@ -1264,9 +1271,9 @@
    },
    "fUXBg90Q3nQ": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-09T18:35:36+00:00",
+    "next": "2026-12-09T19:00:36+00:00",
     "title": "Robert De Niro Reveals Who He Dreams of Working With - SNL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=fUXBg90Q3nQ"
    },
    "nhWSb-KtutE": {
@@ -20861,6 +20868,11 @@
   "first_seen": "2026-12-09T18:15:29+00:00",
   "source": "yt-transcripts",
   "title": "Luke Caverns on the Ancient Mysteries of the Maya, Egypt, and the Library of Alexandria"
+ },
+ "ytv:Tosv22ke8XM": {
+  "first_seen": "2026-12-09T18:40:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Princess Diana\u2019s \u2018revenge dress\u2019 sells for a record-breaking $7.2M at auction"
  },
  "ytv:TrFxMi9bnxI": {
   "first_seen": "2026-12-01T02:15:23+00:00",
