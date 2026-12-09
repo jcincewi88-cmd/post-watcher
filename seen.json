@@ -1150,6 +1150,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=0R07hTur1-A"
    },
+   "0abvKtXETCA": {
+    "channel": "Face the Nation",
+    "next": "2026-12-09T19:15:42+00:00",
+    "title": "Watch Live: Warsh holds news conference after Fed hikes interest rates",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=0abvKtXETCA"
+   },
    "23OXcJKu754": {
     "channel": "Fox Business",
     "next": "2026-12-09T23:50:35+00:00",
@@ -1192,6 +1199,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=B-vmr_R-_aw"
    },
+   "CuxWwtwEQvU": {
+    "channel": "Fox Business",
+    "next": "2026-12-09T19:15:42+00:00",
+    "title": "Stop Insider Trading Act TARGETS the president",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=CuxWwtwEQvU"
+   },
    "GlCDNEO4MYw": {
     "channel": "Yahoo Finance",
     "next": "2026-12-09T19:50:32+00:00",
@@ -1205,6 +1219,13 @@
     "title": "Fed Chair Kevin Warsh Speaks After Latest Interest Rate Decision",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=I2qz963uPL4"
+   },
+   "JQVqrRwEUCA": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-09T19:15:42+00:00",
+    "title": "TONIGHT: Andrew Branca | Timcast IRL",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=JQVqrRwEUCA"
    },
    "M9XJApeDRN8": {
     "channel": "Face the Nation",
@@ -1234,6 +1255,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=Tosv22ke8XM"
    },
+   "Y3XrhSz2eTc": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-09T19:15:42+00:00",
+    "title": "Mamdani Pushes \"Tax The Rich\" Message at NYC Rally, He's LYING",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Y3XrhSz2eTc"
+   },
    "Zta8Gij5wT0": {
     "channel": "Face the Nation",
     "next": "2026-12-09T19:25:39+00:00",
@@ -1261,6 +1289,13 @@
     "title": "Secretary Rubio Provides Major Updates on Iran & Ukraine War Negotiations - 12/09/26",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=eV6sfnAfUGE"
+   },
+   "eV_PPnb932s": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-09T19:15:42+00:00",
+    "title": "Secretary of State Marco Rubio holds end-of-year press conference",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=eV_PPnb932s"
    },
    "fUXBg90Q3nQ": {
     "channel": "Saturday Night Live",
@@ -1290,12 +1325,26 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=qxW_mCD2ueI"
    },
+   "tOSrv7lZvSw": {
+    "channel": "Breaking Points",
+    "next": "2026-12-09T19:15:42+00:00",
+    "title": "KRYSTAL: Maybe we should stop electing 80-year-olds to the highest office in the land",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=tOSrv7lZvSw"
+   },
    "uheLkPRtJRg": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-10T00:25:39+00:00",
     "title": "LIVE NEWS: SCOTUS rules on immigration crackdown, Govt. Shutdown latest, US-Iran conflict & more",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=uheLkPRtJRg"
+   },
+   "wg2i6DdUV-k": {
+    "channel": "Fox Business",
+    "next": "2026-12-09T19:15:42+00:00",
+    "title": "WATCH LIVE: Kevin Warsh announces final interest rate decision of 2026",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=wg2i6DdUV-k"
    }
   }
  },
@@ -13344,6 +13393,11 @@
   "source": "yt-transcripts",
   "title": "BREAKING: Schumer elected as next Senate Majority Leader"
  },
+ "ytv:0abvKtXETCA": {
+  "first_seen": "2026-12-09T19:15:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Watch Live: Warsh holds news conference after Fed hikes interest rates"
+ },
  "ytv:0arEf5b7tM0": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -16349,6 +16403,11 @@
   "source": "yt-transcripts",
   "title": "How a 35-Cent Attack Could Expose Bitcoin Wallet IP Addresses"
  },
+ "ytv:CuxWwtwEQvU": {
+  "first_seen": "2026-12-09T19:15:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Stop Insider Trading Act TARGETS the president"
+ },
  "ytv:CwpEx8Zz0P4": {
   "first_seen": "2026-12-02T01:10:34+00:00",
   "source": "yt-transcripts",
@@ -18078,6 +18137,11 @@
   "first_seen": "2026-12-01T16:30:50+00:00",
   "source": "yt-transcripts",
   "title": "Pres. Trump & Azerbaijan's President Speak on Historic New Trade Deal Between Countries - 12/01/26"
+ },
+ "ytv:JQVqrRwEUCA": {
+  "first_seen": "2026-12-09T19:15:42+00:00",
+  "source": "yt-transcripts",
+  "title": "TONIGHT: Andrew Branca | Timcast IRL"
  },
  "ytv:JRQ9bI8xf_g": {
   "first_seen": "2026-12-06T01:20:24+00:00",
@@ -21944,6 +22008,11 @@
   "source": "yt-transcripts",
   "title": "GTA 6 Launching on Solana Next?\ud83d\ude80Yat Siu INTERVIEW"
  },
+ "ytv:Y3XrhSz2eTc": {
+  "first_seen": "2026-12-09T19:15:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Mamdani Pushes \"Tax The Rich\" Message at NYC Rally, He's LYING"
+ },
  "ytv:Y4nVTE5TbXI": {
   "first_seen": "2026-12-08T22:15:31+00:00",
   "source": "yt-transcripts",
@@ -23943,6 +24012,11 @@
   "first_seen": "2026-12-09T18:20:34+00:00",
   "source": "yt-transcripts",
   "title": "Secretary Rubio Provides Major Updates on Iran & Ukraine War Negotiations - 12/09/26"
+ },
+ "ytv:eV_PPnb932s": {
+  "first_seen": "2026-12-09T19:15:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Secretary of State Marco Rubio holds end-of-year press conference"
  },
  "ytv:eWtkUbbNnYc": {
   "first_seen": "2026-11-25T01:50:23+00:00",
@@ -27604,6 +27678,11 @@
   "source": "yt-transcripts",
   "title": "Nick Offerman: Our Generation \"Shat The Bed\""
  },
+ "ytv:tOSrv7lZvSw": {
+  "first_seen": "2026-12-09T19:15:42+00:00",
+  "source": "yt-transcripts",
+  "title": "KRYSTAL: Maybe we should stop electing 80-year-olds to the highest office in the land"
+ },
  "ytv:tOmOUC0zilc": {
   "first_seen": "2026-11-26T15:50:25+00:00",
   "source": "yt-transcripts",
@@ -28378,6 +28457,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Sleepy Trump Gets Chummy with Putin and Xi & Accomplishes \u201cNothing of Substance\u201d | The Daily Show"
+ },
+ "ytv:wg2i6DdUV-k": {
+  "first_seen": "2026-12-09T19:15:42+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: Kevin Warsh announces final interest rate decision of 2026"
  },
  "ytv:whWvSUf-aIQ": {
   "first_seen": "2026-12-07T23:05:28+00:00",
