@@ -1194,9 +1194,9 @@
    },
    "80F1lmAhyYg": {
     "channel": "Guardian News",
-    "next": "2026-12-09T21:50:27+00:00",
+    "next": "2026-12-10T00:30:27+00:00",
     "title": "'Apocalypse creature': Brazilian octopuses found living in plastic bottles",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=80F1lmAhyYg"
    },
    "96PQSfb1iwY": {
@@ -12390,6 +12390,11 @@
   "source": "sec-speech",
   "title": "Mo\u2019 Data, Mo\u2019 Problems"
  },
+ "https://www.sec.gov/newsroom/speeches-statements/selway-remarks-blockchain-association-120926": {
+  "first_seen": "2026-12-09T21:50:27+00:00",
+  "source": "sec-speech",
+  "title": "Clear Eyes, Full Hearts, Ambitious Agenda"
+ },
  "https://www.sec.gov/newsroom/speeches-statements/selway-remarks-market-structure-conference-101426": {
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "sec-speech",
@@ -12459,6 +12464,11 @@
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "sec-speech",
   "title": "Machine-Understandable Data in the Age of Super Intelligence"
+ },
+ "https://www.sec.gov/newsroom/speeches-statements/woodcock-120926-statement-jurys-verdict-trial-jonathan-farber-aarif-jamani": {
+  "first_seen": "2026-12-09T21:50:27+00:00",
+  "source": "sec-speech",
+  "title": "Statement on Jury\u2019s Verdict in Trial of Jonathan Farber and Aarif Jamani"
  },
  "https://www.sec.gov/newsroom/speeches-statements/woodcock-remarks-aa-sommer-lecture-111026": {
   "first_seen": "2026-11-20T20:33:39+00:00",
