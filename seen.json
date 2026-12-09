@@ -1159,13 +1159,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=DPQzijbI2zo"
    },
-   "GV1yA3uHLhk": {
-    "channel": "Washington Post",
-    "next": "2026-12-09T01:20:30+00:00",
-    "title": "This island is home to just three people and dozens of cats. All are growing old.",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=GV1yA3uHLhk"
-   },
    "H-8343bq17M": {
     "channel": "Saturday Night Live",
     "next": "2026-12-09T05:45:22+00:00",
@@ -16693,6 +16686,11 @@
   "first_seen": "2026-12-02T17:15:30+00:00",
   "source": "yt-transcripts",
   "title": "US Republican lawmaker accuses Nvidia CEO Jensen Huang of 'wilful blindness'"
+ },
+ "ytv:FPAyxvzdMk0": {
+  "first_seen": "2026-12-09T01:20:48+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH: Nancy Pelosi's farewell address caps nearly 40 years in Congress"
  },
  "ytv:FPVP6QKXXVk": {
   "first_seen": "2026-12-02T12:15:34+00:00",
