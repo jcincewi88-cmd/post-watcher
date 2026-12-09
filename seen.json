@@ -1150,13 +1150,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=0R07hTur1-A"
    },
-   "1ZMqrBFetI0": {
-    "channel": "Fox Business",
-    "next": "2026-12-09T18:55:32+00:00",
-    "title": "WATCH LIVE: LIVE: Speaker Johnson, House GOP leaders speak on Capitol Hill",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=1ZMqrBFetI0"
-   },
    "23OXcJKu754": {
     "channel": "Fox Business",
     "next": "2026-12-09T23:50:35+00:00",
@@ -1178,19 +1171,12 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=635u5KlCyZw"
    },
-   "667lL3zlBlA": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-09T18:55:32+00:00",
-    "title": "LIVE UPDATES: Supreme Court rules on Trump's immigration crackdown",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=667lL3zlBlA"
-   },
-   "9-Wq2Rs6pfY": {
+   "80F1lmAhyYg": {
     "channel": "Guardian News",
-    "next": "2026-12-09T19:05:24+00:00",
-    "title": "Princess Diana's 'revenge dress' goes on auction in New York \u2013 watch live via Sotheby's",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=9-Wq2Rs6pfY"
+    "next": "2026-12-09T19:15:39+00:00",
+    "title": "'Apocalypse creature': Brazilian octopuses found living in plastic bottles",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=80F1lmAhyYg"
    },
    "96PQSfb1iwY": {
     "channel": "Right Side Broadcasting Network",
@@ -1219,13 +1205,6 @@
     "title": "Fed Chair Kevin Warsh Speaks After Latest Interest Rate Decision",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=I2qz963uPL4"
-   },
-   "LIEvw8UFfMA": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-09T19:00:23+00:00",
-    "title": "Fmr. White House Deputy Comms Director Roma Daravi on Improvements in D.C. - 12/09/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=LIEvw8UFfMA"
    },
    "M9XJApeDRN8": {
     "channel": "Face the Nation",
@@ -1257,9 +1236,9 @@
    },
    "Zta8Gij5wT0": {
     "channel": "Face the Nation",
-    "next": "2026-12-09T18:55:45+00:00",
+    "next": "2026-12-09T19:25:39+00:00",
     "title": "Congress to vote on competing bills as lawmakers try to avoid government shutdown",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Zta8Gij5wT0"
    },
    "_Gj9Don9nP8": {
@@ -1285,9 +1264,9 @@
    },
    "fUXBg90Q3nQ": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-09T19:00:36+00:00",
+    "next": "2026-12-09T19:45:39+00:00",
     "title": "Robert De Niro Reveals Who He Dreams of Working With - SNL",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=fUXBg90Q3nQ"
    },
    "nhWSb-KtutE": {
@@ -1306,9 +1285,9 @@
    },
    "uheLkPRtJRg": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-09T19:05:29+00:00",
+    "next": "2026-12-10T00:25:39+00:00",
     "title": "LIVE NEWS: SCOTUS rules on immigration crackdown, Govt. Shutdown latest, US-Iran conflict & more",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=uheLkPRtJRg"
    }
   }
@@ -15218,6 +15197,11 @@
   "source": "yt-transcripts",
   "title": "THURSDAY: Nvidia CEO Jensen Huang testifies before Senate committee"
  },
+ "ytv:80F1lmAhyYg": {
+  "first_seen": "2026-12-09T19:05:39+00:00",
+  "source": "yt-transcripts",
+  "title": "'Apocalypse creature': Brazilian octopuses found living in plastic bottles"
+ },
  "ytv:80mU-KPZYZM": {
   "first_seen": "2026-11-24T22:00:29+00:00",
   "source": "yt-transcripts",
@@ -20228,6 +20212,11 @@
   "source": "yt-transcripts",
   "title": "Gavin Newsom blasts Trump\u2019s \u2018crony capitalism\u2019"
  },
+ "ytv:RE_M0b1BWNw": {
+  "first_seen": "2026-12-09T19:05:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Mathematician's DIRE WARNING Over AI Monopoly Control"
+ },
  "ytv:RFmArHgR9WQ": {
   "first_seen": "2026-12-04T20:25:28+00:00",
   "source": "yt-transcripts",
@@ -21472,6 +21461,11 @@
   "first_seen": "2026-12-04T20:20:23+00:00",
   "source": "yt-transcripts",
   "title": "Congressional hearings shouldn\u2019t be this entertaining"
+ },
+ "ytv:WBUn7MPgdU8": {
+  "first_seen": "2026-12-09T19:05:39+00:00",
+  "source": "yt-transcripts",
+  "title": "\"This Is a State Sponsor of Terror\" Sec. Rubio Lays Out Exactly Why Iran Can't Have Nukes - 12/09/26"
  },
  "ytv:WD3tegSwSwg": {
   "first_seen": "2026-11-25T01:50:23+00:00",
