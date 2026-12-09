@@ -1166,6 +1166,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=96PQSfb1iwY"
    },
+   "B-vmr_R-_aw": {
+    "channel": "Paul Barron Network",
+    "next": "2026-12-09T15:45:29+00:00",
+    "title": "Fed Rate Hike!\ud83d\udea8Kevin Warsh FOMC\ud83d\udd34LIVE!",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=B-vmr_R-_aw"
+   },
    "GlCDNEO4MYw": {
     "channel": "Yahoo Finance",
     "next": "2026-12-09T15:41:00+00:00",
@@ -1175,9 +1182,9 @@
    },
    "I2qz963uPL4": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-09T15:30:33+00:00",
+    "next": "2026-12-09T16:55:29+00:00",
     "title": "Fed Chair Kevin Warsh Speaks After Latest Interest Rate Decision",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=I2qz963uPL4"
    },
    "M9XJApeDRN8": {
@@ -15683,6 +15690,11 @@
   "first_seen": "2026-12-06T19:50:32+00:00",
   "source": "yt-transcripts",
   "title": "Thousands march across Brooklyn Bridge to demand justice for Chinese chef killed on subway"
+ },
+ "ytv:B-vmr_R-_aw": {
+  "first_seen": "2026-12-09T15:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Fed Rate Hike!\ud83d\udea8Kevin Warsh FOMC\ud83d\udd34LIVE!"
  },
  "ytv:B1Qt8gWPlQI": {
   "first_seen": "2026-11-23T22:30:30+00:00",
