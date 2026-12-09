@@ -1140,9 +1140,9 @@
   "yt_pending": {
    "23OXcJKu754": {
     "channel": "Fox Business",
-    "next": "2026-12-09T13:10:35+00:00",
+    "next": "2026-12-09T13:35:30+00:00",
     "title": "WATCH LIVE: Secretary of State Marco Rubio holds year-end press conference",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=23OXcJKu754"
    },
    "_Gj9Don9nP8": {
@@ -14558,6 +14558,11 @@
   "source": "yt-transcripts",
   "title": "Boy\u2019s final wish gives hospitalized children a place to \u2018simply be kids\u2019"
  },
+ "ytv:6Soz5BFPEvU": {
+  "first_seen": "2026-12-09T13:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Father Mike Schmitz | This Past Weekend w/ Theo Von #700"
+ },
  "ytv:6TQDoSWb4vs": {
   "first_seen": "2026-11-25T14:45:26+00:00",
   "source": "yt-transcripts",
@@ -20827,6 +20832,11 @@
   "first_seen": "2026-12-01T02:05:22+00:00",
   "source": "yt-transcripts",
   "title": "Reporter on Nvidia: \"I've never seen anything like it.\""
+ },
+ "ytv:V6PuqVK5a7o": {
+  "first_seen": "2026-12-09T13:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "NYPD deploys 100 troops to patrol subway after deadly beating, Natl guard deployed"
  },
  "ytv:V7JxpNKFaKw": {
   "first_seen": "2026-11-30T18:10:33+00:00",
