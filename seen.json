@@ -1194,13 +1194,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=k7TtWT2AN1U"
    },
-   "nIfg0JPcNqA": {
-    "channel": "Business Insider",
-    "next": "2026-12-09T05:30:24+00:00",
-    "title": "How Porsche's $2 Billion Factory Paints 600 Cars A Day | AI In Action",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=nIfg0JPcNqA"
-   },
    "p8iMXWDcFHI": {
     "channel": "C-SPAN",
     "next": "2026-12-09T06:05:29+00:00",
@@ -27051,6 +27044,11 @@
   "first_seen": "2026-12-02T18:20:33+00:00",
   "source": "yt-transcripts",
   "title": "\"This Level of Savings Is Really Dramatic\" Gov. DeSantis on Projected Amendment 3 Savings - 12/02/26"
+ },
+ "ytv:tzHzcS87zrs": {
+  "first_seen": "2026-12-09T05:30:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Zelenskyy: U.S. doesn\u2019t want Ukraine to win the war"
  },
  "ytv:u0rJoqmTXf4": {
   "first_seen": "2026-12-06T18:30:46+00:00",
