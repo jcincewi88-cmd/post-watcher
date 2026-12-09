@@ -1187,9 +1187,9 @@
    },
    "635u5KlCyZw": {
     "channel": "C-SPAN",
-    "next": "2026-12-09T22:10:41+00:00",
+    "next": "2026-12-10T03:35:31+00:00",
     "title": "AOC on Senate bid: \"I'm not quite ready to leave New York\"",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=635u5KlCyZw"
    },
    "80F1lmAhyYg": {
@@ -1264,9 +1264,9 @@
    },
    "aWrlD3bCO3w": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-09T22:15:25+00:00",
+    "next": "2026-12-09T22:35:31+00:00",
     "title": "robert de niro\u2019s 2002 monologue!",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=aWrlD3bCO3w"
    },
    "c-M9v1DWEU0": {
@@ -16539,6 +16539,11 @@
   "first_seen": "2026-12-06T05:30:34+00:00",
   "source": "yt-transcripts",
   "title": "Senate Hearing Cold Open - SNL"
+ },
+ "ytv:D1S7RfkPJ58": {
+  "first_seen": "2026-12-09T22:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "What if being young and inexperienced is an advantage in the #AI era? #futureofwork #tech"
  },
  "ytv:D5-ihvCYPKI": {
   "first_seen": "2026-12-09T20:05:25+00:00",
