@@ -1187,9 +1187,9 @@
    },
    "9-Wq2Rs6pfY": {
     "channel": "Guardian News",
-    "next": "2026-12-09T17:40:35+00:00",
+    "next": "2026-12-09T19:05:24+00:00",
     "title": "Princess Diana's 'revenge dress' goes on auction in New York \u2013 watch live via Sotheby's",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=9-Wq2Rs6pfY"
    },
    "96PQSfb1iwY": {
@@ -1208,9 +1208,9 @@
    },
    "DuYUPTDSJ9M": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-09T17:45:23+00:00",
+    "next": "2026-12-09T18:05:24+00:00",
     "title": "Legendary Presidential Tenor Christopher Macchio Joins RSBN for Exclusive Interview - 12/09/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=DuYUPTDSJ9M"
    },
    "GlCDNEO4MYw": {
@@ -1250,9 +1250,9 @@
    },
    "_Gj9Don9nP8": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-09T17:41:00+00:00",
+    "next": "2026-12-09T23:05:24+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=_Gj9Don9nP8"
    },
    "c-M9v1DWEU0": {
@@ -1262,18 +1262,11 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=c-M9v1DWEU0"
    },
-   "h7CFjLcOtRE": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-09T17:45:23+00:00",
-    "title": "Sen Mitch McConnell (R-KY) speaks on Senate floor",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=h7CFjLcOtRE"
-   },
    "nhWSb-KtutE": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-09T17:41:00+00:00",
+    "next": "2026-12-09T23:05:24+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=nhWSb-KtutE"
    },
    "qxW_mCD2ueI": {
@@ -25096,6 +25089,11 @@
   "first_seen": "2026-11-25T21:40:24+00:00",
   "source": "yt-transcripts",
   "title": "Army detonates US stockpile of bomb-making chemicals in Iowa"
+ },
+ "ytv:jmWG-8Xp870": {
+  "first_seen": "2026-12-09T17:45:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Abdul SURGES As Dems Beg Him To Run For President"
  },
  "ytv:jn-UZYos23Y": {
   "first_seen": "2026-12-07T19:45:27+00:00",
