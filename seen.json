@@ -1147,9 +1147,9 @@
    },
    "23OXcJKu754": {
     "channel": "Fox Business",
-    "next": "2026-12-09T13:35:30+00:00",
+    "next": "2026-12-09T14:20:36+00:00",
     "title": "WATCH LIVE: Secretary of State Marco Rubio holds year-end press conference",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=23OXcJKu754"
    },
    "667lL3zlBlA": {
@@ -1161,10 +1161,17 @@
    },
    "_Gj9Don9nP8": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-09T13:35:30+00:00",
+    "next": "2026-12-09T15:00:36+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=_Gj9Don9nP8"
+   },
+   "_KbbfoFtWZU": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-09T13:50:36+00:00",
+    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=_KbbfoFtWZU"
    },
    "eSrfQ_EzVFs": {
     "channel": "Guardian News",
@@ -1175,9 +1182,9 @@
    },
    "nhWSb-KtutE": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-09T13:35:30+00:00",
+    "next": "2026-12-09T15:00:36+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=nhWSb-KtutE"
    }
   }
@@ -22221,6 +22228,11 @@
   "first_seen": "2026-12-01T15:55:33+00:00",
   "source": "yt-transcripts",
   "title": "Nvidia's Jensen Huang arrives on Capitol Hill"
+ },
+ "ytv:_KbbfoFtWZU": {
+  "first_seen": "2026-12-09T13:40:36+00:00",
+  "source": "yt-transcripts",
+  "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
  },
  "ytv:_Kxv6PKYfmQ": {
   "first_seen": "2026-11-24T01:35:19+00:00",
