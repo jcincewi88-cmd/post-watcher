@@ -1159,6 +1159,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=667lL3zlBlA"
    },
+   "I2qz963uPL4": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-09T14:25:30+00:00",
+    "title": "Fed Chair Kevin Warsh Speaks After Latest Interest Rate Decision",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=I2qz963uPL4"
+   },
    "_Gj9Don9nP8": {
     "channel": "Yahoo Finance",
     "next": "2026-12-09T15:00:36+00:00",
@@ -1168,9 +1175,9 @@
    },
    "_KbbfoFtWZU": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-09T14:15:22+00:00",
+    "next": "2026-12-09T14:55:30+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=_KbbfoFtWZU"
    },
    "nhWSb-KtutE": {
@@ -17474,6 +17481,11 @@
   "source": "yt-transcripts",
   "title": "Michael Saylor: My Massive Prediction for Anthropic IPO & Bitcoin"
  },
+ "ytv:I2qz963uPL4": {
+  "first_seen": "2026-12-09T14:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Fed Chair Kevin Warsh Speaks After Latest Interest Rate Decision"
+ },
  "ytv:I3zuiWg5zoE": {
   "first_seen": "2026-11-28T08:55:20+00:00",
   "source": "yt-transcripts",
@@ -27979,6 +27991,11 @@
   "source": "yt-transcripts",
   "title": "82ND Aircraft SHOT DOWN In Iran War: US Claims FRIENDLY FIRE"
  },
+ "ytv:xResWFGeBmI": {
+  "first_seen": "2026-12-09T14:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Google shares 2026 Year in Search highlights"
+ },
  "ytv:xTAzsMfCU1A": {
   "first_seen": "2026-11-27T20:20:32+00:00",
   "source": "yt-transcripts",
@@ -28038,6 +28055,11 @@
   "first_seen": "2026-12-06T00:10:27+00:00",
   "source": "yt-transcripts",
   "title": "Nvidia's Chips Had Connection to Iran"
+ },
+ "ytv:xebX7kkJBTg": {
+  "first_seen": "2026-12-09T14:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "UK Troops DEPLOY To Estonia, Dig Trenches, Fears of Russian Escalation"
  },
  "ytv:xfBF2De6Rkw": {
   "first_seen": "2026-12-01T20:10:26+00:00",
