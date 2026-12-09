@@ -1138,12 +1138,26 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "1ZMqrBFetI0": {
+    "channel": "Fox Business",
+    "next": "2026-12-09T13:45:26+00:00",
+    "title": "WATCH LIVE: LIVE: Speaker Johnson, House GOP leaders speak on Capitol Hill",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=1ZMqrBFetI0"
+   },
    "23OXcJKu754": {
     "channel": "Fox Business",
     "next": "2026-12-09T13:35:30+00:00",
     "title": "WATCH LIVE: Secretary of State Marco Rubio holds year-end press conference",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=23OXcJKu754"
+   },
+   "667lL3zlBlA": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-09T13:45:26+00:00",
+    "title": "LIVE UPDATES: Supreme Court rules on Trump's immigration crackdown",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=667lL3zlBlA"
    },
    "_Gj9Don9nP8": {
     "channel": "Yahoo Finance",
@@ -13388,6 +13402,11 @@
   "source": "yt-transcripts",
   "title": "\u2018Will you marry me?\u2019: Australian lawmaker turns farewell speech into a surprise proposal"
  },
+ "ytv:1ZMqrBFetI0": {
+  "first_seen": "2026-12-09T13:35:26+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: LIVE: Speaker Johnson, House GOP leaders speak on Capitol Hill"
+ },
  "ytv:1ZRVg_br6XI": {
   "first_seen": "2026-12-07T05:05:19+00:00",
   "source": "yt-transcripts",
@@ -14467,6 +14486,11 @@
   "first_seen": "2026-11-25T19:10:28+00:00",
   "source": "yt-transcripts",
   "title": "AI Solves IMPOSSIBLE Math Problem, This is NEXT LEVEL"
+ },
+ "ytv:667lL3zlBlA": {
+  "first_seen": "2026-12-09T13:35:26+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE UPDATES: Supreme Court rules on Trump's immigration crackdown"
  },
  "ytv:68j6bvaiLsk": {
   "first_seen": "2026-12-06T18:50:39+00:00",
