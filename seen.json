@@ -1278,9 +1278,9 @@
    },
    "fUXBg90Q3nQ": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-09T19:45:39+00:00",
+    "next": "2026-12-09T21:10:25+00:00",
     "title": "Robert De Niro Reveals Who He Dreams of Working With - SNL",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=fUXBg90Q3nQ"
    },
    "nhWSb-KtutE": {
@@ -13132,6 +13132,11 @@
   "first_seen": "2026-11-25T02:50:36+00:00",
   "source": "yt-transcripts",
   "title": "SEAL Team 6 Sniper's Rule for a Marriage That Lasts \ud83d\ude33"
+ },
+ "ytv:-s7bay7ON3c": {
+  "first_seen": "2026-12-09T19:50:25+00:00",
+  "source": "yt-transcripts",
+  "title": "MDMotivator Talks $5,000,000 Giveaways w/ IShowSpeed & Kim Kardashian, MrBeast\u2019s REAL Personality"
  },
  "ytv:-tRy99u2fjM": {
   "first_seen": "2026-12-07T19:10:37+00:00",
@@ -27082,6 +27087,11 @@
   "first_seen": "2026-11-24T22:50:25+00:00",
   "source": "yt-transcripts",
   "title": "Anthropic IPO Draining Crypto?\ud83d\udcc9Charles Schwab Crypto INTERVIEW"
+ },
+ "ytv:qjHNmIMikdo": {
+  "first_seen": "2026-12-09T19:50:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Could swapping our salt save 3 million lives a year?"
  },
  "ytv:qkTzdt3UIMU": {
   "first_seen": "2026-12-09T14:05:21+00:00",
