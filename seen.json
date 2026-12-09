@@ -1178,13 +1178,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=39Zy-2ybsaw"
    },
-   "4TkW96yJQi8": {
-    "channel": "C-SPAN",
-    "next": "2026-12-09T23:10:41+00:00",
-    "title": "Sen. Jeanne Shaheen Farewell Address",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=4TkW96yJQi8"
-   },
    "635u5KlCyZw": {
     "channel": "C-SPAN",
     "next": "2026-12-10T03:35:31+00:00",
@@ -19139,6 +19132,11 @@
   "source": "yt-transcripts",
   "title": "CoinDesk Live at Binance Blockchain Week Day 2"
  },
+ "ytv:MObCjbcdmdM": {
+  "first_seen": "2026-12-09T23:15:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Chinese nationals charged in alleged CHIP SCHEME"
+ },
  "ytv:MPssXpdc8P4": {
   "first_seen": "2026-12-02T17:50:31+00:00",
   "source": "yt-transcripts",
@@ -25313,6 +25311,11 @@
   "first_seen": "2026-12-03T16:25:35+00:00",
   "source": "yt-transcripts",
   "title": "Nvidia CEO Jensen Huang sworn in before Senate testimony"
+ },
+ "ytv:iikQsB5Pz64": {
+  "first_seen": "2026-12-09T23:15:24+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH: Trump speaks during White House Hanukkah reception"
  },
  "ytv:iktoMYDQDMU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
