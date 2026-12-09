@@ -1147,9 +1147,9 @@
    },
    "CSdD7JfjdYk": {
     "channel": "Face the Nation",
-    "next": "2026-12-09T05:35:34+00:00",
+    "next": "2026-12-09T11:00:30+00:00",
     "title": "Watch Live: Pelosi's farewell address to Congress",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=CSdD7JfjdYk"
    },
    "H-8343bq17M": {
@@ -14524,6 +14524,11 @@
   "first_seen": "2026-12-01T21:15:23+00:00",
   "source": "yt-transcripts",
   "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506"
+ },
+ "ytv:6FdV_ExiWJg": {
+  "first_seen": "2026-12-09T05:40:30+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018A bear resisting honey\u2019: Steve Forbes on the left\u2019s tax agenda"
  },
  "ytv:6FeBB-PJNfw": {
   "first_seen": "2026-11-28T21:05:29+00:00",
