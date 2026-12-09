@@ -1166,9 +1166,9 @@
    },
    "5tyu56wKKkw": {
     "channel": "Fox Business",
-    "next": "2026-12-09T16:45:24+00:00",
+    "next": "2026-12-09T17:05:29+00:00",
     "title": "WATCH LIVE: Funeral for slain Minnesota police Chief Craig Bell",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=5tyu56wKKkw"
    },
    "667lL3zlBlA": {
@@ -1227,6 +1227,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=_Gj9Don9nP8"
    },
+   "mQ-wCVR5sJs": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-09T16:55:29+00:00",
+    "title": "\"He Has Completely Shown Who He Is\" Jack Brewer on Socialist Mayor Mamdani - 12/09/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=mQ-wCVR5sJs"
+   },
    "nhWSb-KtutE": {
     "channel": "Yahoo Finance",
     "next": "2026-12-09T17:41:00+00:00",
@@ -1236,9 +1243,9 @@
    },
    "qxW_mCD2ueI": {
     "channel": "The New York Times",
-    "next": "2026-12-09T16:45:24+00:00",
+    "next": "2026-12-09T17:05:29+00:00",
     "title": "The Deadly Business of Fishing in Yemen",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=qxW_mCD2ueI"
    },
    "uheLkPRtJRg": {
@@ -14320,6 +14327,11 @@
   "source": "yt-transcripts",
   "title": "#AI companies are spending BIG on #ads. But where is all that money going? #marketing #cmoinsider"
  },
+ "ytv:4doDUGKMDEA": {
+  "first_seen": "2026-12-09T16:45:29+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Think About Our Troops\" Blake Moore on the Rapidly Approaching Government Shutdown - 12/09/26"
+ },
  "ytv:4h04X5ljWqs": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -25629,6 +25641,11 @@
   "first_seen": "2026-11-30T15:45:27+00:00",
   "source": "yt-transcripts",
   "title": "'NEW REGULATIONS': Mamdani used Black Friday to TARGET Amazon"
+ },
+ "ytv:mQ-wCVR5sJs": {
+  "first_seen": "2026-12-09T16:45:29+00:00",
+  "source": "yt-transcripts",
+  "title": "\"He Has Completely Shown Who He Is\" Jack Brewer on Socialist Mayor Mamdani - 12/09/26"
  },
  "ytv:mQMg-31glg8": {
   "first_seen": "2026-12-05T05:55:32+00:00",
