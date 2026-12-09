@@ -1178,6 +1178,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=39Zy-2ybsaw"
    },
+   "4TkW96yJQi8": {
+    "channel": "C-SPAN",
+    "next": "2026-12-09T22:05:29+00:00",
+    "title": "Sen. Jeanne Shaheen Farewell Address",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=4TkW96yJQi8"
+   },
    "5tyu56wKKkw": {
     "channel": "Fox Business",
     "next": "2026-12-09T22:00:41+00:00",
@@ -14420,6 +14427,11 @@
   "source": "yt-transcripts",
   "title": "Elon Musk raises RED FLAGS as tech rivals issue JOINT security warning"
  },
+ "ytv:4TkW96yJQi8": {
+  "first_seen": "2026-12-09T21:55:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Jeanne Shaheen Farewell Address"
+ },
  "ytv:4TqH-r8NZ0M": {
   "first_seen": "2026-12-07T11:00:39+00:00",
   "source": "yt-transcripts",
@@ -17199,6 +17211,11 @@
   "first_seen": "2026-12-06T16:20:40+00:00",
   "source": "yt-transcripts",
   "title": "she\u2019s got a whole new look"
+ },
+ "ytv:FccCxnhHbbY": {
+  "first_seen": "2026-12-09T21:55:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Fed raises interest rates, signals more hikes ahead"
  },
  "ytv:FfL6opUI0Ro": {
   "first_seen": "2026-12-07T18:35:29+00:00",
@@ -20864,6 +20881,11 @@
   "first_seen": "2026-12-08T21:15:38+00:00",
   "source": "yt-transcripts",
   "title": "At P. Terry's, the employees will eventually own everything"
+ },
+ "ytv:T0sGfrwiOH0": {
+  "first_seen": "2026-12-09T21:55:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Elizabeth Warren (D-MA) calls for holding AI companies civilly and criminally accountable"
  },
  "ytv:T0z0qF6J4uA": {
   "first_seen": "2026-12-01T03:15:37+00:00",
