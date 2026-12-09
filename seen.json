@@ -1178,12 +1178,12 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=23OXcJKu754"
    },
-   "3dS-ygJQAvk": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-09T21:15:20+00:00",
-    "title": "AG Uthmeier & Sheriff Blackmon Announce 35 Arrests in Fentanyl Takedown - 12/09/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=3dS-ygJQAvk"
+   "39Zy-2ybsaw": {
+    "channel": "C-SPAN",
+    "next": "2026-12-09T21:25:22+00:00",
+    "title": "Fed Chair News Conference",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=39Zy-2ybsaw"
    },
    "5tyu56wKKkw": {
     "channel": "Fox Business",
@@ -14059,6 +14059,11 @@
   "source": "yt-transcripts",
   "title": "Why Bitcoin Wasn't ENOUGH For Vitalik Buterin"
  },
+ "ytv:39Zy-2ybsaw": {
+  "first_seen": "2026-12-09T21:15:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Fed Chair News Conference"
+ },
  "ytv:3AW-TBgXFCM": {
   "first_seen": "2026-12-01T19:55:29+00:00",
   "source": "yt-transcripts",
@@ -24433,6 +24438,11 @@
   "first_seen": "2026-12-01T01:10:31+00:00",
   "source": "yt-transcripts",
   "title": "Why Most Companies Still Aren't Really Using AI, According to Databricks"
+ },
+ "ytv:fRp1aaOEjxw": {
+  "first_seen": "2026-12-09T21:15:22+00:00",
+  "source": "yt-transcripts",
+  "title": "$5 in Quarters Did What Prison Couldn't \ud83e\udd79"
  },
  "ytv:fRsmUe2G6fk": {
   "first_seen": "2026-11-25T17:30:35+00:00",
