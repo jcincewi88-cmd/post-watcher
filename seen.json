@@ -1248,6 +1248,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=TC0PBDYHqYo"
    },
+   "TUmhSOzZURE": {
+    "channel": "Matt Walsh",
+    "next": "2026-12-09T20:30:25+00:00",
+    "title": "This Is The Real Reason We've Allowed Black Teens To Destroy Our Cities | Ep. 1887",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=TUmhSOzZURE"
+   },
    "_6eP_ZWsLsY": {
     "channel": "Yahoo Finance",
     "next": "2026-12-09T20:50:25+00:00",
@@ -20914,6 +20921,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "two american icons"
+ },
+ "ytv:TUmhSOzZURE": {
+  "first_seen": "2026-12-09T20:20:25+00:00",
+  "source": "yt-transcripts",
+  "title": "This Is The Real Reason We've Allowed Black Teens To Destroy Our Cities | Ep. 1887"
  },
  "ytv:TYqBYWN5H2E": {
   "first_seen": "2026-11-23T22:30:30+00:00",
