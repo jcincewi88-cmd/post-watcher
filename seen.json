@@ -1269,6 +1269,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=fUXBg90Q3nQ"
    },
+   "i1-ecs4cDd0": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-09T19:20:29+00:00",
+    "title": "A Potential Timeline for Hamas Demilitarization & Further Aid for Gaza - 12/09/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=i1-ecs4cDd0"
+   },
    "nhWSb-KtutE": {
     "channel": "Yahoo Finance",
     "next": "2026-12-09T23:05:24+00:00",
@@ -24786,6 +24793,11 @@
   "first_seen": "2026-12-04T17:15:30+00:00",
   "source": "yt-transcripts",
   "title": "Economist warns of potential 'anti-business' legislation from incoming Congress"
+ },
+ "ytv:i1-ecs4cDd0": {
+  "first_seen": "2026-12-09T19:10:29+00:00",
+  "source": "yt-transcripts",
+  "title": "A Potential Timeline for Hamas Demilitarization & Further Aid for Gaza - 12/09/26"
  },
  "ytv:i14VQed7FAQ": {
   "first_seen": "2026-11-24T01:10:26+00:00",
