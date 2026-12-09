@@ -1173,6 +1173,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=HdUaEyzwZtQ"
    },
+   "JRst-1DzoEs": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-09T00:50:42+00:00",
+    "title": "Kai Cenat to sign with Amazon Prime Video for $125 million.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=JRst-1DzoEs"
+   },
    "LthSbTKK_Gs": {
     "channel": "Timcast IRL",
     "next": "2026-12-09T05:50:30+00:00",
@@ -17785,6 +17792,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "What's with all the tech outages? | FT #shorts"
+ },
+ "ytv:JRst-1DzoEs": {
+  "first_seen": "2026-12-09T00:40:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Kai Cenat to sign with Amazon Prime Video for $125 million."
  },
  "ytv:JSo-ACQdy1M": {
   "first_seen": "2026-12-06T14:15:41+00:00",
