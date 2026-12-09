@@ -1208,13 +1208,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=k7TtWT2AN1U"
    },
-   "kByOJAbHFqQ": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-09T02:05:26+00:00",
-    "title": "TOP STORIES: AOC for Senate, Iran war latest, NASA moon base update",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=kByOJAbHFqQ"
-   },
    "nIfg0JPcNqA": {
     "channel": "Business Insider",
     "next": "2026-12-09T05:30:24+00:00",
@@ -21262,6 +21255,11 @@
   "first_seen": "2026-12-02T00:05:22+00:00",
   "source": "yt-transcripts",
   "title": "Jim Norton\u2019s Marriage Comes With a Plot Twist"
+ },
+ "ytv:XQnldauR_3I": {
+  "first_seen": "2026-12-09T02:05:28+00:00",
+  "source": "yt-transcripts",
+  "title": "All eyes on Warsh as Fed weighs RATE HIKE"
  },
  "ytv:XQoblINbAbs": {
   "first_seen": "2026-11-29T22:45:30+00:00",
