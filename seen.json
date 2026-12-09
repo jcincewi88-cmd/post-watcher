@@ -1217,9 +1217,9 @@
    },
    "qWrvS1h9kiQ": {
     "channel": "Washington Post",
-    "next": "2026-12-09T04:20:30+00:00",
+    "next": "2026-12-09T09:40:35+00:00",
     "title": "9 European bison trapped in muddy swamp rescued by conservationists, fire fighters",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=qWrvS1h9kiQ"
    }
   }
@@ -22618,6 +22618,11 @@
   "first_seen": "2026-12-02T12:40:29+00:00",
   "source": "yt-transcripts",
   "title": "Ko$ta Doing Business: A Very Merry Biz-Mas Cash-tacular! | The Daily Show"
+ },
+ "ytv:bQ1S6PLjiKE": {
+  "first_seen": "2026-12-09T04:20:35+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018FIRED IMMEDIATELY\u2019: Expert calls for Nvidia CEO\u2019s removal amid chip smuggling allegations"
  },
  "ytv:bQFxxAmDU14": {
   "first_seen": "2026-11-27T23:10:23+00:00",
