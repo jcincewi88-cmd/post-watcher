@@ -1166,9 +1166,9 @@
    },
    "5tyu56wKKkw": {
     "channel": "Fox Business",
-    "next": "2026-12-09T17:50:32+00:00",
+    "next": "2026-12-09T19:10:39+00:00",
     "title": "WATCH LIVE: Funeral for slain Minnesota police Chief Craig Bell",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=5tyu56wKKkw"
    },
    "635u5KlCyZw": {
@@ -1271,9 +1271,9 @@
    },
    "qxW_mCD2ueI": {
     "channel": "The New York Times",
-    "next": "2026-12-09T17:50:32+00:00",
+    "next": "2026-12-09T19:10:39+00:00",
     "title": "The Deadly Business of Fishing in Yemen",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=qxW_mCD2ueI"
    },
    "uheLkPRtJRg": {
@@ -26480,6 +26480,11 @@
   "source": "yt-transcripts",
   "title": "Breaking the Codependency Cycle | Dr. Anna Lembke"
  },
+ "ytv:pNTWs6pjx9s": {
+  "first_seen": "2026-12-09T17:50:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Jim Cramer FIGHTS BACK TEARS During EPIC CRASHOUT"
+ },
  "ytv:pOccDD4koC8": {
   "first_seen": "2026-12-03T15:40:29+00:00",
   "source": "yt-transcripts",
@@ -27704,6 +27709,11 @@
   "first_seen": "2026-11-27T20:35:46+00:00",
   "source": "yt-transcripts",
   "title": "This Chicago-inspired pizzeria fills up quickly. It\u2019s worthy of the hype."
+ },
+ "ytv:uSjw4n-rHM8": {
+  "first_seen": "2026-12-09T17:50:39+00:00",
+  "source": "yt-transcripts",
+  "title": "CHINA NEEDED THIS: DOJ cracks down on Chinese nationals in alleged chip scheme"
  },
  "ytv:uT8RlfJKEYY": {
   "first_seen": "2026-12-03T14:15:35+00:00",
