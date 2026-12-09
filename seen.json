@@ -1145,9 +1145,9 @@
   "yt_pending": {
    "-IgqJHZ0CJw": {
     "channel": "Fox Business",
-    "next": "2026-12-09T20:35:33+00:00",
+    "next": "2026-12-09T21:00:43+00:00",
     "title": "WATCH LIVE: Congressional leaders host menorah lighting",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=-IgqJHZ0CJw"
    },
    "0R07hTur1-A": {
@@ -1159,9 +1159,9 @@
    },
    "0abvKtXETCA": {
     "channel": "Face the Nation",
-    "next": "2026-12-09T20:35:30+00:00",
+    "next": "2026-12-09T22:00:43+00:00",
     "title": "Watch Live: Warsh holds news conference after Fed hikes interest rates",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=0abvKtXETCA"
    },
    "1jhZ_4QF2nw": {
@@ -1177,6 +1177,13 @@
     "title": "WATCH LIVE: Secretary of State Marco Rubio holds year-end press conference",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=23OXcJKu754"
+   },
+   "3dS-ygJQAvk": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-09T20:50:43+00:00",
+    "title": "AG Uthmeier & Sheriff Blackmon Announce 35 Arrests in Fentanyl Takedown - 12/09/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=3dS-ygJQAvk"
    },
    "5tyu56wKKkw": {
     "channel": "Fox Business",
@@ -1229,24 +1236,10 @@
    },
    "JQVqrRwEUCA": {
     "channel": "Timcast IRL",
-    "next": "2026-12-09T20:35:30+00:00",
+    "next": "2026-12-09T22:00:43+00:00",
     "title": "TONIGHT: Andrew Branca | Timcast IRL",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=JQVqrRwEUCA"
-   },
-   "Kx0QBoWHzCI": {
-    "channel": "C-SPAN",
-    "next": "2026-12-09T20:35:33+00:00",
-    "title": "Federal Reserve Chair Kevin Warsh Announced 0.25% Rate Increase",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=Kx0QBoWHzCI"
-   },
-   "M9XJApeDRN8": {
-    "channel": "Face the Nation",
-    "next": "2026-12-09T20:35:37+00:00",
-    "title": "Listen Live: Supreme Court weighs legality of Trump's \"third-country\" deportation policy",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=M9XJApeDRN8"
    },
    "SQhv_9A0Acs": {
     "channel": "C-SPAN",
@@ -1297,19 +1290,19 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=dL5KS8eiQ80"
    },
-   "eV_PPnb932s": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-09T20:35:30+00:00",
-    "title": "Secretary of State Marco Rubio holds end-of-year press conference",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=eV_PPnb932s"
-   },
    "fUXBg90Q3nQ": {
     "channel": "Saturday Night Live",
     "next": "2026-12-09T21:10:25+00:00",
     "title": "Robert De Niro Reveals Who He Dreams of Working With - SNL",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=fUXBg90Q3nQ"
+   },
+   "kHn6mB3LtN8": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-09T20:50:43+00:00",
+    "title": "\"One of the Largest Cases We've Ever Worked\" Sheriff Blackmon Reveals Scope of Operation - 12/09/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=kHn6mB3LtN8"
    },
    "nhWSb-KtutE": {
     "channel": "Yahoo Finance",
@@ -1334,9 +1327,9 @@
    },
    "wg2i6DdUV-k": {
     "channel": "Fox Business",
-    "next": "2026-12-09T20:35:30+00:00",
+    "next": "2026-12-09T22:00:43+00:00",
     "title": "WATCH LIVE: Kevin Warsh announces final interest rate decision of 2026",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=wg2i6DdUV-k"
    },
    "wvUt7M2Ju4A": {
@@ -14223,6 +14216,11 @@
   "source": "yt-transcripts",
   "title": "President Trump Reacts to Sen. Schumer's Re-Election as Majority Leader"
  },
+ "ytv:3dS-ygJQAvk": {
+  "first_seen": "2026-12-09T20:40:43+00:00",
+  "source": "yt-transcripts",
+  "title": "AG Uthmeier & Sheriff Blackmon Announce 35 Arrests in Fentanyl Takedown - 12/09/26"
+ },
  "ytv:3fDG0__ekg0": {
   "first_seen": "2026-12-09T16:30:29+00:00",
   "source": "yt-transcripts",
@@ -22678,6 +22676,11 @@
   "source": "yt-transcripts",
   "title": "The Moment a Robbery Plan Fell Apart \ud83d\ude33"
  },
+ "ytv:Zlgza2ZW6GE": {
+  "first_seen": "2026-12-09T20:40:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Doomsday Bunkers Are Really Rustic Timeshares #shorts"
+ },
  "ytv:ZlxKpZ9-H8w": {
   "first_seen": "2026-12-04T23:10:22+00:00",
   "source": "yt-transcripts",
@@ -25567,6 +25570,11 @@
   "first_seen": "2026-11-30T06:20:29+00:00",
   "source": "yt-transcripts",
   "title": "Spain\u2019s far right wins chance to govern as Pedro S\u00e1nchez is defeated | FT #shorts"
+ },
+ "ytv:kHn6mB3LtN8": {
+  "first_seen": "2026-12-09T20:40:43+00:00",
+  "source": "yt-transcripts",
+  "title": "\"One of the Largest Cases We've Ever Worked\" Sheriff Blackmon Reveals Scope of Operation - 12/09/26"
  },
  "ytv:kHulCIchhr8": {
   "first_seen": "2026-12-05T00:30:35+00:00",
