@@ -1145,9 +1145,9 @@
   "yt_pending": {
    "-IgqJHZ0CJw": {
     "channel": "Fox Business",
-    "next": "2026-12-09T21:00:43+00:00",
+    "next": "2026-12-09T21:45:27+00:00",
     "title": "WATCH LIVE: Congressional leaders host menorah lighting",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=-IgqJHZ0CJw"
    },
    "0R07hTur1-A": {
@@ -18719,6 +18719,11 @@
   "source": "yt-transcripts",
   "title": "I\u2019m Worried about Bitcoin & Crypto"
  },
+ "ytv:LDs2mNA1ou4": {
+  "first_seen": "2026-12-09T21:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Iran\u2019s Foreign Minister on JD Vance"
+ },
  "ytv:LEq5eaL5SeI": {
   "first_seen": "2026-11-28T16:05:24+00:00",
   "source": "yt-transcripts",
@@ -27248,6 +27253,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "We left the U.S. for Spain \u2014 'It was one of the biggest leaps of faith we'd ever taken'"
+ },
+ "ytv:qepzq5Je3Vw": {
+  "first_seen": "2026-12-09T21:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Ukraine faces a dire winter without new Patriot missiles for defense"
  },
  "ytv:qhMrx65AHo0": {
   "first_seen": "2026-11-27T02:25:21+00:00",
