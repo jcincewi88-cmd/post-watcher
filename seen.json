@@ -1166,9 +1166,9 @@
    },
    "5tyu56wKKkw": {
     "channel": "Fox Business",
-    "next": "2026-12-09T17:05:29+00:00",
+    "next": "2026-12-09T17:50:32+00:00",
     "title": "WATCH LIVE: Funeral for slain Minnesota police Chief Craig Bell",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=5tyu56wKKkw"
    },
    "635u5KlCyZw": {
@@ -1194,9 +1194,9 @@
    },
    "96PQSfb1iwY": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-09T17:05:37+00:00",
+    "next": "2026-12-09T19:50:32+00:00",
     "title": "LIVE: Secretary Rubio Holds a Press Briefing at the State Department - 12/09/26",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=96PQSfb1iwY"
    },
    "B-vmr_R-_aw": {
@@ -1208,9 +1208,9 @@
    },
    "GlCDNEO4MYw": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-09T17:05:37+00:00",
+    "next": "2026-12-09T19:50:32+00:00",
     "title": "SPECIAL COVERAGE: Fed interest rate decision and Fed Chairman Kevin Warsh\u2019s press conference",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=GlCDNEO4MYw"
    },
    "I2qz963uPL4": {
@@ -1234,6 +1234,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=_Gj9Don9nP8"
    },
+   "nXYprDul_dQ": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-09T17:20:32+00:00",
+    "title": "FULL EVENT: House Republicans Hold Press Conference Addressing Looming Government Shutdown - 12/9/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=nXYprDul_dQ"
+   },
    "nhWSb-KtutE": {
     "channel": "Yahoo Finance",
     "next": "2026-12-09T17:41:00+00:00",
@@ -1243,9 +1250,9 @@
    },
    "qxW_mCD2ueI": {
     "channel": "The New York Times",
-    "next": "2026-12-09T17:05:29+00:00",
+    "next": "2026-12-09T17:50:32+00:00",
     "title": "The Deadly Business of Fishing in Yemen",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=qxW_mCD2ueI"
    },
    "uheLkPRtJRg": {
@@ -18902,6 +18909,11 @@
   "source": "yt-transcripts",
   "title": "You're welcome"
  },
+ "ytv:MsgavDL7Pgw": {
+  "first_seen": "2026-12-09T17:10:32+00:00",
+  "source": "yt-transcripts",
+  "title": "How I Opened My Dream Bookshop Devoted To Jane Austen"
+ },
  "ytv:Mtg8G8csazY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -23052,6 +23064,11 @@
   "source": "yt-transcripts",
   "title": "Amanda Seyfried\u2019s photoshoot bts! \ud83d\udcf8"
  },
+ "ytv:buix1lR8r80": {
+  "first_seen": "2026-12-09T17:10:32+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Democrat Obstruction... That's Where the Blame Lies\" Speaker Johnson Answers Questions - 12/09/26"
+ },
  "ytv:bvQ2kR5-9YI": {
   "first_seen": "2026-11-24T19:10:29+00:00",
   "source": "yt-transcripts",
@@ -25961,6 +25978,11 @@
   "first_seen": "2026-11-24T13:55:20+00:00",
   "source": "yt-transcripts",
   "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
+ },
+ "ytv:nXYprDul_dQ": {
+  "first_seen": "2026-12-09T17:10:32+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: House Republicans Hold Press Conference Addressing Looming Government Shutdown - 12/9/26"
  },
  "ytv:nXj41d8tJlE": {
   "first_seen": "2026-12-06T12:15:31+00:00",
