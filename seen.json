@@ -1138,6 +1138,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "0R07hTur1-A": {
+    "channel": "Guardian News",
+    "next": "2026-12-09T15:50:40+00:00",
+    "title": "Thousands protests after far-right AfD takes power in German state",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=0R07hTur1-A"
+   },
    "1ZMqrBFetI0": {
     "channel": "Fox Business",
     "next": "2026-12-09T16:10:33+00:00",
@@ -13196,6 +13203,11 @@
   "source": "yt-transcripts",
   "title": "Sebastian Mallaby\u2019s \u2018The Infinity Machine\u2019 named FT Business Book of the Year | FT #shorts"
  },
+ "ytv:0R07hTur1-A": {
+  "first_seen": "2026-12-09T15:40:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Thousands protests after far-right AfD takes power in German state"
+ },
  "ytv:0RY4Ntk98vA": {
   "first_seen": "2026-11-26T21:10:45+00:00",
   "source": "yt-transcripts",
@@ -13925,6 +13937,11 @@
   "first_seen": "2026-12-01T01:30:35+00:00",
   "source": "yt-transcripts",
   "title": "Los Angeles Mayor gives update as city prepares for major storm, flash floods"
+ },
+ "ytv:3JC3BuXSUng": {
+  "first_seen": "2026-12-09T15:40:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Bacon on potential government shutdown"
  },
  "ytv:3JokytnZlzg": {
   "first_seen": "2026-12-03T18:30:41+00:00",
