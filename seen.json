@@ -1173,9 +1173,9 @@
    },
    "635u5KlCyZw": {
     "channel": "C-SPAN",
-    "next": "2026-12-09T17:25:28+00:00",
+    "next": "2026-12-09T18:05:28+00:00",
     "title": "AOC on Senate bid: \"I'm not quite ready to leave New York\"",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=635u5KlCyZw"
    },
    "667lL3zlBlA": {
@@ -15312,6 +15312,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Elon Musk is pleased that Jensen Huang is back"
+ },
+ "ytv:8bmGkFxDxWE": {
+  "first_seen": "2026-12-09T17:25:28+00:00",
+  "source": "yt-transcripts",
+  "title": "They're disgusted that anyone cares"
  },
  "ytv:8cajzBwI69c": {
   "first_seen": "2026-11-27T18:20:27+00:00",
