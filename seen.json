@@ -1152,9 +1152,9 @@
    },
    "27UaIMlbdjI": {
     "channel": "VirtualBacon",
-    "next": "2026-12-10T18:25:39+00:00",
+    "next": "2026-12-10T19:50:34+00:00",
     "title": "Bitcoin Live: Friday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=27UaIMlbdjI"
    },
    "8CvIes-mqlI": {
@@ -1180,9 +1180,9 @@
    },
    "Ev8fxeimC8I": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-10T18:25:39+00:00",
+    "next": "2026-12-10T19:50:34+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=Ev8fxeimC8I"
    },
    "Kx4xa21hKww": {
@@ -14578,6 +14578,11 @@
   "first_seen": "2026-12-09T02:15:30+00:00",
   "source": "yt-transcripts",
   "title": "NYC Mayor Zohran Mamdani unveils 'tax the rich' proposal"
+ },
+ "ytv:4vxJcKa2VHM": {
+  "first_seen": "2026-12-10T18:30:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Dana White RETURNS To Piers Morgan Interview To Bash Eddie Hearn!"
  },
  "ytv:4xnZS1FQfRY": {
   "first_seen": "2026-11-24T13:15:25+00:00",
