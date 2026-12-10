@@ -1192,19 +1192,19 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=VL7FjffcDC8"
    },
+   "f2d_VHvhl8w": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-10T16:41:03+00:00",
+    "title": "President Trump Signs Executive Order to Squash Violent Crime Across the Country - 12/10/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=f2d_VHvhl8w"
+   },
    "hs3oXlovEDM": {
     "channel": "The White House",
-    "next": "2026-12-10T16:30:42+00:00",
+    "next": "2026-12-10T17:51:03+00:00",
     "title": "President Trump Delivers Remarks, Dec. 10, 2026",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=hs3oXlovEDM"
-   },
-   "mRpe6S-9BwA": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-10T16:30:33+00:00",
-    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
     "tries": 4,
-    "url": "https://www.youtube.com/watch?v=mRpe6S-9BwA"
+    "url": "https://www.youtube.com/watch?v=hs3oXlovEDM"
    },
    "nawEoQOpAqA": {
     "channel": "C-SPAN",
@@ -16359,6 +16359,11 @@
   "source": "yt-transcripts",
   "title": "FULL EVENT: HHS CHOICE Event Featuring RFK Jr., Dr. Oz, & Sen. Sonderling - 12/01/26"
  },
+ "ytv:CKRTJVO5qwU": {
+  "first_seen": "2026-12-10T16:31:03+00:00",
+  "source": "yt-transcripts",
+  "title": "Struggling Mom Gets $10,000 \ud83d\ude2d\u2764\ufe0f\ud83d\udcb8"
+ },
  "ytv:CL44K4d9k-o": {
   "first_seen": "2026-12-03T14:05:31+00:00",
   "source": "yt-transcripts",
@@ -19493,6 +19498,11 @@
   "first_seen": "2026-12-03T14:40:34+00:00",
   "source": "yt-transcripts",
   "title": "The $3K Blockbuster That Upended Watchmaking\u2019s Boldest Brand"
+ },
+ "ytv:NGND-y35iDo": {
+  "first_seen": "2026-12-10T16:31:03+00:00",
+  "source": "yt-transcripts",
+  "title": "Putin is 'testing' NATO with latest attacks, says Zelenskyy"
  },
  "ytv:NHatwv5jWGs": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -24794,6 +24804,11 @@
   "source": "yt-transcripts",
   "title": "Gallego to Huang: \"You sold out your country\""
  },
+ "ytv:f2d_VHvhl8w": {
+  "first_seen": "2026-12-10T16:31:03+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Signs Executive Order to Squash Violent Crime Across the Country - 12/10/26"
+ },
  "ytv:f6NRZLjPVMs": {
   "first_seen": "2026-12-07T14:40:29+00:00",
   "source": "yt-transcripts",
@@ -25673,6 +25688,11 @@
   "first_seen": "2026-12-04T16:30:49+00:00",
   "source": "yt-transcripts",
   "title": "President Trump on the MLB Lockout: \"Let them fight.\""
+ },
+ "ytv:iVRcHa4dvvA": {
+  "first_seen": "2026-12-10T16:31:03+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Lays Out Changes to Further Lower Crime Across America - 12/10/26"
  },
  "ytv:iVyWhLaYElk": {
   "first_seen": "2026-12-09T19:45:35+00:00",
