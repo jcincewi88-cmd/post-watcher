@@ -1178,6 +1178,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=80F1lmAhyYg"
    },
+   "GqRWoNSJRxo": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-10T04:55:32+00:00",
+    "title": "LIVE: President Trump Delivers Remarks at The FBI Academy - 12/10/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=GqRWoNSJRxo"
+   },
    "JQVqrRwEUCA": {
     "channel": "Timcast IRL",
     "next": "2026-12-10T06:10:23+00:00",
@@ -13101,6 +13108,11 @@
   "source": "yt-transcripts",
   "title": "The Toughest Crowd a Preacher Will Ever Face \ud83d\ude33"
  },
+ "ytv:-txeHOqo4_Y": {
+  "first_seen": "2026-12-10T04:45:32+00:00",
+  "source": "yt-transcripts",
+  "title": "The Michael Jordan of Math Terence Tao on AI, Encryption & Letting Kids Fail | The Daily Show"
+ },
  "ytv:-uUVjCixTf8": {
   "first_seen": "2026-11-25T16:20:26+00:00",
   "source": "yt-transcripts",
@@ -17470,6 +17482,11 @@
   "first_seen": "2026-12-01T21:05:25+00:00",
   "source": "yt-transcripts",
   "title": "Full Metal Jacket Boot Camp in Real Life \ud83d\ude33"
+ },
+ "ytv:GqRWoNSJRxo": {
+  "first_seen": "2026-12-10T04:45:32+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: President Trump Delivers Remarks at The FBI Academy - 12/10/26"
  },
  "ytv:GrAMp1dij7g": {
   "first_seen": "2026-12-09T21:20:25+00:00",
