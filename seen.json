@@ -1192,6 +1192,20 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=Kx4xa21hKww"
    },
+   "N4PC9xidVH8": {
+    "channel": "Matt Walsh",
+    "next": "2026-12-10T20:20:27+00:00",
+    "title": "This Insane Scam Is Landing \"Refugees\" In McMansions | Ep. 1888",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=N4PC9xidVH8"
+   },
+   "Pzhpbme3WsY": {
+    "channel": "C-SPAN",
+    "next": "2026-12-10T20:20:27+00:00",
+    "title": "Sen. Cindy Hyde-Smith (R-MS) Farewell Address",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Pzhpbme3WsY"
+   },
    "UQeH2tab_tw": {
     "channel": "Guardian News",
     "next": "2026-12-11T01:25:43+00:00",
@@ -1226,6 +1240,13 @@
     "title": "Jensen Huang arrives at Capitol Hill for his third hearing.",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=lMWKcnbIa3M"
+   },
+   "qe1dHbZl0m8": {
+    "channel": "C-SPAN",
+    "next": "2026-12-10T20:20:27+00:00",
+    "title": "Sen. Wicker Says Lt. General Has Dodged Question Three Times",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=qe1dHbZl0m8"
    }
   }
  },
@@ -13244,6 +13265,11 @@
   "source": "yt-transcripts",
   "title": "Volatility Week\ud83d\udd25Max Market Pain Nears End?"
  },
+ "ytv:0DVkbK4JvEk": {
+  "first_seen": "2026-12-10T20:10:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump praises AOC: \"I give her a lot of credit\""
+ },
  "ytv:0DZf77jhfow": {
   "first_seen": "2026-11-30T19:10:30+00:00",
   "source": "yt-transcripts",
@@ -19619,6 +19645,11 @@
   "source": "yt-transcripts",
   "title": "Dr. Oz & Kelly Loeffler Discuss How This Will Affect Small Businesses & Employees - 12/01/26"
  },
+ "ytv:N4PC9xidVH8": {
+  "first_seen": "2026-12-10T20:10:27+00:00",
+  "source": "yt-transcripts",
+  "title": "This Insane Scam Is Landing \"Refugees\" In McMansions | Ep. 1888"
+ },
  "ytv:N6TKZZDhRwo": {
   "first_seen": "2026-12-08T07:20:33+00:00",
   "source": "yt-transcripts",
@@ -20448,6 +20479,11 @@
   "first_seen": "2026-12-01T19:10:30+00:00",
   "source": "yt-transcripts",
   "title": "A money manager says Amazon, not Google, is the bigger threat to Nvidia | Sozzi Unleashed"
+ },
+ "ytv:Pzhpbme3WsY": {
+  "first_seen": "2026-12-10T20:10:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Cindy Hyde-Smith (R-MS) Farewell Address"
  },
  "ytv:Q-1ah10QX9I": {
   "first_seen": "2026-12-03T23:10:27+00:00",
@@ -22908,6 +22944,11 @@
   "first_seen": "2026-12-08T23:55:24+00:00",
   "source": "yt-transcripts",
   "title": "WATCH LIVE: Former House Speaker Nancy Pelosi delivers farewell address"
+ },
+ "ytv:YiumJhdkI9s": {
+  "first_seen": "2026-12-10T20:10:27+00:00",
+  "source": "yt-transcripts",
+  "title": "BlackRock Splitting Bitcoin? \ud83d\udea8Congress Tries To Stop Devastating Fork"
  },
  "ytv:YjTriVKrMnI": {
   "first_seen": "2026-12-05T15:20:31+00:00",
@@ -28239,6 +28280,11 @@
   "source": "yt-transcripts",
   "title": "We left the U.S. for Spain \u2014 'It was one of the biggest leaps of faith we'd ever taken'"
  },
+ "ytv:qe1dHbZl0m8": {
+  "first_seen": "2026-12-10T20:10:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Wicker Says Lt. General Has Dodged Question Three Times"
+ },
  "ytv:qepzq5Je3Vw": {
   "first_seen": "2026-12-09T21:05:27+00:00",
   "source": "yt-transcripts",
@@ -29023,6 +29069,11 @@
   "first_seen": "2026-12-04T23:00:56+00:00",
   "source": "yt-transcripts",
   "title": "CF Daines"
+ },
+ "ytv:tvRsVHZspi0": {
+  "first_seen": "2026-12-10T20:10:27+00:00",
+  "source": "yt-transcripts",
+  "title": "The Most Insane Prison Escape in History."
  },
  "ytv:tvpBGTekQVc": {
   "first_seen": "2026-12-03T17:35:21+00:00",
