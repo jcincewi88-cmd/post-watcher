@@ -1187,9 +1187,9 @@
    },
    "Kx4xa21hKww": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-10T20:25:30+00:00",
+    "next": "2026-12-10T23:10:47+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=Kx4xa21hKww"
    },
    "N4PC9xidVH8": {
@@ -1229,9 +1229,9 @@
    },
    "lMWKcnbIa3M": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-10T20:25:43+00:00",
+    "next": "2026-12-10T21:10:47+00:00",
     "title": "Jensen Huang arrives at Capitol Hill for his third hearing.",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=lMWKcnbIa3M"
    }
   }
@@ -7660,6 +7660,11 @@
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
   "title": "Reasoning models struggle to control their chains of thought, and that\u2019s good"
+ },
+ "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
+  "first_seen": "2026-12-10T20:30:47+00:00",
+  "source": "openai-all",
+  "title": "Reconstructing molecular structures with AI Research Dec 10, 2026"
  },
  "https://openai.com/index/red-teaming-network": {
   "first_seen": "2026-11-23T21:45:23+00:00",
