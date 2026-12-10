@@ -9046,6 +9046,11 @@
   "source": "openai-all",
   "title": "OpenAI o1 Contributions"
  },
+ "https://openai.com/policies/au-privacy-information": {
+  "first_seen": "2026-12-10T20:55:21+00:00",
+  "source": "openai-all",
+  "title": "Additional privacy information for Australian users"
+ },
  "https://openai.com/safety-alignment/accidental-cot-grading": {
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
@@ -30470,6 +30475,11 @@
   "first_seen": "2026-12-03T18:30:41+00:00",
   "source": "yt-transcripts",
   "title": "Sen. Warren Grilled Nvidia CEO Jensen Huang on his Communications with the U.S. Government"
+ },
+ "ytv:z-yhe1cQDZs": {
+  "first_seen": "2026-12-10T20:55:21+00:00",
+  "source": "yt-transcripts",
+  "title": "Bob Woodward on revealing the identities of deceased sources"
  },
  "ytv:z0T-xAqwYf4": {
   "first_seen": "2026-11-25T20:10:30+00:00",
