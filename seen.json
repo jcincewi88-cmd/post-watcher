@@ -1218,6 +1218,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=VL7FjffcDC8"
    },
+   "WCK3zYPoeJQ": {
+    "channel": "The Wall Street Journal",
+    "next": "2026-12-10T22:50:25+00:00",
+    "title": "Israel Votes on New Government, Unseating Netanyahu",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=WCK3zYPoeJQ"
+   },
    "bBnjuoyRAa0": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-11T01:05:27+00:00",
@@ -1234,9 +1241,9 @@
    },
    "lMWKcnbIa3M": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-10T22:35:52+00:00",
+    "next": "2026-12-11T01:20:25+00:00",
     "title": "Jensen Huang arrives at Capitol Hill for his third hearing.",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=lMWKcnbIa3M"
    },
    "o6PZD20BYio": {
@@ -22353,6 +22360,11 @@
   "source": "yt-transcripts",
   "title": "\"This Is a State Sponsor of Terror\" Sec. Rubio Lays Out Exactly Why Iran Can't Have Nukes - 12/09/26"
  },
+ "ytv:WCK3zYPoeJQ": {
+  "first_seen": "2026-12-10T22:40:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Israel Votes on New Government, Unseating Netanyahu"
+ },
  "ytv:WD3tegSwSwg": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -26567,6 +26579,11 @@
   "first_seen": "2026-11-29T20:00:48+00:00",
   "source": "yt-transcripts",
   "title": "Why Tesla\u2019s \u2018Best Product Ever\u2019 Failed"
+ },
+ "ytv:k4L9RWMQHuc": {
+  "first_seen": "2026-12-10T22:40:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Liberals took away John Wayne\u2019s airport, but Trump just promoted him to king of the forest"
  },
  "ytv:k4sl-pJjRmA": {
   "first_seen": "2026-12-07T20:00:47+00:00",
