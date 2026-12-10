@@ -1145,9 +1145,9 @@
   "yt_pending": {
    "27UaIMlbdjI": {
     "channel": "VirtualBacon",
-    "next": "2026-12-10T17:15:33+00:00",
+    "next": "2026-12-10T17:40:41+00:00",
     "title": "Bitcoin Live: Friday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=27UaIMlbdjI"
    },
    "8CvIes-mqlI": {
@@ -1173,9 +1173,9 @@
    },
    "Ev8fxeimC8I": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-10T17:15:33+00:00",
+    "next": "2026-12-10T17:40:41+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Ev8fxeimC8I"
    },
    "LOWqm7Dsejo": {
@@ -25379,6 +25379,11 @@
   "source": "yt-transcripts",
   "title": "Crypto Just Failed a Critical Bull Market Test! What's Next?"
  },
+ "ytv:h5QGkH16w5w": {
+  "first_seen": "2026-12-10T17:20:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin's Bottom Is 'Very Close,' But $60K Is the Real Test"
+ },
  "ytv:h7CFjLcOtRE": {
   "first_seen": "2026-12-09T17:35:23+00:00",
   "source": "yt-transcripts",
@@ -27733,6 +27738,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Is this the beginning of the end of Brexit? | FT #shorts"
+ },
+ "ytv:pofPfVBAOmg": {
+  "first_seen": "2026-12-10T17:20:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Birch Gold's Phillip Patrick Details How You Can Invest in Gold This Holiday Season - 12/10/26"
  },
  "ytv:ppX-3BlG1l4": {
   "first_seen": "2026-12-04T19:30:36+00:00",
