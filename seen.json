@@ -1220,9 +1220,9 @@
    },
    "WCK3zYPoeJQ": {
     "channel": "The Wall Street Journal",
-    "next": "2026-12-10T22:50:25+00:00",
+    "next": "2026-12-10T23:10:31+00:00",
     "title": "Israel Votes on New Government, Unseating Netanyahu",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=WCK3zYPoeJQ"
    },
    "bBnjuoyRAa0": {
@@ -22545,6 +22545,11 @@
   "source": "yt-transcripts",
   "title": "Sydney Sweeney\u2019s New Commercial \ud83e\udd2f\ud83c\udf52"
  },
+ "ytv:X-utC9VDi3A": {
+  "first_seen": "2026-12-10T22:50:31+00:00",
+  "source": "yt-transcripts",
+  "title": "We Solved a $300 Million Mystery About Trump\u2019s Projects"
+ },
  "ytv:X0xLTyWBXQE": {
   "first_seen": "2026-12-09T03:20:31+00:00",
   "source": "yt-transcripts",
@@ -27679,6 +27684,11 @@
   "first_seen": "2026-12-02T02:30:35+00:00",
   "source": "yt-transcripts",
   "title": "Powerful storm batters LA, triggers flash flooding & evacuations"
+ },
+ "ytv:nsdCmc7e8xs": {
+  "first_seen": "2026-12-10T22:50:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Can you trust roller coasters to keep you safe?"
  },
  "ytv:nskCXMm49i0": {
   "first_seen": "2026-12-02T17:10:38+00:00",
