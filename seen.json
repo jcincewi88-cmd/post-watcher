@@ -1229,9 +1229,9 @@
    },
    "mMvPIfxX51U": {
     "channel": "VirtualBacon",
-    "next": "2026-12-10T04:25:23+00:00",
+    "next": "2026-12-10T05:45:26+00:00",
     "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=mMvPIfxX51U"
    }
   }
@@ -26775,6 +26775,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "What\u2019s going to happen in 2027? | The Economist"
+ },
+ "ytv:njrDJuBysp0": {
+  "first_seen": "2026-12-10T04:25:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Steny Hoyer (D-MD) Farewell Address"
  },
  "ytv:nk-DHZP-5OY": {
   "first_seen": "2026-11-27T15:15:22+00:00",
