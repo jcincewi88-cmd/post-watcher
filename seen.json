@@ -1206,6 +1206,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=VL7FjffcDC8"
    },
+   "bBnjuoyRAa0": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-10T19:55:50+00:00",
+    "title": "The Alec Lace Show | Trump: Justice for Jacky Liang & Chief Bell | Guests: Dean Cain & Alex Marlow",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=bBnjuoyRAa0"
+   },
    "dDuh5Ipzk5g": {
     "channel": "Timcast IRL",
     "next": "2026-12-10T20:05:38+00:00",
@@ -1219,13 +1226,6 @@
     "title": "Russian president Vladimir Putin gives annual press conference \u2013 watch live",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=wvfgg8AEhFE"
-   },
-   "ySMjGeJLigQ": {
-    "channel": "C-SPAN",
-    "next": "2026-12-10T19:40:39+00:00",
-    "title": "Sen. Joni Ernst (R-IA) Farewell Address",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=ySMjGeJLigQ"
    }
   }
  },
@@ -22009,6 +22009,11 @@
   "source": "yt-transcripts",
   "title": "This Was the Deadliest Epidemic in Human History \ud83d\ude33"
  },
+ "ytv:VOLBGQhQ_9k": {
+  "first_seen": "2026-12-10T19:45:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Tesla's car and energy businesses may be worth $80 a share, an analyst says | Sozzi Unleashed"
+ },
  "ytv:VPNrx9W5wx0": {
   "first_seen": "2026-11-24T16:10:33+00:00",
   "source": "yt-transcripts",
@@ -23928,6 +23933,11 @@
   "first_seen": "2026-11-24T22:50:25+00:00",
   "source": "yt-transcripts",
   "title": "Amish dude is resisting temptation\u2026"
+ },
+ "ytv:bBnjuoyRAa0": {
+  "first_seen": "2026-12-10T19:45:50+00:00",
+  "source": "yt-transcripts",
+  "title": "The Alec Lace Show | Trump: Justice for Jacky Liang & Chief Bell | Guests: Dean Cain & Alex Marlow"
  },
  "ytv:bCFpm-551rA": {
   "first_seen": "2026-11-25T13:00:37+00:00",
