@@ -1264,9 +1264,9 @@
    },
    "lrSXKWP7ByU": {
     "channel": "C-SPAN",
-    "next": "2026-12-10T00:30:31+00:00",
+    "next": "2026-12-10T00:55:29+00:00",
     "title": "Washington Today (12-9-26): House passes CR to avert gov't shutdown | Fed raises interest rates",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=lrSXKWP7ByU"
    },
    "qxW_mCD2ueI": {
@@ -25522,6 +25522,11 @@
   "first_seen": "2026-12-05T02:05:28+00:00",
   "source": "yt-transcripts",
   "title": "Expert: This is the \u2018black box\u2019 of Chinese politics"
+ },
+ "ytv:jP-uYXFmZlE": {
+  "first_seen": "2026-12-10T00:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "How a WSJ Report on Autism-Therapy Billing Led to a Congressional Probe"
  },
  "ytv:jR3YUzm_YrY": {
   "first_seen": "2026-11-27T21:55:26+00:00",
