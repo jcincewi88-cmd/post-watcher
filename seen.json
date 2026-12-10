@@ -1143,6 +1143,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "27UaIMlbdjI": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-10T17:15:33+00:00",
+    "title": "Bitcoin Live: Friday's Plan | VirtualBacon 9:00 AM ET",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=27UaIMlbdjI"
+   },
    "8CvIes-mqlI": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-10T18:00:28+00:00",
@@ -1164,6 +1171,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=9xXjfAV7YJw"
    },
+   "Ev8fxeimC8I": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-10T17:15:33+00:00",
+    "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Ev8fxeimC8I"
+   },
    "LOWqm7Dsejo": {
     "channel": "Yahoo Finance",
     "next": "2026-12-10T17:30:27+00:00",
@@ -1171,18 +1185,11 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=LOWqm7Dsejo"
    },
-   "SXrLKxJpBXM": {
-    "channel": "C-SPAN",
-    "next": "2026-12-10T17:05:25+00:00",
-    "title": "Actor Sean Astin delivers opening statement before Congress",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=SXrLKxJpBXM"
-   },
    "TUbrRQDhxEk": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-10T17:05:31+00:00",
+    "next": "2026-12-10T17:25:33+00:00",
     "title": "FULL SPEECH: President Trump Delivers Inspiring Speech to the 2026 FBI Graduating Class - 12/10/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=TUbrRQDhxEk"
    },
    "UQeH2tab_tw": {
@@ -1205,13 +1212,6 @@
     "title": "President Trump Delivers Remarks, Dec. 10, 2026",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=hs3oXlovEDM"
-   },
-   "nawEoQOpAqA": {
-    "channel": "C-SPAN",
-    "next": "2026-12-10T17:05:25+00:00",
-    "title": "Sen. Joni Ernst (R-IA) questions Cyber Director Nominee Kirsten Davies about alleged insider trading",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=nawEoQOpAqA"
    },
    "osSrz4HVzSg": {
     "channel": "FULL SEND PODCAST",
@@ -13764,6 +13764,11 @@
   "source": "yt-transcripts",
   "title": "Congress DEMANDS Answers From Jensen Huang"
  },
+ "ytv:27UaIMlbdjI": {
+  "first_seen": "2026-12-10T17:05:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin Live: Friday's Plan | VirtualBacon 9:00 AM ET"
+ },
  "ytv:28PbpfKNs1I": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -17078,6 +17083,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Trump Calls Putin a Friend, but Can\u2019t Say if Russia Is an Ally"
+ },
+ "ytv:Ev8fxeimC8I": {
+  "first_seen": "2026-12-10T17:05:33+00:00",
+  "source": "yt-transcripts",
+  "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
  },
  "ytv:EwH5ENKBZrE": {
   "first_seen": "2026-12-03T00:10:28+00:00",
@@ -22554,6 +22564,11 @@
   "source": "yt-transcripts",
   "title": "Why Stablecoins Need to Move Beyond the Dollar"
  },
+ "ytv:Y7op_iHJgBQ": {
+  "first_seen": "2026-12-10T17:05:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Stock trading ban bill 'FINALLY' moves through House"
+ },
  "ytv:Y90vhs_35ZI": {
   "first_seen": "2026-12-08T00:40:34+00:00",
   "source": "yt-transcripts",
@@ -27279,6 +27294,11 @@
   "source": "yt-transcripts",
   "title": "how companies make $ selling your data"
  },
+ "ytv:oGv_Taypfro": {
+  "first_seen": "2026-12-10T17:05:33+00:00",
+  "source": "yt-transcripts",
+  "title": "AJ AND FURY FOUGHT FOR A ROLEX?!"
+ },
  "ytv:oH3xYGESvHQ": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -30273,6 +30293,11 @@
   "first_seen": "2026-11-26T08:50:24+00:00",
   "source": "yt-transcripts",
   "title": "Russia's crypto list has 3 coins. Where's XRP?"
+ },
+ "ytv:zZjCsu1IDGM": {
+  "first_seen": "2026-12-10T17:05:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Carla Sands Recounts Recent Meeting With VP Vance & Safety Across the Country - 12/10/26"
  },
  "ytv:zb8ChS8bwBg": {
   "first_seen": "2026-11-23T22:30:30+00:00",
