@@ -1159,9 +1159,9 @@
    },
    "9xXjfAV7YJw": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-10T15:05:40+00:00",
+    "next": "2026-12-10T15:50:33+00:00",
     "title": "November\u2019s inflation report is in. \ud83d\udea8",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=9xXjfAV7YJw"
    },
    "GqRWoNSJRxo": {
@@ -1192,11 +1192,18 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=VL7FjffcDC8"
    },
+   "hs3oXlovEDM": {
+    "channel": "The White House",
+    "next": "2026-12-10T15:20:33+00:00",
+    "title": "President Trump Delivers Remarks, Dec. 10, 2026",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=hs3oXlovEDM"
+   },
    "mRpe6S-9BwA": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-10T15:05:33+00:00",
+    "next": "2026-12-10T16:30:33+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=mRpe6S-9BwA"
    },
    "osSrz4HVzSg": {
@@ -12895,6 +12902,11 @@
   "source": "yt-transcripts",
   "title": "Rick Ross Is WILD"
  },
+ "ytv:-63o0g7JNkE": {
+  "first_seen": "2026-12-10T15:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Jensen Huang Grilled by the Senate as Meta Takes Aim at ChatGPT"
+ },
  "ytv:-6PuYw92m1c": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -22530,6 +22542,11 @@
   "source": "yt-transcripts",
   "title": "Michael Saylor: \"History is Repeating for Bitcoin\""
  },
+ "ytv:Ygv9N0p7CL8": {
+  "first_seen": "2026-12-10T15:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "OpenAI Burns $45BN with Flat Revenue | Cognition Raises $3BN at $78BN | Tesla\u2013SpaceX Merger Off"
+ },
  "ytv:YiHiurGuczE": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -25360,6 +25377,11 @@
   "source": "yt-transcripts",
   "title": "House Speaker Mike Johnson (R-LA) on Nvidia CEO Jensen Huang: \"He's got a lot to answer for.\""
  },
+ "ytv:hs3oXlovEDM": {
+  "first_seen": "2026-12-10T15:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Delivers Remarks, Dec. 10, 2026"
+ },
  "ytv:hsaQbqqEYKs": {
   "first_seen": "2026-12-03T20:10:23+00:00",
   "source": "yt-transcripts",
@@ -25459,6 +25481,11 @@
   "first_seen": "2026-11-30T17:45:39+00:00",
   "source": "yt-transcripts",
   "title": "RUMORS FLY: AI Encryption Disaster COULD END INTERNET"
+ },
+ "ytv:iFj7t0Qrtvg": {
+  "first_seen": "2026-12-10T15:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Why retailers are betting on less choice"
  },
  "ytv:iI-ogpThbTs": {
   "first_seen": "2026-12-09T21:30:53+00:00",
