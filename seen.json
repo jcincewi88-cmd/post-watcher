@@ -1084,6 +1084,7 @@
    "yt-transcripts"
   ],
   "warned": [
+   "crec",
    "usmint"
   ],
   "yt_channels": [
@@ -20783,6 +20784,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Bill Maher: 'I Was Too Embarrassed To Say I Wanted To Be a Comedian'"
+ },
+ "ytv:S-SmuuqAsNk": {
+  "first_seen": "2026-12-10T15:35:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Who is Vincent Bollor\u00e9, the billionaire who got slapped? | Explainer"
  },
  "ytv:S0UKsU2d4zo": {
   "first_seen": "2026-12-08T20:10:30+00:00",
