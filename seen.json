@@ -1241,9 +1241,9 @@
    },
    "o6PZD20BYio": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-10T21:50:50+00:00",
+    "next": "2026-12-10T22:35:27+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=o6PZD20BYio"
    }
   }
@@ -25977,6 +25977,11 @@
   "first_seen": "2026-12-03T19:10:30+00:00",
   "source": "yt-transcripts",
   "title": "\"We Need No More Members...\" Director Joe Abraham on Victims of Immigration Crime - 12/03/26"
+ },
+ "ytv:i4e60O-9Gkg": {
+  "first_seen": "2026-12-10T21:55:27+00:00",
+  "source": "yt-transcripts",
+  "title": "My son wants to play sports. I worry about the toxic masculinity."
  },
  "ytv:i5jigKSrNAs": {
   "first_seen": "2026-12-03T20:25:21+00:00",
