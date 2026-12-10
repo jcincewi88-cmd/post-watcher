@@ -1187,9 +1187,9 @@
    },
    "80F1lmAhyYg": {
     "channel": "Guardian News",
-    "next": "2026-12-10T00:30:27+00:00",
+    "next": "2026-12-10T05:50:28+00:00",
     "title": "'Apocalypse creature': Brazilian octopuses found living in plastic bottles",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=80F1lmAhyYg"
    },
    "96PQSfb1iwY": {
@@ -1275,13 +1275,6 @@
     "title": "The Deadly Business of Fishing in Yemen",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=qxW_mCD2ueI"
-   },
-   "uheLkPRtJRg": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-10T00:25:39+00:00",
-    "title": "LIVE NEWS: SCOTUS rules on immigration crackdown, Govt. Shutdown latest, US-Iran conflict & more",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=uheLkPRtJRg"
    }
   }
  },
