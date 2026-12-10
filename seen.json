@@ -1252,6 +1252,13 @@
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=o6PZD20BYio"
+   },
+   "rF9Mi6ynlqI": {
+    "channel": "Face the Nation",
+    "next": "2026-12-10T23:05:27+00:00",
+    "title": "Jensen Huang testifies before House Intelligence Committee",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=rF9Mi6ynlqI"
    }
   }
  },
@@ -28619,6 +28626,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "New bio alert for Jensen Huang. \ud83d\udca5"
+ },
+ "ytv:rF9Mi6ynlqI": {
+  "first_seen": "2026-12-10T22:55:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Jensen Huang testifies before House Intelligence Committee"
  },
  "ytv:rFdQfDTmZoo": {
   "first_seen": "2026-12-06T05:30:34+00:00",
