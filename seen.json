@@ -1185,6 +1185,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=Ev8fxeimC8I"
    },
+   "JyN6Ef4hzqY": {
+    "channel": "Fox Business",
+    "next": "2026-12-10T18:35:32+00:00",
+    "title": "NEW YORK FRUSTRATION: Donna Rotunno SAYS residents are upset over lack of safety and consequences",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=JyN6Ef4hzqY"
+   },
    "Kx4xa21hKww": {
     "channel": "Yahoo Finance",
     "next": "2026-12-10T19:05:21+00:00",
@@ -18628,6 +18635,11 @@
   "first_seen": "2026-12-03T09:15:33+00:00",
   "source": "yt-transcripts",
   "title": "Extreme Mortman: Hanukkah: 8 Favorite Mentions By Presidents, First Ladies, Politicians, and Others"
+ },
+ "ytv:JyN6Ef4hzqY": {
+  "first_seen": "2026-12-10T18:35:32+00:00",
+  "source": "yt-transcripts",
+  "title": "NEW YORK FRUSTRATION: Donna Rotunno SAYS residents are upset over lack of safety and consequences"
  },
  "ytv:Jz4_Mtti4gk": {
   "first_seen": "2026-12-09T21:00:37+00:00",
