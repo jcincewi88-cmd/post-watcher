@@ -1171,6 +1171,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=9xXjfAV7YJw"
    },
+   "AUH1alF3Zp4": {
+    "channel": "C-SPAN",
+    "next": "2026-12-10T17:45:29+00:00",
+    "title": "Rep. Glenn Grothman on the Government Funding Deadline and NVIDIA CEO Jensen Huang",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=AUH1alF3Zp4"
+   },
    "Ev8fxeimC8I": {
     "channel": "Yahoo Finance",
     "next": "2026-12-10T17:40:41+00:00",
@@ -15914,6 +15921,11 @@
   "source": "yt-transcripts",
   "title": "Justice Kagan Questions RNC Attorney on the Classification of Ineligible Voters"
  },
+ "ytv:AUH1alF3Zp4": {
+  "first_seen": "2026-12-10T17:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Glenn Grothman on the Government Funding Deadline and NVIDIA CEO Jensen Huang"
+ },
  "ytv:AUjKVVXNzhA": {
   "first_seen": "2026-12-08T19:10:34+00:00",
   "source": "yt-transcripts",
@@ -18094,6 +18106,11 @@
   "source": "yt-transcripts",
   "title": "\u2018STATUS QUO\u2019: Trump has kept everyone on their toes, Retired Navy SEAL says"
  },
+ "ytv:I8buV4e5Fus": {
+  "first_seen": "2026-12-10T17:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "What North Korea\u2019s Hacker Army Does for the Regime | WSJ"
+ },
  "ytv:I9XoRV2zqi8": {
   "first_seen": "2026-12-06T10:15:41+00:00",
   "source": "yt-transcripts",
@@ -18823,6 +18840,11 @@
   "first_seen": "2026-12-05T00:10:25+00:00",
   "source": "yt-transcripts",
   "title": "Hugging Face CEO: Three AI Labs Each Have as Much Compute as China"
+ },
+ "ytv:KsHUyWaWSbs": {
+  "first_seen": "2026-12-10T17:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump \"disappointed\" with Fed's decision to raise interest rates"
  },
  "ytv:KtS2mlU3_qY": {
   "first_seen": "2026-12-08T20:45:26+00:00",
