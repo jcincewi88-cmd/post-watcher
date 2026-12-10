@@ -1143,6 +1143,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "8CvIes-mqlI": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-10T12:50:30+00:00",
+    "title": "TOP STORIES: Government shutdown deadline, Israel Prime Minister election, Luigi Mangione in court",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=8CvIes-mqlI"
+   },
    "GqRWoNSJRxo": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-10T15:30:24+00:00",
@@ -15240,6 +15247,11 @@
   "source": "yt-transcripts",
   "title": "Texas Turned Blue. What\u2019s Next for Elon Musk?"
  },
+ "ytv:8CvIes-mqlI": {
+  "first_seen": "2026-12-10T12:40:30+00:00",
+  "source": "yt-transcripts",
+  "title": "TOP STORIES: Government shutdown deadline, Israel Prime Minister election, Luigi Mangione in court"
+ },
  "ytv:8D7paGo-xt8": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -20289,6 +20301,11 @@
   "first_seen": "2026-11-30T06:20:29+00:00",
   "source": "yt-transcripts",
   "title": "Trump-Linked WLFI Token Crashes More Than 50%"
+ },
+ "ytv:QiG675JihkI": {
+  "first_seen": "2026-12-10T12:40:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Luxury Advent Calendars & Illiterate AI Toys? Lewis Black on Crappy Holiday Gifts | The Daily Show"
  },
  "ytv:QjDMSL4PpPE": {
   "first_seen": "2026-11-23T22:30:30+00:00",
