@@ -1236,9 +1236,9 @@
    },
    "mMvPIfxX51U": {
     "channel": "VirtualBacon",
-    "next": "2026-12-10T03:40:41+00:00",
+    "next": "2026-12-10T04:25:23+00:00",
     "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=mMvPIfxX51U"
    }
   }
@@ -22962,6 +22962,11 @@
   "first_seen": "2026-12-07T02:35:27+00:00",
   "source": "yt-transcripts",
   "title": "Bipartisan American Affordability and Jobs Act of 2026 \ud83c\uddfa\ud83c\uddf8"
+ },
+ "ytv:_F2heycbLiA": {
+  "first_seen": "2026-12-10T03:45:23+00:00",
+  "source": "yt-transcripts",
+  "title": "How the Fed's decision will impact your credit card rate"
  },
  "ytv:_F6FOe8B-mQ": {
   "first_seen": "2026-12-08T01:15:24+00:00",
