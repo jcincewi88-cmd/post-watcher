@@ -1143,13 +1143,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "31AE1zXKZjs": {
-    "channel": "Face the Nation",
-    "next": "2026-12-10T14:55:40+00:00",
-    "title": "What we know about Kash Patel's chip investments",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=31AE1zXKZjs"
-   },
    "8CvIes-mqlI": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-10T15:15:27+00:00",
@@ -1159,9 +1152,9 @@
    },
    "8qPQvsNaX3c": {
     "channel": "Fox Business",
-    "next": "2026-12-10T14:55:32+00:00",
+    "next": "2026-12-10T16:20:55+00:00",
     "title": "WATCH LIVE: Trump addresses FBI National Academy graduates",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=8qPQvsNaX3c"
    },
    "9xXjfAV7YJw": {
@@ -1180,9 +1173,9 @@
    },
    "LOWqm7Dsejo": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-10T15:00:27+00:00",
+    "next": "2026-12-10T15:20:55+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=LOWqm7Dsejo"
    },
    "UQeH2tab_tw": {
@@ -12147,6 +12140,11 @@
   "source": "sec-press",
   "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets"
  },
+ "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel": {
+  "first_seen": "2026-12-10T15:00:55+00:00",
+  "source": "sec-press",
+  "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants"
+ },
  "https://www.sec.gov/newsroom/press-releases/2026-93-sec-publishes-updated-market-statistics-highlighting-increase-ipos-proceeds-raised": {
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "sec-press",
@@ -12201,6 +12199,11 @@
   "first_seen": "2026-12-08T15:30:37+00:00",
   "source": "sec-speech",
   "title": "Statement on Proposed Amendments to Broker-Dealer Financial Responsibility Rules as Applied to Crypto Assets"
+ },
+ "https://www.sec.gov/newsroom/speeches-statements/atkins-channel-121026-statement-proposed-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel": {
+  "first_seen": "2026-12-10T15:00:55+00:00",
+  "source": "sec-speech",
+  "title": "Statement on Proposed Amendments to Modernize the Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants"
  },
  "https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326": {
   "first_seen": "2026-12-03T14:50:26+00:00",
@@ -17086,6 +17089,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "What did Trump achieve by meeting Xi and Putin? | The Economist"
+ },
+ "ytv:FMSBUxLRM5g": {
+  "first_seen": "2026-12-10T15:00:55+00:00",
+  "source": "yt-transcripts",
+  "title": "\"You Can't Restrict\" Gov. DeSantis on the Adversity He Faced While Governing During COVID - 12/09/26"
  },
  "ytv:FNK3Sxq4Stw": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -30056,6 +30064,11 @@
   "first_seen": "2026-11-28T23:10:30+00:00",
   "source": "yt-transcripts",
   "title": "The Craziest Thing Navy SEALs Saw in an Ambush \ud83d\ude33"
+ },
+ "ytv:zpKBRpAsDQU": {
+  "first_seen": "2026-12-10T15:00:55+00:00",
+  "source": "yt-transcripts",
+  "title": "LAW & ORDER IS BACK"
  },
  "ytv:zs82_kmIzIo": {
   "first_seen": "2026-12-10T14:00:37+00:00",
