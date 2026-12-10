@@ -1171,13 +1171,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=39Zy-2ybsaw"
    },
-   "80F1lmAhyYg": {
-    "channel": "Guardian News",
-    "next": "2026-12-10T05:50:28+00:00",
-    "title": "'Apocalypse creature': Brazilian octopuses found living in plastic bottles",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=80F1lmAhyYg"
-   },
    "GqRWoNSJRxo": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-10T06:05:32+00:00",
@@ -1222,9 +1215,9 @@
    },
    "mMvPIfxX51U": {
     "channel": "VirtualBacon",
-    "next": "2026-12-10T05:45:26+00:00",
+    "next": "2026-12-10T08:30:29+00:00",
     "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=mMvPIfxX51U"
    }
   }
