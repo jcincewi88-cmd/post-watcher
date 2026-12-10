@@ -1150,6 +1150,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=27UaIMlbdjI"
    },
+   "7HTr913JIlQ": {
+    "channel": "Matt Walsh",
+    "next": "2026-12-10T19:30:35+00:00",
+    "title": "This Insane Scam Is Landing \"Refugees\" In McMansions | Ep. 1888",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=7HTr913JIlQ"
+   },
    "8CvIes-mqlI": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-10T23:20:50+00:00",
@@ -1205,13 +1212,6 @@
     "title": "TONIGHT: Julio Rosas & Alex Stein | Timcast IRL",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=dDuh5Ipzk5g"
-   },
-   "tY1O9WmAYFo": {
-    "channel": "Washington Post",
-    "next": "2026-12-10T19:20:32+00:00",
-    "title": "Jamal Khashoggi shows how repressive states \u2018get away\u2019 with murder",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=tY1O9WmAYFo"
    },
    "wvfgg8AEhFE": {
     "channel": "Guardian News",
@@ -15131,6 +15131,11 @@
   "first_seen": "2026-12-06T18:10:44+00:00",
   "source": "yt-transcripts",
   "title": "The Biggest Democrat Lie"
+ },
+ "ytv:7HTr913JIlQ": {
+  "first_seen": "2026-12-10T19:20:35+00:00",
+  "source": "yt-transcripts",
+  "title": "This Insane Scam Is Landing \"Refugees\" In McMansions | Ep. 1888"
  },
  "ytv:7Hn4xPovBxA": {
   "first_seen": "2026-11-28T22:30:28+00:00",
