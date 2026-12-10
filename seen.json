@@ -1241,6 +1241,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=fUXBg90Q3nQ"
    },
+   "mMvPIfxX51U": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-10T03:20:31+00:00",
+    "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 9:00 AM ET",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=mMvPIfxX51U"
+   },
    "qxW_mCD2ueI": {
     "channel": "The New York Times",
     "next": "2026-12-10T03:25:25+00:00",
@@ -23150,6 +23157,11 @@
   "source": "yt-transcripts",
   "title": "President Trump Speaks With Press Following Busy Thanksgiving Trip - 11/29/26"
  },
+ "ytv:_yNYFOxEsYs": {
+  "first_seen": "2026-12-10T03:10:31+00:00",
+  "source": "yt-transcripts",
+  "title": "AOC says Senate campaign raised $2M overnight after announcement"
+ },
  "ytv:a-IWXnHuxcI": {
   "first_seen": "2026-12-05T01:25:21+00:00",
   "source": "yt-transcripts",
@@ -26390,6 +26402,11 @@
   "source": "yt-transcripts",
   "title": "Rubio participates in NATO family photo"
  },
+ "ytv:mMvPIfxX51U": {
+  "first_seen": "2026-12-10T03:10:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 9:00 AM ET"
+ },
  "ytv:mNDb3RarKCw": {
   "first_seen": "2026-11-30T15:45:27+00:00",
   "source": "yt-transcripts",
@@ -28909,6 +28926,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Overcome Addictions and Obsessions of All Kinds | Dr. Anna Lembke"
+ },
+ "ytv:wbP50QE3k-Q": {
+  "first_seen": "2026-12-10T03:10:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Death Row Inmates Had One Question About God \ud83d\ude33"
  },
  "ytv:wbeUIPfWBzY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
