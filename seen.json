@@ -1150,6 +1150,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=8CvIes-mqlI"
    },
+   "8qPQvsNaX3c": {
+    "channel": "Fox Business",
+    "next": "2026-12-10T13:55:24+00:00",
+    "title": "WATCH LIVE: Trump addresses FBI National Academy graduates",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=8qPQvsNaX3c"
+   },
    "GqRWoNSJRxo": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-10T15:30:24+00:00",
@@ -15436,6 +15443,11 @@
   "first_seen": "2026-12-03T16:25:35+00:00",
   "source": "yt-transcripts",
   "title": "\"We Need to Understand the Imminent Threat Right Now\" Sen. Tillis at Export Hearing - 12/03/26"
+ },
+ "ytv:8qPQvsNaX3c": {
+  "first_seen": "2026-12-10T13:45:24+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: Trump addresses FBI National Academy graduates"
  },
  "ytv:8rDEAGFZ7aM": {
   "first_seen": "2026-12-03T20:20:32+00:00",
