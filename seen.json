@@ -1171,9 +1171,9 @@
    },
    "8ZY4ZUS0Z6Q": {
     "channel": "Washington Post",
-    "next": "2026-12-10T21:40:47+00:00",
+    "next": "2026-12-11T00:25:40+00:00",
     "title": "Relentless in 2026",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=8ZY4ZUS0Z6Q"
    },
    "9xXjfAV7YJw": {
@@ -1182,6 +1182,13 @@
     "title": "November\u2019s inflation report is in. \ud83d\udea8",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=9xXjfAV7YJw"
+   },
+   "A7QqUh0TKpM": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-10T21:55:40+00:00",
+    "title": "Dow Plunges 1,587 Points, Trump Blasts Fed & AOC Drops 2028 Bid | PBD #905",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=A7QqUh0TKpM"
    },
    "Ev8fxeimC8I": {
     "channel": "Yahoo Finance",
@@ -15976,6 +15983,11 @@
   "source": "yt-transcripts",
   "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)"
  },
+ "ytv:A7QqUh0TKpM": {
+  "first_seen": "2026-12-10T21:45:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Dow Plunges 1,587 Points, Trump Blasts Fed & AOC Drops 2028 Bid | PBD #905"
+ },
  "ytv:A7Uo_raflNQ": {
   "first_seen": "2026-12-03T04:05:39+00:00",
   "source": "yt-transcripts",
@@ -16420,6 +16432,11 @@
   "first_seen": "2026-11-30T17:10:32+00:00",
   "source": "yt-transcripts",
   "title": "'COMPLETE LIE': DSA leader UNEXPECTEDLY willing to work with Trump on healthcare"
+ },
+ "ytv:C1HjtUZ1PUQ": {
+  "first_seen": "2026-12-10T21:45:40+00:00",
+  "source": "yt-transcripts",
+  "title": "President Zelensky on U.S. Support to Ukraine"
  },
  "ytv:C3r7Koa1KPc": {
   "first_seen": "2026-12-07T11:45:27+00:00",
@@ -22130,6 +22147,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Raoul Pal: My Final Warning To Crypto Investors in 2027"
+ },
+ "ytv:VRo2wyP7Bjs": {
+  "first_seen": "2026-12-10T21:45:40+00:00",
+  "source": "yt-transcripts",
+  "title": "President Zelensky on the Trump Administration"
  },
  "ytv:VT_3o-Xr41Q": {
   "first_seen": "2026-12-03T18:18:16+00:00",
