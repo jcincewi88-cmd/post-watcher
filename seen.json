@@ -1178,6 +1178,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=GqRWoNSJRxo"
    },
+   "LOWqm7Dsejo": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-10T15:00:27+00:00",
+    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=LOWqm7Dsejo"
+   },
    "UQeH2tab_tw": {
     "channel": "Guardian News",
     "next": "2026-12-10T14:50:37+00:00",
@@ -18869,6 +18876,11 @@
   "first_seen": "2026-11-24T17:30:28+00:00",
   "source": "yt-transcripts",
   "title": "Why Chris Van Hollen wants to replace Chuck Schumer | America, Actually"
+ },
+ "ytv:LOWqm7Dsejo": {
+  "first_seen": "2026-12-10T14:50:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)"
  },
  "ytv:LO_ihG5D5L8": {
   "first_seen": "2026-11-25T20:25:28+00:00",
