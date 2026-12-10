@@ -1157,6 +1157,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=8qPQvsNaX3c"
    },
+   "9xXjfAV7YJw": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-10T14:40:56+00:00",
+    "title": "November\u2019s inflation report is in. \ud83d\udea8",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=9xXjfAV7YJw"
+   },
    "GqRWoNSJRxo": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-10T15:30:24+00:00",
@@ -15738,6 +15745,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Solana Foundation\u2019s Nick Ducoff on DTCC Integration and the Tokenization Supercycle"
+ },
+ "ytv:9xXjfAV7YJw": {
+  "first_seen": "2026-12-10T14:30:56+00:00",
+  "source": "yt-transcripts",
+  "title": "November\u2019s inflation report is in. \ud83d\udea8"
  },
  "ytv:9ylSqTbqwkU": {
   "first_seen": "2026-12-03T17:30:46+00:00",
