@@ -1145,9 +1145,9 @@
   "yt_pending": {
    "27UaIMlbdjI": {
     "channel": "VirtualBacon",
-    "next": "2026-12-10T17:40:41+00:00",
+    "next": "2026-12-10T18:25:39+00:00",
     "title": "Bitcoin Live: Friday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=27UaIMlbdjI"
    },
    "8CvIes-mqlI": {
@@ -1171,26 +1171,19 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=9xXjfAV7YJw"
    },
-   "AUH1alF3Zp4": {
-    "channel": "C-SPAN",
-    "next": "2026-12-10T17:45:29+00:00",
-    "title": "Rep. Glenn Grothman on the Government Funding Deadline and NVIDIA CEO Jensen Huang",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=AUH1alF3Zp4"
-   },
    "Ev8fxeimC8I": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-10T17:40:41+00:00",
+    "next": "2026-12-10T18:25:39+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=Ev8fxeimC8I"
    },
-   "J-2y2OXnsoc": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-10T17:40:53+00:00",
-    "title": "President Trump Invites New Press Secretary Mike Waltz on Stage for Remarks - 12/09/26",
+   "Kx4xa21hKww": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-10T17:55:39+00:00",
+    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
     "tries": 1,
-    "url": "https://www.youtube.com/watch?v=J-2y2OXnsoc"
+    "url": "https://www.youtube.com/watch?v=Kx4xa21hKww"
    },
    "TUbrRQDhxEk": {
     "channel": "Right Side Broadcasting Network",
@@ -13616,6 +13609,11 @@
   "source": "yt-transcripts",
   "title": "Databricks CEO: AGI Is Already Here, Why Companies Are Behind, and the Superintelligence Debate"
  },
+ "ytv:1dNtfsN8yp4": {
+  "first_seen": "2026-12-10T17:45:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Tina Smith Farewell Address"
+ },
  "ytv:1ev3B4kviuw": {
   "first_seen": "2026-12-04T17:05:29+00:00",
   "source": "yt-transcripts",
@@ -13635,6 +13633,11 @@
   "first_seen": "2026-11-25T18:15:30+00:00",
   "source": "yt-transcripts",
   "title": "China\u2019s economy explained: why Beijing needs a new growth model | The Economist"
+ },
+ "ytv:1gO5jrUrAQw": {
+  "first_seen": "2026-12-10T17:45:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Gwen Moore on the Government Funding Deadline and NVIDIA CEO Jensen Huang"
  },
  "ytv:1g_RgCaUnBE": {
   "first_seen": "2026-12-06T14:15:41+00:00",
@@ -18865,6 +18868,11 @@
   "first_seen": "2026-12-09T20:25:33+00:00",
   "source": "yt-transcripts",
   "title": "Federal Reserve Chair Kevin Warsh Announced 0.25% Rate Increase"
+ },
+ "ytv:Kx4xa21hKww": {
+  "first_seen": "2026-12-10T17:45:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Market Hang (12:30\u20131:30 p.m. ET)"
  },
  "ytv:KxKDBjyB_8c": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -27635,6 +27643,11 @@
   "first_seen": "2026-11-25T16:10:33+00:00",
   "source": "yt-transcripts",
   "title": "FUNDING THE THREAT? Every dollar sent to China could be used against America"
+ },
+ "ytv:pMJK4ULm0dA": {
+  "first_seen": "2026-12-10T17:45:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Can Europe and Russia stumble into war? | FT #shorts"
  },
  "ytv:pM_k2DGv8Lw": {
   "first_seen": "2026-11-30T22:25:31+00:00",
