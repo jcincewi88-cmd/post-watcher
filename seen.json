@@ -1171,6 +1171,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=GqRWoNSJRxo"
    },
+   "UQeH2tab_tw": {
+    "channel": "Guardian News",
+    "next": "2026-12-10T14:50:37+00:00",
+    "title": "'I regret nothing,' says man who slapped French billionaire Vincent Bollor\u00e9",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=UQeH2tab_tw"
+   },
    "VL7FjffcDC8": {
     "channel": "Guardian News",
     "next": "2026-12-10T15:15:27+00:00",
@@ -1194,9 +1201,9 @@
    },
    "wvfgg8AEhFE": {
     "channel": "Guardian News",
-    "next": "2026-12-10T14:35:30+00:00",
+    "next": "2026-12-10T20:00:37+00:00",
     "title": "Russian president Vladimir Putin gives annual press conference \u2013 watch live",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=wvfgg8AEhFE"
    }
   }
@@ -21370,6 +21377,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Why Homeowners And Renters Feel Stuck"
+ },
+ "ytv:UQeH2tab_tw": {
+  "first_seen": "2026-12-10T14:40:37+00:00",
+  "source": "yt-transcripts",
+  "title": "'I regret nothing,' says man who slapped French billionaire Vincent Bollor\u00e9"
  },
  "ytv:USmqA9LVJaU": {
   "first_seen": "2026-11-25T02:40:29+00:00",
