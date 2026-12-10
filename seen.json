@@ -1171,6 +1171,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=8ZY4ZUS0Z6Q"
    },
+   "9Sjt0sb23Xo": {
+    "channel": "Paul Barron Network",
+    "next": "2026-12-10T19:35:38+00:00",
+    "title": "Fed Hike Fallout \ud83d\udcc9 Hawks Threaten Christmas Rally",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=9Sjt0sb23Xo"
+   },
    "9xXjfAV7YJw": {
     "channel": "Yahoo Finance",
     "next": "2026-12-10T19:55:30+00:00",
@@ -1208,9 +1215,9 @@
    },
    "dDuh5Ipzk5g": {
     "channel": "Timcast IRL",
-    "next": "2026-12-10T19:25:30+00:00",
+    "next": "2026-12-10T20:05:38+00:00",
     "title": "TONIGHT: Julio Rosas & Alex Stein | Timcast IRL",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=dDuh5Ipzk5g"
    },
    "wvfgg8AEhFE": {
@@ -15786,6 +15793,11 @@
   "first_seen": "2026-12-09T02:50:26+00:00",
   "source": "yt-transcripts",
   "title": "NEW: 2 teen girls killed after shooting outside Ohio elementary school"
+ },
+ "ytv:9Sjt0sb23Xo": {
+  "first_seen": "2026-12-10T19:25:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Fed Hike Fallout \ud83d\udcc9 Hawks Threaten Christmas Rally"
  },
  "ytv:9UfsMYCzwuQ": {
   "first_seen": "2026-12-07T08:15:31+00:00",
