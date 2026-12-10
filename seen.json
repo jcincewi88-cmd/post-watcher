@@ -1145,9 +1145,9 @@
   "yt_pending": {
    "1KjtFPI3jR4": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-10T18:10:50+00:00",
+    "next": "2026-12-10T18:35:47+00:00",
     "title": "\"I've Done More Than I Promised\" President Trump at White House Hanukkah Reception - 12/09/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=1KjtFPI3jR4"
    },
    "27UaIMlbdjI": {
@@ -1192,13 +1192,6 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=Kx4xa21hKww"
    },
-   "TUbrRQDhxEk": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-10T18:10:53+00:00",
-    "title": "FULL SPEECH: President Trump Delivers Inspiring Speech to the 2026 FBI Graduating Class - 12/10/26",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=TUbrRQDhxEk"
-   },
    "UQeH2tab_tw": {
     "channel": "Guardian News",
     "next": "2026-12-10T20:05:25+00:00",
@@ -1222,9 +1215,9 @@
    },
    "tY1O9WmAYFo": {
     "channel": "Washington Post",
-    "next": "2026-12-10T18:15:28+00:00",
+    "next": "2026-12-10T18:35:47+00:00",
     "title": "Jamal Khashoggi shows how repressive states \u2018get away\u2019 with murder",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=tY1O9WmAYFo"
    },
    "wvfgg8AEhFE": {
@@ -14171,6 +14164,11 @@
   "source": "yt-transcripts",
   "title": "The Car That SHOOK the Supercar World"
  },
+ "ytv:3SgEFvDzIxs": {
+  "first_seen": "2026-12-10T18:15:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Joe Rogan Experience #2595 - Jessica Jackson & Josh Dubin"
+ },
  "ytv:3T868ghJyEk": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -14410,6 +14408,11 @@
   "first_seen": "2026-12-09T16:25:29+00:00",
   "source": "yt-transcripts",
   "title": "Bernie 2028?"
+ },
+ "ytv:4MI20ajTVoI": {
+  "first_seen": "2026-12-10T18:15:47+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: President Trump Holds Second Hanukkah Celebration at White House - 12/09/26"
  },
  "ytv:4Mr9A3V4zXo": {
   "first_seen": "2026-11-24T19:30:42+00:00",
@@ -22775,6 +22778,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "New Info Surfaces In Jensen Huang Cheating Scandal - The Tim Dillon Show"
+ },
+ "ytv:YbgLIGf4lQQ": {
+  "first_seen": "2026-12-10T18:15:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Zelenskyy on being snubbed by Marine Le Pen"
  },
  "ytv:Ybs3g0hu-CY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
