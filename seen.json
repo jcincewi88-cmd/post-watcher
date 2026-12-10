@@ -1166,9 +1166,9 @@
    },
    "9xXjfAV7YJw": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-10T17:10:42+00:00",
+    "next": "2026-12-10T19:55:30+00:00",
     "title": "November\u2019s inflation report is in. \ud83d\udea8",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=9xXjfAV7YJw"
    },
    "Ev8fxeimC8I": {
@@ -17299,6 +17299,11 @@
   "source": "yt-transcripts",
   "title": "she\u2019s got a whole new look"
  },
+ "ytv:FbSIUj1h2jg": {
+  "first_seen": "2026-12-10T17:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "HOUSING MARKET FREEZE: WORST Since Great Recession"
+ },
  "ytv:FccCxnhHbbY": {
   "first_seen": "2026-12-09T21:55:29+00:00",
   "source": "yt-transcripts",
@@ -18233,6 +18238,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "UK industry's power problem | FT Film"
+ },
+ "ytv:IhgxBzAxr0I": {
+  "first_seen": "2026-12-10T17:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump gives AOC 'a lot of credit' for running for Senate"
  },
  "ytv:Ii_z53qQSJw": {
   "first_seen": "2026-11-25T15:05:33+00:00",
