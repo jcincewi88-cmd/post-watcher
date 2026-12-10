@@ -1164,13 +1164,6 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=8ZY4ZUS0Z6Q"
    },
-   "8qPQvsNaX3c": {
-    "channel": "Fox Business",
-    "next": "2026-12-10T19:05:25+00:00",
-    "title": "WATCH LIVE: Trump addresses FBI National Academy graduates",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=8qPQvsNaX3c"
-   },
    "9xXjfAV7YJw": {
     "channel": "Yahoo Finance",
     "next": "2026-12-10T19:55:30+00:00",
@@ -1187,9 +1180,9 @@
    },
    "Kx4xa21hKww": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-10T19:05:21+00:00",
+    "next": "2026-12-10T20:25:30+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=Kx4xa21hKww"
    },
    "UQeH2tab_tw": {
@@ -1208,9 +1201,9 @@
    },
    "dDuh5Ipzk5g": {
     "channel": "Timcast IRL",
-    "next": "2026-12-10T19:00:38+00:00",
+    "next": "2026-12-10T19:25:30+00:00",
     "title": "TONIGHT: Julio Rosas & Alex Stein | Timcast IRL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=dDuh5Ipzk5g"
    },
    "tY1O9WmAYFo": {
@@ -20439,6 +20432,11 @@
   "source": "yt-transcripts",
   "title": "Trump: \"We want to protect our geniuses\""
  },
+ "ytv:Q29uiRubiKY": {
+  "first_seen": "2026-12-10T19:05:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Bibi OUT: WILL ANYTHING Change? ft Arab Barghouti"
+ },
  "ytv:Q2FYT5QM_eU": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -27433,6 +27431,11 @@
   "first_seen": "2026-12-04T18:00:39+00:00",
   "source": "yt-transcripts",
   "title": "White House economist breaks down 'UNUSUAL STORY' behind negative job report"
+ },
+ "ytv:o0Tf8E8kvDc": {
+  "first_seen": "2026-12-10T19:05:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Have America's Pastors LOST Their Voice?"
  },
  "ytv:o3CNzRSy6BQ": {
   "first_seen": "2026-12-09T20:25:33+00:00",
