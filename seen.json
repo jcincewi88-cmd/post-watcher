@@ -1152,9 +1152,9 @@
    },
    "8qPQvsNaX3c": {
     "channel": "Fox Business",
-    "next": "2026-12-10T16:20:55+00:00",
+    "next": "2026-12-10T19:05:25+00:00",
     "title": "WATCH LIVE: Trump addresses FBI National Academy graduates",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=8qPQvsNaX3c"
    },
    "9xXjfAV7YJw": {
@@ -1173,9 +1173,9 @@
    },
    "SXrLKxJpBXM": {
     "channel": "C-SPAN",
-    "next": "2026-12-10T16:20:53+00:00",
+    "next": "2026-12-10T17:05:25+00:00",
     "title": "Actor Sean Astin delivers opening statement before Congress",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=SXrLKxJpBXM"
    },
    "UQeH2tab_tw": {
@@ -1208,9 +1208,9 @@
    },
    "nawEoQOpAqA": {
     "channel": "C-SPAN",
-    "next": "2026-12-10T16:20:53+00:00",
+    "next": "2026-12-10T17:05:25+00:00",
     "title": "Sen. Joni Ernst (R-IA) questions Cyber Director Nominee Kirsten Davies about alleged insider trading",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=nawEoQOpAqA"
    },
    "osSrz4HVzSg": {
@@ -17913,6 +17913,11 @@
   "first_seen": "2026-11-26T18:10:27+00:00",
   "source": "yt-transcripts",
   "title": "Did They Just Find Noah's Ark?! \ud83e\udd2f"
+ },
+ "ytv:HcanZcCb0NI": {
+  "first_seen": "2026-12-10T16:25:25+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump revisits the idea of changing \u201cICE\u201d to \u201cNICE.\u201d #news #trump"
  },
  "ytv:Hd6RUIsQpcY": {
   "first_seen": "2026-11-24T01:35:19+00:00",
