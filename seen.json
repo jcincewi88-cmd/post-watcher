@@ -1166,9 +1166,9 @@
    },
    "8ZY4ZUS0Z6Q": {
     "channel": "Washington Post",
-    "next": "2026-12-10T20:20:36+00:00",
+    "next": "2026-12-10T21:40:47+00:00",
     "title": "Relentless in 2026",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=8ZY4ZUS0Z6Q"
    },
    "9xXjfAV7YJw": {
@@ -1194,17 +1194,10 @@
    },
    "N4PC9xidVH8": {
     "channel": "Matt Walsh",
-    "next": "2026-12-10T20:20:27+00:00",
+    "next": "2026-12-10T20:40:47+00:00",
     "title": "This Insane Scam Is Landing \"Refugees\" In McMansions | Ep. 1888",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=N4PC9xidVH8"
-   },
-   "Pzhpbme3WsY": {
-    "channel": "C-SPAN",
-    "next": "2026-12-10T20:20:27+00:00",
-    "title": "Sen. Cindy Hyde-Smith (R-MS) Farewell Address",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=Pzhpbme3WsY"
    },
    "UQeH2tab_tw": {
     "channel": "Guardian News",
@@ -1240,13 +1233,6 @@
     "title": "Jensen Huang arrives at Capitol Hill for his third hearing.",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=lMWKcnbIa3M"
-   },
-   "qe1dHbZl0m8": {
-    "channel": "C-SPAN",
-    "next": "2026-12-10T20:20:27+00:00",
-    "title": "Sen. Wicker Says Lt. General Has Dodged Question Three Times",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=qe1dHbZl0m8"
    }
   }
  },
