@@ -1192,26 +1192,12 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=80F1lmAhyYg"
    },
-   "96PQSfb1iwY": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-10T01:15:30+00:00",
-    "title": "LIVE: Secretary Rubio Holds a Press Briefing at the State Department - 12/09/26",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=96PQSfb1iwY"
-   },
    "B-vmr_R-_aw": {
     "channel": "Paul Barron Network",
     "next": "2026-12-10T02:20:37+00:00",
     "title": "Fed Rate Hike!\ud83d\udea8Kevin Warsh FOMC\ud83d\udd34LIVE!",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=B-vmr_R-_aw"
-   },
-   "GlCDNEO4MYw": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-10T01:15:30+00:00",
-    "title": "SPECIAL COVERAGE: Fed interest rate decision and Fed Chairman Kevin Warsh\u2019s press conference",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=GlCDNEO4MYw"
    },
    "JQVqrRwEUCA": {
     "channel": "Timcast IRL",
@@ -19473,6 +19459,11 @@
   "first_seen": "2026-12-09T00:35:31+00:00",
   "source": "yt-transcripts",
   "title": "Washington Today (12-8-26): House GOP moves CR to prevent gov't shutdown | Rep. AOC runs for Senate"
+ },
+ "ytv:NwaafFwvYYE": {
+  "first_seen": "2026-12-10T01:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Bessent has it RIGHT with Iran, Lt Gen. Kellogg says"
  },
  "ytv:O-5_6yncSkc": {
   "first_seen": "2026-12-02T21:55:30+00:00",
