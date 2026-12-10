@@ -1183,6 +1183,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=A7QqUh0TKpM"
    },
+   "Dr71mvasOyY": {
+    "channel": "C-SPAN",
+    "next": "2026-12-10T23:40:29+00:00",
+    "title": "Jensen Huang departs Capitol after classified hearing",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Dr71mvasOyY"
+   },
    "Ev8fxeimC8I": {
     "channel": "Yahoo Finance",
     "next": "2026-12-11T03:55:32+00:00",
@@ -1220,9 +1227,9 @@
    },
    "e5Bj-6Hp4Mg": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-10T23:25:41+00:00",
+    "next": "2026-12-10T23:50:29+00:00",
     "title": "Ashley Padilla Thinks Robert De Niro and Slayyyter Are Ganging Up on Her - SNL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=e5Bj-6Hp4Mg"
    },
    "lMWKcnbIa3M": {
@@ -1239,25 +1246,18 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=o6PZD20BYio"
    },
-   "rF9Mi6ynlqI": {
-    "channel": "Face the Nation",
-    "next": "2026-12-10T23:25:30+00:00",
-    "title": "Jensen Huang testifies before House Intelligence Committee",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=rF9Mi6ynlqI"
-   },
    "tfgsGEITOVQ": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-10T23:25:41+00:00",
+    "next": "2026-12-10T23:50:29+00:00",
     "title": "you know what they say",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=tfgsGEITOVQ"
    },
    "wyXPjcaIXjA": {
     "channel": "Washington Post",
-    "next": "2026-12-10T23:25:41+00:00",
+    "next": "2026-12-10T23:50:29+00:00",
     "title": "Rare polar bear triplets born at Danish zoo",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=wyXPjcaIXjA"
    }
   }
@@ -16987,6 +16987,11 @@
   "source": "yt-transcripts",
   "title": "Palantir CEO: \"The greed machine is endless\" for AI"
  },
+ "ytv:Dr71mvasOyY": {
+  "first_seen": "2026-12-10T23:30:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Jensen Huang departs Capitol after classified hearing"
+ },
  "ytv:Dr8ChD1KXIM": {
   "first_seen": "2026-12-04T22:15:38+00:00",
   "source": "yt-transcripts",
@@ -26802,6 +26807,11 @@
   "source": "yt-transcripts",
   "title": "The small Swedish town helping power the world | FT Energy Source"
  },
+ "ytv:kVO5tv64O_A": {
+  "first_seen": "2026-12-10T23:30:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Massie (R-KY) on War Powers resolution passing the House with little GOP support"
+ },
  "ytv:kW1_1-W-jHs": {
   "first_seen": "2026-12-03T22:40:29+00:00",
   "source": "yt-transcripts",
@@ -27612,6 +27622,11 @@
   "source": "yt-transcripts",
   "title": "The Economy Can't Exist in This Way Anymore #shorts"
  },
+ "ytv:nMj-ufAKCwQ": {
+  "first_seen": "2026-12-10T23:30:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Palantir CEO Alex Karp thinks he\u2019s \u201cthe only actual progressive in tech\u201d"
+ },
  "ytv:nNX7beB65uA": {
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
@@ -28026,6 +28041,11 @@
   "first_seen": "2026-12-03T16:55:29+00:00",
   "source": "yt-transcripts",
   "title": "Sen. Kennedy Slams Nvidia CEO Jensen Huang for Affairs and Questions his Reinstatements Validity"
+ },
+ "ytv:ozRtlbH4mYc": {
+  "first_seen": "2026-12-10T23:30:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Britain gifts Congress replacement for destroyed mace"
  },
  "ytv:ozaTE5BcwYk": {
   "first_seen": "2026-12-01T23:10:26+00:00",
