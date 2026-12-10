@@ -1157,6 +1157,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=NkyozujoraQ"
    },
+   "VL7FjffcDC8": {
+    "channel": "Guardian News",
+    "next": "2026-12-10T12:45:22+00:00",
+    "title": "CCTV captures moment of Russian strike on Ukrainian shopping centre",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=VL7FjffcDC8"
+   },
    "mMvPIfxX51U": {
     "channel": "VirtualBacon",
     "next": "2026-12-10T13:50:40+00:00",
@@ -21542,6 +21549,11 @@
   "first_seen": "2026-12-04T09:05:23+00:00",
   "source": "yt-transcripts",
   "title": "Jean-No\u00ebl Barrot and Ed Miliband deliver joint statement on Russia \u2013 watch live"
+ },
+ "ytv:VL7FjffcDC8": {
+  "first_seen": "2026-12-10T12:35:22+00:00",
+  "source": "yt-transcripts",
+  "title": "CCTV captures moment of Russian strike on Ukrainian shopping centre"
  },
  "ytv:VLEYkbmScIo": {
   "first_seen": "2026-11-23T22:30:30+00:00",
