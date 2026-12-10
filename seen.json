@@ -1145,16 +1145,16 @@
   "yt_pending": {
    "27UaIMlbdjI": {
     "channel": "VirtualBacon",
-    "next": "2026-12-10T19:50:34+00:00",
+    "next": "2026-12-10T22:35:22+00:00",
     "title": "Bitcoin Live: Friday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=27UaIMlbdjI"
    },
    "7HTr913JIlQ": {
     "channel": "Matt Walsh",
-    "next": "2026-12-10T19:50:39+00:00",
+    "next": "2026-12-10T20:35:22+00:00",
     "title": "This Insane Scam Is Landing \"Refugees\" In McMansions | Ep. 1888",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=7HTr913JIlQ"
    },
    "8CvIes-mqlI": {
@@ -1180,9 +1180,9 @@
    },
    "Ev8fxeimC8I": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-10T19:50:34+00:00",
+    "next": "2026-12-10T22:35:22+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=Ev8fxeimC8I"
    },
    "Kx4xa21hKww": {
@@ -1219,6 +1219,13 @@
     "title": "TONIGHT: Julio Rosas & Alex Stein | Timcast IRL",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=dDuh5Ipzk5g"
+   },
+   "lMWKcnbIa3M": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-10T20:05:22+00:00",
+    "title": "Jensen Huang arrives at Capitol Hill for his third hearing.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=lMWKcnbIa3M"
    },
    "wvfgg8AEhFE": {
     "channel": "Guardian News",
@@ -26779,6 +26786,11 @@
   "source": "yt-transcripts",
   "title": "This Is Not a Conspiracy Theory\u2026"
  },
+ "ytv:lMWKcnbIa3M": {
+  "first_seen": "2026-12-10T19:55:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Jensen Huang arrives at Capitol Hill for his third hearing."
+ },
  "ytv:lN9cSwFW6X4": {
   "first_seen": "2026-12-02T14:30:34+00:00",
   "source": "yt-transcripts",
@@ -27758,6 +27770,11 @@
   "first_seen": "2026-12-09T21:20:25+00:00",
   "source": "yt-transcripts",
   "title": "NYC\u2019s $8 BILLION tax hike plan: Here's who really pays"
+ },
+ "ytv:p675EbDUA2I": {
+  "first_seen": "2026-12-10T19:55:22+00:00",
+  "source": "yt-transcripts",
+  "title": "JD Vance: Solve problems with 'smart,' conservative policy \u2014 NOT SOCIALISM"
  },
  "ytv:p7rkxJaMYWc": {
   "first_seen": "2026-12-08T15:25:28+00:00",
