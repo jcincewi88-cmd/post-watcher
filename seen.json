@@ -1222,9 +1222,9 @@
    },
    "aWrlD3bCO3w": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-10T03:25:24+00:00",
+    "next": "2026-12-10T08:45:31+00:00",
     "title": "robert de niro\u2019s 2002 monologue!",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=aWrlD3bCO3w"
    },
    "dL5KS8eiQ80": {
@@ -1247,13 +1247,6 @@
     "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 9:00 AM ET",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=mMvPIfxX51U"
-   },
-   "qxW_mCD2ueI": {
-    "channel": "The New York Times",
-    "next": "2026-12-10T03:25:25+00:00",
-    "title": "The Deadly Business of Fishing in Yemen",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=qxW_mCD2ueI"
    }
   }
  },
@@ -25041,6 +25034,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "My husband won\u2019t go to Thanksgiving dinner with my family because they won\u2019t serve turkey."
+ },
+ "ytv:h9oZkjF56dc": {
+  "first_seen": "2026-12-10T03:25:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Derek Schmidt (R-KS) on Interest Rates"
  },
  "ytv:hA3TnoO5eBo": {
   "first_seen": "2026-11-26T17:20:24+00:00",
