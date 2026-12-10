@@ -1178,18 +1178,18 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=Ev8fxeimC8I"
    },
-   "LOWqm7Dsejo": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-10T17:30:27+00:00",
-    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=LOWqm7Dsejo"
+   "J-2y2OXnsoc": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-10T17:40:53+00:00",
+    "title": "President Trump Invites New Press Secretary Mike Waltz on Stage for Remarks - 12/09/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=J-2y2OXnsoc"
    },
    "TUbrRQDhxEk": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-10T17:25:33+00:00",
+    "next": "2026-12-10T18:10:53+00:00",
     "title": "FULL SPEECH: President Trump Delivers Inspiring Speech to the 2026 FBI Graduating Class - 12/10/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=TUbrRQDhxEk"
    },
    "UQeH2tab_tw": {
@@ -18289,6 +18289,11 @@
   "source": "yt-transcripts",
   "title": "Jensen Huang doesn\u2019t have a computer in his office? Yeah, that\u2019s because it\u2019s in evidence #DailyShow"
  },
+ "ytv:J-2y2OXnsoc": {
+  "first_seen": "2026-12-10T17:30:53+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Invites New Press Secretary Mike Waltz on Stage for Remarks - 12/09/26"
+ },
  "ytv:J-tbShhTHk4": {
   "first_seen": "2026-11-25T18:15:30+00:00",
   "source": "yt-transcripts",
@@ -23328,6 +23333,11 @@
   "first_seen": "2026-12-09T13:40:36+00:00",
   "source": "yt-transcripts",
   "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
+ },
+ "ytv:_KpdxtdcPXs": {
+  "first_seen": "2026-12-10T17:30:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Iran's Foreign Minister Explains Why Netanyahu Needs War"
  },
  "ytv:_Kxv6PKYfmQ": {
   "first_seen": "2026-11-24T01:35:19+00:00",
