@@ -1262,13 +1262,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=fUXBg90Q3nQ"
    },
-   "lrSXKWP7ByU": {
-    "channel": "C-SPAN",
-    "next": "2026-12-10T00:55:29+00:00",
-    "title": "Washington Today (12-9-26): House passes CR to avert gov't shutdown | Fed raises interest rates",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=lrSXKWP7ByU"
-   },
    "qxW_mCD2ueI": {
     "channel": "The New York Times",
     "next": "2026-12-10T03:25:25+00:00",
@@ -18683,6 +18676,11 @@
   "source": "yt-transcripts",
   "title": "CAN WE PREVENT DEMENTIA?"
  },
+ "ytv:L-eVc0d8IUY": {
+  "first_seen": "2026-12-10T01:00:49+00:00",
+  "source": "yt-transcripts",
+  "title": "House passes bill to ban stock trading by US presidents & lawmakers"
+ },
  "ytv:L00687VfRPA": {
   "first_seen": "2026-12-06T19:25:28+00:00",
   "source": "yt-transcripts",
@@ -19152,6 +19150,11 @@
   "first_seen": "2026-12-05T00:20:43+00:00",
   "source": "yt-transcripts",
   "title": "The government is offering children $1,000. So why are so many #TrumpAccounts unclaimed? #investing"
+ },
+ "ytv:MZI8kQiotdY": {
+  "first_seen": "2026-12-10T01:00:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Bank of America CEO WARNS against sharing banking credentials with AI agents"
  },
  "ytv:M_IVMSEKEKs": {
   "first_seen": "2026-12-01T19:10:30+00:00",
