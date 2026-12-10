@@ -1201,9 +1201,9 @@
    },
    "NkyozujoraQ": {
     "channel": "C-SPAN",
-    "next": "2026-12-10T03:20:35+00:00",
+    "next": "2026-12-10T04:00:41+00:00",
     "title": "Actors Testify on Tax Incentives for the Film & Television Industry",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=NkyozujoraQ"
    },
    "TC0PBDYHqYo": {
@@ -1243,9 +1243,9 @@
    },
    "mMvPIfxX51U": {
     "channel": "VirtualBacon",
-    "next": "2026-12-10T03:20:31+00:00",
+    "next": "2026-12-10T03:40:41+00:00",
     "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=mMvPIfxX51U"
    },
    "qxW_mCD2ueI": {
@@ -24962,6 +24962,11 @@
   "source": "yt-transcripts",
   "title": "The Man Who Saved The World By Doing Nothing."
  },
+ "ytv:gqW3zIcDiVs": {
+  "first_seen": "2026-12-10T03:20:41+00:00",
+  "source": "yt-transcripts",
+  "title": "God\u2019s Plan \ud83d\ude4f\u2764\ufe0f"
+ },
  "ytv:gqnram-nORg": {
   "first_seen": "2026-12-03T23:30:44+00:00",
   "source": "yt-transcripts",
@@ -26266,6 +26271,11 @@
   "first_seen": "2026-12-01T22:25:29+00:00",
   "source": "yt-transcripts",
   "title": "What truly CREATES AI economic value?"
+ },
+ "ytv:lcw8erRv3U4": {
+  "first_seen": "2026-12-10T03:20:41+00:00",
+  "source": "yt-transcripts",
+  "title": "A Bathroomless Ballroom, Rising Interest Rates & Random S**t Called \u201cJohn Wayne\u201d | The Daily Show"
  },
  "ytv:lgWqntBm70M": {
   "first_seen": "2026-12-04T11:15:39+00:00",
@@ -28541,6 +28551,11 @@
   "first_seen": "2026-11-24T08:00:43+00:00",
   "source": "yt-transcripts",
   "title": "'I'm going to be a better CEO': Jensen Huang rejoins Nvidia after Trump intervention"
+ },
+ "ytv:usPQflVSFwI": {
+  "first_seen": "2026-12-10T03:20:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Dems IGNORE economic RISKS of tax hikes"
  },
  "ytv:usW_Iw7sGt8": {
   "first_seen": "2026-12-05T00:10:25+00:00",
