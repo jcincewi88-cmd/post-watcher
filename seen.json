@@ -1145,9 +1145,9 @@
   "yt_pending": {
    "1ZMoKsJ7j7c": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-10T21:15:22+00:00",
+    "next": "2026-12-10T21:35:52+00:00",
     "title": "Attorney Rundle & Eddie Gloria Share Importance of Supporting Human Trafficking Victims - 12/10/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=1ZMoKsJ7j7c"
    },
    "27UaIMlbdjI": {
@@ -1236,10 +1236,17 @@
    },
    "lMWKcnbIa3M": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-10T21:10:47+00:00",
+    "next": "2026-12-10T22:35:52+00:00",
     "title": "Jensen Huang arrives at Capitol Hill for his third hearing.",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=lMWKcnbIa3M"
+   },
+   "o6PZD20BYio": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-10T21:25:52+00:00",
+    "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=o6PZD20BYio"
    }
   }
  },
@@ -16003,6 +16010,11 @@
   "source": "yt-transcripts",
   "title": "Tillis wants Senate committee to subpoena Lutnick to testify"
  },
+ "ytv:AMhMZsPBm-g": {
+  "first_seen": "2026-12-10T21:15:52+00:00",
+  "source": "yt-transcripts",
+  "title": "The full Bill Gates interview: the AI risks no government is ready for | The Economist"
+ },
  "ytv:AN7I3D1IoC0": {
   "first_seen": "2026-12-09T20:35:29+00:00",
   "source": "yt-transcripts",
@@ -22068,6 +22080,11 @@
   "source": "yt-transcripts",
   "title": "EPSTEIN BILL PASSES"
  },
+ "ytv:V9yyaoQkvxw": {
+  "first_seen": "2026-12-10T21:15:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Sean Astin urges Congress to bring film and TV production back to U.S."
+ },
  "ytv:VA2V23UKpvI": {
   "first_seen": "2026-11-30T18:40:32+00:00",
   "source": "yt-transcripts",
@@ -24903,6 +24920,11 @@
   "source": "yt-transcripts",
   "title": "At this French retirement home, seniors find escape in \u2018GTA VI\u2019"
  },
+ "ytv:ePL_8vyt2qc": {
+  "first_seen": "2026-12-10T21:15:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Joe Kent on Directed Energy Weapons"
+ },
  "ytv:ePg_368hoEs": {
   "first_seen": "2026-11-25T20:45:27+00:00",
   "source": "yt-transcripts",
@@ -27628,6 +27650,11 @@
   "source": "yt-transcripts",
   "title": "Crowdstrike CEO: AI Cyberattack Wave, Hyperspeed Hacks, & The Patching Problem"
  },
+ "ytv:o6PZD20BYio": {
+  "first_seen": "2026-12-10T21:15:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)"
+ },
  "ytv:o7s776hceDw": {
   "first_seen": "2026-12-08T19:20:34+00:00",
   "source": "yt-transcripts",
@@ -28602,6 +28629,11 @@
   "first_seen": "2026-12-06T05:15:36+00:00",
   "source": "yt-transcripts",
   "title": "Are bonds back in the conversation?"
+ },
+ "ytv:rcGKzRgwaQ4": {
+  "first_seen": "2026-12-10T21:15:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Hacker Gadget That Can Knock Out Security Cameras \ud83e\udd2f"
  },
  "ytv:rcTq8ia17E4": {
   "first_seen": "2026-11-24T21:20:37+00:00",
