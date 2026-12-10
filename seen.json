@@ -1206,6 +1206,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=JQVqrRwEUCA"
    },
+   "NjbpQD-qT-A": {
+    "channel": "Tucker Carlson",
+    "next": "2026-12-10T02:20:31+00:00",
+    "title": "Joe Kent Blows the Whistle on Directed Energy Weapons and Why They\u2019re Targeting His Wife",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=NjbpQD-qT-A"
+   },
    "TC0PBDYHqYo": {
     "channel": "Yahoo Finance",
     "next": "2026-12-10T04:05:30+00:00",
@@ -19429,6 +19436,11 @@
   "first_seen": "2026-12-03T01:05:29+00:00",
   "source": "yt-transcripts",
   "title": "JD Vance's Nvidia Phone Call REVEALED"
+ },
+ "ytv:NjbpQD-qT-A": {
+  "first_seen": "2026-12-10T02:10:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Joe Kent Blows the Whistle on Directed Energy Weapons and Why They\u2019re Targeting His Wife"
  },
  "ytv:Nk1YeyECJ5s": {
   "first_seen": "2026-11-24T19:45:21+00:00",
