@@ -1143,13 +1143,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "1jhZ_4QF2nw": {
-    "channel": "CoinDesk",
-    "next": "2026-12-10T06:15:23+00:00",
-    "title": "LIVE: Fed Hikes 25bps; Kevin Warsh Speaks",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=1jhZ_4QF2nw"
-   },
    "2cq4DHD4uk8": {
     "channel": "Washington Post",
     "next": "2026-12-10T10:30:36+00:00",
@@ -1177,13 +1170,6 @@
     "title": "Actors Testify on Tax Incentives for the Film & Television Industry",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=NkyozujoraQ"
-   },
-   "_6eP_ZWsLsY": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-10T06:15:23+00:00",
-    "title": "The Fed raises interest rates",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=_6eP_ZWsLsY"
    },
    "aWrlD3bCO3w": {
     "channel": "Saturday Night Live",
@@ -16143,6 +16129,11 @@
   "source": "yt-transcripts",
   "title": "NVIDIA Nukes A.I. Market \ud83d\udcc9 Crypto Crashes?"
  },
+ "ytv:BtyMLReapL8": {
+  "first_seen": "2026-12-10T06:15:23+00:00",
+  "source": "yt-transcripts",
+  "title": "TAX REVERSAL: Hochul campaigned on no new taxes, now demands $3B hike"
+ },
  "ytv:BunPvgcubcQ": {
   "first_seen": "2026-12-01T18:15:33+00:00",
   "source": "yt-transcripts",
@@ -22907,6 +22898,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "GTA 6's Billion-Dollar Hype Machine"
+ },
+ "ytv:_1jYdrQMfeQ": {
+  "first_seen": "2026-12-10T06:15:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Steve Jurvetson Hopes Democrats Get Nothing Done"
  },
  "ytv:_1zIOETebZ8": {
   "first_seen": "2026-11-25T01:50:23+00:00",
