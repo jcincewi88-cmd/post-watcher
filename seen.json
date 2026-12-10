@@ -1166,17 +1166,10 @@
    },
    "8ZY4ZUS0Z6Q": {
     "channel": "Washington Post",
-    "next": "2026-12-10T19:35:49+00:00",
+    "next": "2026-12-10T20:20:36+00:00",
     "title": "Relentless in 2026",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=8ZY4ZUS0Z6Q"
-   },
-   "9Sjt0sb23Xo": {
-    "channel": "Paul Barron Network",
-    "next": "2026-12-10T19:35:38+00:00",
-    "title": "Fed Hike Fallout \ud83d\udcc9 Hawks Threaten Christmas Rally",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=9Sjt0sb23Xo"
    },
    "9xXjfAV7YJw": {
     "channel": "Yahoo Finance",
@@ -14380,6 +14373,11 @@
   "first_seen": "2026-12-03T16:05:22+00:00",
   "source": "yt-transcripts",
   "title": "\"You are under oath!\""
+ },
+ "ytv:47MF7lN5BrQ": {
+  "first_seen": "2026-12-10T19:40:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Making 500,000 Christmas Bells A Year At America's Only Bell Factory | Small Business"
  },
  "ytv:48-88TXFLf0": {
   "first_seen": "2026-11-24T18:25:27+00:00",
