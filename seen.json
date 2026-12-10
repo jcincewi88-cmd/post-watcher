@@ -1173,9 +1173,9 @@
    },
    "wvfgg8AEhFE": {
     "channel": "Guardian News",
-    "next": "2026-12-10T09:40:28+00:00",
+    "next": "2026-12-10T10:25:32+00:00",
     "title": "Russian president Vladimir Putin gives annual press conference \u2013 watch live",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=wvfgg8AEhFE"
    }
   }
@@ -20264,6 +20264,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Initia Was Hacked Twice in 18 Days. Nearly $6 Million Gone!"
+ },
+ "ytv:QfoeipD-C2s": {
+  "first_seen": "2026-12-10T09:45:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump administration makes history catching RECORD SETTING fraud"
  },
  "ytv:QgN2bwiUh_U": {
   "first_seen": "2026-11-23T22:30:30+00:00",
