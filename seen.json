@@ -1199,6 +1199,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=NjbpQD-qT-A"
    },
+   "NkyozujoraQ": {
+    "channel": "C-SPAN",
+    "next": "2026-12-10T03:00:30+00:00",
+    "title": "Actors Testify on Tax Incentives for the Film & Television Industry",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=NkyozujoraQ"
+   },
    "TC0PBDYHqYo": {
     "channel": "Yahoo Finance",
     "next": "2026-12-10T04:05:30+00:00",
@@ -19442,6 +19449,11 @@
   "first_seen": "2026-11-26T14:45:24+00:00",
   "source": "yt-transcripts",
   "title": "Is bitcoin a \u201csuper cockroach\u201d?"
+ },
+ "ytv:NkyozujoraQ": {
+  "first_seen": "2026-12-10T02:50:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Actors Testify on Tax Incentives for the Film & Television Industry"
  },
  "ytv:NpoF-Ql6PGU": {
   "first_seen": "2026-11-28T22:30:28+00:00",
