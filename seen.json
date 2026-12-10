@@ -1181,16 +1181,16 @@
    },
    "SXrLKxJpBXM": {
     "channel": "C-SPAN",
-    "next": "2026-12-10T16:00:42+00:00",
+    "next": "2026-12-10T16:20:53+00:00",
     "title": "Actor Sean Astin delivers opening statement before Congress",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=SXrLKxJpBXM"
    },
    "UQeH2tab_tw": {
     "channel": "Guardian News",
-    "next": "2026-12-10T15:55:26+00:00",
+    "next": "2026-12-10T17:20:53+00:00",
     "title": "'I regret nothing,' says man who slapped French billionaire Vincent Bollor\u00e9",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=UQeH2tab_tw"
    },
    "VL7FjffcDC8": {
@@ -1199,6 +1199,13 @@
     "title": "CCTV captures moment of Russian strike on Ukrainian shopping centre",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=VL7FjffcDC8"
+   },
+   "aI0hDkECXhI": {
+    "channel": "C-SPAN",
+    "next": "2026-12-10T16:10:53+00:00",
+    "title": "Director Ron Howard delivers opening statement before Congress",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=aI0hDkECXhI"
    },
    "hs3oXlovEDM": {
     "channel": "The White House",
@@ -1216,9 +1223,9 @@
    },
    "nawEoQOpAqA": {
     "channel": "C-SPAN",
-    "next": "2026-12-10T16:00:42+00:00",
+    "next": "2026-12-10T16:20:53+00:00",
     "title": "Sen. Joni Ernst (R-IA) questions Cyber Director Nominee Kirsten Davies about alleged insider trading",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=nawEoQOpAqA"
    },
    "osSrz4HVzSg": {
@@ -17417,6 +17424,11 @@
   "source": "yt-transcripts",
   "title": "Trump issues shutdown WARNING with consequences FAR beyond Ukraine"
  },
+ "ytv:GGa3F2tisg0": {
+  "first_seen": "2026-12-10T16:00:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Actor Jeremy Renner delivers opening statement before Congress"
+ },
  "ytv:GIxg1OgxOuU": {
   "first_seen": "2026-12-01T00:50:23+00:00",
   "source": "yt-transcripts",
@@ -18086,6 +18098,11 @@
   "first_seen": "2026-12-01T17:20:31+00:00",
   "source": "yt-transcripts",
   "title": "SCHUMER SURVIVES: Dems PLOT Iran War CAVE"
+ },
+ "ytv:ILVH6BlHGwg": {
+  "first_seen": "2026-12-10T16:00:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump says Warsh doesn\u2019t want to take on the Federal Reserve board."
  },
  "ytv:IMcwhuFe4kw": {
   "first_seen": "2026-12-02T00:25:42+00:00",
@@ -20741,6 +20758,11 @@
   "first_seen": "2026-12-04T11:10:39+00:00",
   "source": "yt-transcripts",
   "title": "I dread children\u2019s parties. Is it bad if I skip the birthdays of my friends\u2019 kids?"
+ },
+ "ytv:RbN4DQNR-_0": {
+  "first_seen": "2026-12-10T16:00:53+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Speaks to the Importance of Police in Stopping Horrific Crimes - 12/10/26"
  },
  "ytv:RdqEJXtjd_E": {
   "first_seen": "2026-12-02T22:00:37+00:00",
@@ -23481,6 +23503,11 @@
   "first_seen": "2026-12-03T22:45:30+00:00",
   "source": "yt-transcripts",
   "title": "Reporting From Inside Jensen Huang\u2019s Fiery Senate Grilling"
+ },
+ "ytv:aI0hDkECXhI": {
+  "first_seen": "2026-12-10T16:00:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Director Ron Howard delivers opening statement before Congress"
  },
  "ytv:aKvSHLM0IYM": {
   "first_seen": "2026-12-06T06:50:54+00:00",
@@ -30001,6 +30028,11 @@
   "first_seen": "2026-11-26T11:25:28+00:00",
   "source": "yt-transcripts",
   "title": "POLITICS MINISTERIAL STATEMENTS OFGEM & MANDELSON"
+ },
+ "ytv:z4Wc1YDVCMY": {
+  "first_seen": "2026-12-10T16:00:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Putin brags about Russia's military might as U.S.-Ukraine relations strain"
  },
  "ytv:z5TI9SR2sqk": {
   "first_seen": "2026-12-02T20:30:45+00:00",
