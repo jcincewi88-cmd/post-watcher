@@ -1085,6 +1085,7 @@
   ],
   "warned": [
    "crec",
+   "karpathy-gist",
    "usmint"
   ],
   "yt_channels": [
@@ -1160,9 +1161,9 @@
    },
    "9xXjfAV7YJw": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-10T15:50:33+00:00",
+    "next": "2026-12-10T17:10:42+00:00",
     "title": "November\u2019s inflation report is in. \ud83d\udea8",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=9xXjfAV7YJw"
    },
    "LOWqm7Dsejo": {
@@ -1178,6 +1179,13 @@
     "title": "FULL EVENT: Governor DeSantis Attends Fireside Chat at Adam Smith Center - 12/09/26",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=OUDS9cPQgRU"
+   },
+   "SXrLKxJpBXM": {
+    "channel": "C-SPAN",
+    "next": "2026-12-10T16:00:42+00:00",
+    "title": "Actor Sean Astin delivers opening statement before Congress",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=SXrLKxJpBXM"
    },
    "UQeH2tab_tw": {
     "channel": "Guardian News",
@@ -1195,9 +1203,9 @@
    },
    "hs3oXlovEDM": {
     "channel": "The White House",
-    "next": "2026-12-10T15:45:30+00:00",
+    "next": "2026-12-10T16:30:42+00:00",
     "title": "President Trump Delivers Remarks, Dec. 10, 2026",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=hs3oXlovEDM"
    },
    "mRpe6S-9BwA": {
@@ -1207,11 +1215,18 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=mRpe6S-9BwA"
    },
+   "nawEoQOpAqA": {
+    "channel": "C-SPAN",
+    "next": "2026-12-10T16:00:42+00:00",
+    "title": "Sen. Joni Ernst (R-IA) questions Cyber Director Nominee Kirsten Davies about alleged insider trading",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=nawEoQOpAqA"
+   },
    "osSrz4HVzSg": {
     "channel": "FULL SEND PODCAST",
-    "next": "2026-12-10T15:45:33+00:00",
+    "next": "2026-12-10T18:30:42+00:00",
     "title": "Nelk Boys Reveal $100,000 Golf Match Lineup & Why Barstool CANCELED Their Match!",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=osSrz4HVzSg"
    },
    "wvfgg8AEhFE": {
@@ -14648,6 +14663,11 @@
   "source": "yt-transcripts",
   "title": "Nvidia's Jensen Huang explains his relationship with Alice Huang"
  },
+ "ytv:5XS-ZQe1rlw": {
+  "first_seen": "2026-12-10T15:50:42+00:00",
+  "source": "yt-transcripts",
+  "title": "\"I Like a Beautiful Building\" President Trump on Building Southern Border Wall - 12/10/26"
+ },
  "ytv:5_-ld_50mDU": {
   "first_seen": "2026-12-02T18:25:21+00:00",
   "source": "yt-transcripts",
@@ -16417,6 +16437,11 @@
   "first_seen": "2026-12-09T15:05:29+00:00",
   "source": "yt-transcripts",
   "title": "Zelenskyy: U.S. doesn't want Ukraine to win the war"
+ },
+ "ytv:CbYh93hbj84": {
+  "first_seen": "2026-12-10T15:50:42+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump talks to reporters outside White House"
  },
  "ytv:CcKx-PsP2os": {
   "first_seen": "2026-11-29T15:20:35+00:00",
@@ -19283,6 +19308,11 @@
   "source": "yt-transcripts",
   "title": "'ONCE IN ITS HISTORY': Lawyer highlights rare Supreme Court issue #shorts"
  },
+ "ytv:Mblr-7kRHmc": {
+  "first_seen": "2026-12-10T15:50:42+00:00",
+  "source": "yt-transcripts",
+  "title": "FBI Director Patel Names President Trump and Honorary Special Agent"
+ },
  "ytv:MdIwTcqlqiA": {
   "first_seen": "2026-11-30T19:50:43+00:00",
   "source": "yt-transcripts",
@@ -20393,6 +20423,11 @@
   "source": "yt-transcripts",
   "title": "Ben Cowen: Bitcoin vs Altcoins"
  },
+ "ytv:QUsAt3BaAKQ": {
+  "first_seen": "2026-12-10T15:50:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Power Lines Are So Hard To Build In The U.S."
+ },
  "ytv:QV3vUezfly4": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -20948,6 +20983,11 @@
   "source": "yt-transcripts",
   "title": "Why Trump listens to Scott Bessent | The Axios Show Recap"
  },
+ "ytv:SXrLKxJpBXM": {
+  "first_seen": "2026-12-10T15:50:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Actor Sean Astin delivers opening statement before Congress"
+ },
  "ytv:SZBXuCEclp0": {
   "first_seen": "2026-12-05T14:05:21+00:00",
   "source": "yt-transcripts",
@@ -21252,6 +21292,11 @@
   "first_seen": "2026-12-09T20:20:25+00:00",
   "source": "yt-transcripts",
   "title": "This Is The Real Reason We've Allowed Black Teens To Destroy Our Cities | Ep. 1887"
+ },
+ "ytv:TWH1-otcHPs": {
+  "first_seen": "2026-12-10T15:50:42+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump reacts to AOC\u2019s plan to run for Senate instead of the Presidency. #news #trump"
  },
  "ytv:TYqBYWN5H2E": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -26638,6 +26683,11 @@
   "source": "yt-transcripts",
   "title": "\ud83d\udea8 The US labor market shrunk in November."
  },
+ "ytv:mGBzH8T48GA": {
+  "first_seen": "2026-12-10T15:50:42+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump is asked when he plans to sign the second Epstein Files Transparency Act. # #news"
+ },
  "ytv:mHoLUITGSRE": {
   "first_seen": "2026-12-09T20:30:27+00:00",
   "source": "yt-transcripts",
@@ -27007,6 +27057,11 @@
   "first_seen": "2026-12-08T20:05:28+00:00",
   "source": "yt-transcripts",
   "title": "Sen. Bernie Moreno (R-OH) calls Rep. AOC (D-NY) \"deeply unqualified\" for the U.S. Senate"
+ },
+ "ytv:nawEoQOpAqA": {
+  "first_seen": "2026-12-10T15:50:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Joni Ernst (R-IA) questions Cyber Director Nominee Kirsten Davies about alleged insider trading"
  },
  "ytv:nb5-S51-wqw": {
   "first_seen": "2026-12-08T03:25:26+00:00",
