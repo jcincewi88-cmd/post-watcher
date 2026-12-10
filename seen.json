@@ -1262,6 +1262,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=fUXBg90Q3nQ"
    },
+   "lrSXKWP7ByU": {
+    "channel": "C-SPAN",
+    "next": "2026-12-10T00:30:31+00:00",
+    "title": "Washington Today (12-9-26): House passes CR to avert gov't shutdown | Fed raises interest rates",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=lrSXKWP7ByU"
+   },
    "qxW_mCD2ueI": {
     "channel": "The New York Times",
     "next": "2026-12-10T03:25:25+00:00",
@@ -24228,6 +24235,11 @@
   "source": "yt-transcripts",
   "title": "American Empire is COLLAPSING, Quality of Life is DOWN"
  },
+ "ytv:eOzdYYQBbDY": {
+  "first_seen": "2026-12-10T00:20:31+00:00",
+  "source": "yt-transcripts",
+  "title": "At this French retirement home, seniors find escape in \u2018GTA VI\u2019"
+ },
  "ytv:ePg_368hoEs": {
   "first_seen": "2026-11-25T20:45:27+00:00",
   "source": "yt-transcripts",
@@ -26247,6 +26259,11 @@
   "first_seen": "2026-11-25T16:40:36+00:00",
   "source": "yt-transcripts",
   "title": "Coldcard's Bitcoin Wallet Flaw Went Undetected for Years"
+ },
+ "ytv:lrSXKWP7ByU": {
+  "first_seen": "2026-12-10T00:20:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Washington Today (12-9-26): House passes CR to avert gov't shutdown | Fed raises interest rates"
  },
  "ytv:lsv6EZJm-I4": {
   "first_seen": "2026-11-25T17:30:35+00:00",
