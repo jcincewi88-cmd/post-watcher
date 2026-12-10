@@ -1247,6 +1247,13 @@
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=o6PZD20BYio"
+   },
+   "pRqwD0SZB_k": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-10T21:30:52+00:00",
+    "title": "Eisenkot ousts Netanyahu as Israeli prime minister",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=pRqwD0SZB_k"
    }
   }
  },
@@ -28014,6 +28021,11 @@
   "first_seen": "2026-11-30T17:20:33+00:00",
   "source": "yt-transcripts",
   "title": "The Price of Knowing What You're Capable Of"
+ },
+ "ytv:pRqwD0SZB_k": {
+  "first_seen": "2026-12-10T21:20:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Eisenkot ousts Netanyahu as Israeli prime minister"
  },
  "ytv:pSDMW_KHZ60": {
   "first_seen": "2026-12-04T01:10:40+00:00",
