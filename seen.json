@@ -1157,6 +1157,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=8CvIes-mqlI"
    },
+   "8ZY4ZUS0Z6Q": {
+    "channel": "Washington Post",
+    "next": "2026-12-10T19:10:36+00:00",
+    "title": "Relentless in 2026",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=8ZY4ZUS0Z6Q"
+   },
    "8qPQvsNaX3c": {
     "channel": "Fox Business",
     "next": "2026-12-10T19:05:25+00:00",
@@ -15516,6 +15523,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Why Aid Isn\u2019t Reaching Ebola\u2019s New Epicenter"
+ },
+ "ytv:8ZY4ZUS0Z6Q": {
+  "first_seen": "2026-12-10T19:00:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Relentless in 2026"
  },
  "ytv:8ZkheBuQ8Bk": {
   "first_seen": "2026-11-23T22:30:30+00:00",
