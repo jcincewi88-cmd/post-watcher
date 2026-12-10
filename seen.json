@@ -1143,13 +1143,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "1KjtFPI3jR4": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-10T18:35:47+00:00",
-    "title": "\"I've Done More Than I Promised\" President Trump at White House Hanukkah Reception - 12/09/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=1KjtFPI3jR4"
-   },
    "27UaIMlbdjI": {
     "channel": "VirtualBacon",
     "next": "2026-12-10T19:50:34+00:00",
@@ -1185,13 +1178,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=Ev8fxeimC8I"
    },
-   "JyN6Ef4hzqY": {
-    "channel": "Fox Business",
-    "next": "2026-12-10T18:35:32+00:00",
-    "title": "NEW YORK FRUSTRATION: Donna Rotunno SAYS residents are upset over lack of safety and consequences",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=JyN6Ef4hzqY"
-   },
    "Kx4xa21hKww": {
     "channel": "Yahoo Finance",
     "next": "2026-12-10T19:05:21+00:00",
@@ -1213,18 +1199,11 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=VL7FjffcDC8"
    },
-   "osSrz4HVzSg": {
-    "channel": "FULL SEND PODCAST",
-    "next": "2026-12-10T18:30:42+00:00",
-    "title": "Nelk Boys Reveal $100,000 Golf Match Lineup & Why Barstool CANCELED Their Match!",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=osSrz4HVzSg"
-   },
    "tY1O9WmAYFo": {
     "channel": "Washington Post",
-    "next": "2026-12-10T18:35:47+00:00",
+    "next": "2026-12-10T19:20:32+00:00",
     "title": "Jamal Khashoggi shows how repressive states \u2018get away\u2019 with murder",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=tY1O9WmAYFo"
    },
    "wvfgg8AEhFE": {
@@ -20840,6 +20819,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Megyn Kelly Calls Taylor Swift \"Empty Inside\" After Travis Kelce Marriage"
+ },
+ "ytv:RSMnvjTbp6o": {
+  "first_seen": "2026-12-10T18:40:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Alex White - NSA Engineer's Inside Account of the Edward Snowden Leak | SRS #364"
  },
  "ytv:RSqiVWeUizw": {
   "first_seen": "2026-12-07T20:35:30+00:00",
