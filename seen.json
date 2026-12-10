@@ -1178,6 +1178,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=mMvPIfxX51U"
    },
+   "osSrz4HVzSg": {
+    "channel": "FULL SEND PODCAST",
+    "next": "2026-12-10T13:15:27+00:00",
+    "title": "Nelk Boys Reveal $100,000 Golf Match Lineup & Why Barstool CANCELED Their Match!",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=osSrz4HVzSg"
+   },
    "wvfgg8AEhFE": {
     "channel": "Guardian News",
     "next": "2026-12-10T14:35:30+00:00",
@@ -27086,6 +27093,11 @@
   "first_seen": "2026-12-02T19:05:35+00:00",
   "source": "yt-transcripts",
   "title": "How #honey goes from hive to jar. #beekeeping #harvesting #beehives #aiinaction #aitools"
+ },
+ "ytv:osSrz4HVzSg": {
+  "first_seen": "2026-12-10T13:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Nelk Boys Reveal $100,000 Golf Match Lineup & Why Barstool CANCELED Their Match!"
  },
  "ytv:ot0_so2mA-I": {
   "first_seen": "2026-11-24T01:35:19+00:00",
