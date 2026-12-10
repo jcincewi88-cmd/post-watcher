@@ -1199,6 +1199,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=VL7FjffcDC8"
    },
+   "dDuh5Ipzk5g": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-10T19:00:38+00:00",
+    "title": "TONIGHT: Julio Rosas & Alex Stein | Timcast IRL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=dDuh5Ipzk5g"
+   },
    "tY1O9WmAYFo": {
     "channel": "Washington Post",
     "next": "2026-12-10T19:20:32+00:00",
@@ -24410,6 +24417,11 @@
   "source": "yt-transcripts",
   "title": "Joe Rogan Experience #2572 - Colum Tyrrell"
  },
+ "ytv:dDuh5Ipzk5g": {
+  "first_seen": "2026-12-10T18:50:38+00:00",
+  "source": "yt-transcripts",
+  "title": "TONIGHT: Julio Rosas & Alex Stein | Timcast IRL"
+ },
  "ytv:dGS3mYKHhfI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -25394,6 +25406,11 @@
   "first_seen": "2026-12-06T07:30:36+00:00",
   "source": "yt-transcripts",
   "title": "Amazon Holiday Gift Ad"
+ },
+ "ytv:ggcIKmcFlnA": {
+  "first_seen": "2026-12-10T18:50:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Ron Howard urges Congress to pass film and TV production tax incentives"
  },
  "ytv:gh8yj07nnp0": {
   "first_seen": "2026-12-04T20:35:28+00:00",
@@ -26829,6 +26846,11 @@
   "first_seen": "2026-12-03T11:10:38+00:00",
   "source": "yt-transcripts",
   "title": "My husband seems to resent the time I spend being grandma"
+ },
+ "ytv:loIhgU3_USI": {
+  "first_seen": "2026-12-10T18:50:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Bank COLLAPSES As Apartment Debt Bubble Looms"
  },
  "ytv:loPRTgVyNjY": {
   "first_seen": "2026-12-02T23:05:28+00:00",
