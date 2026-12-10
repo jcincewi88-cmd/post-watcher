@@ -1173,9 +1173,9 @@
    },
    "9xXjfAV7YJw": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-10T19:55:30+00:00",
+    "next": "2026-12-11T01:20:48+00:00",
     "title": "November\u2019s inflation report is in. \ud83d\udea8",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=9xXjfAV7YJw"
    },
    "Ev8fxeimC8I": {
@@ -1208,9 +1208,9 @@
    },
    "bBnjuoyRAa0": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-10T19:55:50+00:00",
+    "next": "2026-12-10T20:20:48+00:00",
     "title": "The Alec Lace Show | Trump: Justice for Jacky Liang & Chief Bell | Guests: Dean Cain & Alex Marlow",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=bBnjuoyRAa0"
    },
    "dDuh5Ipzk5g": {
@@ -1226,13 +1226,6 @@
     "title": "Jensen Huang arrives at Capitol Hill for his third hearing.",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=lMWKcnbIa3M"
-   },
-   "wvfgg8AEhFE": {
-    "channel": "Guardian News",
-    "next": "2026-12-10T20:00:37+00:00",
-    "title": "Russian president Vladimir Putin gives annual press conference \u2013 watch live",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=wvfgg8AEhFE"
    }
   }
  },
