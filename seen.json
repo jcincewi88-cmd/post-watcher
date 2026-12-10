@@ -1155,6 +1155,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=27UaIMlbdjI"
    },
+   "4z1-pd9Vx0A": {
+    "channel": "Washington Post",
+    "next": "2026-12-10T22:10:25+00:00",
+    "title": "High Earner, Not Rich Yet: Are you a 'HENRY'?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=4z1-pd9Vx0A"
+   },
    "7HTr913JIlQ": {
     "channel": "Matt Walsh",
     "next": "2026-12-11T00:40:53+00:00",
@@ -1210,6 +1217,13 @@
     "title": "'I regret nothing,' says man who slapped French billionaire Vincent Bollor\u00e9",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=UQeH2tab_tw"
+   },
+   "Ud1PQChiNgo": {
+    "channel": "Washington Post",
+    "next": "2026-12-10T22:10:25+00:00",
+    "title": "Nobel Peace Prize winner Navi Pillay says living through apartheid taught her change is possible",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Ud1PQChiNgo"
    },
    "VL7FjffcDC8": {
     "channel": "Guardian News",
@@ -10708,6 +10722,11 @@
   "source": "anthropic",
   "title": "Accelerating scientific research"
  },
+ "https://www.anthropic.com/research/acceleration-in-ai-capabilities": {
+  "first_seen": "2026-12-10T22:10:25+00:00",
+  "source": "anthropic",
+  "title": "Understanding the acceleration in AI capabilities"
+ },
  "https://www.anthropic.com/research/advanced-tool-use": {
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "anthropic",
@@ -14637,6 +14656,11 @@
   "first_seen": "2026-11-24T13:15:25+00:00",
   "source": "yt-transcripts",
   "title": "'THIS IS A MESS': Aviation expert DISCLOSES what FAA leadership FINALLY admitted"
+ },
+ "ytv:4z1-pd9Vx0A": {
+  "first_seen": "2026-12-10T22:10:25+00:00",
+  "source": "yt-transcripts",
+  "title": "High Earner, Not Rich Yet: Are you a 'HENRY'?"
  },
  "ytv:4z3t-3zPooM": {
   "first_seen": "2026-11-24T21:20:37+00:00",
@@ -21887,6 +21911,11 @@
   "first_seen": "2026-12-09T22:35:28+00:00",
   "source": "yt-transcripts",
   "title": "GOP spending bill clears House before shutdown deadline"
+ },
+ "ytv:Ud1PQChiNgo": {
+  "first_seen": "2026-12-10T22:10:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Nobel Peace Prize winner Navi Pillay says living through apartheid taught her change is possible"
  },
  "ytv:UdZfp6Bci1Y": {
   "first_seen": "2026-11-25T12:05:28+00:00",
