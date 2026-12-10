@@ -1171,13 +1171,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=39Zy-2ybsaw"
    },
-   "635u5KlCyZw": {
-    "channel": "C-SPAN",
-    "next": "2026-12-10T03:35:31+00:00",
-    "title": "AOC on Senate bid: \"I'm not quite ready to leave New York\"",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=635u5KlCyZw"
-   },
    "80F1lmAhyYg": {
     "channel": "Guardian News",
     "next": "2026-12-10T05:50:28+00:00",
@@ -29244,6 +29237,11 @@
   "first_seen": "2026-12-09T14:15:30+00:00",
   "source": "yt-transcripts",
   "title": "UK Troops DEPLOY To Estonia, Dig Trenches, Fears of Russian Escalation"
+ },
+ "ytv:xf7QXzHCUew": {
+  "first_seen": "2026-12-10T03:40:31+00:00",
+  "source": "yt-transcripts",
+  "title": "What\u2019s Next for the Fed After Its Second Rate Hike in 2026"
  },
  "ytv:xfBF2De6Rkw": {
   "first_seen": "2026-12-01T20:10:26+00:00",
