@@ -1143,6 +1143,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "31AE1zXKZjs": {
+    "channel": "Face the Nation",
+    "next": "2026-12-10T14:55:40+00:00",
+    "title": "What we know about Kash Patel's chip investments",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=31AE1zXKZjs"
+   },
    "8CvIes-mqlI": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-10T15:15:27+00:00",
@@ -1159,9 +1166,9 @@
    },
    "9xXjfAV7YJw": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-10T14:40:56+00:00",
+    "next": "2026-12-10T15:05:40+00:00",
     "title": "November\u2019s inflation report is in. \ud83d\udea8",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=9xXjfAV7YJw"
    },
    "GqRWoNSJRxo": {
@@ -13948,6 +13955,11 @@
   "source": "yt-transcripts",
   "title": "How did a $30 #soap kit turn into a business on track to make $175K this year? #smallbusiness"
  },
+ "ytv:31AE1zXKZjs": {
+  "first_seen": "2026-12-10T14:45:40+00:00",
+  "source": "yt-transcripts",
+  "title": "What we know about Kash Patel's chip investments"
+ },
  "ytv:31E4aJP11RQ": {
   "first_seen": "2026-12-04T20:20:23+00:00",
   "source": "yt-transcripts",
@@ -23448,6 +23460,11 @@
   "source": "yt-transcripts",
   "title": "President Trump Keynote Address at Reagan National Defense Forum"
  },
+ "ytv:awmETCxaJEI": {
+  "first_seen": "2026-12-10T14:45:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Gov. DeSantis Recounts Proudest Moments Over His Eight-Year Tenure in Florida - 12/09/26"
+ },
  "ytv:awzdIfIo5s8": {
   "first_seen": "2026-11-26T15:35:24+00:00",
   "source": "yt-transcripts",
@@ -28252,6 +28269,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "MBS is having a bad year | The Economist"
+ },
+ "ytv:t-aXGb7l4Do": {
+  "first_seen": "2026-12-10T14:45:40+00:00",
+  "source": "yt-transcripts",
+  "title": "'IT'S ABSURD' how long THIS stock trading bill took to pass, Rep. Chip Roy says"
  },
  "ytv:t-bd5xSMs_0": {
   "first_seen": "2026-12-03T16:20:42+00:00",
