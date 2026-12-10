@@ -1150,9 +1150,9 @@
   "yt_pending": {
    "27UaIMlbdjI": {
     "channel": "VirtualBacon",
-    "next": "2026-12-10T22:35:22+00:00",
+    "next": "2026-12-11T03:55:32+00:00",
     "title": "Bitcoin Live: Friday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=27UaIMlbdjI"
    },
    "7HTr913JIlQ": {
@@ -1192,9 +1192,9 @@
    },
    "Ev8fxeimC8I": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-10T22:35:22+00:00",
+    "next": "2026-12-11T03:55:32+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=Ev8fxeimC8I"
    },
    "Kx4xa21hKww": {
@@ -1241,9 +1241,9 @@
    },
    "o6PZD20BYio": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-10T22:35:27+00:00",
+    "next": "2026-12-10T23:55:32+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=o6PZD20BYio"
    }
   }
