@@ -1220,6 +1220,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=osSrz4HVzSg"
    },
+   "tY1O9WmAYFo": {
+    "channel": "Washington Post",
+    "next": "2026-12-10T18:15:28+00:00",
+    "title": "Jamal Khashoggi shows how repressive states \u2018get away\u2019 with murder",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=tY1O9WmAYFo"
+   },
    "wvfgg8AEhFE": {
     "channel": "Guardian News",
     "next": "2026-12-10T20:00:37+00:00",
@@ -21499,6 +21506,11 @@
   "source": "yt-transcripts",
   "title": "Did the CIA Really Kill JFK?! \ud83d\ude33"
  },
+ "ytv:Tuv6u7k0fDk": {
+  "first_seen": "2026-12-10T18:05:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Jared Kushner Sues Simon & Schuster and Author Over New Book's Corruption Allegations"
+ },
  "ytv:TyULu4eJ1j4": {
   "first_seen": "2026-12-07T23:15:47+00:00",
   "source": "yt-transcripts",
@@ -25799,6 +25811,11 @@
   "source": "yt-transcripts",
   "title": "President Trump on the MLB Lockout: \"Let them fight.\""
  },
+ "ytv:iUnLWFCtp3w": {
+  "first_seen": "2026-12-10T18:05:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Cybersecurity Expert Reveals How Jeff Bezos Was Hacked \ud83d\ude33"
+ },
  "ytv:iVRcHa4dvvA": {
   "first_seen": "2026-12-10T16:31:03+00:00",
   "source": "yt-transcripts",
@@ -28773,6 +28790,11 @@
   "first_seen": "2026-12-08T18:05:29+00:00",
   "source": "yt-transcripts",
   "title": "'GET THE HECK OUT': Ex-Reagan economist issues DIRE WARNING to New Yorkers over tax grab"
+ },
+ "ytv:tY1O9WmAYFo": {
+  "first_seen": "2026-12-10T18:05:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Jamal Khashoggi shows how repressive states \u2018get away\u2019 with murder"
  },
  "ytv:tZ1p9CR_-HI": {
   "first_seen": "2026-12-02T12:10:24+00:00",
