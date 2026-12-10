@@ -1064,6 +1064,11 @@
   "source": "crec",
   "title": "Congressional Record for Dec 8, 2026"
  },
+ "CREC-2026-12-09": {
+  "first_seen": "2026-12-10T21:30:50+00:00",
+  "source": "crec",
+  "title": "Congressional Record for Dec 9, 2026"
+ },
  "__meta__": {
   "seeded": [
    "anthropic",
@@ -1199,13 +1204,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=Kx4xa21hKww"
    },
-   "N4PC9xidVH8": {
-    "channel": "Matt Walsh",
-    "next": "2026-12-10T21:25:35+00:00",
-    "title": "This Insane Scam Is Landing \"Refugees\" In McMansions | Ep. 1888",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=N4PC9xidVH8"
-   },
    "UQeH2tab_tw": {
     "channel": "Guardian News",
     "next": "2026-12-11T01:25:43+00:00",
@@ -1229,9 +1227,9 @@
    },
    "dDuh5Ipzk5g": {
     "channel": "Timcast IRL",
-    "next": "2026-12-10T21:25:43+00:00",
+    "next": "2026-12-11T00:10:50+00:00",
     "title": "TONIGHT: Julio Rosas & Alex Stein | Timcast IRL",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=dDuh5Ipzk5g"
    },
    "lMWKcnbIa3M": {
@@ -1243,9 +1241,9 @@
    },
    "o6PZD20BYio": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-10T21:25:52+00:00",
+    "next": "2026-12-10T21:50:50+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=o6PZD20BYio"
    },
    "pRqwD0SZB_k": {
