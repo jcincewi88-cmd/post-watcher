@@ -1197,20 +1197,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Ev8fxeimC8I"
    },
-   "JUIuIhnNgrI": {
-    "channel": "Breaking Points",
-    "next": "2026-12-10T23:15:30+00:00",
-    "title": "KRYSTAL X ZOHRAN: AOC, 2028, Tax The Rich, Jacky Liang",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=JUIuIhnNgrI"
-   },
-   "Kx4xa21hKww": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-10T23:10:47+00:00",
-    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=Kx4xa21hKww"
-   },
    "UQeH2tab_tw": {
     "channel": "Guardian News",
     "next": "2026-12-11T01:25:43+00:00",
@@ -1227,9 +1213,9 @@
    },
    "WCK3zYPoeJQ": {
     "channel": "The Wall Street Journal",
-    "next": "2026-12-10T23:10:31+00:00",
+    "next": "2026-12-10T23:55:41+00:00",
     "title": "Israel Votes on New Government, Unseating Netanyahu",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=WCK3zYPoeJQ"
    },
    "bBnjuoyRAa0": {
@@ -1245,6 +1231,13 @@
     "title": "TONIGHT: Julio Rosas & Alex Stein | Timcast IRL",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=dDuh5Ipzk5g"
+   },
+   "e5Bj-6Hp4Mg": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-10T23:25:41+00:00",
+    "title": "Ashley Padilla Thinks Robert De Niro and Slayyyter Are Ganging Up on Her - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=e5Bj-6Hp4Mg"
    },
    "lMWKcnbIa3M": {
     "channel": "Yahoo Finance",
@@ -1266,6 +1259,20 @@
     "title": "Jensen Huang testifies before House Intelligence Committee",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=rF9Mi6ynlqI"
+   },
+   "tfgsGEITOVQ": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-10T23:25:41+00:00",
+    "title": "you know what they say",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=tfgsGEITOVQ"
+   },
+   "wyXPjcaIXjA": {
+    "channel": "Washington Post",
+    "next": "2026-12-10T23:25:41+00:00",
+    "title": "Rare polar bear triplets born at Danish zoo",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=wyXPjcaIXjA"
    }
   }
  },
@@ -13509,6 +13516,11 @@
   "source": "yt-transcripts",
   "title": "'ILLEGAL OIL TRADE': Bessent says CLOCK IS TICKING on Iran"
  },
+ "ytv:0tNYNlSD2JQ": {
+  "first_seen": "2026-12-10T23:15:41+00:00",
+  "source": "yt-transcripts",
+  "title": "STAGGERING: Slain NYC chef\u2019s fundraiser tops $10.6 MILLION"
+ },
  "ytv:0vwFkI17-_Y": {
   "first_seen": "2026-12-07T16:35:31+00:00",
   "source": "yt-transcripts",
@@ -24944,6 +24956,11 @@
   "source": "yt-transcripts",
   "title": "The Wall Street Veteran Turning Alternative Data Into Infrastructure for Everyone"
  },
+ "ytv:e5Bj-6Hp4Mg": {
+  "first_seen": "2026-12-10T23:15:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Ashley Padilla Thinks Robert De Niro and Slayyyter Are Ganging Up on Her - SNL"
+ },
  "ytv:e6Jk-MLN_oY": {
   "first_seen": "2026-12-08T23:30:43+00:00",
   "source": "yt-transcripts",
@@ -29274,6 +29291,11 @@
   "source": "yt-transcripts",
   "title": "President Trump Tells Stories of America's Greatest Engineering Achievements - 12/03/26"
  },
+ "ytv:tfgsGEITOVQ": {
+  "first_seen": "2026-12-10T23:15:41+00:00",
+  "source": "yt-transcripts",
+  "title": "you know what they say"
+ },
  "ytv:th4wfMJ4YUo": {
   "first_seen": "2026-11-24T15:50:37+00:00",
   "source": "yt-transcripts",
@@ -30118,6 +30140,11 @@
   "first_seen": "2026-12-04T14:20:27+00:00",
   "source": "yt-transcripts",
   "title": "LIVE NEWS: Trump heads to PHX, US-Iran war, Tracking storms, Trump arch latest & more"
+ },
+ "ytv:wyXPjcaIXjA": {
+  "first_seen": "2026-12-10T23:15:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Rare polar bear triplets born at Danish zoo"
  },
  "ytv:wyYgMxDsjfY": {
   "first_seen": "2026-12-10T17:50:42+00:00",
