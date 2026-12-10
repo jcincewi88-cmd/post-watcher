@@ -1162,13 +1162,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=7HTr913JIlQ"
    },
-   "8CvIes-mqlI": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-10T23:20:50+00:00",
-    "title": "TOP STORIES: Government shutdown deadline, Israel Prime Minister election, Luigi Mangione in court",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=8CvIes-mqlI"
-   },
    "8ZY4ZUS0Z6Q": {
     "channel": "Washington Post",
     "next": "2026-12-11T00:25:40+00:00",
@@ -1203,13 +1196,6 @@
     "title": "'I regret nothing,' says man who slapped French billionaire Vincent Bollor\u00e9",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=UQeH2tab_tw"
-   },
-   "VL7FjffcDC8": {
-    "channel": "Guardian News",
-    "next": "2026-12-10T23:20:50+00:00",
-    "title": "CCTV captures moment of Russian strike on Ukrainian shopping centre",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=VL7FjffcDC8"
    },
    "WCK3zYPoeJQ": {
     "channel": "The Wall Street Journal",
@@ -24065,6 +24051,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Former CIA Officer Mike Baker on the Jensen Huang Chinese Spy Situation"
+ },
+ "ytv:aq3OoS1QEfA": {
+  "first_seen": "2026-12-10T23:25:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Larry Kudlow: This is BEYOND ME"
  },
  "ytv:arMMF0ISRRM": {
   "first_seen": "2026-11-23T22:30:30+00:00",
