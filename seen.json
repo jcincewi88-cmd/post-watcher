@@ -1173,9 +1173,9 @@
    },
    "mRpe6S-9BwA": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-10T14:05:27+00:00",
+    "next": "2026-12-10T14:25:27+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=mRpe6S-9BwA"
    },
    "osSrz4HVzSg": {
@@ -5028,6 +5028,11 @@
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
   "title": "Building a data-driven, efficient culture with AI"
+ },
+ "https://openai.com/index/honoring-human-rights-defenders": {
+  "first_seen": "2026-12-10T14:05:27+00:00",
+  "source": "openai-all",
+  "title": "Honoring human rights defenders"
  },
  "https://openai.com/index/horizon-1000": {
   "first_seen": "2026-11-23T21:45:23+00:00",
@@ -22923,6 +22928,11 @@
   "first_seen": "2026-12-10T02:15:39+00:00",
   "source": "yt-transcripts",
   "title": "Fed bucks Trump with UNANIMOUS rate hike"
+ },
+ "ytv:ZvUF8wW15UY": {
+  "first_seen": "2026-12-10T14:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "How Tom Cruise Pulled Off This Performance in One Take"
  },
  "ytv:ZxaHaprZLmM": {
   "first_seen": "2026-12-05T01:10:28+00:00",
