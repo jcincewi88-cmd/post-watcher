@@ -1185,9 +1185,9 @@
    },
    "A7QqUh0TKpM": {
     "channel": "PBD Podcast",
-    "next": "2026-12-10T23:05:27+00:00",
+    "next": "2026-12-11T00:25:30+00:00",
     "title": "Dow Plunges 1,587 Points, Trump Blasts Fed & AOC Drops 2028 Bid | PBD #905",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=A7QqUh0TKpM"
    },
    "Ev8fxeimC8I": {
@@ -1196,6 +1196,13 @@
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Ev8fxeimC8I"
+   },
+   "JUIuIhnNgrI": {
+    "channel": "Breaking Points",
+    "next": "2026-12-10T23:15:30+00:00",
+    "title": "KRYSTAL X ZOHRAN: AOC, 2028, Tax The Rich, Jacky Liang",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=JUIuIhnNgrI"
    },
    "Kx4xa21hKww": {
     "channel": "Yahoo Finance",
@@ -1255,9 +1262,9 @@
    },
    "rF9Mi6ynlqI": {
     "channel": "Face the Nation",
-    "next": "2026-12-10T23:05:27+00:00",
+    "next": "2026-12-10T23:25:30+00:00",
     "title": "Jensen Huang testifies before House Intelligence Committee",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=rF9Mi6ynlqI"
    }
   }
@@ -16967,6 +16974,11 @@
   "source": "yt-transcripts",
   "title": "Johnson Heckled at Christmas Tree Lighting"
  },
+ "ytv:DlyDdvXgr10": {
+  "first_seen": "2026-12-10T23:05:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Palantir CEO: \"The greed machine is endless\" for AI"
+ },
  "ytv:Dr8ChD1KXIM": {
   "first_seen": "2026-12-04T22:15:38+00:00",
   "source": "yt-transcripts",
@@ -18626,6 +18638,11 @@
   "first_seen": "2026-12-03T00:55:29+00:00",
   "source": "yt-transcripts",
   "title": "NEW: US court to allow firing squad execution of Fort Hood shooter"
+ },
+ "ytv:JUIuIhnNgrI": {
+  "first_seen": "2026-12-10T23:05:30+00:00",
+  "source": "yt-transcripts",
+  "title": "KRYSTAL X ZOHRAN: AOC, 2028, Tax The Rich, Jacky Liang"
  },
  "ytv:JVOw8slGQmg": {
   "first_seen": "2026-11-25T01:50:23+00:00",
@@ -26906,6 +26923,11 @@
   "first_seen": "2026-12-05T23:30:42+00:00",
   "source": "yt-transcripts",
   "title": "Journalists Describe Nidal Hasan Execution at Fort Hood"
+ },
+ "ytv:ky1A--Q0jZM": {
+  "first_seen": "2026-12-10T23:05:30+00:00",
+  "source": "yt-transcripts",
+  "title": "What's Really Behind the Tech Selloff?"
  },
  "ytv:kyNupwRvHOE": {
   "first_seen": "2026-11-23T22:30:30+00:00",
