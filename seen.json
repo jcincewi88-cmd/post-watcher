@@ -1194,9 +1194,9 @@
    },
    "UQeH2tab_tw": {
     "channel": "Guardian News",
-    "next": "2026-12-10T20:05:25+00:00",
+    "next": "2026-12-11T01:25:43+00:00",
     "title": "'I regret nothing,' says man who slapped French billionaire Vincent Bollor\u00e9",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=UQeH2tab_tw"
    },
    "VL7FjffcDC8": {
@@ -1215,16 +1215,16 @@
    },
    "dDuh5Ipzk5g": {
     "channel": "Timcast IRL",
-    "next": "2026-12-10T20:05:38+00:00",
+    "next": "2026-12-10T21:25:43+00:00",
     "title": "TONIGHT: Julio Rosas & Alex Stein | Timcast IRL",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=dDuh5Ipzk5g"
    },
    "lMWKcnbIa3M": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-10T20:05:22+00:00",
+    "next": "2026-12-10T20:25:43+00:00",
     "title": "Jensen Huang arrives at Capitol Hill for his third hearing.",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=lMWKcnbIa3M"
    }
   }
@@ -17864,6 +17864,11 @@
   "source": "yt-transcripts",
   "title": "ORANGE JUICE HAS MORE SUGAR THAN YOU THINK!"
  },
+ "ytv:HCvfQ8XfBXE": {
+  "first_seen": "2026-12-10T20:05:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Woodward: \"There is no accountability\" for Trump"
+ },
  "ytv:HD04cbCIybU": {
   "first_seen": "2026-12-04T21:05:27+00:00",
   "source": "yt-transcripts",
@@ -21038,6 +21043,11 @@
   "first_seen": "2026-12-06T02:40:34+00:00",
   "source": "yt-transcripts",
   "title": "Incoming White House Press Secretary Mike Waltz on being offered the job"
+ },
+ "ytv:S1zMHcNndIo": {
+  "first_seen": "2026-12-10T20:05:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Mamdani stans seek presidential legal workaround for the NYC mayor"
  },
  "ytv:S3zT1x-ZH7k": {
   "first_seen": "2026-11-27T20:10:30+00:00",
@@ -25673,6 +25683,11 @@
   "first_seen": "2026-12-07T21:05:27+00:00",
   "source": "yt-transcripts",
   "title": "John Morgan: Here's the exact amount of money he says makes you financially safe."
+ },
+ "ytv:hSqG9tYdCo8": {
+  "first_seen": "2026-12-10T20:05:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Richard Blumenthal (D-CT) questions Cyber Director Nominee on post promoting conspiracy theory"
  },
  "ytv:hUEGmSbt5as": {
   "first_seen": "2026-11-23T22:30:30+00:00",
