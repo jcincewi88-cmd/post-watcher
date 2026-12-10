@@ -1152,9 +1152,9 @@
    },
    "7HTr913JIlQ": {
     "channel": "Matt Walsh",
-    "next": "2026-12-10T19:30:35+00:00",
+    "next": "2026-12-10T19:50:39+00:00",
     "title": "This Insane Scam Is Landing \"Refugees\" In McMansions | Ep. 1888",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=7HTr913JIlQ"
    },
    "8CvIes-mqlI": {
@@ -1226,6 +1226,13 @@
     "title": "Russian president Vladimir Putin gives annual press conference \u2013 watch live",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=wvfgg8AEhFE"
+   },
+   "ySMjGeJLigQ": {
+    "channel": "C-SPAN",
+    "next": "2026-12-10T19:40:39+00:00",
+    "title": "Sen. Joni Ernst (R-IA) Farewell Address",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ySMjGeJLigQ"
    }
   }
  },
@@ -30233,6 +30240,11 @@
   "first_seen": "2026-12-03T18:15:23+00:00",
   "source": "yt-transcripts",
   "title": "Derek, More Plates More Dates on Anatoly, Mike O'Hearn, and PED's"
+ },
+ "ytv:ySMjGeJLigQ": {
+  "first_seen": "2026-12-10T19:30:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Joni Ernst (R-IA) Farewell Address"
  },
  "ytv:yUdg7drjrZY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
