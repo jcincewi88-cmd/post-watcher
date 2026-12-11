@@ -1239,9 +1239,9 @@
    },
    "gfk805nvRoo": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-11T23:25:38+00:00",
+    "next": "2026-12-12T04:45:42+00:00",
     "title": "LIVE: Government funding deadline debates vote, Tracking super El Nino , Russia Ukraine ceasefire",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=gfk805nvRoo"
    },
    "hHXPgP0v4gg": {
@@ -23213,6 +23213,11 @@
   "source": "yt-transcripts",
   "title": "Larry Kudlow: THIS is the unanswered question"
  },
+ "ytv:Wi01oVAv9R4": {
+  "first_seen": "2026-12-11T23:25:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Duckworth climbs Capitol steps in protest of Iran war"
+ },
  "ytv:WicfxEVC7ts": {
   "first_seen": "2026-12-01T14:35:34+00:00",
   "source": "yt-transcripts",
@@ -31027,6 +31032,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Black holes aren\u2019t actually holes"
+ },
+ "ytv:w6eGKdonkXM": {
+  "first_seen": "2026-12-11T23:25:42+00:00",
+  "source": "yt-transcripts",
+  "title": "What the 1990s Encryption Fight Can Teach Us About AI"
  },
  "ytv:w6zCPES3a9A": {
   "first_seen": "2026-12-01T18:40:26+00:00",
