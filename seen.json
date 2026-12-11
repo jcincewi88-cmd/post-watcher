@@ -1199,9 +1199,9 @@
    },
    "HhD15DHVZI0": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-11T00:00:44+00:00",
+    "next": "2026-12-11T00:25:30+00:00",
     "title": "he said what he said",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=HhD15DHVZI0"
    },
    "UQeH2tab_tw": {
@@ -17155,6 +17155,11 @@
   "source": "yt-transcripts",
   "title": "The Research Firm That Covered the Anthropic S1 in Real Time Using AI Agents"
  },
+ "ytv:EQS5qdah_II": {
+  "first_seen": "2026-12-11T00:05:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Don McLean, 'American Pie' singer-songwriter, dead at 81"
+ },
  "ytv:ER1-s4WyO6g": {
   "first_seen": "2026-12-06T13:15:43+00:00",
   "source": "yt-transcripts",
@@ -21574,6 +21579,11 @@
   "first_seen": "2026-12-01T16:20:39+00:00",
   "source": "yt-transcripts",
   "title": "Nvidia CEO Jensen Huang Arrives on Capitol Hill"
+ },
+ "ytv:T9Znz1vhqBs": {
+  "first_seen": "2026-12-11T00:05:30+00:00",
+  "source": "yt-transcripts",
+  "title": "ZOHRAN: My focus is on how do we pursue justice for Jacky's family within the laws that we have"
  },
  "ytv:T9tN5Pev0PA": {
   "first_seen": "2026-11-30T19:20:24+00:00",
