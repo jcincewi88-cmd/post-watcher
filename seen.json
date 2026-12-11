@@ -1176,20 +1176,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=8ZY4ZUS0Z6Q"
    },
-   "A7QqUh0TKpM": {
-    "channel": "PBD Podcast",
-    "next": "2026-12-11T03:10:28+00:00",
-    "title": "Dow Plunges 1,587 Points, Trump Blasts Fed & AOC Drops 2028 Bid | PBD #905",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=A7QqUh0TKpM"
-   },
-   "AQID04B9K74": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-11T03:05:29+00:00",
-    "title": "FULL EVENT: Pres. Trump Speaks at Congressional Ball with Christopher Macchio Performance - 12/10/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=AQID04B9K74"
-   },
    "Dr71mvasOyY": {
     "channel": "C-SPAN",
     "next": "2026-12-11T04:50:35+00:00",
@@ -15833,6 +15819,11 @@
   "source": "yt-transcripts",
   "title": "Zcash Mathematically Proved Counterfeiting Bugs Are Impossible"
  },
+ "ytv:8xRXalELMMc": {
+  "first_seen": "2026-12-11T03:10:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Honorary FBI Agent Trump Hosts a Hanukkah Party & Kosta Tackles Lobster Salad-Gate | The Daily Show"
+ },
  "ytv:8z6vB0rbiPs": {
   "first_seen": "2026-12-05T17:10:26+00:00",
   "source": "yt-transcripts",
@@ -17127,6 +17118,11 @@
   "first_seen": "2026-12-07T18:35:29+00:00",
   "source": "yt-transcripts",
   "title": "Georgia floods: Rising waters threaten McCaysville bridge"
+ },
+ "ytv:E-KzDKT1j1g": {
+  "first_seen": "2026-12-11T03:10:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Linda Perry: Karen Carpenter Was a Great Jazz Drummer"
  },
  "ytv:E2TNgG0fQEU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
