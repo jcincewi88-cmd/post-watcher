@@ -1148,13 +1148,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "2PxuE3HTgoM": {
-    "channel": "Financial Times",
-    "next": "2026-12-11T15:20:32+00:00",
-    "title": "Israel\u2019s Gadi Eisenkot wins confidence vote to form a new government | FT #shorts",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=2PxuE3HTgoM"
-   },
    "3lshoSeuTZU": {
     "channel": "Yahoo Finance",
     "next": "2026-12-11T15:50:30+00:00",
@@ -1178,9 +1171,9 @@
    },
    "cKKuky-jLzY": {
     "channel": "Guardian News",
-    "next": "2026-12-11T15:20:35+00:00",
+    "next": "2026-12-11T16:05:43+00:00",
     "title": "Celebrations in Israel after Benjamin Netanyahu ousted by Gadi Eisenkot as prime minister",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=cKKuky-jLzY"
    },
    "iYcDumNEhQg": {
@@ -1206,9 +1199,9 @@
    },
    "uLqCO42GrCw": {
     "channel": "Guardian News",
-    "next": "2026-12-11T15:20:35+00:00",
+    "next": "2026-12-11T16:05:43+00:00",
     "title": "Reform UK's leader on Bolton council calls disabled man a 'scrounger'",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=uLqCO42GrCw"
    }
   }
@@ -12887,6 +12880,11 @@
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "xai",
   "title": "xAI joins SpaceX SpaceX announced today that it has acquired xAI. Feb 2, 2026"
+ },
+ "ytv:-0C2qjngZ0A": {
+  "first_seen": "2026-12-11T15:25:43+00:00",
+  "source": "yt-transcripts",
+  "title": "CRYPTO CRASH: Bitcoin TANKS as Google raises major security question"
  },
  "ytv:-1QXw4ZoGvY": {
   "first_seen": "2026-11-25T23:10:30+00:00",
