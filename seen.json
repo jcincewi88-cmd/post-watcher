@@ -1162,9 +1162,9 @@
    },
    "5Saor51vtJo": {
     "channel": "VirtualBacon",
-    "next": "2026-12-11T16:55:39+00:00",
+    "next": "2026-12-11T17:20:52+00:00",
     "title": "Bitcoin Live: Monday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=5Saor51vtJo"
    },
    "HhalAsSbLU8": {
@@ -1180,6 +1180,13 @@
     "title": "Drones, elephants and troops join hunt for escaped tiger in India",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=IK_V1PzGNhU"
+   },
+   "MFVvy7hYI2M": {
+    "channel": "C-SPAN",
+    "next": "2026-12-11T17:10:52+00:00",
+    "title": "Rep. Jeffries on Strategies for Working with the President Despite his Veto Power",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=MFVvy7hYI2M"
    },
    "Pr8fe0fBR6k": {
     "channel": "Yahoo Finance",
@@ -1232,9 +1239,9 @@
    },
    "o8z91LpAbnc": {
     "channel": "C-SPAN",
-    "next": "2026-12-11T17:00:36+00:00",
+    "next": "2026-12-11T17:20:52+00:00",
     "title": "Rep. Glenn Ivey on Government Funding Deadline and NVIDIA CEO Jensen Huang",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=o8z91LpAbnc"
    },
    "obmRZlKLL0U": {
@@ -14893,6 +14900,11 @@
   "source": "yt-transcripts",
   "title": "BREAKING: US officials brief Congress over Jensen Huang\u2019s alleged affair"
  },
+ "ytv:5_hR8sac9Vw": {
+  "first_seen": "2026-12-11T17:00:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Darline Graham (R-SC) delivers farewell address paying tribute to late brother Lindsey Graham"
+ },
  "ytv:5_yHs_TzSr4": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -19752,6 +19764,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "The Problem with GTA 6 #shorts"
+ },
+ "ytv:MFVvy7hYI2M": {
+  "first_seen": "2026-12-11T17:00:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Jeffries on Strategies for Working with the President Despite his Veto Power"
  },
  "ytv:MGX7JYXr7X0": {
   "first_seen": "2026-11-25T04:55:22+00:00",
@@ -27617,6 +27634,11 @@
   "first_seen": "2026-12-03T15:15:32+00:00",
   "source": "yt-transcripts",
   "title": "Gavin Newsom on Jensen Huang's return as Nvidia CEO: 'Doesn't look good'"
+ },
+ "ytv:lkc7Tk-7LH4": {
+  "first_seen": "2026-12-11T17:00:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Thune criticizes Democrats for not supporting mega-bill"
  },
  "ytv:lkeeF50hQcs": {
   "first_seen": "2026-12-09T03:05:19+00:00",
