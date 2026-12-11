@@ -1197,10 +1197,17 @@
    },
    "IK_V1PzGNhU": {
     "channel": "Guardian News",
-    "next": "2026-12-11T20:05:30+00:00",
+    "next": "2026-12-12T01:30:22+00:00",
     "title": "Drones, elephants and troops join hunt for escaped tiger in India",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=IK_V1PzGNhU"
+   },
+   "LcQSgbPF89s": {
+    "channel": "Washington Post",
+    "next": "2026-12-11T20:20:22+00:00",
+    "title": "Punch\u2019s beloved stuffed orangutan was placed next to him after he passed, mayor shares",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=LcQSgbPF89s"
    },
    "Z9sA5XASCPc": {
     "channel": "C-SPAN",
@@ -13531,6 +13538,11 @@
   "source": "yt-transcripts",
   "title": "Bitcoin Is the Hedge Against a U.S. Default Nobody Sees Coming"
  },
+ "ytv:0ecnMMxA8kM": {
+  "first_seen": "2026-12-11T20:10:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Steven Sund Discusses Nationwide Safety & Dangers of Government Shutdown - 12/11/26"
+ },
  "ytv:0fXjwBG3tEI": {
   "first_seen": "2026-12-06T16:50:44+00:00",
   "source": "yt-transcripts",
@@ -14930,6 +14942,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Tommy Lee on the Rockstar Lifestyle That Nearly Killed Him"
+ },
+ "ytv:5LgiiNl95wE": {
+  "first_seen": "2026-12-11T20:10:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Why The FBI Takes Orders From Mossad."
  },
  "ytv:5QKiwABRRX8": {
   "first_seen": "2026-12-09T16:05:23+00:00",
@@ -19745,6 +19762,11 @@
   "first_seen": "2026-11-25T19:40:31+00:00",
   "source": "yt-transcripts",
   "title": "GTA VI had the biggest entertainment launch in history."
+ },
+ "ytv:LcQSgbPF89s": {
+  "first_seen": "2026-12-11T20:10:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Punch\u2019s beloved stuffed orangutan was placed next to him after he passed, mayor shares"
  },
  "ytv:LdS82Hc11Fc": {
   "first_seen": "2026-12-02T08:45:23+00:00",
@@ -28925,6 +28947,11 @@
   "first_seen": "2026-12-09T17:50:39+00:00",
   "source": "yt-transcripts",
   "title": "Jim Cramer FIGHTS BACK TEARS During EPIC CRASHOUT"
+ },
+ "ytv:pNaSlwI4NsA": {
+  "first_seen": "2026-12-11T20:10:22+00:00",
+  "source": "yt-transcripts",
+  "title": "What Happened to the OLD California?"
  },
  "ytv:pOccDD4koC8": {
   "first_seen": "2026-12-03T15:40:29+00:00",
