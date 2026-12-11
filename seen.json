@@ -1197,9 +1197,9 @@
    },
    "GO8mCF7NypE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-11T22:20:40+00:00",
+    "next": "2026-12-12T01:00:40+00:00",
     "title": "songs to celebrate hanukkah",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=GO8mCF7NypE"
    },
    "HhalAsSbLU8": {
@@ -20555,6 +20555,11 @@
   "source": "yt-transcripts",
   "title": "The Message From God You Need Today \ud83d\ude33"
  },
+ "ytv:O4aTg2Wd2XA": {
+  "first_seen": "2026-12-11T22:20:40+00:00",
+  "source": "yt-transcripts",
+  "title": "What the lobster salad controversy tells us about kindness"
+ },
  "ytv:O4hrLbiMVhs": {
   "first_seen": "2026-12-09T01:15:33+00:00",
   "source": "yt-transcripts",
@@ -25014,6 +25019,11 @@
   "first_seen": "2026-11-27T23:10:23+00:00",
   "source": "yt-transcripts",
   "title": "For these ICU patients, a visit to the beach is part of recovery"
+ },
+ "ytv:bYvHguWML_o": {
+  "first_seen": "2026-12-11T22:20:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Nick Shirley wins Patriot Award for Minnesota fraud probe exposure"
  },
  "ytv:bZh8thod09E": {
   "first_seen": "2026-11-25T01:50:23+00:00",
