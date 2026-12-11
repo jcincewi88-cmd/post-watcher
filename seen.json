@@ -1181,6 +1181,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=5Saor51vtJo"
    },
+   "Ab_E-Gp_rIQ": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-11T22:10:39+00:00",
+    "title": "who\u2019s he talking to",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Ab_E-Gp_rIQ"
+   },
    "CgrzZvU3Qec": {
     "channel": "Guardian News",
     "next": "2026-12-12T00:25:43+00:00",
@@ -1232,9 +1239,9 @@
    },
    "hHXPgP0v4gg": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-11T21:50:48+00:00",
+    "next": "2026-12-12T03:20:39+00:00",
     "title": "Anthropic co-founder donates 20 million shares to kids through Trump Accounts.",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=hHXPgP0v4gg"
    },
    "hKG-08KsSAE": {
@@ -1257,13 +1264,6 @@
     "title": "Punch the monkey, known for cuddling stuffed orangutan, dies at Japan zoo",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=iYcDumNEhQg"
-   },
-   "j3C9y_IfTmM": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-11T21:55:43+00:00",
-    "title": "Trump says Putin agreed to holiday ceasefire in Ukraine",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=j3C9y_IfTmM"
    },
    "o2uM7BbxUQA": {
     "channel": "Yahoo Finance",
@@ -16420,6 +16420,11 @@
   "source": "yt-transcripts",
   "title": "This 19-year-old started his business in his parents' basement"
  },
+ "ytv:Ab_E-Gp_rIQ": {
+  "first_seen": "2026-12-11T22:00:39+00:00",
+  "source": "yt-transcripts",
+  "title": "who\u2019s he talking to"
+ },
  "ytv:Abn7Y2z9HvA": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -18489,6 +18494,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Nelk Boys on Salim's Internet Invitational Performance & Dana White Becoming Press Secretary!"
+ },
+ "ytv:HTD3MzxA2to": {
+  "first_seen": "2026-12-11T22:00:39+00:00",
+  "source": "yt-transcripts",
+  "title": "How the fun recession benefits the far right"
  },
  "ytv:HU-df268t6k": {
   "first_seen": "2026-12-02T19:15:34+00:00",
@@ -31904,6 +31914,11 @@
   "first_seen": "2026-12-08T21:10:48+00:00",
   "source": "yt-transcripts",
   "title": "30 Venezuelan nationals CHARGED in health insurance fraud case"
+ },
+ "ytv:zDEmQ3d_yBI": {
+  "first_seen": "2026-12-11T22:00:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Is it strictly a discipline issue? Or have the dark arts become too strong?"
  },
  "ytv:zEOB9cdaj5M": {
   "first_seen": "2026-12-08T17:20:31+00:00",
