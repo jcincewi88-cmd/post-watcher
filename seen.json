@@ -1227,16 +1227,16 @@
    },
    "e5Bj-6Hp4Mg": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-11T00:30:44+00:00",
+    "next": "2026-12-11T01:55:29+00:00",
     "title": "Ashley Padilla Thinks Robert De Niro and Slayyyter Are Ganging Up on Her - SNL",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=e5Bj-6Hp4Mg"
    },
    "iV4DlVMEvS8": {
     "channel": "C-SPAN",
-    "next": "2026-12-11T00:35:26+00:00",
+    "next": "2026-12-11T00:55:29+00:00",
     "title": "Washington Today (12-10-26): Senate to vote on House-passed CR, lessening chance of gov't shutdown",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=iV4DlVMEvS8"
    },
    "lMWKcnbIa3M": {
@@ -1248,16 +1248,16 @@
    },
    "tfgsGEITOVQ": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-11T00:30:44+00:00",
+    "next": "2026-12-11T01:55:29+00:00",
     "title": "you know what they say",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=tfgsGEITOVQ"
    },
    "wyXPjcaIXjA": {
     "channel": "Washington Post",
-    "next": "2026-12-11T00:30:44+00:00",
+    "next": "2026-12-11T01:55:29+00:00",
     "title": "Rare polar bear triplets born at Danish zoo",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=wyXPjcaIXjA"
    }
   }
@@ -16867,6 +16867,11 @@
   "source": "yt-transcripts",
   "title": "Message-Market vs Product-Market Fit | Founders Should Launch Broken Products | Juicebox Co-founder"
  },
+ "ytv:DKls9V7zM1Q": {
+  "first_seen": "2026-12-11T00:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Is the AI data center boom running out of money?"
+ },
  "ytv:DLGLJgSCRSI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -30336,6 +30341,11 @@
   "first_seen": "2026-12-07T18:15:39+00:00",
   "source": "yt-transcripts",
   "title": "82ND Aircraft SHOT DOWN In Iran War: US Claims FRIENDLY FIRE"
+ },
+ "ytv:xQuH2fo4ECs": {
+  "first_seen": "2026-12-11T00:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018You need to fight for your right to party\u2019: Boston votes to keep nightlife open until 3 a.m."
  },
  "ytv:xResWFGeBmI": {
   "first_seen": "2026-12-09T14:15:30+00:00",
