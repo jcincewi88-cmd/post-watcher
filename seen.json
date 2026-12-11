@@ -1160,6 +1160,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=-Sd_rzFh3ug"
    },
+   "37o71VKiAS0": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-11T21:20:41+00:00",
+    "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=37o71VKiAS0"
+   },
    "5Saor51vtJo": {
     "channel": "VirtualBacon",
     "next": "2026-12-11T22:15:29+00:00",
@@ -1197,17 +1204,10 @@
    },
    "Q5PgVuKfqUg": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-11T21:10:40+00:00",
+    "next": "2026-12-11T21:30:41+00:00",
     "title": "what up with that!",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=Q5PgVuKfqUg"
-   },
-   "SWb4EaTeB8s": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-11T21:05:38+00:00",
-    "title": "James Fishback Tackles the Biggest Questions Facing the Nation on RSBN Live - 12/11/26",
     "tries": 2,
-    "url": "https://www.youtube.com/watch?v=SWb4EaTeB8s"
+    "url": "https://www.youtube.com/watch?v=Q5PgVuKfqUg"
    },
    "Z9sA5XASCPc": {
     "channel": "C-SPAN",
@@ -14277,6 +14277,11 @@
   "first_seen": "2026-12-02T19:05:35+00:00",
   "source": "yt-transcripts",
   "title": "Nobody Talks About the Nazis in South America \ud83d\ude33"
+ },
+ "ytv:37o71VKiAS0": {
+  "first_seen": "2026-12-11T21:10:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)"
  },
  "ytv:38Cxn9WpttM": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -29118,6 +29123,11 @@
   "source": "yt-transcripts",
   "title": "FAA bars Airbus A220 takeoffs during freezing fog"
  },
+ "ytv:pfhqtZvvaeI": {
+  "first_seen": "2026-12-11T21:10:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Former NSA Engineer Reveals What the Media Missed About Snowden\u2019s Leaks"
+ },
  "ytv:phI2FkUC8Ag": {
   "first_seen": "2026-12-10T07:45:27+00:00",
   "source": "yt-transcripts",
@@ -29557,6 +29567,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Why Union Voters Shifted Back to Democrats"
+ },
+ "ytv:rBSpIGLbbp0": {
+  "first_seen": "2026-12-11T21:10:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Shawn Ryan Upgrades an NSA Engineer's Firewall \ud83d\udd25"
  },
  "ytv:rBeCW-ysFG8": {
   "first_seen": "2026-12-04T21:25:24+00:00",
