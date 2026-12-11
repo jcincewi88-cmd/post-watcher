@@ -1155,6 +1155,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=2PxuE3HTgoM"
    },
+   "3lshoSeuTZU": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-11T14:45:24+00:00",
+    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=3lshoSeuTZU"
+   },
    "Pr8fe0fBR6k": {
     "channel": "Yahoo Finance",
     "next": "2026-12-11T17:05:30+00:00",
@@ -14331,6 +14338,11 @@
   "first_seen": "2026-12-01T22:25:29+00:00",
   "source": "yt-transcripts",
   "title": "She's lying of course"
+ },
+ "ytv:3lshoSeuTZU": {
+  "first_seen": "2026-12-11T14:35:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)"
  },
  "ytv:3m4ELZJbxkU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
