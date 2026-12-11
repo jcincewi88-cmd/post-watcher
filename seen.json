@@ -1253,10 +1253,17 @@
    },
    "rGV1tfa2Ylw": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-11T18:00:32+00:00",
+    "next": "2026-12-11T18:20:34+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=rGV1tfa2Ylw"
+   },
+   "tvfEx3bGBJE": {
+    "channel": "Paul Barron Network",
+    "next": "2026-12-11T18:10:34+00:00",
+    "title": "Bear Market Not Over?\ud83d\udcc9Technical Analysis @EvanAldo",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=tvfEx3bGBJE"
    },
    "uLqCO42GrCw": {
     "channel": "Guardian News",
@@ -29971,6 +29978,11 @@
   "first_seen": "2026-12-10T20:10:27+00:00",
   "source": "yt-transcripts",
   "title": "The Most Insane Prison Escape in History."
+ },
+ "ytv:tvfEx3bGBJE": {
+  "first_seen": "2026-12-11T18:00:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Bear Market Not Over?\ud83d\udcc9Technical Analysis @EvanAldo"
  },
  "ytv:tvpBGTekQVc": {
   "first_seen": "2026-12-03T17:35:21+00:00",
