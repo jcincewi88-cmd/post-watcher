@@ -1162,6 +1162,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=3Lc4wJlDqII"
    },
+   "Pr8fe0fBR6k": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-11T11:55:28+00:00",
+    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Pr8fe0fBR6k"
+   },
    "RlbAEOudqaU": {
     "channel": "Washington Post",
     "next": "2026-12-11T12:05:22+00:00",
@@ -20640,6 +20647,11 @@
   "source": "yt-transcripts",
   "title": "Vogue/Are You In Love? - Don Toliver"
  },
+ "ytv:Pr8fe0fBR6k": {
+  "first_seen": "2026-12-11T11:45:28+00:00",
+  "source": "yt-transcripts",
+  "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
+ },
  "ytv:PrfoEtkGmYM": {
   "first_seen": "2026-11-29T15:55:19+00:00",
   "source": "yt-transcripts",
@@ -25959,6 +25971,11 @@
   "first_seen": "2026-12-04T19:55:29+00:00",
   "source": "yt-transcripts",
   "title": "Iran-linked hackers steal United States inmate data, issues bomb threats"
+ },
+ "ytv:h2Aq8jsx0ak": {
+  "first_seen": "2026-12-11T11:45:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Can Bitcoin Survive the Age of AI?"
  },
  "ytv:h2BQCVFQADM": {
   "first_seen": "2026-12-01T18:40:26+00:00",
