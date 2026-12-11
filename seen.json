@@ -1232,6 +1232,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=e5Bj-6Hp4Mg"
    },
+   "iV4DlVMEvS8": {
+    "channel": "C-SPAN",
+    "next": "2026-12-11T00:35:26+00:00",
+    "title": "Washington Today (12-10-26): Senate to vote on House-passed CR, lessening chance of gov't shutdown",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=iV4DlVMEvS8"
+   },
    "lMWKcnbIa3M": {
     "channel": "Yahoo Finance",
     "next": "2026-12-11T01:20:25+00:00",
@@ -26240,6 +26247,11 @@
   "source": "yt-transcripts",
   "title": "Cybersecurity Expert Reveals How Jeff Bezos Was Hacked \ud83d\ude33"
  },
+ "ytv:iV4DlVMEvS8": {
+  "first_seen": "2026-12-11T00:25:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Washington Today (12-10-26): Senate to vote on House-passed CR, lessening chance of gov't shutdown"
+ },
  "ytv:iVRcHa4dvvA": {
   "first_seen": "2026-12-10T16:31:03+00:00",
   "source": "yt-transcripts",
@@ -27864,6 +27876,11 @@
   "first_seen": "2026-12-08T19:20:34+00:00",
   "source": "yt-transcripts",
   "title": "Scott Strauss & AG Uthmeier Reveal How Massive EBT Retail Fraud Scheme Operated - 12/08/26"
+ },
+ "ytv:o8mZAZMLjwU": {
+  "first_seen": "2026-12-11T00:25:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Mitch McConnell speaks on Senate floor for first time since hospitalization"
  },
  "ytv:oAd7ILHw4OA": {
   "first_seen": "2026-12-01T22:05:36+00:00",
