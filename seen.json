@@ -1239,6 +1239,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=lMWKcnbIa3M"
    },
+   "qC91tQ9qV5M": {
+    "channel": "The New York Times",
+    "next": "2026-12-11T01:15:20+00:00",
+    "title": "Eisenkot Topples Netanyahu in Landmark Israeli Vote",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=qC91tQ9qV5M"
+   },
    "sVLKKgamBgU": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-11T01:10:50+00:00",
@@ -28509,6 +28516,11 @@
   "source": "yt-transcripts",
   "title": "Nvidia CEO Jensen Huang appears before US senate banking committee \u2013 watch live"
  },
+ "ytv:qC91tQ9qV5M": {
+  "first_seen": "2026-12-11T01:05:20+00:00",
+  "source": "yt-transcripts",
+  "title": "Eisenkot Topples Netanyahu in Landmark Israeli Vote"
+ },
  "ytv:qCPOC_y7UkU": {
   "first_seen": "2026-12-10T01:20:29+00:00",
   "source": "yt-transcripts",
@@ -29973,6 +29985,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "People are playing GTA VI for\u2026the animals?"
+ },
+ "ytv:vq2WDBe7FlM": {
+  "first_seen": "2026-12-11T01:05:20+00:00",
+  "source": "yt-transcripts",
+  "title": "This Tiny Box Makes Any Hotel Room Safer \ud83e\udd2f"
  },
  "ytv:vrsLj5o_es4": {
   "first_seen": "2026-11-28T22:30:28+00:00",
