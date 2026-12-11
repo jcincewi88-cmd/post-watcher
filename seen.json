@@ -1148,11 +1148,18 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "2PxuE3HTgoM": {
+    "channel": "Financial Times",
+    "next": "2026-12-11T04:50:24+00:00",
+    "title": "Israel\u2019s Gadi Eisenkot wins confidence vote to form a new government | FT #shorts",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=2PxuE3HTgoM"
+   },
    "3Lc4wJlDqII": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-11T04:35:32+00:00",
+    "next": "2026-12-11T07:20:24+00:00",
     "title": "Presidential Tenor Christopher Macchio Gives Immaculate Performance at Congressional Ball - 12/10/26",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=3Lc4wJlDqII"
    },
    "7HTr913JIlQ": {
@@ -13952,6 +13959,11 @@
   "first_seen": "2026-12-08T11:20:24+00:00",
   "source": "yt-transcripts",
   "title": "In Pursuit \u2013 America 250: NAME on George W. Bush"
+ },
+ "ytv:2PxuE3HTgoM": {
+  "first_seen": "2026-12-11T04:40:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Israel\u2019s Gadi Eisenkot wins confidence vote to form a new government | FT #shorts"
  },
  "ytv:2QH7N6cJ5Qo": {
   "first_seen": "2026-11-29T14:10:25+00:00",
