@@ -1176,17 +1176,10 @@
    },
    "CgrzZvU3Qec": {
     "channel": "Guardian News",
-    "next": "2026-12-11T19:10:50+00:00",
+    "next": "2026-12-11T19:35:30+00:00",
     "title": "CCTV appears to show attempted abduction of three-year-old girl in London",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=CgrzZvU3Qec"
-   },
-   "EUYxjUmTzh0": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-11T19:15:30+00:00",
-    "title": "FULL EVENT: Secretary Rubio Delivers Remarks at Patriot Awards Ceremony - 12/10/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=EUYxjUmTzh0"
    },
    "FBwXb0UT_44": {
     "channel": "Right Side Broadcasting Network",
@@ -1285,13 +1278,6 @@
     "title": "Reform UK's leader on Bolton council calls disabled man a 'scrounger'",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=uLqCO42GrCw"
-   },
-   "yHsgH0jYzLU": {
-    "channel": "VirtualBacon",
-    "next": "2026-12-11T19:15:30+00:00",
-    "title": "Is MicroStrategy a Good Short?",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=yHsgH0jYzLU"
    }
   }
  },
@@ -15770,6 +15756,11 @@
   "source": "yt-transcripts",
   "title": "WATCH LIVE: Speaker Johnson leads House GOP leadership press conference"
  },
+ "ytv:8NqD4coaLhU": {
+  "first_seen": "2026-12-11T19:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Two Emerging Timelines in the Nvidia Scandal"
+ },
  "ytv:8O22x9e1h6I": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -18559,6 +18550,11 @@
   "first_seen": "2026-12-08T14:15:32+00:00",
   "source": "yt-transcripts",
   "title": "Now State Department HACKED, Federal Agencies Are FALLING One by One"
+ },
+ "ytv:HmyIogiU8Zc": {
+  "first_seen": "2026-12-11T19:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Hasan Piker Says Accused Subway Killer Needs THERAPY, Not Jail, People Are FURIOUS"
  },
  "ytv:HnwN9GiMlb4": {
   "first_seen": "2026-12-07T22:00:58+00:00",
