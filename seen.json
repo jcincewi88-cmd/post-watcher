@@ -1167,13 +1167,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=5Saor51vtJo"
    },
-   "6MRHar2hUw4": {
-    "channel": "C-SPAN",
-    "next": "2026-12-11T20:55:47+00:00",
-    "title": "James Talarico (D-TX) on Faith & Politics",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=6MRHar2hUw4"
-   },
    "CgrzZvU3Qec": {
     "channel": "Guardian News",
     "next": "2026-12-11T21:40:29+00:00",
@@ -1183,9 +1176,9 @@
    },
    "GO8mCF7NypE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-11T20:55:47+00:00",
+    "next": "2026-12-11T22:20:40+00:00",
     "title": "songs to celebrate hanukkah",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=GO8mCF7NypE"
    },
    "HhalAsSbLU8": {
@@ -1201,6 +1194,13 @@
     "title": "Drones, elephants and troops join hunt for escaped tiger in India",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=IK_V1PzGNhU"
+   },
+   "Q5PgVuKfqUg": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-11T21:10:40+00:00",
+    "title": "what up with that!",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Q5PgVuKfqUg"
    },
    "SWb4EaTeB8s": {
     "channel": "Right Side Broadcasting Network",
@@ -21138,6 +21138,11 @@
   "source": "yt-transcripts",
   "title": "President Donald J. Trump arrives in Shenzhen, China, where he'll participate in the APEC Summit. \ud83c\uddfa\ud83c\uddf8"
  },
+ "ytv:Q5PgVuKfqUg": {
+  "first_seen": "2026-12-11T21:00:40+00:00",
+  "source": "yt-transcripts",
+  "title": "what up with that!"
+ },
  "ytv:Q7mJw9ZUxfY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -27442,6 +27447,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Is the Government Preparing For Something?"
+ },
+ "ytv:kBZch4jkl7Y": {
+  "first_seen": "2026-12-11T21:00:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Kelly hails court ruling in fight with Pentagon"
  },
  "ytv:kByOJAbHFqQ": {
   "first_seen": "2026-12-08T15:15:40+00:00",
