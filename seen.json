@@ -1155,6 +1155,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=27UaIMlbdjI"
    },
+   "3Lc4wJlDqII": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-11T02:05:27+00:00",
+    "title": "Presidential Tenor Christopher Macchio Gives Immaculate Performance at Congressional Ball - 12/10/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=3Lc4wJlDqII"
+   },
    "7HTr913JIlQ": {
     "channel": "Matt Walsh",
     "next": "2026-12-11T06:05:38+00:00",
@@ -1199,9 +1206,9 @@
    },
    "RlbAEOudqaU": {
     "channel": "Washington Post",
-    "next": "2026-12-11T01:55:23+00:00",
+    "next": "2026-12-11T02:35:27+00:00",
     "title": "Christmas carolers take over New York",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=RlbAEOudqaU"
    },
    "bBnjuoyRAa0": {
@@ -1227,9 +1234,9 @@
    },
    "ifiltW09yMU": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-11T01:55:23+00:00",
+    "next": "2026-12-11T02:35:27+00:00",
     "title": "he\u2019s locked in",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=ifiltW09yMU"
    },
    "lMWKcnbIa3M": {
@@ -14255,6 +14262,11 @@
   "first_seen": "2026-11-30T17:35:26+00:00",
   "source": "yt-transcripts",
   "title": "Ben Butler Dives into the Florida Flooding Issues Plaguing the State - 11/30/26"
+ },
+ "ytv:3Lc4wJlDqII": {
+  "first_seen": "2026-12-11T01:55:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Presidential Tenor Christopher Macchio Gives Immaculate Performance at Congressional Ball - 12/10/26"
  },
  "ytv:3MUBLhWdBro": {
   "first_seen": "2026-11-29T18:25:37+00:00",
