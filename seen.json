@@ -1176,16 +1176,16 @@
    },
    "5Saor51vtJo": {
     "channel": "VirtualBacon",
-    "next": "2026-12-11T22:15:29+00:00",
+    "next": "2026-12-12T03:35:32+00:00",
     "title": "Bitcoin Live: Monday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=5Saor51vtJo"
    },
    "Ab_E-Gp_rIQ": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-11T22:10:39+00:00",
+    "next": "2026-12-11T22:35:32+00:00",
     "title": "who\u2019s he talking to",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Ab_E-Gp_rIQ"
    },
    "CgrzZvU3Qec": {
@@ -1218,9 +1218,9 @@
    },
    "Q5PgVuKfqUg": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-11T22:15:30+00:00",
+    "next": "2026-12-11T23:35:32+00:00",
     "title": "what up with that!",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=Q5PgVuKfqUg"
    },
    "cKKuky-jLzY": {
@@ -16290,6 +16290,11 @@
   "source": "yt-transcripts",
   "title": "How Ja Rule is Making Millions From His Old Hits"
  },
+ "ytv:9x3M1SN5k2M": {
+  "first_seen": "2026-12-11T22:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "The Old Testament Was POINTING to Jesus"
+ },
  "ytv:9x7ozRrJrlw": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -19839,6 +19844,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "Jermaine Haley, WWE star known as Bronson Reed, dead at 38"
+ },
+ "ytv:LexSlWfeUPc": {
+  "first_seen": "2026-12-11T22:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Time to apologize"
  },
  "ytv:LfP012TcEq0": {
   "first_seen": "2026-12-07T19:40:33+00:00",
