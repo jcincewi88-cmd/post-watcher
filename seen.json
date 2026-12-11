@@ -1213,9 +1213,9 @@
    },
    "e5Bj-6Hp4Mg": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-11T04:40:54+00:00",
+    "next": "2026-12-11T10:05:28+00:00",
     "title": "Ashley Padilla Thinks Robert De Niro and Slayyyter Are Ganging Up on Her - SNL",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=e5Bj-6Hp4Mg"
    },
    "ifiltW09yMU": {
@@ -1241,16 +1241,16 @@
    },
    "tfgsGEITOVQ": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-11T04:40:54+00:00",
+    "next": "2026-12-11T10:05:28+00:00",
     "title": "you know what they say",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=tfgsGEITOVQ"
    },
    "wyXPjcaIXjA": {
     "channel": "Washington Post",
-    "next": "2026-12-11T04:40:54+00:00",
+    "next": "2026-12-11T10:05:28+00:00",
     "title": "Rare polar bear triplets born at Danish zoo",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=wyXPjcaIXjA"
    }
   }
@@ -13469,6 +13469,11 @@
   "first_seen": "2026-12-04T03:15:22+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang Gets Roasted on Capitol Hill & Nvidia Needs an HR Department | The Daily Show"
+ },
+ "ytv:0itufpE3FXg": {
+  "first_seen": "2026-12-11T04:45:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Jim Morrison on Defying Death to Process Grief in \u201cEverest: The Other Side\u201d | The Daily Show"
  },
  "ytv:0joyjNh40Ig": {
   "first_seen": "2026-12-03T18:30:41+00:00",
