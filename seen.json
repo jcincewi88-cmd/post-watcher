@@ -1169,13 +1169,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=8ZY4ZUS0Z6Q"
    },
-   "9xXjfAV7YJw": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-11T01:20:48+00:00",
-    "title": "November\u2019s inflation report is in. \ud83d\udea8",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=9xXjfAV7YJw"
-   },
    "A7QqUh0TKpM": {
     "channel": "PBD Podcast",
     "next": "2026-12-11T03:10:28+00:00",
@@ -1204,12 +1197,33 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=HhD15DHVZI0"
    },
+   "RlbAEOudqaU": {
+    "channel": "Washington Post",
+    "next": "2026-12-11T01:35:21+00:00",
+    "title": "Christmas carolers take over New York",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=RlbAEOudqaU"
+   },
+   "UGxaSSuMGEE": {
+    "channel": "Face the Nation",
+    "next": "2026-12-11T01:35:21+00:00",
+    "title": "Dow tumbles as Nvidia-backed Nscale pauses work on data center amid financing pressure",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=UGxaSSuMGEE"
+   },
    "UQeH2tab_tw": {
     "channel": "Guardian News",
     "next": "2026-12-11T01:25:43+00:00",
     "title": "'I regret nothing,' says man who slapped French billionaire Vincent Bollor\u00e9",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=UQeH2tab_tw"
+   },
+   "Y6KMl-ZXpFA": {
+    "channel": "Face the Nation",
+    "next": "2026-12-11T01:35:21+00:00",
+    "title": "Progress made to avoid government shutdown, Senate to vote on House-passed funding bill",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Y6KMl-ZXpFA"
    },
    "bBnjuoyRAa0": {
     "channel": "Right Side Broadcasting Network",
@@ -1231,6 +1245,13 @@
     "title": "Ashley Padilla Thinks Robert De Niro and Slayyyter Are Ganging Up on Her - SNL",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=e5Bj-6Hp4Mg"
+   },
+   "ifiltW09yMU": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-11T01:35:21+00:00",
+    "title": "he\u2019s locked in",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ifiltW09yMU"
    },
    "lMWKcnbIa3M": {
     "channel": "Yahoo Finance",
@@ -1262,9 +1283,9 @@
    },
    "ujwqpYo_hOs": {
     "channel": "The White House",
-    "next": "2026-12-11T01:20:50+00:00",
+    "next": "2026-12-11T02:05:21+00:00",
     "title": "President Trump and the First Lady Host the Congressional Ball",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=ujwqpYo_hOs"
    },
    "wyXPjcaIXjA": {
@@ -19651,6 +19672,11 @@
   "source": "yt-transcripts",
   "title": "Justice Kagan Asks About Prevalence of AR-15 Style Weapons in Mass Shootings"
  },
+ "ytv:MQBHQItSXT8": {
+  "first_seen": "2026-12-11T01:25:21+00:00",
+  "source": "yt-transcripts",
+  "title": "Nvidia stock falls nearly 6% as Huang sits for House Intelligence Committee testimony"
+ },
  "ytv:MRHtS-900XI": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -21231,6 +21257,11 @@
   "source": "yt-transcripts",
   "title": "The REAL Impact of AI According To Hollywood Movie Producer"
  },
+ "ytv:RlbAEOudqaU": {
+  "first_seen": "2026-12-11T01:25:21+00:00",
+  "source": "yt-transcripts",
+  "title": "Christmas carolers take over New York"
+ },
  "ytv:RoLGA6tC7OY": {
   "first_seen": "2026-12-06T19:05:37+00:00",
   "source": "yt-transcripts",
@@ -21360,6 +21391,11 @@
   "first_seen": "2026-12-03T14:35:40+00:00",
   "source": "yt-transcripts",
   "title": "DOJ's secret memo on Qatari-gifted Air Force One"
+ },
+ "ytv:SHqpCZM1e_E": {
+  "first_seen": "2026-12-11T01:25:21+00:00",
+  "source": "yt-transcripts",
+  "title": "Former U.S. ambassador to Israel on Netanyahu's ousting, Eisenkot's new government"
  },
  "ytv:SIwMtrkQEUU": {
   "first_seen": "2026-11-27T09:00:35+00:00",
@@ -21955,6 +21991,11 @@
   "first_seen": "2026-11-30T19:45:37+00:00",
   "source": "yt-transcripts",
   "title": "Does Ruthlessness Actually Work In Business?"
+ },
+ "ytv:UGxaSSuMGEE": {
+  "first_seen": "2026-12-11T01:25:21+00:00",
+  "source": "yt-transcripts",
+  "title": "Dow tumbles as Nvidia-backed Nscale pauses work on data center amid financing pressure"
  },
  "ytv:UHQodFo1aU8": {
   "first_seen": "2026-12-03T18:30:41+00:00",
@@ -23020,6 +23061,11 @@
   "first_seen": "2026-12-03T21:50:24+00:00",
   "source": "yt-transcripts",
   "title": "Sen. Britt reacts after Nvidia CEO Jensen Huang's hearing"
+ },
+ "ytv:Y6KMl-ZXpFA": {
+  "first_seen": "2026-12-11T01:25:21+00:00",
+  "source": "yt-transcripts",
+  "title": "Progress made to avoid government shutdown, Senate to vote on House-passed funding bill"
  },
  "ytv:Y7abNeR_ats": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -26335,6 +26381,11 @@
   "first_seen": "2026-12-01T19:20:33+00:00",
   "source": "yt-transcripts",
   "title": "Chuck Schumer wins vote for Senate majority leader"
+ },
+ "ytv:ifiltW09yMU": {
+  "first_seen": "2026-12-11T01:25:21+00:00",
+  "source": "yt-transcripts",
+  "title": "he\u2019s locked in"
  },
  "ytv:ig8kC3QN4vw": {
   "first_seen": "2026-12-03T16:25:35+00:00",
