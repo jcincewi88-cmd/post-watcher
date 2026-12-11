@@ -1183,9 +1183,9 @@
    },
    "Ab_E-Gp_rIQ": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-11T23:15:37+00:00",
+    "next": "2026-12-12T00:40:30+00:00",
     "title": "who\u2019s he talking to",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=Ab_E-Gp_rIQ"
    },
    "CgrzZvU3Qec": {
@@ -25133,6 +25133,11 @@
   "source": "yt-transcripts",
   "title": "Greg Anderson Rowed from Washington to Hawaii"
  },
+ "ytv:c-ihQ3ieMy4": {
+  "first_seen": "2026-12-11T23:20:30+00:00",
+  "source": "yt-transcripts",
+  "title": "WW2 Marine's Most Haunting Memory \ud83d\ude14"
+ },
  "ytv:c1UqGj_jtf4": {
   "first_seen": "2026-11-28T02:15:25+00:00",
   "source": "yt-transcripts",
@@ -28797,6 +28802,11 @@
   "first_seen": "2026-12-01T17:35:31+00:00",
   "source": "yt-transcripts",
   "title": "Legendary actor Michael Caine dead at 93"
+ },
+ "ytv:oEv1vai6fGo": {
+  "first_seen": "2026-12-11T23:20:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Kudlow: This is a manufacturing renaissance"
  },
  "ytv:oG0Beoth8zo": {
   "first_seen": "2026-11-24T14:50:31+00:00",
