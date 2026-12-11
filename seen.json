@@ -1155,13 +1155,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=2PxuE3HTgoM"
    },
-   "3Lc4wJlDqII": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-11T12:40:30+00:00",
-    "title": "Presidential Tenor Christopher Macchio Gives Immaculate Performance at Congressional Ball - 12/10/26",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=3Lc4wJlDqII"
-   },
    "Pr8fe0fBR6k": {
     "channel": "Yahoo Finance",
     "next": "2026-12-11T13:05:22+00:00",
@@ -1171,16 +1164,16 @@
    },
    "iYcDumNEhQg": {
     "channel": "Guardian News",
-    "next": "2026-12-11T12:40:31+00:00",
+    "next": "2026-12-11T13:20:41+00:00",
     "title": "Punch the monkey, known for cuddling stuffed orangutan, dies at Japan zoo",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=iYcDumNEhQg"
    },
    "o2uM7BbxUQA": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-11T12:40:31+00:00",
+    "next": "2026-12-11T13:20:41+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=o2uM7BbxUQA"
    }
   }
@@ -27104,6 +27097,11 @@
   "first_seen": "2026-12-05T00:00:34+00:00",
   "source": "yt-transcripts",
   "title": "Bill Maher: I Don't Just Want to Observe, I Want to Be Part of the Story"
+ },
+ "ytv:kmfaMnN2hiI": {
+  "first_seen": "2026-12-11T12:40:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Closed Strait, Open Hearts: This Christmas, Give Your Family the Gift of Luxury | The Daily Show"
  },
  "ytv:knoQn0yrp4g": {
   "first_seen": "2026-11-26T21:35:25+00:00",
