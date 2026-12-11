@@ -1197,9 +1197,9 @@
    },
    "DnKX52H8tYo": {
     "channel": "The New York Times",
-    "next": "2026-12-11T23:40:35+00:00",
+    "next": "2026-12-12T01:05:33+00:00",
     "title": "Punch, Japan\u2019s Lonely Monkey, Has Died",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=DnKX52H8tYo"
    },
    "GO8mCF7NypE": {
@@ -13647,6 +13647,11 @@
   "first_seen": "2026-11-28T03:15:29+00:00",
   "source": "yt-transcripts",
   "title": "Pop music has a massive problem"
+ },
+ "ytv:19r97RW5LPU": {
+  "first_seen": "2026-12-11T23:45:33+00:00",
+  "source": "yt-transcripts",
+  "title": "There's a casualness to it"
  },
  "ytv:1AF2f-LgGCE": {
   "first_seen": "2026-12-03T02:00:32+00:00",
