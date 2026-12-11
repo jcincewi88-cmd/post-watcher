@@ -1157,9 +1157,9 @@
    },
    "HhalAsSbLU8": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-11T16:00:45+00:00",
+    "next": "2026-12-11T16:45:33+00:00",
     "title": "LIVE: Shutdown Deadline TODAY, Netanyahu Ousted & House Votes to End Iran War - 12/11/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=HhalAsSbLU8"
    },
    "IK_V1PzGNhU": {
@@ -1185,9 +1185,9 @@
    },
    "hMdu3tKXMpk": {
     "channel": "Guardian News",
-    "next": "2026-12-11T16:00:45+00:00",
+    "next": "2026-12-11T16:45:33+00:00",
     "title": "Escaped tiger evades recapture by drones, elephants and troops in India",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=hMdu3tKXMpk"
    },
    "iYcDumNEhQg": {
@@ -16055,6 +16055,11 @@
   "source": "yt-transcripts",
   "title": "The Esteemed Dr. Ben Carson Joins Matthew Alvarez on RSBN Live - 12/03/26"
  },
+ "ytv:9p5Su55QMrk": {
+  "first_seen": "2026-12-11T16:05:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump on Melania: 'A Very Difficult Woman, but a Brilliant Woman'"
+ },
  "ytv:9rNbP7MS0po": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -23229,6 +23234,11 @@
   "first_seen": "2026-11-28T16:05:24+00:00",
   "source": "yt-transcripts",
   "title": "Boomers, Waymos, and The Return of Jensen Huang | The Tim Dillon Show #523"
+ },
+ "ytv:YKtcqJjjz90": {
+  "first_seen": "2026-12-11T16:05:33+00:00",
+  "source": "yt-transcripts",
+  "title": "What does the Super El Ni\u00f1o mean for you?"
  },
  "ytv:YLJXfBHVzxA": {
   "first_seen": "2026-12-02T18:45:32+00:00",
