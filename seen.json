@@ -1232,19 +1232,19 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=e5Bj-6Hp4Mg"
    },
-   "iV4DlVMEvS8": {
-    "channel": "C-SPAN",
-    "next": "2026-12-11T00:55:29+00:00",
-    "title": "Washington Today (12-10-26): Senate to vote on House-passed CR, lessening chance of gov't shutdown",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=iV4DlVMEvS8"
-   },
    "lMWKcnbIa3M": {
     "channel": "Yahoo Finance",
     "next": "2026-12-11T01:20:25+00:00",
     "title": "Jensen Huang arrives at Capitol Hill for his third hearing.",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=lMWKcnbIa3M"
+   },
+   "sVLKKgamBgU": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-11T01:10:50+00:00",
+    "title": "LIVE: President Trump and First Lady Melania Trump Host the Congressional Ball - 12/10/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=sVLKKgamBgU"
    },
    "tfgsGEITOVQ": {
     "channel": "Saturday Night Live",
@@ -1255,9 +1255,9 @@
    },
    "ujwqpYo_hOs": {
     "channel": "The White House",
-    "next": "2026-12-11T01:00:23+00:00",
+    "next": "2026-12-11T01:20:50+00:00",
     "title": "President Trump and the First Lady Host the Congressional Ball",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=ujwqpYo_hOs"
    },
    "wyXPjcaIXjA": {
@@ -29098,6 +29098,11 @@
   "first_seen": "2026-12-03T18:10:34+00:00",
   "source": "yt-transcripts",
   "title": "CRYPTOCALYPSE! NSA, Big Tech CEOs DIRE WARNING On ALL Internet Encryption"
+ },
+ "ytv:sVLKKgamBgU": {
+  "first_seen": "2026-12-11T01:00:50+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: President Trump and First Lady Melania Trump Host the Congressional Ball - 12/10/26"
  },
  "ytv:sWy0icTINs8": {
   "first_seen": "2026-11-25T01:50:23+00:00",
