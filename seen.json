@@ -1162,6 +1162,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=3lshoSeuTZU"
    },
+   "IK_V1PzGNhU": {
+    "channel": "Guardian News",
+    "next": "2026-12-11T14:50:31+00:00",
+    "title": "Drones, elephants and troops join hunt for escaped tiger in India",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=IK_V1PzGNhU"
+   },
    "Pr8fe0fBR6k": {
     "channel": "Yahoo Finance",
     "next": "2026-12-11T17:05:30+00:00",
@@ -1185,9 +1192,9 @@
    },
    "obmRZlKLL0U": {
     "channel": "Guardian News",
-    "next": "2026-12-11T14:35:28+00:00",
+    "next": "2026-12-11T16:00:31+00:00",
     "title": "Gadi Eisenkot ousts Netanyahu and becomes new Israeli prime minister",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=obmRZlKLL0U"
    },
    "y-obuFej6xY": {
@@ -18433,6 +18440,11 @@
   "first_seen": "2026-12-01T17:20:31+00:00",
   "source": "yt-transcripts",
   "title": "SCHUMER SURVIVES: Dems PLOT Iran War CAVE"
+ },
+ "ytv:IK_V1PzGNhU": {
+  "first_seen": "2026-12-11T14:40:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Drones, elephants and troops join hunt for escaped tiger in India"
  },
  "ytv:ILVH6BlHGwg": {
   "first_seen": "2026-12-10T16:00:53+00:00",
