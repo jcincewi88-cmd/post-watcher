@@ -1195,6 +1195,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=CgrzZvU3Qec"
    },
+   "DnKX52H8tYo": {
+    "channel": "The New York Times",
+    "next": "2026-12-11T22:35:24+00:00",
+    "title": "Punch, Japan\u2019s Lonely Monkey, Has Died",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=DnKX52H8tYo"
+   },
    "GO8mCF7NypE": {
     "channel": "Saturday Night Live",
     "next": "2026-12-12T01:00:40+00:00",
@@ -17350,6 +17357,11 @@
   "source": "yt-transcripts",
   "title": "Palantir CEO: \"The greed machine is endless\" for AI"
  },
+ "ytv:DnKX52H8tYo": {
+  "first_seen": "2026-12-11T22:25:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Punch, Japan\u2019s Lonely Monkey, Has Died"
+ },
  "ytv:Dr71mvasOyY": {
   "first_seen": "2026-12-10T23:30:29+00:00",
   "source": "yt-transcripts",
@@ -20439,6 +20451,11 @@
   "first_seen": "2026-12-08T03:20:30+00:00",
   "source": "yt-transcripts",
   "title": "NASA releases images from Roman Space Telescope"
+ },
+ "ytv:NgpEPhLuiQU": {
+  "first_seen": "2026-12-11T22:25:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Ro Khanna PRESSED on family stock trades"
  },
  "ytv:NhQ2Io_XB0A": {
   "first_seen": "2026-11-25T01:50:23+00:00",
