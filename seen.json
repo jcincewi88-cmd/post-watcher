@@ -1162,9 +1162,9 @@
    },
    "37o71VKiAS0": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-11T21:20:41+00:00",
+    "next": "2026-12-11T21:45:36+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=37o71VKiAS0"
    },
    "5Saor51vtJo": {
@@ -1215,6 +1215,13 @@
     "title": "Former President Obama & Senator-Elect Talarico on Trust in Democracy",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=Z9sA5XASCPc"
+   },
+   "_3NRTzdyMmo": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-11T21:35:36+00:00",
+    "title": "Karen Worcester Highlights the Mission and Impact of Wreaths Across America - 12/11/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=_3NRTzdyMmo"
    },
    "cKKuky-jLzY": {
     "channel": "Guardian News",
@@ -12273,6 +12280,11 @@
   "source": "sec-press",
   "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee"
  },
+ "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions": {
+  "first_seen": "2026-12-11T21:25:36+00:00",
+  "source": "sec-press",
+  "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions"
+ },
  "https://www.sec.gov/newsroom/press-releases/2026-93-sec-publishes-updated-market-statistics-highlighting-increase-ipos-proceeds-raised": {
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "sec-press",
@@ -20708,6 +20720,11 @@
   "source": "yt-transcripts",
   "title": "\"The Highest Crime... All Occur in States with Stricter Gun Laws\" Sen. Chris Rose - 12/02/26"
  },
+ "ytv:OlOEcAYee-A": {
+  "first_seen": "2026-12-11T21:25:36+00:00",
+  "source": "yt-transcripts",
+  "title": "'TAKE IT OR LEAVE IT': Senate faces MIDNIGHT DEADLINE, funding fight heats up"
+ },
  "ytv:Ol_nrsqTrAU": {
   "first_seen": "2026-12-03T15:10:37+00:00",
   "source": "yt-transcripts",
@@ -24297,6 +24314,11 @@
   "first_seen": "2026-12-07T17:30:45+00:00",
   "source": "yt-transcripts",
   "title": "FULL EVENT: Secretary of War Hegseth Delivers Keynote at Reagan National Defense Forum - 12/05/26"
+ },
+ "ytv:_3NRTzdyMmo": {
+  "first_seen": "2026-12-11T21:25:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Karen Worcester Highlights the Mission and Impact of Wreaths Across America - 12/11/26"
  },
  "ytv:_3qtbUQ2mrA": {
   "first_seen": "2026-12-08T18:25:26+00:00",
