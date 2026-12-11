@@ -1178,9 +1178,9 @@
    },
    "Z9sA5XASCPc": {
     "channel": "C-SPAN",
-    "next": "2026-12-11T16:20:30+00:00",
+    "next": "2026-12-11T16:40:42+00:00",
     "title": "Former President Obama & Senator-Elect Talarico on Trust in Democracy",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Z9sA5XASCPc"
    },
    "cKKuky-jLzY": {
@@ -1203,6 +1203,13 @@
     "title": "Punch the monkey, known for cuddling stuffed orangutan, dies at Japan zoo",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=iYcDumNEhQg"
+   },
+   "j2zoVJ8exXs": {
+    "channel": "Face the Nation",
+    "next": "2026-12-11T16:30:42+00:00",
+    "title": "Trump's mixed messages on working with Democrats after disastrous midterms for Republicans",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=j2zoVJ8exXs"
    },
    "o2uM7BbxUQA": {
     "channel": "Yahoo Finance",
@@ -26692,6 +26699,11 @@
   "source": "yt-transcripts",
   "title": "This was a mistake"
  },
+ "ytv:j2zoVJ8exXs": {
+  "first_seen": "2026-12-11T16:20:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump's mixed messages on working with Democrats after disastrous midterms for Republicans"
+ },
  "ytv:j3K4FBo2Mn8": {
   "first_seen": "2026-11-25T18:30:40+00:00",
   "source": "yt-transcripts",
@@ -28372,6 +28384,11 @@
   "source": "yt-transcripts",
   "title": "Could Ro Khanna be America\u2019s next president?"
  },
+ "ytv:okCAKMWIvRI": {
+  "first_seen": "2026-12-11T16:20:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Virginia's AI agenda TRIGGERS unexpected debate over government power"
+ },
  "ytv:olhGXxckOC8": {
   "first_seen": "2026-12-05T20:40:21+00:00",
   "source": "yt-transcripts",
@@ -29321,6 +29338,11 @@
   "first_seen": "2026-12-08T19:10:34+00:00",
   "source": "yt-transcripts",
   "title": "Why so few people are buying or selling homes right now"
+ },
+ "ytv:s-oLSI6PHP4": {
+  "first_seen": "2026-12-11T16:20:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Michael Kosta provides special emergency coverage of Lobster-ghazi-gate-mageddon-gate #dailyshow"
  },
  "ytv:s-yfqBnYiC8": {
   "first_seen": "2026-11-24T01:35:19+00:00",
