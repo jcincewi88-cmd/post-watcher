@@ -1155,6 +1155,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=3lshoSeuTZU"
    },
+   "HhalAsSbLU8": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-11T15:40:43+00:00",
+    "title": "LIVE: Shutdown Deadline TODAY, Netanyahu Ousted & House Votes to End Iran War - 12/11/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=HhalAsSbLU8"
+   },
    "IK_V1PzGNhU": {
     "channel": "Guardian News",
     "next": "2026-12-11T15:55:44+00:00",
@@ -1175,6 +1182,13 @@
     "title": "Celebrations in Israel after Benjamin Netanyahu ousted by Gadi Eisenkot as prime minister",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=cKKuky-jLzY"
+   },
+   "hMdu3tKXMpk": {
+    "channel": "Guardian News",
+    "next": "2026-12-11T15:40:43+00:00",
+    "title": "Escaped tiger evades recapture by drones, elephants and troops in India",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=hMdu3tKXMpk"
    },
    "iYcDumNEhQg": {
     "channel": "Guardian News",
@@ -18296,6 +18310,11 @@
   "source": "yt-transcripts",
   "title": "he said what he said"
  },
+ "ytv:HhalAsSbLU8": {
+  "first_seen": "2026-12-11T15:30:43+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: Shutdown Deadline TODAY, Netanyahu Ousted & House Votes to End Iran War - 12/11/26"
+ },
  "ytv:Hhe1161beZY": {
   "first_seen": "2026-12-08T14:00:33+00:00",
   "source": "yt-transcripts",
@@ -26145,6 +26164,11 @@
   "first_seen": "2026-12-07T19:55:20+00:00",
   "source": "yt-transcripts",
   "title": "Quantum Fears Sent BTC to Two-Year Low Near $40K; Why ZCash Is the \u2018Best Performing\u2019 in 2026"
+ },
+ "ytv:hMdu3tKXMpk": {
+  "first_seen": "2026-12-11T15:30:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Escaped tiger evades recapture by drones, elephants and troops in India"
  },
  "ytv:hMxHd1NsFzk": {
   "first_seen": "2026-12-03T11:10:38+00:00",
