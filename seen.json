@@ -1155,9 +1155,9 @@
   "yt_pending": {
    "-Sd_rzFh3ug": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-11T18:20:32+00:00",
+    "next": "2026-12-11T19:40:44+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=-Sd_rzFh3ug"
    },
    "3lshoSeuTZU": {
@@ -1187,6 +1187,13 @@
     "title": "Drones, elephants and troops join hunt for escaped tiger in India",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=IK_V1PzGNhU"
+   },
+   "SPJvQFefqBY": {
+    "channel": "C-SPAN",
+    "next": "2026-12-11T18:30:44+00:00",
+    "title": "Sen. Duckworth, a double amputee Iraq veteran, climbs the Senate steps to protest the Iran war",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=SPJvQFefqBY"
    },
    "Z9sA5XASCPc": {
     "channel": "C-SPAN",
@@ -1253,9 +1260,9 @@
    },
    "rGV1tfa2Ylw": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-11T18:20:34+00:00",
+    "next": "2026-12-11T19:00:44+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=rGV1tfa2Ylw"
    },
    "uLqCO42GrCw": {
@@ -21152,6 +21159,11 @@
   "source": "yt-transcripts",
   "title": "The $1 Trillion Trust Tax You Pay Every Day"
  },
+ "ytv:QeTNNtHJ9bI": {
+  "first_seen": "2026-12-11T18:20:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Thune criticizes Democrats as shutdown deadline looms"
+ },
  "ytv:QeVFc6hDnYY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -21676,6 +21688,11 @@
   "first_seen": "2026-11-25T04:45:27+00:00",
   "source": "yt-transcripts",
   "title": "Trump Makes Saddest Most Embarrassing Plea Yet, Meets Up with Putin and Xi & Press Secretary Kimmel!"
+ },
+ "ytv:SPJvQFefqBY": {
+  "first_seen": "2026-12-11T18:20:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Duckworth, a double amputee Iraq veteran, climbs the Senate steps to protest the Iran war"
  },
  "ytv:SPgBdJmMh9U": {
   "first_seen": "2026-11-29T21:15:31+00:00",
@@ -24311,6 +24328,11 @@
   "first_seen": "2026-12-06T15:10:43+00:00",
   "source": "yt-transcripts",
   "title": "This is 'POLITICALLY DEATH' for the president, China expert warns | Foreign Policy Highlights"
+ },
+ "ytv:_t50ZJJtYJM": {
+  "first_seen": "2026-12-11T18:20:44+00:00",
+  "source": "yt-transcripts",
+  "title": "LA mayor-elect UNDER FIRE for 'champagne socialism' agenda"
  },
  "ytv:_tcNgo12Luk": {
   "first_seen": "2026-12-04T22:45:31+00:00",
