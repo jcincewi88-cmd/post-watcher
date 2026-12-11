@@ -1202,6 +1202,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=cKKuky-jLzY"
    },
+   "gfk805nvRoo": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-11T18:05:40+00:00",
+    "title": "LIVE: Government funding deadline debates vote, Tracking super El Nino , Russia Ukraine ceasefire",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=gfk805nvRoo"
+   },
    "hHXPgP0v4gg": {
     "channel": "Yahoo Finance",
     "next": "2026-12-11T19:10:32+00:00",
@@ -1211,9 +1218,9 @@
    },
    "hKG-08KsSAE": {
     "channel": "C-SPAN",
-    "next": "2026-12-11T17:55:35+00:00",
+    "next": "2026-12-11T18:35:40+00:00",
     "title": "Commerce Secretary Howard Lutnick testifies before Senate",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=hKG-08KsSAE"
    },
    "hMdu3tKXMpk": {
@@ -14540,6 +14547,11 @@
   "source": "yt-transcripts",
   "title": "\"You are under oath!\""
  },
+ "ytv:46VGX12J99U": {
+  "first_seen": "2026-12-11T17:55:40+00:00",
+  "source": "yt-transcripts",
+  "title": "BREAKING: Rubio To Resign? Plots 2028 Bid Against Vance"
+ },
  "ytv:47MF7lN5BrQ": {
   "first_seen": "2026-12-10T19:40:36+00:00",
   "source": "yt-transcripts",
@@ -16654,6 +16666,11 @@
   "first_seen": "2026-11-30T17:10:32+00:00",
   "source": "yt-transcripts",
   "title": "'COMPLETE LIE': DSA leader UNEXPECTEDLY willing to work with Trump on healthcare"
+ },
+ "ytv:C1GDO-ZvWEk": {
+  "first_seen": "2026-12-11T17:55:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Investors Are Ditching Single Stocks For ETFs"
  },
  "ytv:C1HjtUZ1PUQ": {
   "first_seen": "2026-12-10T21:45:40+00:00",
@@ -26124,6 +26141,11 @@
   "first_seen": "2026-12-09T22:30:41+00:00",
   "source": "yt-transcripts",
   "title": "Larry Kudlow: STOP taking my money away"
+ },
+ "ytv:gfk805nvRoo": {
+  "first_seen": "2026-12-11T17:55:40+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: Government funding deadline debates vote, Tracking super El Nino , Russia Ukraine ceasefire"
  },
  "ytv:gfpJ01YobKM": {
   "first_seen": "2026-12-09T19:20:41+00:00",
