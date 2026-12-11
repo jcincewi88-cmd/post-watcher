@@ -1169,9 +1169,9 @@
    },
    "5Saor51vtJo": {
     "channel": "VirtualBacon",
-    "next": "2026-12-11T19:30:42+00:00",
+    "next": "2026-12-11T22:15:29+00:00",
     "title": "Bitcoin Live: Monday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=5Saor51vtJo"
    },
    "CgrzZvU3Qec": {
@@ -13173,6 +13173,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "They did not \"got this\""
+ },
+ "ytv:-dOWZ7OMrf4": {
+  "first_seen": "2026-12-11T19:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Former President Barack Obama on Trust"
  },
  "ytv:-gD7V4V5M4c": {
   "first_seen": "2026-12-03T19:35:32+00:00",
