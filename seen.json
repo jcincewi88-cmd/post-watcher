@@ -1155,9 +1155,9 @@
   "yt_pending": {
    "-Sd_rzFh3ug": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-11T19:40:44+00:00",
+    "next": "2026-12-11T22:25:30+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=-Sd_rzFh3ug"
    },
    "3lshoSeuTZU": {
@@ -1174,12 +1174,26 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=5Saor51vtJo"
    },
+   "6MRHar2hUw4": {
+    "channel": "C-SPAN",
+    "next": "2026-12-11T19:55:30+00:00",
+    "title": "James Talarico (D-TX) on Faith & Politics",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=6MRHar2hUw4"
+   },
    "CgrzZvU3Qec": {
     "channel": "Guardian News",
     "next": "2026-12-11T20:20:24+00:00",
     "title": "CCTV appears to show attempted abduction of three-year-old girl in London",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=CgrzZvU3Qec"
+   },
+   "GO8mCF7NypE": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-11T19:55:30+00:00",
+    "title": "songs to celebrate hanukkah",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=GO8mCF7NypE"
    },
    "HhalAsSbLU8": {
     "channel": "Right Side Broadcasting Network",
@@ -15169,6 +15183,11 @@
   "source": "yt-transcripts",
   "title": "The First Thing That Kills You in a Blackout \ud83d\ude28"
  },
+ "ytv:6MRHar2hUw4": {
+  "first_seen": "2026-12-11T19:45:30+00:00",
+  "source": "yt-transcripts",
+  "title": "James Talarico (D-TX) on Faith & Politics"
+ },
  "ytv:6ObgG_RXkZo": {
   "first_seen": "2026-12-08T20:40:27+00:00",
   "source": "yt-transcripts",
@@ -17999,6 +18018,11 @@
   "source": "yt-transcripts",
   "title": "Supreme Court to consider whether some immigrants remain eligible for green cards"
  },
+ "ytv:GO8mCF7NypE": {
+  "first_seen": "2026-12-11T19:45:30+00:00",
+  "source": "yt-transcripts",
+  "title": "songs to celebrate hanukkah"
+ },
  "ytv:GP0LhRciJA4": {
   "first_seen": "2026-12-11T01:40:37+00:00",
   "source": "yt-transcripts",
@@ -19563,6 +19587,11 @@
   "first_seen": "2026-12-08T17:20:31+00:00",
   "source": "yt-transcripts",
   "title": "From CEO to Fugitive: Saving Nissan & Escaping Japan | Carlos Ghosn | PBD Podcast #903"
+ },
+ "ytv:LHGtdemf0Wk": {
+  "first_seen": "2026-12-11T19:45:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Is your portfolio ready for 2027?"
  },
  "ytv:LH_3AAxLXtk": {
   "first_seen": "2026-12-01T20:05:32+00:00",
