@@ -1241,16 +1241,16 @@
    },
    "qC91tQ9qV5M": {
     "channel": "The New York Times",
-    "next": "2026-12-11T01:35:31+00:00",
+    "next": "2026-12-11T02:20:37+00:00",
     "title": "Eisenkot Topples Netanyahu in Landmark Israeli Vote",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=qC91tQ9qV5M"
    },
    "sVLKKgamBgU": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-11T01:35:31+00:00",
+    "next": "2026-12-11T02:20:37+00:00",
     "title": "LIVE: President Trump and First Lady Melania Trump Host the Congressional Ball - 12/10/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=sVLKKgamBgU"
    },
    "tfgsGEITOVQ": {
@@ -17750,6 +17750,11 @@
   "first_seen": "2026-12-01T02:15:23+00:00",
   "source": "yt-transcripts",
   "title": "Supreme Court to consider whether some immigrants remain eligible for green cards"
+ },
+ "ytv:GP0LhRciJA4": {
+  "first_seen": "2026-12-11T01:40:37+00:00",
+  "source": "yt-transcripts",
+  "title": "The secret lives of diplomatic canines: Meet the dogs of D.C.\u2019s Embassy Row"
  },
  "ytv:GPa6lh5bwQ8": {
   "first_seen": "2026-11-23T22:30:30+00:00",
