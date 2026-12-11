@@ -1234,9 +1234,9 @@
    },
    "lMWKcnbIa3M": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-11T01:20:25+00:00",
+    "next": "2026-12-11T06:40:32+00:00",
     "title": "Jensen Huang arrives at Capitol Hill for his third hearing.",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=lMWKcnbIa3M"
    },
    "qC91tQ9qV5M": {
@@ -13800,6 +13800,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "CCTV shows unknown object crashing and exploding near Poland-Ukraine border"
+ },
+ "ytv:1pzmGTmtYAc": {
+  "first_seen": "2026-12-11T01:20:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump: 'They HURT the country'"
  },
  "ytv:1q07yiwwKWg": {
   "first_seen": "2026-12-01T22:55:27+00:00",
