@@ -1185,9 +1185,9 @@
    },
    "AQID04B9K74": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-11T02:45:29+00:00",
+    "next": "2026-12-11T03:05:29+00:00",
     "title": "FULL EVENT: Pres. Trump Speaks at Congressional Ball with Christopher Macchio Performance - 12/10/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=AQID04B9K74"
    },
    "Dr71mvasOyY": {
@@ -20477,6 +20477,11 @@
   "first_seen": "2026-12-06T17:20:33+00:00",
   "source": "yt-transcripts",
   "title": "'THE BADDEST PLACE': Extreme explorer recalls what he encountered DEEP inside the Congo"
+ },
+ "ytv:P8UGK6Yn-EQ": {
+  "first_seen": "2026-12-11T02:45:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Blanche, Lutnick address allegations of Nvidia chips being diverted to China"
  },
  "ytv:P9GHKN5Lx5Q": {
   "first_seen": "2026-12-08T17:15:37+00:00",
