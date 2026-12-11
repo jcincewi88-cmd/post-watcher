@@ -1175,6 +1175,13 @@
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=o2uM7BbxUQA"
+   },
+   "obmRZlKLL0U": {
+    "channel": "Guardian News",
+    "next": "2026-12-11T13:25:39+00:00",
+    "title": "Gadi Eisenkot ousts Netanyahu and becomes new Israeli prime minister",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=obmRZlKLL0U"
    }
   }
  },
@@ -13767,6 +13774,11 @@
   "first_seen": "2026-11-30T20:35:29+00:00",
   "source": "yt-transcripts",
   "title": "Melania Trump\u2019s holiday decor at the White House features a hologram tree"
+ },
+ "ytv:21BvznhX6pY": {
+  "first_seen": "2026-12-11T13:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "How an alleged Russian spy created a wild goose chase over a stolen NATO laptop"
  },
  "ytv:22CcWAfeGLo": {
   "first_seen": "2026-11-28T22:30:28+00:00",
@@ -28068,6 +28080,11 @@
   "source": "yt-transcripts",
   "title": "The Real-Life Version of Skynet \ud83d\ude33"
  },
+ "ytv:oHjsXH5ORJ0": {
+  "first_seen": "2026-12-11T13:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Inside America\u2019s new historic energy law"
+ },
  "ytv:oINWwIQ0q1c": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -28162,6 +28179,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "photoshoot bts \ud83d\udcf8 phoebe bridgers!!!"
+ },
+ "ytv:obmRZlKLL0U": {
+  "first_seen": "2026-12-11T13:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Gadi Eisenkot ousts Netanyahu and becomes new Israeli prime minister"
  },
  "ytv:oc7tOtEePuY": {
   "first_seen": "2026-12-03T16:15:30+00:00",
