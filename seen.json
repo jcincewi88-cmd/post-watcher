@@ -1160,6 +1160,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=-Sd_rzFh3ug"
    },
+   "3MyGpanv04c": {
+    "channel": "C-SPAN",
+    "next": "2026-12-11T20:35:20+00:00",
+    "title": "Congressmen on Ukraine Funding",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=3MyGpanv04c"
+   },
    "5Saor51vtJo": {
     "channel": "VirtualBacon",
     "next": "2026-12-11T22:15:29+00:00",
@@ -1274,9 +1281,9 @@
    },
    "rGV1tfa2Ylw": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-11T20:20:50+00:00",
+    "next": "2026-12-11T23:05:20+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=rGV1tfa2Ylw"
    },
    "uLqCO42GrCw": {
@@ -14363,6 +14370,11 @@
   "source": "yt-transcripts",
   "title": "AI ate math"
  },
+ "ytv:3MyGpanv04c": {
+  "first_seen": "2026-12-11T20:25:20+00:00",
+  "source": "yt-transcripts",
+  "title": "Congressmen on Ukraine Funding"
+ },
  "ytv:3NfvFtEfYwQ": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -20427,6 +20439,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Why WashU\u2019s CIO Is Still Investing in China"
+ },
+ "ytv:Nu6VyRXL2Ho": {
+  "first_seen": "2026-12-11T20:25:20+00:00",
+  "source": "yt-transcripts",
+  "title": "\"This Has To Be Done Intentionally\" Troy Miller on AI Models Ignoring Christianity - 12/11/26"
  },
  "ytv:NuAmcVOmBfw": {
   "first_seen": "2026-12-09T00:35:31+00:00",
