@@ -1195,6 +1195,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=cKKuky-jLzY"
    },
+   "hHXPgP0v4gg": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-11T16:45:29+00:00",
+    "title": "Anthropic co-founder donates 20 million shares to kids through Trump Accounts.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=hHXPgP0v4gg"
+   },
    "hMdu3tKXMpk": {
     "channel": "Guardian News",
     "next": "2026-12-11T16:45:33+00:00",
@@ -1208,13 +1215,6 @@
     "title": "Punch the monkey, known for cuddling stuffed orangutan, dies at Japan zoo",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=iYcDumNEhQg"
-   },
-   "j2zoVJ8exXs": {
-    "channel": "Face the Nation",
-    "next": "2026-12-11T16:30:42+00:00",
-    "title": "Trump's mixed messages on working with Democrats after disastrous midterms for Republicans",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=j2zoVJ8exXs"
    },
    "o2uM7BbxUQA": {
     "channel": "Yahoo Finance",
@@ -26213,6 +26213,11 @@
   "first_seen": "2026-11-24T19:05:27+00:00",
   "source": "yt-transcripts",
   "title": "Is AI Killing Software? HubSpot's Returning CEO Says No"
+ },
+ "ytv:hHXPgP0v4gg": {
+  "first_seen": "2026-12-11T16:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Anthropic co-founder donates 20 million shares to kids through Trump Accounts."
  },
  "ytv:hHbVOcZ2j9A": {
   "first_seen": "2026-11-26T23:10:24+00:00",
