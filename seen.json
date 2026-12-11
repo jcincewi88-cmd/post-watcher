@@ -1185,9 +1185,9 @@
    },
    "Dr71mvasOyY": {
     "channel": "C-SPAN",
-    "next": "2026-12-11T00:00:31+00:00",
+    "next": "2026-12-11T00:40:34+00:00",
     "title": "Jensen Huang departs Capitol after classified hearing",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=Dr71mvasOyY"
    },
    "Ev8fxeimC8I": {
@@ -1210,13 +1210,6 @@
     "title": "'I regret nothing,' says man who slapped French billionaire Vincent Bollor\u00e9",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=UQeH2tab_tw"
-   },
-   "WCK3zYPoeJQ": {
-    "channel": "The Wall Street Journal",
-    "next": "2026-12-10T23:55:41+00:00",
-    "title": "Israel Votes on New Government, Unseating Netanyahu",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=WCK3zYPoeJQ"
    },
    "bBnjuoyRAa0": {
     "channel": "Right Side Broadcasting Network",
@@ -12051,6 +12044,11 @@
   "first_seen": "2026-11-25T06:45:34+00:00",
   "source": "cftc-speech",
   "title": "Remarks at Beer Institute Annual Membership Meeting"
+ },
+ "https://www.cftc.gov/PressRoom/SpeechesTestimony/opaselig16": {
+  "first_seen": "2026-12-11T00:00:34+00:00",
+  "source": "cftc-speech",
+  "title": "Remarks for December 10, 2026 Meeting of the Financial Stability Oversight Council"
  },
  "https://www.cftc.gov/PressRoom/SpeechesTestimony/seligstatement100526": {
   "first_seen": "2026-11-25T06:45:34+00:00",
