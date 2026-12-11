@@ -1183,6 +1183,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=A7QqUh0TKpM"
    },
+   "AQID04B9K74": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-11T02:45:29+00:00",
+    "title": "FULL EVENT: Pres. Trump Speaks at Congressional Ball with Christopher Macchio Performance - 12/10/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=AQID04B9K74"
+   },
    "Dr71mvasOyY": {
     "channel": "C-SPAN",
     "next": "2026-12-11T04:50:35+00:00",
@@ -1206,9 +1213,9 @@
    },
    "RlbAEOudqaU": {
     "channel": "Washington Post",
-    "next": "2026-12-11T02:35:27+00:00",
+    "next": "2026-12-11T03:55:29+00:00",
     "title": "Christmas carolers take over New York",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=RlbAEOudqaU"
    },
    "bBnjuoyRAa0": {
@@ -1234,9 +1241,9 @@
    },
    "ifiltW09yMU": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-11T02:35:27+00:00",
+    "next": "2026-12-11T03:55:29+00:00",
     "title": "he\u2019s locked in",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=ifiltW09yMU"
    },
    "lMWKcnbIa3M": {
@@ -16130,6 +16137,11 @@
   "first_seen": "2026-11-26T19:15:40+00:00",
   "source": "yt-transcripts",
   "title": "He made $100K weeks in his parents\u2019 house \u2014 then GAVE IT ALL AWAY to strangers #shorts"
+ },
+ "ytv:AQID04B9K74": {
+  "first_seen": "2026-12-11T02:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: Pres. Trump Speaks at Congressional Ball with Christopher Macchio Performance - 12/10/26"
  },
  "ytv:ATLljpVUdQw": {
   "first_seen": "2026-11-25T13:20:26+00:00",
