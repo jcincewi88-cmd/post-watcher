@@ -1185,9 +1185,9 @@
    },
    "y-obuFej6xY": {
     "channel": "PBD Podcast",
-    "next": "2026-12-11T13:35:24+00:00",
+    "next": "2026-12-11T14:00:33+00:00",
     "title": "PBD Podcast Live Stream",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=y-obuFej6xY"
    }
   }
@@ -19256,6 +19256,11 @@
   "first_seen": "2026-11-28T16:05:24+00:00",
   "source": "yt-transcripts",
   "title": "Rick Ross Knew He Was DIFFERENT"
+ },
+ "ytv:LG95xxatlzk": {
+  "first_seen": "2026-12-11T13:40:33+00:00",
+  "source": "yt-transcripts",
+  "title": "NYC: 11 firefighters injured in fire truck crash"
  },
  "ytv:LGraeFW70Ps": {
   "first_seen": "2026-12-01T17:25:29+00:00",
