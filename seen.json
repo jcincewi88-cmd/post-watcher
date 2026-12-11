@@ -1248,17 +1248,10 @@
    },
    "qC91tQ9qV5M": {
     "channel": "The New York Times",
-    "next": "2026-12-11T02:20:37+00:00",
+    "next": "2026-12-11T03:40:38+00:00",
     "title": "Eisenkot Topples Netanyahu in Landmark Israeli Vote",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=qC91tQ9qV5M"
-   },
-   "sVLKKgamBgU": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-11T02:20:37+00:00",
-    "title": "LIVE: President Trump and First Lady Melania Trump Host the Congressional Ball - 12/10/26",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=sVLKKgamBgU"
    },
    "tfgsGEITOVQ": {
     "channel": "Saturday Night Live",
@@ -15163,6 +15156,11 @@
   "source": "yt-transcripts",
   "title": "State Department HACKED, Elon Says LETS GO MONARCHY"
  },
+ "ytv:6l79sdDG9DY": {
+  "first_seen": "2026-12-11T02:20:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep Greg Steube: The Biden admin allowed these chips to go wherever"
+ },
  "ytv:6q6ca41xMfY": {
   "first_seen": "2026-12-02T23:40:30+00:00",
   "source": "yt-transcripts",
@@ -20742,6 +20740,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Iran BOMBS Bahrain: THREATENS TO RUN BLOCKADE"
+ },
+ "ytv:Q4BUxsy1yVg": {
+  "first_seen": "2026-12-11T02:20:38+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH: President Trump, First Lady host White House Congressional Ball"
  },
  "ytv:Q5Fq8IHkFPo": {
   "first_seen": "2026-11-25T01:50:23+00:00",
