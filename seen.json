@@ -1169,9 +1169,9 @@
    },
    "3tKoJmAzDII": {
     "channel": "Timcast IRL",
-    "next": "2026-12-11T22:50:30+00:00",
+    "next": "2026-12-12T00:10:36+00:00",
     "title": "Trump Floats INVASION of Cuba, Demands Leaders FLEE & Accept Exile",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=3tKoJmAzDII"
    },
    "5Saor51vtJo": {
@@ -1271,6 +1271,13 @@
     "title": "Punch the monkey, known for cuddling stuffed orangutan, dies at Japan zoo",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=iYcDumNEhQg"
+   },
+   "jRcnf_o2iwQ": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-11T23:00:36+00:00",
+    "title": "BREAKING: Officials give update on Milwaukee Islamic center shooting",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=jRcnf_o2iwQ"
    },
    "o2uM7BbxUQA": {
     "channel": "Yahoo Finance",
@@ -25802,6 +25809,11 @@
   "source": "yt-transcripts",
   "title": "The truth about AI at work"
  },
+ "ytv:eJi4d7nJSOk": {
+  "first_seen": "2026-12-11T22:50:36+00:00",
+  "source": "yt-transcripts",
+  "title": "This holiday season, give your family the gift of luxury: a full tank of gas #DailyShow #Christmas"
+ },
  "ytv:eJi5mTmuOCQ": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -27366,6 +27378,11 @@
   "first_seen": "2026-11-27T21:55:26+00:00",
   "source": "yt-transcripts",
   "title": "AI chip shortage pushes up tech prices amid memory chip squeeze"
+ },
+ "ytv:jRcnf_o2iwQ": {
+  "first_seen": "2026-12-11T22:50:36+00:00",
+  "source": "yt-transcripts",
+  "title": "BREAKING: Officials give update on Milwaukee Islamic center shooting"
  },
  "ytv:jTz14wAuepY": {
   "first_seen": "2026-12-01T02:15:23+00:00",
