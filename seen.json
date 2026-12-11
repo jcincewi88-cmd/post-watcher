@@ -1176,11 +1176,18 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=Pr8fe0fBR6k"
    },
+   "Z9sA5XASCPc": {
+    "channel": "C-SPAN",
+    "next": "2026-12-11T16:20:30+00:00",
+    "title": "Former President Obama & Senator-Elect Talarico on Trust in Democracy",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Z9sA5XASCPc"
+   },
    "cKKuky-jLzY": {
     "channel": "Guardian News",
-    "next": "2026-12-11T16:05:43+00:00",
+    "next": "2026-12-11T17:30:30+00:00",
     "title": "Celebrations in Israel after Benjamin Netanyahu ousted by Gadi Eisenkot as prime minister",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=cKKuky-jLzY"
    },
    "hMdu3tKXMpk": {
@@ -1213,9 +1220,9 @@
    },
    "uLqCO42GrCw": {
     "channel": "Guardian News",
-    "next": "2026-12-11T16:05:43+00:00",
+    "next": "2026-12-11T17:30:30+00:00",
     "title": "Reform UK's leader on Bolton council calls disabled man a 'scrounger'",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=uLqCO42GrCw"
    }
   }
@@ -17180,6 +17187,11 @@
   "source": "yt-transcripts",
   "title": "GTA VI: Gaming's billion-dollar bet"
  },
+ "ytv:E6tvWfAV_8I": {
+  "first_seen": "2026-12-11T16:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Jesus WARNED Us About the Real Enemy"
+ },
  "ytv:E8SSmxFmq5M": {
   "first_seen": "2026-12-03T21:25:36+00:00",
   "source": "yt-transcripts",
@@ -21945,6 +21957,11 @@
   "source": "yt-transcripts",
   "title": "Travel deal Tuesday returns for its 10th year"
  },
+ "ytv:ToHCkEvYwnY": {
+  "first_seen": "2026-12-11T16:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Zelenskyy Says Trump Doesn't WANT Ukraine to Win, He's DESPERATE"
+ },
  "ytv:To_Y-mh5hdg": {
   "first_seen": "2026-11-25T09:15:34+00:00",
   "source": "yt-transcripts",
@@ -23560,6 +23577,11 @@
   "source": "yt-transcripts",
   "title": "Impossibly stupid"
  },
+ "ytv:Z9sA5XASCPc": {
+  "first_seen": "2026-12-11T16:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Former President Obama & Senator-Elect Talarico on Trust in Democracy"
+ },
  "ytv:ZAi1pbWTsKo": {
   "first_seen": "2026-12-02T14:35:41+00:00",
   "source": "yt-transcripts",
@@ -25149,6 +25171,11 @@
   "first_seen": "2026-12-02T13:35:25+00:00",
   "source": "yt-transcripts",
   "title": "WATCH LIVE: Sean Duffy faces lawmakers over nationwide ground stop"
+ },
+ "ytv:dm4qd2z-1U4": {
+  "first_seen": "2026-12-11T16:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "December 11, 2026"
  },
  "ytv:dmYM0J7w0Gg": {
   "first_seen": "2026-11-24T01:35:19+00:00",
