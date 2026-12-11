@@ -1211,9 +1211,9 @@
    },
    "hHXPgP0v4gg": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-11T17:05:39+00:00",
+    "next": "2026-12-11T17:50:29+00:00",
     "title": "Anthropic co-founder donates 20 million shares to kids through Trump Accounts.",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=hHXPgP0v4gg"
    },
    "hMdu3tKXMpk": {
@@ -20945,6 +20945,11 @@
   "source": "yt-transcripts",
   "title": "\u201cThe best part I\u2019ve ever had.\u201d"
  },
+ "ytv:Q9qXy5t679Q": {
+  "first_seen": "2026-12-11T17:10:29+00:00",
+  "source": "yt-transcripts",
+  "title": "What will be in Andy Burnham\u2019s 10-year plan? | FT #shorts"
+ },
  "ytv:QAHJA3LYAus": {
   "first_seen": "2026-12-07T16:01:00+00:00",
   "source": "yt-transcripts",
@@ -26589,6 +26594,11 @@
   "first_seen": "2026-11-24T16:05:25+00:00",
   "source": "yt-transcripts",
   "title": "Why 42 MACRO Thinks Bitcoin Could Still Crash to $38,400"
+ },
+ "ytv:iRvkzcjE-aM": {
+  "first_seen": "2026-12-11T17:10:29+00:00",
+  "source": "yt-transcripts",
+  "title": "This entire neighborhood is committing fraud"
  },
  "ytv:iT_D8-XqSso": {
   "first_seen": "2026-11-25T04:45:27+00:00",
