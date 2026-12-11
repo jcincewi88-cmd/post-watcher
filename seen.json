@@ -1155,16 +1155,16 @@
   "yt_pending": {
    "-Sd_rzFh3ug": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-11T22:25:30+00:00",
+    "next": "2026-12-12T03:50:28+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=-Sd_rzFh3ug"
    },
    "37o71VKiAS0": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-11T22:25:43+00:00",
+    "next": "2026-12-11T23:50:28+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=37o71VKiAS0"
    },
    "3tKoJmAzDII": {
@@ -1201,6 +1201,13 @@
     "title": "Punch, Japan\u2019s Lonely Monkey, Has Died",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=DnKX52H8tYo"
+   },
+   "EFKHr_9LsII": {
+    "channel": "C-SPAN",
+    "next": "2026-12-11T22:40:28+00:00",
+    "title": "Rep. Crockett Delivers Farewell Address after Losing Bid to the U.S. Senate",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=EFKHr_9LsII"
    },
    "GO8mCF7NypE": {
     "channel": "Saturday Night Live",
@@ -17491,6 +17498,11 @@
   "first_seen": "2026-12-01T21:40:51+00:00",
   "source": "yt-transcripts",
   "title": "Schumer & Van Hollen on keeping Democrats' promises"
+ },
+ "ytv:EFKHr_9LsII": {
+  "first_seen": "2026-12-11T22:30:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Crockett Delivers Farewell Address after Losing Bid to the U.S. Senate"
  },
  "ytv:EFYEJmmfS3Q": {
   "first_seen": "2026-11-26T19:00:51+00:00",
