@@ -1160,11 +1160,18 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=3lshoSeuTZU"
    },
+   "5Saor51vtJo": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-11T16:55:39+00:00",
+    "title": "Bitcoin Live: Monday's Plan | VirtualBacon 9:00 AM ET",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=5Saor51vtJo"
+   },
    "HhalAsSbLU8": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-11T16:45:33+00:00",
+    "next": "2026-12-11T18:05:39+00:00",
     "title": "LIVE: Shutdown Deadline TODAY, Netanyahu Ousted & House Votes to End Iran War - 12/11/26",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=HhalAsSbLU8"
    },
    "IK_V1PzGNhU": {
@@ -1197,16 +1204,16 @@
    },
    "hHXPgP0v4gg": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-11T16:45:29+00:00",
+    "next": "2026-12-11T17:05:39+00:00",
     "title": "Anthropic co-founder donates 20 million shares to kids through Trump Accounts.",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=hHXPgP0v4gg"
    },
    "hMdu3tKXMpk": {
     "channel": "Guardian News",
-    "next": "2026-12-11T16:45:33+00:00",
+    "next": "2026-12-11T18:05:39+00:00",
     "title": "Escaped tiger evades recapture by drones, elephants and troops in India",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=hMdu3tKXMpk"
    },
    "iYcDumNEhQg": {
@@ -14838,6 +14845,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Jensen is BACK: Trump Enshrines TOO BIG TO FAIL"
+ },
+ "ytv:5Saor51vtJo": {
+  "first_seen": "2026-12-11T16:45:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin Live: Monday's Plan | VirtualBacon 9:00 AM ET"
  },
  "ytv:5T5wWbM5jmk": {
   "first_seen": "2026-12-08T10:50:32+00:00",
