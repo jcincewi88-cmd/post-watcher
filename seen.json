@@ -1169,19 +1169,19 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=Pr8fe0fBR6k"
    },
-   "RlbAEOudqaU": {
-    "channel": "Washington Post",
-    "next": "2026-12-11T12:05:22+00:00",
-    "title": "Christmas carolers take over New York",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=RlbAEOudqaU"
+   "iYcDumNEhQg": {
+    "channel": "Guardian News",
+    "next": "2026-12-11T12:15:28+00:00",
+    "title": "Punch the monkey, known for cuddling stuffed orangutan, dies at Japan zoo",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=iYcDumNEhQg"
    },
-   "ifiltW09yMU": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-11T12:05:22+00:00",
-    "title": "he\u2019s locked in",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=ifiltW09yMU"
+   "o2uM7BbxUQA": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-11T12:15:28+00:00",
+    "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=o2uM7BbxUQA"
    }
   }
  },
@@ -26395,6 +26395,11 @@
   "source": "yt-transcripts",
   "title": "Matt Walsh and Michael Knowles Fight to Hold On to Their Will to Live"
  },
+ "ytv:iYcDumNEhQg": {
+  "first_seen": "2026-12-11T12:05:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Punch the monkey, known for cuddling stuffed orangutan, dies at Japan zoo"
+ },
  "ytv:ia4bZCcDxUc": {
   "first_seen": "2026-12-04T00:10:47+00:00",
   "source": "yt-transcripts",
@@ -27984,6 +27989,11 @@
   "first_seen": "2026-12-10T19:05:30+00:00",
   "source": "yt-transcripts",
   "title": "Have America's Pastors LOST Their Voice?"
+ },
+ "ytv:o2uM7BbxUQA": {
+  "first_seen": "2026-12-11T12:05:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)"
  },
  "ytv:o3CNzRSy6BQ": {
   "first_seen": "2026-12-09T20:25:33+00:00",
