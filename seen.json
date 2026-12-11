@@ -1182,6 +1182,13 @@
     "title": "Gadi Eisenkot ousts Netanyahu and becomes new Israeli prime minister",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=obmRZlKLL0U"
+   },
+   "y-obuFej6xY": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-11T13:35:24+00:00",
+    "title": "PBD Podcast Live Stream",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=y-obuFej6xY"
    }
   }
  },
@@ -30759,6 +30766,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Access the Sublime & Live Your Best Life | Robert Greene"
+ },
+ "ytv:y-obuFej6xY": {
+  "first_seen": "2026-12-11T13:25:24+00:00",
+  "source": "yt-transcripts",
+  "title": "PBD Podcast Live Stream"
  },
  "ytv:y-ywxPcQQ3I": {
   "first_seen": "2026-11-23T22:30:30+00:00",
