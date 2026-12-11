@@ -1160,13 +1160,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=-Sd_rzFh3ug"
    },
-   "3MyGpanv04c": {
-    "channel": "C-SPAN",
-    "next": "2026-12-11T20:35:20+00:00",
-    "title": "Congressmen on Ukraine Funding",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=3MyGpanv04c"
-   },
    "5Saor51vtJo": {
     "channel": "VirtualBacon",
     "next": "2026-12-11T22:15:29+00:00",
@@ -1215,6 +1208,13 @@
     "title": "Punch\u2019s beloved stuffed orangutan was placed next to him after he passed, mayor shares",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=LcQSgbPF89s"
+   },
+   "SWb4EaTeB8s": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-11T20:45:22+00:00",
+    "title": "James Fishback Tackles the Biggest Questions Facing the Nation on RSBN Live - 12/11/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=SWb4EaTeB8s"
    },
    "Z9sA5XASCPc": {
     "channel": "C-SPAN",
@@ -21885,6 +21885,11 @@
   "source": "yt-transcripts",
   "title": "Anduril CEO: Who's responsible when AI weapons kill?"
  },
+ "ytv:SWb4EaTeB8s": {
+  "first_seen": "2026-12-11T20:35:22+00:00",
+  "source": "yt-transcripts",
+  "title": "James Fishback Tackles the Biggest Questions Facing the Nation on RSBN Live - 12/11/26"
+ },
  "ytv:SXBqI8ehzWs": {
   "first_seen": "2026-12-03T22:05:31+00:00",
   "source": "yt-transcripts",
@@ -26460,6 +26465,11 @@
   "source": "yt-transcripts",
   "title": "'BAIT AND SWITCH': Mamdani faces backlash over proposed delivery bill"
  },
+ "ytv:gyhg03yG4kM": {
+  "first_seen": "2026-12-11T20:35:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Police respond to shooting at Milwaukee Islamic center"
+ },
  "ytv:gzQnsGgIE8Y": {
   "first_seen": "2026-12-05T00:00:34+00:00",
   "source": "yt-transcripts",
@@ -27454,6 +27464,11 @@
   "first_seen": "2026-11-30T06:20:29+00:00",
   "source": "yt-transcripts",
   "title": "Spain\u2019s far right wins chance to govern as Pedro S\u00e1nchez is defeated | FT #shorts"
+ },
+ "ytv:kG2uosLo758": {
+  "first_seen": "2026-12-11T20:35:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Bitwise Is Publishing Its ETF Addresses"
  },
  "ytv:kHn6mB3LtN8": {
   "first_seen": "2026-12-09T20:40:43+00:00",
