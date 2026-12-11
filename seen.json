@@ -1204,9 +1204,9 @@
    },
    "hHXPgP0v4gg": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-11T17:50:29+00:00",
+    "next": "2026-12-11T19:10:32+00:00",
     "title": "Anthropic co-founder donates 20 million shares to kids through Trump Accounts.",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=hHXPgP0v4gg"
    },
    "hKG-08KsSAE": {
@@ -1243,6 +1243,13 @@
     "title": "Gadi Eisenkot ousts Netanyahu and becomes new Israeli prime minister",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=obmRZlKLL0U"
+   },
+   "rGV1tfa2Ylw": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-11T18:00:32+00:00",
+    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=rGV1tfa2Ylw"
    },
    "uLqCO42GrCw": {
     "channel": "Guardian News",
@@ -12372,6 +12379,11 @@
   "first_seen": "2026-12-03T20:20:32+00:00",
   "source": "sec-speech",
   "title": "Responsible Use of Super Intelligence in Financial Reporting: The Guiding Principles Still Hold"
+ },
+ "https://www.sec.gov/newsroom/speeches-statements/moloney-121126-holiday-corp-fin-story-corp-fin-story": {
+  "first_seen": "2026-12-11T17:50:32+00:00",
+  "source": "sec-speech",
+  "title": "A Corp Fin Story"
  },
  "https://www.sec.gov/newsroom/speeches-statements/remarks-selway-sta-annual-conference-2026-102926": {
   "first_seen": "2026-11-20T20:33:39+00:00",
@@ -29267,6 +29279,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "\"They Will Live Forever\": President Trump on His 2026 Thanksgiving Turkey Pardons - 11/24/26"
+ },
+ "ytv:rGV1tfa2Ylw": {
+  "first_seen": "2026-12-11T17:50:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Market Hang (12:30\u20131:30 p.m. ET)"
  },
  "ytv:rHBQgEDh0m4": {
   "first_seen": "2026-11-24T18:05:29+00:00",
