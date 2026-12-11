@@ -1155,9 +1155,9 @@
   "yt_pending": {
    "-Sd_rzFh3ug": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-11T17:15:38+00:00",
+    "next": "2026-12-11T17:40:24+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=-Sd_rzFh3ug"
    },
    "3lshoSeuTZU": {
@@ -28322,6 +28322,11 @@
   "first_seen": "2026-11-24T14:50:31+00:00",
   "source": "yt-transcripts",
   "title": "how companies make $ selling your data"
+ },
+ "ytv:oGoF7_hd8QQ": {
+  "first_seen": "2026-12-11T17:20:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Kids Lost $17M While Institutions Made $200M: Inside NYC's Case Against Prediction Markets"
  },
  "ytv:oGv_Taypfro": {
   "first_seen": "2026-12-10T17:05:33+00:00",
