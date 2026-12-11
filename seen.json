@@ -1150,9 +1150,9 @@
   "yt_pending": {
    "2PxuE3HTgoM": {
     "channel": "Financial Times",
-    "next": "2026-12-11T05:55:30+00:00",
+    "next": "2026-12-11T07:15:35+00:00",
     "title": "Israel\u2019s Gadi Eisenkot wins confidence vote to form a new government | FT #shorts",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=2PxuE3HTgoM"
    },
    "3Lc4wJlDqII": {
@@ -19895,6 +19895,11 @@
   "first_seen": "2026-12-05T18:50:28+00:00",
   "source": "yt-transcripts",
   "title": "Chamath: Nvidia May Never Be the Same, Even With Jensen Back"
+ },
+ "ytv:NClMoErCvZQ": {
+  "first_seen": "2026-12-11T05:55:35+00:00",
+  "source": "yt-transcripts",
+  "title": "This is the 'NEW COLD WAR': Ben Ferguson"
  },
  "ytv:NFQPjQfUDn0": {
   "first_seen": "2026-12-03T14:40:34+00:00",
