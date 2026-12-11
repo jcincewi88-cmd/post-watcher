@@ -1253,6 +1253,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=tfgsGEITOVQ"
    },
+   "ujwqpYo_hOs": {
+    "channel": "The White House",
+    "next": "2026-12-11T01:00:23+00:00",
+    "title": "President Trump and the First Lady Host the Congressional Ball",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ujwqpYo_hOs"
+   },
    "wyXPjcaIXjA": {
     "channel": "Washington Post",
     "next": "2026-12-11T01:55:29+00:00",
@@ -29631,6 +29638,11 @@
   "first_seen": "2026-12-09T18:45:45+00:00",
   "source": "yt-transcripts",
   "title": "Navy FORCED To Reveal Catastrophic Death Spiral On US Carriers"
+ },
+ "ytv:ujwqpYo_hOs": {
+  "first_seen": "2026-12-11T00:50:23+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump and the First Lady Host the Congressional Ball"
  },
  "ytv:uk1c5N_iEOI": {
   "first_seen": "2026-11-25T14:15:23+00:00",
