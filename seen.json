@@ -1176,9 +1176,9 @@
    },
    "6MRHar2hUw4": {
     "channel": "C-SPAN",
-    "next": "2026-12-11T19:55:30+00:00",
+    "next": "2026-12-11T20:15:30+00:00",
     "title": "James Talarico (D-TX) on Faith & Politics",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=6MRHar2hUw4"
    },
    "CgrzZvU3Qec": {
@@ -1190,9 +1190,9 @@
    },
    "GO8mCF7NypE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-11T19:55:30+00:00",
+    "next": "2026-12-11T20:15:30+00:00",
     "title": "songs to celebrate hanukkah",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=GO8mCF7NypE"
    },
    "HhalAsSbLU8": {
@@ -14118,6 +14118,11 @@
   "source": "yt-transcripts",
   "title": "WATCH: The Alec Lace Show | Guests: Sen. Eric Schmitt, Jack Brewer & Kimberly Fletcher - 12/3/26"
  },
+ "ytv:2Zq2VZlu9hk": {
+  "first_seen": "2026-12-11T19:55:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Congressmen on Congressional Stock Ban"
+ },
  "ytv:2_He_lBGw8w": {
   "first_seen": "2026-12-07T23:15:47+00:00",
   "source": "yt-transcripts",
@@ -16407,6 +16412,11 @@
   "first_seen": "2026-12-03T01:30:52+00:00",
   "source": "yt-transcripts",
   "title": "Huang meets with top Democrat from House Intelligence Committee, angers GOP chairman"
+ },
+ "ytv:AhtU6pfrygQ": {
+  "first_seen": "2026-12-11T19:55:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Tucker Reacts to Netanyahu\u2019s Loss"
  },
  "ytv:AhytPiP45Oo": {
   "first_seen": "2026-12-10T18:10:36+00:00",
@@ -30507,6 +30517,11 @@
   "first_seen": "2026-11-24T15:15:42+00:00",
   "source": "yt-transcripts",
   "title": "Should we ban teenagers from Vinted and eBay? | FT #shorts"
+ },
+ "ytv:uzOUmq6AdyU": {
+  "first_seen": "2026-12-11T19:55:30+00:00",
+  "source": "yt-transcripts",
+  "title": "'SICK TO YOUR STOMACH': GOP rep blasts Nvidia CEO after closed door hearing"
  },
  "ytv:v-O3o6N1dzY": {
   "first_seen": "2026-12-05T01:10:28+00:00",
