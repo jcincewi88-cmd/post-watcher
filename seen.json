@@ -1174,11 +1174,18 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=5Saor51vtJo"
    },
+   "CgrzZvU3Qec": {
+    "channel": "Guardian News",
+    "next": "2026-12-11T19:10:50+00:00",
+    "title": "CCTV appears to show attempted abduction of three-year-old girl in London",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=CgrzZvU3Qec"
+   },
    "FBwXb0UT_44": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-11T19:00:32+00:00",
+    "next": "2026-12-11T19:20:50+00:00",
     "title": "\"Nothing Is Beyond the Reach of Possibility\" Sec. Rubio on Strong American Conviction - 12/10/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=FBwXb0UT_44"
    },
    "HhalAsSbLU8": {
@@ -1260,9 +1267,9 @@
    },
    "rGV1tfa2Ylw": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-11T19:00:44+00:00",
+    "next": "2026-12-11T20:20:50+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=rGV1tfa2Ylw"
    },
    "uLqCO42GrCw": {
@@ -5638,6 +5645,11 @@
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "openai",
   "title": "Introducing GPT-6.2 Astra and Sol"
+ },
+ "https://openai.com/index/introducing-gpt-6-3-astra": {
+  "first_seen": "2026-12-11T19:00:50+00:00",
+  "source": "openai-all",
+  "title": "Introducing GPT\u20116.3 Astra"
  },
  "https://openai.com/index/introducing-gpt-6-cyber": {
   "first_seen": "2026-11-20T20:33:39+00:00",
@@ -16894,6 +16906,11 @@
   "source": "yt-transcripts",
   "title": "Shawn Ryan Interviews Shawn Ryan \ud83d\ude02"
  },
+ "ytv:CgrzZvU3Qec": {
+  "first_seen": "2026-12-11T19:00:50+00:00",
+  "source": "yt-transcripts",
+  "title": "CCTV appears to show attempted abduction of three-year-old girl in London"
+ },
  "ytv:ChwM0y30azc": {
   "first_seen": "2026-11-25T13:00:37+00:00",
   "source": "yt-transcripts",
@@ -19273,6 +19290,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Nvidia brought him back, and its own investigation is still running | The 8:30"
+ },
+ "ytv:K_i1C2xLp_U": {
+  "first_seen": "2026-12-11T19:00:50+00:00",
+  "source": "yt-transcripts",
+  "title": "LA police chase: 2 suspects in custody after stolen car pursuit"
  },
  "ytv:KaIvdumBXqc": {
   "first_seen": "2026-12-09T17:15:38+00:00",
@@ -22173,6 +22195,11 @@
   "first_seen": "2026-12-10T18:05:28+00:00",
   "source": "yt-transcripts",
   "title": "Jared Kushner Sues Simon & Schuster and Author Over New Book's Corruption Allegations"
+ },
+ "ytv:Tx5t1W5xR1U": {
+  "first_seen": "2026-12-11T19:00:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Jeffries: No defense bill without Iran war restrictions"
  },
  "ytv:TyULu4eJ1j4": {
   "first_seen": "2026-12-07T23:15:47+00:00",
@@ -27003,6 +27030,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Chamath: The Market is BAD for Stocks Right Now"
+ },
+ "ytv:jI5bsLodV0I": {
+  "first_seen": "2026-12-11T19:00:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Crowd Erupts as Secretary Rubio Closes Out Patriot Awards Speech - 12/10/26"
  },
  "ytv:jIQBM36Tu7Q": {
   "first_seen": "2026-12-08T17:00:47+00:00",
