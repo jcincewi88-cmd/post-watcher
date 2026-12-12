@@ -1172,6 +1172,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=BONQRggJaXY"
    },
+   "CxT4AePfLvo": {
+    "channel": "The White House",
+    "next": "2026-12-12T21:45:21+00:00",
+    "title": "Vice President JD Vance Delivers Remarks at the G20 Business Roundtable, Dec. 12, 2026",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=CxT4AePfLvo"
+   },
    "GLk8qi8hLJc": {
     "channel": "Washington Post",
     "next": "2026-12-12T22:50:29+00:00",
@@ -17153,6 +17160,11 @@
   "first_seen": "2026-11-27T23:20:33+00:00",
   "source": "yt-transcripts",
   "title": "The Bible's Biggest Plot Twist Took 2,000 Years \ud83e\udd2f"
+ },
+ "ytv:CxT4AePfLvo": {
+  "first_seen": "2026-12-12T21:35:21+00:00",
+  "source": "yt-transcripts",
+  "title": "Vice President JD Vance Delivers Remarks at the G20 Business Roundtable, Dec. 12, 2026"
  },
  "ytv:CxbztSdcgWQ": {
   "first_seen": "2026-11-25T20:00:30+00:00",
