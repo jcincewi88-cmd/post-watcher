@@ -1265,19 +1265,19 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=hMdu3tKXMpk"
    },
-   "obmRZlKLL0U": {
-    "channel": "Guardian News",
-    "next": "2026-12-12T00:00:34+00:00",
-    "title": "Gadi Eisenkot ousts Netanyahu and becomes new Israeli prime minister",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=obmRZlKLL0U"
-   },
    "rGV1tfa2Ylw": {
     "channel": "Yahoo Finance",
     "next": "2026-12-12T04:25:31+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=rGV1tfa2Ylw"
+   },
+   "swsyUjHSsKY": {
+    "channel": "C-SPAN",
+    "next": "2026-12-12T00:10:34+00:00",
+    "title": "Washington Today (12-11-26): Senate nears CR vote with midnight gov't shutdown deadline looming",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=swsyUjHSsKY"
    },
    "uLqCO42GrCw": {
     "channel": "Guardian News",
@@ -30193,6 +30193,11 @@
   "source": "yt-transcripts",
   "title": "AI BOOM: Small business AI use skyrockets"
  },
+ "ytv:swsyUjHSsKY": {
+  "first_seen": "2026-12-12T00:00:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Washington Today (12-11-26): Senate nears CR vote with midnight gov't shutdown deadline looming"
+ },
  "ytv:swzonSEofRE": {
   "first_seen": "2026-11-27T19:20:33+00:00",
   "source": "yt-transcripts",
@@ -31357,6 +31362,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "The Myanmar genocide ruling explained | FT #shorts"
+ },
+ "ytv:xHjTXEg83d8": {
+  "first_seen": "2026-12-12T00:00:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Linda Perry\u2019s \"Let It Die\" Documentary Took Her Somewhere Unexpected"
  },
  "ytv:xKNA1Qt7x00": {
   "first_seen": "2026-12-07T22:40:30+00:00",
