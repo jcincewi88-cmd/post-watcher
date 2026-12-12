@@ -1172,6 +1172,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=GLk8qi8hLJc"
    },
+   "MQ5xEQVOGE0": {
+    "channel": "Danny Jones",
+    "next": "2026-12-12T20:25:24+00:00",
+    "title": "The Untold Story of Somali Pirates.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=MQ5xEQVOGE0"
+   },
    "NMHzu1XNeY4": {
     "channel": "Washington Post",
     "next": "2026-12-12T22:50:26+00:00",
@@ -1181,9 +1188,9 @@
    },
    "U8hk-it4_l4": {
     "channel": "Guardian News",
-    "next": "2026-12-12T20:10:34+00:00",
+    "next": "2026-12-13T01:35:24+00:00",
     "title": "'We lost everything': Survivors recount Serbia explosives plant blast",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=U8hk-it4_l4"
    },
    "Wz3yAnHBeEg": {
@@ -15406,6 +15413,11 @@
   "source": "yt-transcripts",
   "title": "Fed Rate Shock Clock \u23f0 Crypto Market Update"
  },
+ "ytv:730fJyK6qp8": {
+  "first_seen": "2026-12-12T20:15:24+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Gaggles with Press Upon Departure from the White House, Dec. 12, 2026"
+ },
  "ytv:73FJZ849vSE": {
   "first_seen": "2026-11-25T15:05:33+00:00",
   "source": "yt-transcripts",
@@ -16325,6 +16337,11 @@
   "first_seen": "2026-11-25T19:05:28+00:00",
   "source": "yt-transcripts",
   "title": "thanksgiving in california"
+ },
+ "ytv:AKPhVPCIKw4": {
+  "first_seen": "2026-12-12T20:15:24+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Gaggles with Press Upon Arrival at Newark, NJ, Dec. 12, 2026"
  },
  "ytv:AM24ySze8cE": {
   "first_seen": "2026-12-12T00:25:34+00:00",
@@ -20180,6 +20197,11 @@
   "first_seen": "2026-12-02T17:50:31+00:00",
   "source": "yt-transcripts",
   "title": "Justice Kagan Asks About Prevalence of AR-15 Style Weapons in Mass Shootings"
+ },
+ "ytv:MQ5xEQVOGE0": {
+  "first_seen": "2026-12-12T20:15:24+00:00",
+  "source": "yt-transcripts",
+  "title": "The Untold Story of Somali Pirates."
  },
  "ytv:MQBHQItSXT8": {
   "first_seen": "2026-12-11T01:25:21+00:00",
@@ -27135,6 +27157,11 @@
   "first_seen": "2026-12-01T15:55:33+00:00",
   "source": "yt-transcripts",
   "title": "House Speaker Mike Johnson (R-LA) on Nvidia CEO Jensen Huang: \"He's got a lot to answer for.\""
+ },
+ "ytv:hrgHQTRe_eg": {
+  "first_seen": "2026-12-12T20:15:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Family of victim in Milwaukee Islamic center shooting speaks out"
  },
  "ytv:hs3oXlovEDM": {
   "first_seen": "2026-12-10T15:10:33+00:00",
