@@ -1183,9 +1183,9 @@
    },
    "Ab_E-Gp_rIQ": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-12T00:40:30+00:00",
+    "next": "2026-12-12T03:20:47+00:00",
     "title": "who\u2019s he talking to",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=Ab_E-Gp_rIQ"
    },
    "CgrzZvU3Qec": {
@@ -26800,6 +26800,11 @@
   "first_seen": "2026-12-10T20:05:43+00:00",
   "source": "yt-transcripts",
   "title": "Sen. Richard Blumenthal (D-CT) questions Cyber Director Nominee on post promoting conspiracy theory"
+ },
+ "ytv:hU8nYu4u2zw": {
+  "first_seen": "2026-12-12T00:40:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Timeline of deadly Milwaukee shooting"
  },
  "ytv:hUEGmSbt5as": {
   "first_seen": "2026-11-23T22:30:30+00:00",
