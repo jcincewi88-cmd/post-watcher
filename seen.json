@@ -1174,6 +1174,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=DnKX52H8tYo"
    },
+   "KwdYpTeleak": {
+    "channel": "Washington Post",
+    "next": "2026-12-12T08:30:27+00:00",
+    "title": "My son's really into sports. How can we shield him from toxic masculinity?",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=KwdYpTeleak"
+   },
    "NVmPWImvScQ": {
     "channel": "Shawn Ryan Show",
     "next": "2026-12-12T12:00:32+00:00",
@@ -19529,6 +19536,11 @@
   "first_seen": "2026-12-04T15:55:27+00:00",
   "source": "yt-transcripts",
   "title": "\u201cNvidia is all about Jensen,\" Trump says."
+ },
+ "ytv:KwdYpTeleak": {
+  "first_seen": "2026-12-12T08:20:27+00:00",
+  "source": "yt-transcripts",
+  "title": "My son's really into sports. How can we shield him from toxic masculinity?"
  },
  "ytv:Kx0QBoWHzCI": {
   "first_seen": "2026-12-09T20:25:33+00:00",
