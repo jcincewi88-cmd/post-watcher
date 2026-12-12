@@ -1185,6 +1185,13 @@
     "title": "Baby delivered by C-section in Gaza after mother killed in Israeli strike",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=q2O-Zd5LzCs"
+   },
+   "uaBmpVEVZOg": {
+    "channel": "Fox Business",
+    "next": "2026-12-12T20:00:30+00:00",
+    "title": "WATCH LIVE: President Trump attends the 127th Army-Navy football game",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=uaBmpVEVZOg"
    }
   }
  },
@@ -30912,6 +30919,11 @@
   "first_seen": "2026-12-02T14:00:36+00:00",
   "source": "yt-transcripts",
   "title": "US will face \u2018SEVERE\u2019 consequences if China gets ahead, Wilbur Ross warns"
+ },
+ "ytv:uaBmpVEVZOg": {
+  "first_seen": "2026-12-12T19:50:30+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: President Trump attends the 127th Army-Navy football game"
  },
  "ytv:ubWulIRhxIU": {
   "first_seen": "2026-11-23T22:30:30+00:00",
