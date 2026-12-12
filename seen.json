@@ -1174,9 +1174,9 @@
    },
    "CxT4AePfLvo": {
     "channel": "The White House",
-    "next": "2026-12-12T22:05:44+00:00",
+    "next": "2026-12-12T22:50:27+00:00",
     "title": "Vice President JD Vance Delivers Remarks at the G20 Business Roundtable, Dec. 12, 2026",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=CxT4AePfLvo"
    },
    "GLk8qi8hLJc": {
@@ -18093,6 +18093,11 @@
   "first_seen": "2026-12-01T14:20:35+00:00",
   "source": "yt-transcripts",
   "title": "noted!"
+ },
+ "ytv:G4naKVm9SkA": {
+  "first_seen": "2026-12-12T22:10:27+00:00",
+  "source": "yt-transcripts",
+  "title": "POTUS walks field during halftime at MetLife Stadium in East Rutherford, NJ for the Army-Navy game"
  },
  "ytv:G5jj7IO8ULw": {
   "first_seen": "2026-12-09T15:50:33+00:00",
