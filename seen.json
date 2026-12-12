@@ -1153,11 +1153,18 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "KxRVb0feSb4": {
+    "channel": "The Tim Dillon Show",
+    "next": "2026-12-12T16:20:24+00:00",
+    "title": "NYC Subway Summit, Israel's New Leadership, & AI Toys | The Tim Dillon Show #525",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=KxRVb0feSb4"
+   },
    "U8hk-it4_l4": {
     "channel": "Guardian News",
-    "next": "2026-12-12T16:05:30+00:00",
+    "next": "2026-12-12T17:30:24+00:00",
     "title": "'We lost everything': Survivors recount Serbia explosives plant blast",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=U8hk-it4_l4"
    },
    "Wz3yAnHBeEg": {
@@ -19558,6 +19565,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "CAN WE PREVENT DEMENTIA?"
+ },
+ "ytv:KxRVb0feSb4": {
+  "first_seen": "2026-12-12T16:10:24+00:00",
+  "source": "yt-transcripts",
+  "title": "NYC Subway Summit, Israel's New Leadership, & AI Toys | The Tim Dillon Show #525"
  },
  "ytv:L-eVc0d8IUY": {
   "first_seen": "2026-12-10T01:00:49+00:00",
