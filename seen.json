@@ -1160,9 +1160,9 @@
   "yt_pending": {
    "3MiBm4l6EUg": {
     "channel": "The New York Times",
-    "next": "2026-12-12T21:10:33+00:00",
+    "next": "2026-12-12T21:35:28+00:00",
     "title": "Huge Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=3MiBm4l6EUg"
    },
    "BONQRggJaXY": {
@@ -1186,6 +1186,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=NMHzu1XNeY4"
    },
+   "RzTfDVIFE10": {
+    "channel": "Fox Business",
+    "next": "2026-12-12T21:25:28+00:00",
+    "title": "WATCH LIVE: Family holds vigil for Jacky Liang, chef fatally beaten at NYC subway station",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=RzTfDVIFE10"
+   },
    "U8hk-it4_l4": {
     "channel": "Guardian News",
     "next": "2026-12-13T01:35:24+00:00",
@@ -1199,6 +1206,13 @@
     "title": "Drone footage shows aftermath of explosion at Serbian factory",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Wz3yAnHBeEg"
+   },
+   "Y2aldRoWnqQ": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-12T21:25:28+00:00",
+    "title": "President Trump salutes to the National Anthem for the 127th annual Army-Navy game",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Y2aldRoWnqQ"
    },
    "q2O-Zd5LzCs": {
     "channel": "Guardian News",
@@ -16618,6 +16632,11 @@
   "source": "yt-transcripts",
   "title": "'Politically rotting flesh:' Chris Christie says MAGA is dead"
  },
+ "ytv:BEPGw_IvIh0": {
+  "first_seen": "2026-12-12T21:15:28+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201c[Israel\u2019s] survival depends on more war\u2026\u201d"
+ },
  "ytv:BFHQJRTXxmo": {
   "first_seen": "2026-11-30T10:20:24+00:00",
   "source": "yt-transcripts",
@@ -21963,6 +21982,11 @@
   "source": "yt-transcripts",
   "title": "Bill Maher: 'I Was Too Embarrassed To Say I Wanted To Be a Comedian'"
  },
+ "ytv:RzTfDVIFE10": {
+  "first_seen": "2026-12-12T21:15:28+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: Family holds vigil for Jacky Liang, chef fatally beaten at NYC subway station"
+ },
  "ytv:S-SmuuqAsNk": {
   "first_seen": "2026-12-10T15:35:28+00:00",
   "source": "yt-transcripts",
@@ -23837,6 +23861,11 @@
   "first_seen": "2026-11-24T22:50:25+00:00",
   "source": "yt-transcripts",
   "title": "GTA 6 Launching on Solana Next?\ud83d\ude80Yat Siu INTERVIEW"
+ },
+ "ytv:Y2aldRoWnqQ": {
+  "first_seen": "2026-12-12T21:15:28+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump salutes to the National Anthem for the 127th annual Army-Navy game"
  },
  "ytv:Y3XrhSz2eTc": {
   "first_seen": "2026-12-09T19:15:42+00:00",
@@ -26688,6 +26717,11 @@
   "source": "yt-transcripts",
   "title": "HUMANITARIAN PUSH: Adviser says Melania Trump puts people ABOVE geopolitics"
  },
+ "ytv:gEzp9lqicFU": {
+  "first_seen": "2026-12-12T21:15:28+00:00",
+  "source": "yt-transcripts",
+  "title": "GOP lawmaker urges SLOWDOWN on foreign investments, says UN is a \u2018joke\u2019"
+ },
  "ytv:gG6H8WfObhE": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -29417,6 +29451,11 @@
   "first_seen": "2026-12-09T21:20:25+00:00",
   "source": "yt-transcripts",
   "title": "NYC\u2019s $8 BILLION tax hike plan: Here's who really pays"
+ },
+ "ytv:p5NnMMNIIbE": {
+  "first_seen": "2026-12-12T21:15:28+00:00",
+  "source": "yt-transcripts",
+  "title": "'ACTIVELY KILLING PEOPLE': Overdose deaths rise despite MASSIVE Drug Spending"
  },
  "ytv:p675EbDUA2I": {
   "first_seen": "2026-12-10T19:55:22+00:00",
