@@ -1158,6 +1158,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "-UPy9XS5qQA": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-12T23:40:51+00:00",
+    "title": "President Trump watches the military flyover at MetLife Stadium",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=-UPy9XS5qQA"
+   },
    "3MiBm4l6EUg": {
     "channel": "The New York Times",
     "next": "2026-12-12T23:45:37+00:00",
@@ -1220,6 +1227,13 @@
     "title": "Hegseth & America\u2019s top military leaders salute during the National Anthem at 127th Army-Navy Game",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=ndTxgkF5gaQ"
+   },
+   "oFndleZDkOs": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-12T23:40:51+00:00",
+    "title": "it\u2019s just a prank",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=oFndleZDkOs"
    },
    "q2O-Zd5LzCs": {
     "channel": "Guardian News",
@@ -13128,6 +13142,11 @@
   "first_seen": "2026-11-26T03:05:21+00:00",
   "source": "yt-transcripts",
   "title": "TRADE TENSION: US proposes tariffs on 14 trading partners"
+ },
+ "ytv:-UPy9XS5qQA": {
+  "first_seen": "2026-12-12T23:30:51+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump watches the military flyover at MetLife Stadium"
  },
  "ytv:-UmvL-9nCtU": {
   "first_seen": "2026-11-25T01:50:23+00:00",
@@ -29233,6 +29252,11 @@
   "first_seen": "2026-12-11T23:20:30+00:00",
   "source": "yt-transcripts",
   "title": "Kudlow: This is a manufacturing renaissance"
+ },
+ "ytv:oFndleZDkOs": {
+  "first_seen": "2026-12-12T23:30:51+00:00",
+  "source": "yt-transcripts",
+  "title": "it\u2019s just a prank"
  },
  "ytv:oG0Beoth8zo": {
   "first_seen": "2026-11-24T14:50:31+00:00",
