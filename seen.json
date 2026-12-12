@@ -1155,9 +1155,9 @@
   "yt_pending": {
    "KxRVb0feSb4": {
     "channel": "The Tim Dillon Show",
-    "next": "2026-12-12T16:20:24+00:00",
+    "next": "2026-12-12T16:40:33+00:00",
     "title": "NYC Subway Summit, Israel's New Leadership, & AI Toys | The Tim Dillon Show #525",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=KxRVb0feSb4"
    },
    "U8hk-it4_l4": {
@@ -19155,6 +19155,11 @@
   "first_seen": "2026-11-25T19:35:29+00:00",
   "source": "yt-transcripts",
   "title": "Trump 'FLIRTS' with Dems on credit card interest rates"
+ },
+ "ytv:Je3wY8xoqN4": {
+  "first_seen": "2026-12-12T16:20:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Jensen Huang is just a simple guy, making simple, deadly AI computers #DailyShow #JensenHuang"
  },
  "ytv:Jf2LFUQslA8": {
   "first_seen": "2026-12-11T19:10:48+00:00",
