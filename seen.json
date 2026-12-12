@@ -1176,9 +1176,9 @@
    },
    "Ab_E-Gp_rIQ": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-12T03:20:47+00:00",
+    "next": "2026-12-12T08:45:23+00:00",
     "title": "who\u2019s he talking to",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=Ab_E-Gp_rIQ"
    },
    "CgrzZvU3Qec": {
@@ -1229,13 +1229,6 @@
     "title": "LIVE: Government funding deadline debates vote, Tracking super El Nino , Russia Ukraine ceasefire",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=gfk805nvRoo"
-   },
-   "hHXPgP0v4gg": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-12T03:20:39+00:00",
-    "title": "Anthropic co-founder donates 20 million shares to kids through Trump Accounts.",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=hHXPgP0v4gg"
    },
    "hKG-08KsSAE": {
     "channel": "C-SPAN",
@@ -31812,6 +31805,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Krystal reacts to Abdul El-Sayed and Hakeem Jeffries\u2019 wildly different statements on Iran war"
+ },
+ "ytv:yOvsNcxJCxs": {
+  "first_seen": "2026-12-12T03:25:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Who's buying Texas's future data centre capacity? | FT #shorts"
  },
  "ytv:yP6zXAtUYXw": {
   "first_seen": "2026-11-23T22:30:30+00:00",
