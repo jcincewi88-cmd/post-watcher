@@ -1181,6 +1181,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=5Saor51vtJo"
    },
+   "6wnC6cTiHW0": {
+    "channel": "All-In Podcast",
+    "next": "2026-12-12T02:20:36+00:00",
+    "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=6wnC6cTiHW0"
+   },
    "Ab_E-Gp_rIQ": {
     "channel": "Saturday Night Live",
     "next": "2026-12-12T03:20:47+00:00",
@@ -1229,6 +1236,13 @@
     "title": "what up with that!",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=Q5PgVuKfqUg"
+   },
+   "fFda9xLmmvk": {
+    "channel": "Washington Post",
+    "next": "2026-12-12T02:20:36+00:00",
+    "title": "This Alpine Christmas demon will find out if you\u2019ve been naughty \u2014 then hit you with a stick",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=fFda9xLmmvk"
    },
    "gfk805nvRoo": {
     "channel": "LiveNOW from FOX",
@@ -15392,6 +15406,11 @@
   "source": "yt-transcripts",
   "title": "The Deadliest Small Talk in America \ud83d\ude33"
  },
+ "ytv:6wnC6cTiHW0": {
+  "first_seen": "2026-12-12T02:10:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk"
+ },
  "ytv:6xkPXzcQEiY": {
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
@@ -25167,6 +25186,11 @@
   "source": "yt-transcripts",
   "title": "This Trumper is all about treating women with respect & he has the T-shirt to prove it #TDS30 #2016"
  },
+ "ytv:byl7_XJYSbA": {
+  "first_seen": "2026-12-12T02:10:36+00:00",
+  "source": "yt-transcripts",
+  "title": "BREAKING: Senate passes short-term funding bill to keep government open"
+ },
  "ytv:c-M9v1DWEU0": {
   "first_seen": "2026-12-09T17:15:38+00:00",
   "source": "yt-transcripts",
@@ -25191,6 +25215,11 @@
   "first_seen": "2026-12-09T12:30:34+00:00",
   "source": "yt-transcripts",
   "title": "Government Watchlist: Grace Kuhlenschmidt Reviews Team Trump\u2019s Must-See TV | The Daily Show"
+ },
+ "ytv:c3cIiS9sjxI": {
+  "first_seen": "2026-12-12T02:10:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Can Lower Interest Rates UNLEASH Trump's Economy"
  },
  "ytv:c43xPcZLUJo": {
   "first_seen": "2026-12-04T18:25:20+00:00",
@@ -26166,6 +26195,11 @@
   "first_seen": "2026-12-01T18:05:30+00:00",
   "source": "yt-transcripts",
   "title": "\"If Not for Him, Peace Would Not Be Achieved\": Azerbaijan President on President Trump - 12/01/26"
+ },
+ "ytv:fFda9xLmmvk": {
+  "first_seen": "2026-12-12T02:10:36+00:00",
+  "source": "yt-transcripts",
+  "title": "This Alpine Christmas demon will find out if you\u2019ve been naughty \u2014 then hit you with a stick"
  },
  "ytv:fIAJauzFP5M": {
   "first_seen": "2026-11-25T01:50:23+00:00",
