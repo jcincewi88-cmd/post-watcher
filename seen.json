@@ -1160,6 +1160,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=NVmPWImvScQ"
    },
+   "Wz3yAnHBeEg": {
+    "channel": "Guardian News",
+    "next": "2026-12-12T11:20:25+00:00",
+    "title": "Drone footage shows aftermath of explosion at Serbian factory",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Wz3yAnHBeEg"
+   },
    "fFda9xLmmvk": {
     "channel": "Washington Post",
     "next": "2026-12-12T12:50:40+00:00",
@@ -23248,6 +23255,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Sydney Sweeney\u2019s New Commercial \ud83e\udd2f\ud83c\udf52"
+ },
+ "ytv:Wz3yAnHBeEg": {
+  "first_seen": "2026-12-12T11:10:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Drone footage shows aftermath of explosion at Serbian factory"
  },
  "ytv:X-utC9VDi3A": {
   "first_seen": "2026-12-10T22:50:31+00:00",
