@@ -1160,9 +1160,9 @@
   "yt_pending": {
    "3MiBm4l6EUg": {
     "channel": "The New York Times",
-    "next": "2026-12-12T22:20:27+00:00",
+    "next": "2026-12-12T23:45:37+00:00",
     "title": "Huge Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=3MiBm4l6EUg"
    },
    "BONQRggJaXY": {
@@ -1230,9 +1230,9 @@
    },
    "uaBmpVEVZOg": {
     "channel": "Fox Business",
-    "next": "2026-12-12T22:25:37+00:00",
+    "next": "2026-12-13T01:05:37+00:00",
     "title": "WATCH LIVE: President Trump attends the 127th Army-Navy football game",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=uaBmpVEVZOg"
    },
    "wr1TcF4b0nQ": {
@@ -27233,6 +27233,11 @@
   "first_seen": "2026-12-03T20:10:23+00:00",
   "source": "yt-transcripts",
   "title": "Fentanyl On Airplanes: Why Pilots Need Narcan Now."
+ },
+ "ytv:hsgwnfuvHpM": {
+  "first_seen": "2026-12-12T22:25:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Do you believe in income fairies?"
  },
  "ytv:huHlGgEVTfs": {
   "first_seen": "2026-12-03T14:20:36+00:00",
