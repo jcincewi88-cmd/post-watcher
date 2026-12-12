@@ -1181,9 +1181,9 @@
    },
    "q2O-Zd5LzCs": {
     "channel": "Guardian News",
-    "next": "2026-12-12T19:15:31+00:00",
+    "next": "2026-12-12T19:40:24+00:00",
     "title": "Baby delivered by C-section in Gaza after mother killed in Israeli strike",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=q2O-Zd5LzCs"
    }
   }
@@ -24892,6 +24892,11 @@
   "first_seen": "2026-11-24T18:50:30+00:00",
   "source": "yt-transcripts",
   "title": "RETURN OF THE LEATHER #NVIDIA #Jensen"
+ },
+ "ytv:aOyklZ2fQ5o": {
+  "first_seen": "2026-12-12T19:20:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Survivor Finalist Lost a Million Dollars With One Sentence \ud83d\ude33"
  },
  "ytv:aQLyOO5GfiY": {
   "first_seen": "2026-11-25T01:50:23+00:00",
