@@ -1094,7 +1094,8 @@
    "yt-transcripts"
   ],
   "warned": [
-   "usmint"
+   "usmint",
+   "yt-transcripts"
   ],
   "yt_channels": [
    "UC0p5jTq6Xx_DosDFxVXnWaQ",
@@ -1180,13 +1181,6 @@
     "title": "CIA Contractor Went on a Hunger Strike Over This \ud83d\ude02",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=NVmPWImvScQ"
-   },
-   "Q5PgVuKfqUg": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-12T07:40:31+00:00",
-    "title": "what up with that!",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=Q5PgVuKfqUg"
    },
    "fFda9xLmmvk": {
     "channel": "Washington Post",
