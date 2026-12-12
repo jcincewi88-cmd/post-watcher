@@ -1223,6 +1223,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=IK_V1PzGNhU"
    },
+   "NVmPWImvScQ": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-12T01:25:29+00:00",
+    "title": "CIA Contractor Went on a Hunger Strike Over This \ud83d\ude02",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=NVmPWImvScQ"
+   },
    "Q5PgVuKfqUg": {
     "channel": "Saturday Night Live",
     "next": "2026-12-12T02:20:25+00:00",
@@ -20421,6 +20428,11 @@
   "source": "yt-transcripts",
   "title": "Inside a Rohingya Camp After a Genocide Ruling"
  },
+ "ytv:NVmPWImvScQ": {
+  "first_seen": "2026-12-12T01:15:29+00:00",
+  "source": "yt-transcripts",
+  "title": "CIA Contractor Went on a Hunger Strike Over This \ud83d\ude02"
+ },
  "ytv:NW4BzwAOJQI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -24155,6 +24167,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Ben Shapiro Braves the Internet So You Don't Have To"
+ },
+ "ytv:ZQ2miHUW4Ow": {
+  "first_seen": "2026-12-12T01:15:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Shawn Ryan Played Battlefield in a Real War Zone \ud83d\ude02"
  },
  "ytv:ZQ62PSCCYw4": {
   "first_seen": "2026-11-29T20:15:37+00:00",
