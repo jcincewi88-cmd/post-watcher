@@ -1158,6 +1158,20 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "BONQRggJaXY": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-12T20:15:26+00:00",
+    "title": "he\u2019s not impressed",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=BONQRggJaXY"
+   },
+   "GLk8qi8hLJc": {
+    "channel": "Washington Post",
+    "next": "2026-12-12T20:15:26+00:00",
+    "title": "He wanted the first thing he heard with his cochlear implant to be",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=GLk8qi8hLJc"
+   },
    "NMHzu1XNeY4": {
     "channel": "Washington Post",
     "next": "2026-12-12T20:10:23+00:00",
@@ -16615,6 +16629,11 @@
   "source": "yt-transcripts",
   "title": "Kenneth Tay explains how AI agents are giving his research team an edge"
  },
+ "ytv:BONQRggJaXY": {
+  "first_seen": "2026-12-12T20:05:26+00:00",
+  "source": "yt-transcripts",
+  "title": "he\u2019s not impressed"
+ },
  "ytv:BOc_o2m2xE4": {
   "first_seen": "2026-11-25T18:15:30+00:00",
   "source": "yt-transcripts",
@@ -18104,6 +18123,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "How Backpack Won CFTC Approval: Mark Wetjen Explains \u201cNovel but Compliant\u201d"
+ },
+ "ytv:GLk8qi8hLJc": {
+  "first_seen": "2026-12-12T20:05:26+00:00",
+  "source": "yt-transcripts",
+  "title": "He wanted the first thing he heard with his cochlear implant to be"
  },
  "ytv:GMElpANYYyA": {
   "first_seen": "2026-12-04T07:20:39+00:00",
