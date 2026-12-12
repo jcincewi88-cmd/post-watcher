@@ -1204,9 +1204,9 @@
    },
    "GO8mCF7NypE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-12T01:00:40+00:00",
+    "next": "2026-12-12T06:25:31+00:00",
     "title": "songs to celebrate hanukkah",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=GO8mCF7NypE"
    },
    "HhalAsSbLU8": {
@@ -16850,6 +16850,11 @@
   "first_seen": "2026-11-30T11:00:38+00:00",
   "source": "yt-transcripts",
   "title": "Shawn Fain, 2028\u2019s dark horse?"
+ },
+ "ytv:C6hT5n9QJn4": {
+  "first_seen": "2026-12-12T01:05:31+00:00",
+  "source": "yt-transcripts",
+  "title": "What if a promotion isn't the best next move for your #career? #leadership"
  },
  "ytv:C71_sVcAj3k": {
   "first_seen": "2026-11-23T22:30:30+00:00",
