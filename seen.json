@@ -1181,6 +1181,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=5Saor51vtJo"
    },
+   "6F3-nTrGUGc": {
+    "channel": "Face the Nation",
+    "next": "2026-12-12T00:30:26+00:00",
+    "title": "Senate expected to pass bill to prevent government shutdown",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=6F3-nTrGUGc"
+   },
    "Ab_E-Gp_rIQ": {
     "channel": "Saturday Night Live",
     "next": "2026-12-12T00:40:30+00:00",
@@ -15186,6 +15193,11 @@
   "source": "yt-transcripts",
   "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506"
  },
+ "ytv:6F3-nTrGUGc": {
+  "first_seen": "2026-12-12T00:20:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Senate expected to pass bill to prevent government shutdown"
+ },
  "ytv:6FdV_ExiWJg": {
   "first_seen": "2026-12-09T05:40:30+00:00",
   "source": "yt-transcripts",
@@ -22575,6 +22587,11 @@
   "first_seen": "2026-12-07T17:15:45+00:00",
   "source": "yt-transcripts",
   "title": "\"Autonomous & Robotic Capabilities Across the Joint Force\" Sec. Hegseth on New Age of War - 12/05/26"
+ },
+ "ytv:ULGW7qf4W08": {
+  "first_seen": "2026-12-12T00:20:26+00:00",
+  "source": "yt-transcripts",
+  "title": "'Our nation is in PERIL': GOP senator"
  },
  "ytv:UMonepWam8U": {
   "first_seen": "2026-12-03T20:35:28+00:00",
