@@ -1158,6 +1158,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "3MiBm4l6EUg": {
+    "channel": "The New York Times",
+    "next": "2026-12-12T21:10:33+00:00",
+    "title": "Huge Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=3MiBm4l6EUg"
+   },
    "BONQRggJaXY": {
     "channel": "Saturday Night Live",
     "next": "2026-12-12T21:25:29+00:00",
@@ -14315,6 +14322,11 @@
   "first_seen": "2026-12-12T16:15:23+00:00",
   "source": "yt-transcripts",
   "title": "Game Awards Winner Shouts 'Free Palestine', Tells Gamers to BOYCOTT Xbox"
+ },
+ "ytv:3MiBm4l6EUg": {
+  "first_seen": "2026-12-12T21:00:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Huge Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds"
  },
  "ytv:3MyGpanv04c": {
   "first_seen": "2026-12-11T20:25:20+00:00",
