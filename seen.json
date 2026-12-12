@@ -1155,9 +1155,9 @@
   "yt_pending": {
    "U8hk-it4_l4": {
     "channel": "Guardian News",
-    "next": "2026-12-12T15:00:33+00:00",
+    "next": "2026-12-12T15:20:35+00:00",
     "title": "'We lost everything': Survivors recount Serbia explosives plant blast",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=U8hk-it4_l4"
    },
    "Wz3yAnHBeEg": {
@@ -17968,6 +17968,11 @@
   "first_seen": "2026-12-09T21:10:35+00:00",
   "source": "yt-transcripts",
   "title": "McDowell delivers farewell speech while holding daughter"
+ },
+ "ytv:G8dAqcu5ius": {
+  "first_seen": "2026-12-12T15:00:35+00:00",
+  "source": "yt-transcripts",
+  "title": "New details: Milwaukee mosque shooter named, attack livestreamed, note left by gunman"
  },
  "ytv:G9Ntiesek3Y": {
   "first_seen": "2026-12-02T23:10:30+00:00",
