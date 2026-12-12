@@ -1160,16 +1160,16 @@
   "yt_pending": {
    "BONQRggJaXY": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-12T20:15:26+00:00",
+    "next": "2026-12-12T20:40:55+00:00",
     "title": "he\u2019s not impressed",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=BONQRggJaXY"
    },
    "GLk8qi8hLJc": {
     "channel": "Washington Post",
-    "next": "2026-12-12T20:15:26+00:00",
+    "next": "2026-12-12T20:40:55+00:00",
     "title": "He wanted the first thing he heard with his cochlear implant to be",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=GLk8qi8hLJc"
    },
    "MQ5xEQVOGE0": {
@@ -1209,16 +1209,16 @@
    },
    "uaBmpVEVZOg": {
     "channel": "Fox Business",
-    "next": "2026-12-12T20:20:49+00:00",
+    "next": "2026-12-12T21:00:55+00:00",
     "title": "WATCH LIVE: President Trump attends the 127th Army-Navy football game",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=uaBmpVEVZOg"
    },
    "wr1TcF4b0nQ": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-12T20:20:26+00:00",
+    "next": "2026-12-12T20:40:55+00:00",
     "title": "LIVE: President Trump walks onto the field for the 127th annual Army-Navy game. - 12/12/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=wr1TcF4b0nQ"
    }
   }
