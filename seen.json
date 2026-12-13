@@ -1186,6 +1186,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=GLk8qi8hLJc"
    },
+   "K5FRtcCMRZg": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-13T04:30:42+00:00",
+    "title": "RPT: Netflix wins rights to 2030 & 2034 Men\u2019s World Cup",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=K5FRtcCMRZg"
+   },
    "Vf1Gn5X-wYQ": {
     "channel": "C-SPAN",
     "next": "2026-12-13T04:50:31+00:00",
@@ -19446,6 +19453,11 @@
   "first_seen": "2026-12-06T06:45:37+00:00",
   "source": "yt-transcripts",
   "title": "legos and dress pants swing by the desk"
+ },
+ "ytv:K5FRtcCMRZg": {
+  "first_seen": "2026-12-13T04:20:42+00:00",
+  "source": "yt-transcripts",
+  "title": "RPT: Netflix wins rights to 2030 & 2034 Men\u2019s World Cup"
  },
  "ytv:K5t3ULrvDmY": {
   "first_seen": "2026-12-06T01:00:51+00:00",
