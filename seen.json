@@ -1167,9 +1167,9 @@
    },
    "-aRcrvVnIFk": {
     "channel": "Face the Nation",
-    "next": "2026-12-13T19:05:23+00:00",
+    "next": "2026-12-13T19:25:28+00:00",
     "title": "Face the Nation: Crenshaw, Kashkari",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=-aRcrvVnIFk"
    },
    "0j4PX5F2r9Y": {
@@ -1223,9 +1223,9 @@
    },
    "Tt1IIXrM9oE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T19:05:19+00:00",
+    "next": "2026-12-13T20:25:28+00:00",
     "title": "this week on update",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=Tt1IIXrM9oE"
    },
    "W1lkBUAS6zQ": {
@@ -25008,6 +25008,11 @@
   "first_seen": "2026-11-29T15:20:35+00:00",
   "source": "yt-transcripts",
   "title": "Here's how I bring in $135K/year buying abandoned storage units"
+ },
+ "ytv:_9P7mniWHR8": {
+  "first_seen": "2026-12-13T19:05:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Microsoft WARNS the AI Race Has No Rules, It's OUT OF CONTROL"
  },
  "ytv:_9W8vHOEBeo": {
   "first_seen": "2026-11-28T20:10:23+00:00",
