@@ -1223,10 +1223,17 @@
    },
    "LRLLB-e5moQ": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T19:40:34+00:00",
+    "next": "2026-12-13T21:05:29+00:00",
     "title": "robert de niro\u2019s photoshoot bts \ud83d\udcf8",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=LRLLB-e5moQ"
+   },
+   "NU5jxzZZocs": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T19:55:29+00:00",
+    "title": "dario amodei is back at the desk!",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=NU5jxzZZocs"
    },
    "PgmtaoWuALg": {
     "channel": "Saturday Night Live",
@@ -1244,9 +1251,9 @@
    },
    "W1lkBUAS6zQ": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T19:40:29+00:00",
+    "next": "2026-12-13T22:25:29+00:00",
     "title": "it\u2019s just him and astro",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=W1lkBUAS6zQ"
    },
    "YqGGBdtoGN0": {
@@ -1286,9 +1293,9 @@
    },
    "oH5diwtSnow": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T19:40:34+00:00",
+    "next": "2026-12-13T21:05:29+00:00",
     "title": "photoshoot bts \ud83d\udcf8 slayyyter!",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=oH5diwtSnow"
    },
    "v9aEaQ74x50": {
@@ -19297,6 +19304,11 @@
   "source": "yt-transcripts",
   "title": "What happens when you let #robots clean your apartment? #AI #tech #innovation #robotics"
  },
+ "ytv:IhHyRQlyWzE": {
+  "first_seen": "2026-12-13T19:45:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Could any cabinet members leave ahead of 2028?"
+ },
  "ytv:IhadoD7FkJQ": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -20841,6 +20853,11 @@
   "first_seen": "2026-11-27T14:00:42+00:00",
   "source": "yt-transcripts",
   "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
+ },
+ "ytv:NU5jxzZZocs": {
+  "first_seen": "2026-12-13T19:45:29+00:00",
+  "source": "yt-transcripts",
+  "title": "dario amodei is back at the desk!"
  },
  "ytv:NUnlYiSCCEc": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -33291,6 +33308,11 @@
   "first_seen": "2026-12-06T20:45:41+00:00",
   "source": "yt-transcripts",
   "title": "Luigi Mangione's lawyers request 25 year sentence"
+ },
+ "ytv:zuVC8zJTkF4": {
+  "first_seen": "2026-12-13T19:45:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Epstein Connected Dozens of Men to Women He Abused"
  },
  "ytv:zuVO8y7g2Pc": {
   "first_seen": "2026-12-09T18:15:29+00:00",
