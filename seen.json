@@ -1160,9 +1160,9 @@
   "yt_pending": {
    "0j4PX5F2r9Y": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T16:45:27+00:00",
+    "next": "2026-12-13T17:25:33+00:00",
     "title": "dopest guys in school",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=0j4PX5F2r9Y"
    },
    "6Jcu7MkhDCY": {
@@ -18552,6 +18552,11 @@
   "first_seen": "2026-12-10T04:45:32+00:00",
   "source": "yt-transcripts",
   "title": "LIVE: President Trump Delivers Remarks at The FBI Academy - 12/10/26"
+ },
+ "ytv:Gr1f1XlNqiE": {
+  "first_seen": "2026-12-13T16:45:33+00:00",
+  "source": "yt-transcripts",
+  "title": "How the US government avoided a shutdown"
  },
  "ytv:GrAMp1dij7g": {
   "first_seen": "2026-12-09T21:20:25+00:00",
