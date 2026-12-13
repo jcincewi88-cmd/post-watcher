@@ -1172,6 +1172,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=0j4PX5F2r9Y"
    },
+   "3_src7v3Oj4": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T17:40:27+00:00",
+    "title": "italian santa",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=3_src7v3Oj4"
+   },
    "6Jcu7MkhDCY": {
     "channel": "Saturday Night Live",
     "next": "2026-12-13T18:25:21+00:00",
@@ -1265,17 +1272,17 @@
    },
    "kQInPYT8Od0": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-13T17:30:25+00:00",
+    "next": "2026-12-13T18:10:27+00:00",
     "title": "LIVE Providence Baptist Church on RSBN- Sunday Morning Worship 12/13/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=kQInPYT8Od0"
    },
-   "s6jkfduyaDo": {
+   "lsUFmNcmhiE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T17:30:26+00:00",
-    "title": "Home for the Holidays ft. Slayyyter - SNL",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=s6jkfduyaDo"
+    "next": "2026-12-13T17:40:27+00:00",
+    "title": "4D changes everything",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=lsUFmNcmhiE"
    },
    "uMWKW8HQFYI": {
     "channel": "Saturday Night Live",
@@ -14502,6 +14509,11 @@
   "first_seen": "2026-12-08T02:50:37+00:00",
   "source": "yt-transcripts",
   "title": "Tesla, SpaceX end talks for biggest corporate merger in history"
+ },
+ "ytv:3_src7v3Oj4": {
+  "first_seen": "2026-12-13T17:30:27+00:00",
+  "source": "yt-transcripts",
+  "title": "italian santa"
  },
  "ytv:3awi65nRbuQ": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -28882,6 +28894,11 @@
   "first_seen": "2026-12-10T00:20:31+00:00",
   "source": "yt-transcripts",
   "title": "Washington Today (12-9-26): House passes CR to avert gov't shutdown | Fed raises interest rates"
+ },
+ "ytv:lsUFmNcmhiE": {
+  "first_seen": "2026-12-13T17:30:27+00:00",
+  "source": "yt-transcripts",
+  "title": "4D changes everything"
  },
  "ytv:lsv6EZJm-I4": {
   "first_seen": "2026-11-25T17:30:35+00:00",
