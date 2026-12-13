@@ -1186,6 +1186,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=3MiBm4l6EUg"
    },
+   "7vDrd-ENqHU": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T07:00:26+00:00",
+    "title": "robert de niro\u2019s monologue!",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=7vDrd-ENqHU"
+   },
    "BONQRggJaXY": {
     "channel": "Saturday Night Live",
     "next": "2026-12-13T06:55:37+00:00",
@@ -1209,9 +1216,9 @@
    },
    "GQrtuzdYfEM": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T06:50:23+00:00",
+    "next": "2026-12-13T07:10:26+00:00",
     "title": "Home for the Holidays ft. Slayyyter",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=GQrtuzdYfEM"
    },
    "II97txqboTw": {
@@ -1221,12 +1228,26 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=II97txqboTw"
    },
+   "IpXzjIvCvQc": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T07:00:26+00:00",
+    "title": "brand new chanel$ - Slayyyter",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=IpXzjIvCvQc"
+   },
    "LvXhTjHbxu4": {
     "channel": "Saturday Night Live",
     "next": "2026-12-13T07:25:23+00:00",
     "title": "You Talkin' to Me? With Bob De Niro - SNL",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=LvXhTjHbxu4"
+   },
+   "R7Zaki8a7f4": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T07:00:26+00:00",
+    "title": "she\u2019s the gift",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=R7Zaki8a7f4"
    },
    "SYDlGdpG9ss": {
     "channel": "Saturday Night Live",
@@ -1237,9 +1258,9 @@
    },
    "SbeNfCd5jM8": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T06:50:23+00:00",
+    "next": "2026-12-13T08:10:26+00:00",
     "title": "White House Holiday Party Cold Open - SNL",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=SbeNfCd5jM8"
    },
    "Vf1Gn5X-wYQ": {
@@ -1263,11 +1284,18 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=aVx3xgrbCyQ"
    },
+   "gXPhfMUw0IY": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T07:00:26+00:00",
+    "title": "Away in a Manger - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=gXPhfMUw0IY"
+   },
    "mUylTwNTcC4": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T06:50:23+00:00",
+    "next": "2026-12-13T08:10:26+00:00",
     "title": "hegseth and patel are fired up",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=mUylTwNTcC4"
    },
    "ndTxgkF5gaQ": {
@@ -1307,9 +1335,9 @@
    },
    "ttquJJeiW3o": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T06:50:23+00:00",
+    "next": "2026-12-13T07:10:26+00:00",
     "title": "Weekend Update: Guy Who Accidentally Saw The Odyssey in 4D - SNL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=ttquJJeiW3o"
    },
    "wr1TcF4b0nQ": {
@@ -1321,9 +1349,9 @@
    },
    "z3I0JDg3Egg": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T06:50:23+00:00",
+    "next": "2026-12-13T07:10:26+00:00",
     "title": "weekend update!",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=z3I0JDg3Egg"
    }
   }
@@ -15833,6 +15861,11 @@
   "source": "yt-transcripts",
   "title": "Fed raises interest rates to 4 25 percent"
  },
+ "ytv:7vDrd-ENqHU": {
+  "first_seen": "2026-12-13T06:50:26+00:00",
+  "source": "yt-transcripts",
+  "title": "robert de niro\u2019s monologue!"
+ },
  "ytv:7z4b5DOKof4": {
   "first_seen": "2026-12-07T10:45:29+00:00",
   "source": "yt-transcripts",
@@ -19208,6 +19241,11 @@
   "source": "yt-transcripts",
   "title": "2027 will be a year of BIG SWINGS: Robinhood Markets CIO"
  },
+ "ytv:IpXzjIvCvQc": {
+  "first_seen": "2026-12-13T06:50:26+00:00",
+  "source": "yt-transcripts",
+  "title": "brand new chanel$ - Slayyyter"
+ },
  "ytv:Iq5ev7IkPiU": {
   "first_seen": "2026-12-02T19:30:32+00:00",
   "source": "yt-transcripts",
@@ -21897,6 +21935,11 @@
   "first_seen": "2026-12-02T16:10:35+00:00",
   "source": "yt-transcripts",
   "title": "Why WorldHotels Is Betting Big On The Future Of Travel"
+ },
+ "ytv:R7Zaki8a7f4": {
+  "first_seen": "2026-12-13T06:50:26+00:00",
+  "source": "yt-transcripts",
+  "title": "she\u2019s the gift"
  },
  "ytv:R95yrNODsIY": {
   "first_seen": "2026-11-24T03:40:27+00:00",
@@ -27022,6 +27065,11 @@
   "first_seen": "2026-12-10T16:15:32+00:00",
   "source": "yt-transcripts",
   "title": "President Trump is asked for his reaction to a potential new Prime Minister in Israel. #news"
+ },
+ "ytv:gXPhfMUw0IY": {
+  "first_seen": "2026-12-13T06:50:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Away in a Manger - SNL"
  },
  "ytv:gYQt82qVU6o": {
   "first_seen": "2026-11-23T22:30:30+00:00",
