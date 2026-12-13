@@ -1186,6 +1186,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=3_src7v3Oj4"
    },
+   "3rvzNEnZ5mc": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T19:20:24+00:00",
+    "title": "Art Across the Ages: Medieval Art Class - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=3rvzNEnZ5mc"
+   },
    "BjmWDAhm254": {
     "channel": "Guardian News",
     "next": "2026-12-13T19:15:23+00:00",
@@ -14614,6 +14621,11 @@
   "source": "yt-transcripts",
   "title": "Rep. Massie: Republicans are AFRAID to BREAK with TRUMP"
  },
+ "ytv:3rvzNEnZ5mc": {
+  "first_seen": "2026-12-13T19:10:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Art Across the Ages: Medieval Art Class - SNL"
+ },
  "ytv:3tKoJmAzDII": {
   "first_seen": "2026-12-11T21:30:37+00:00",
   "source": "yt-transcripts",
@@ -22798,6 +22810,11 @@
   "first_seen": "2026-12-04T16:30:49+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Defends Nvidia CEO Jensen Huang"
+ },
+ "ytv:TT5ZWtlQg08": {
+  "first_seen": "2026-12-13T19:10:24+00:00",
+  "source": "yt-transcripts",
+  "title": "The One Religion Prison Doesn't Respect \ud83d\ude33"
  },
  "ytv:TTI9LwUqq40": {
   "first_seen": "2026-11-25T01:50:23+00:00",
