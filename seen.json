@@ -1193,6 +1193,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=NMHzu1XNeY4"
    },
+   "QeH2bBxv0Ho": {
+    "channel": "Club Random Podcast",
+    "next": "2026-12-13T03:20:22+00:00",
+    "title": "What Happened to the Sexy, Mysterious Rock Star?",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=QeH2bBxv0Ho"
+   },
    "UmjJP4MUFXw": {
     "channel": "Fox Business",
     "next": "2026-12-13T03:15:19+00:00",
@@ -21613,6 +21620,11 @@
   "first_seen": "2026-11-24T22:05:27+00:00",
   "source": "yt-transcripts",
   "title": "The $1 Trillion Trust Tax You Pay Every Day"
+ },
+ "ytv:QeH2bBxv0Ho": {
+  "first_seen": "2026-12-13T03:10:22+00:00",
+  "source": "yt-transcripts",
+  "title": "What Happened to the Sexy, Mysterious Rock Star?"
  },
  "ytv:QeTNNtHJ9bI": {
   "first_seen": "2026-12-11T18:20:44+00:00",
