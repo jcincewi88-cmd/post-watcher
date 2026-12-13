@@ -1221,6 +1221,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=IpXzjIvCvQc"
    },
+   "K7JbbXGRqeg": {
+    "channel": "Face the Nation",
+    "next": "2026-12-13T17:45:32+00:00",
+    "title": "Mom of U.S. soldier killed in Iran war: \"I just want them to be honest with me about what happened\"",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=K7JbbXGRqeg"
+   },
    "LPZhSupQCk8": {
     "channel": "Saturday Night Live",
     "next": "2026-12-13T18:25:21+00:00",
@@ -1244,10 +1251,17 @@
    },
    "W1lkBUAS6zQ": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T17:35:25+00:00",
+    "next": "2026-12-13T18:15:32+00:00",
     "title": "it\u2019s just him and astro",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=W1lkBUAS6zQ"
+   },
+   "YWcT46n7O_E": {
+    "channel": "Face the Nation",
+    "next": "2026-12-13T17:45:32+00:00",
+    "title": "Rep. Himes says Democrats will subpoena Marco Rubio if necessary for memo on Jensen Huang",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=YWcT46n7O_E"
    },
    "d9ZDZURQrZA": {
     "channel": "Saturday Night Live",
@@ -13020,6 +13034,11 @@
   "source": "yt-transcripts",
   "title": "CRYPTO CRASH: Bitcoin TANKS as Google raises major security question"
  },
+ "ytv:-1Gz5XJP-wc": {
+  "first_seen": "2026-12-13T17:35:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Anthropic's Amodei on China: \"I don't think we should allow dictatorships to lead\" in AI race"
+ },
  "ytv:-1QXw4ZoGvY": {
   "first_seen": "2026-11-25T23:10:30+00:00",
   "source": "yt-transcripts",
@@ -18120,6 +18139,11 @@
   "source": "yt-transcripts",
   "title": "WATCH: Trump speaks to press during Kennedy Center Honors arrival"
  },
+ "ytv:F_MnH8s97JI": {
+  "first_seen": "2026-12-13T17:35:32+00:00",
+  "source": "yt-transcripts",
+  "title": "How Tom Cruise Said Yes to \u2018Digger\u2019"
+ },
  "ytv:F_gpZUW-DYk": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -19624,6 +19648,11 @@
   "first_seen": "2026-12-06T01:00:51+00:00",
   "source": "yt-transcripts",
   "title": "Survivors and victims\u2019 families speak out after Nidal Hasan\u2019s execution"
+ },
+ "ytv:K7JbbXGRqeg": {
+  "first_seen": "2026-12-13T17:35:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Mom of U.S. soldier killed in Iran war: \"I just want them to be honest with me about what happened\""
  },
  "ytv:KAIk-I0aqqo": {
   "first_seen": "2026-12-02T21:00:43+00:00",
@@ -22725,6 +22754,11 @@
   "source": "yt-transcripts",
   "title": "Trump on Jensen Huang return: \"I did the exact right thing\""
  },
+ "ytv:TKunvvjs3sg": {
+  "first_seen": "2026-12-13T17:35:32+00:00",
+  "source": "yt-transcripts",
+  "title": "What's next for Luigi Mangione after judge's ruling"
+ },
  "ytv:TN4nY6xjWkc": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -24289,6 +24323,11 @@
   "first_seen": "2026-12-02T07:15:27+00:00",
   "source": "yt-transcripts",
   "title": "Ezra Frech on Dancing with the Stars Win, Prosthetic Leg Falling Off in Finale & Bestie Guillermo"
+ },
+ "ytv:YWcT46n7O_E": {
+  "first_seen": "2026-12-13T17:35:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Himes says Democrats will subpoena Marco Rubio if necessary for memo on Jensen Huang"
  },
  "ytv:YYNTzUHobU0": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -31134,6 +31173,11 @@
   "first_seen": "2026-12-06T19:55:33+00:00",
   "source": "yt-transcripts",
   "title": "Aerials show tornado destruction in Arkansas as severe weather hits southern US"
+ },
+ "ytv:tDE1EDfDQQg": {
+  "first_seen": "2026-12-13T17:35:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Duckworth says \"a deal can be made\" to bar Pentagon funding for offensive operations in Iran"
  },
  "ytv:tDymx-h3kYM": {
   "first_seen": "2026-11-24T15:20:25+00:00",
