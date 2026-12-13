@@ -1209,9 +1209,9 @@
    },
    "IXLNkUHGe1c": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T19:10:34+00:00",
+    "next": "2026-12-13T19:35:22+00:00",
     "title": "good talk",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=IXLNkUHGe1c"
    },
    "LRLLB-e5moQ": {
@@ -1223,9 +1223,9 @@
    },
    "PgmtaoWuALg": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T19:10:34+00:00",
+    "next": "2026-12-13T19:35:22+00:00",
     "title": "who would have thought!",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=PgmtaoWuALg"
    },
    "Tt1IIXrM9oE": {
@@ -15965,6 +15965,11 @@
   "first_seen": "2026-11-30T11:10:25+00:00",
   "source": "yt-transcripts",
   "title": "What moderate Democrats plan to do with their new power"
+ },
+ "ytv:8Px1ADLSgfs": {
+  "first_seen": "2026-12-13T19:15:22+00:00",
+  "source": "yt-transcripts",
+  "title": "'SIGNS OF WEAKNESS': Main Street faces GROWING economic pessimism"
  },
  "ytv:8QqK8Meq8_8": {
   "first_seen": "2026-12-07T21:00:45+00:00",
