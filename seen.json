@@ -1284,6 +1284,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=gXPhfMUw0IY"
    },
+   "h2xncDgrbBY": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T16:15:21+00:00",
+    "title": "The Dopest Guys in School - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=h2xncDgrbBY"
+   },
    "mUylTwNTcC4": {
     "channel": "Saturday Night Live",
     "next": "2026-12-13T16:20:33+00:00",
@@ -23977,6 +23984,11 @@
   "source": "yt-transcripts",
   "title": "Essentials: The Science of Meditation & Effective Meditation Practices"
  },
+ "ytv:XYO9beX6eq0": {
+  "first_seen": "2026-12-13T16:05:21+00:00",
+  "source": "yt-transcripts",
+  "title": "What You Didn't Know About Christmas"
+ },
  "ytv:XawUbldS8gk": {
   "first_seen": "2026-11-26T00:05:33+00:00",
   "source": "yt-transcripts",
@@ -27266,6 +27278,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Is it fair to charge my sis a fee to stay in mom\u2019s rental when I stay for free?"
+ },
+ "ytv:h2xncDgrbBY": {
+  "first_seen": "2026-12-13T16:05:21+00:00",
+  "source": "yt-transcripts",
+  "title": "The Dopest Guys in School - SNL"
  },
  "ytv:h31-CrbIl8Q": {
   "first_seen": "2026-12-04T20:00:50+00:00",
