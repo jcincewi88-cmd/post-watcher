@@ -1158,6 +1158,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "0j4PX5F2r9Y": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T16:25:27+00:00",
+    "title": "dopest guys in school",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=0j4PX5F2r9Y"
+   },
    "14xU-A_TnQo": {
     "channel": "Saturday Night Live",
     "next": "2026-12-13T16:25:20+00:00",
@@ -1286,9 +1293,9 @@
    },
    "h2xncDgrbBY": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T16:15:21+00:00",
+    "next": "2026-12-13T16:35:27+00:00",
     "title": "The Dopest Guys in School - SNL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=h2xncDgrbBY"
    },
    "mUylTwNTcC4": {
@@ -13639,6 +13646,11 @@
   "source": "yt-transcripts",
   "title": "Jim Morrison on Defying Death to Process Grief in \u201cEverest: The Other Side\u201d | The Daily Show"
  },
+ "ytv:0j4PX5F2r9Y": {
+  "first_seen": "2026-12-13T16:15:27+00:00",
+  "source": "yt-transcripts",
+  "title": "dopest guys in school"
+ },
  "ytv:0joyjNh40Ig": {
   "first_seen": "2026-12-03T18:30:41+00:00",
   "source": "yt-transcripts",
@@ -25658,6 +25670,11 @@
   "first_seen": "2026-11-30T19:10:30+00:00",
   "source": "yt-transcripts",
   "title": "NY Times reporter Teddy Schleifer on how Democrats won the midterms with plenty of dark money"
+ },
+ "ytv:bnhZ0s9LZ2c": {
+  "first_seen": "2026-12-13T16:15:27+00:00",
+  "source": "yt-transcripts",
+  "title": "This war is so won #DailyShow #IranWar #Trump"
  },
  "ytv:brVtTvICdx4": {
   "first_seen": "2026-12-02T19:20:25+00:00",
