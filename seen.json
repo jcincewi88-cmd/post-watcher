@@ -1160,10 +1160,17 @@
   "yt_pending": {
    "-BQg-OyYl5g": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T22:10:45+00:00",
+    "next": "2026-12-14T03:35:30+00:00",
     "title": "they will do their best",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=-BQg-OyYl5g"
+   },
+   "0PWzqRhk3nQ": {
+    "channel": "Matt Walsh",
+    "next": "2026-12-13T22:25:30+00:00",
+    "title": "Women can't seem to let things go apparently",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=0PWzqRhk3nQ"
    },
    "0j4PX5F2r9Y": {
     "channel": "Saturday Night Live",
@@ -1265,9 +1272,9 @@
    },
    "kQInPYT8Od0": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-13T22:10:45+00:00",
+    "next": "2026-12-14T03:35:30+00:00",
     "title": "LIVE Providence Baptist Church on RSBN- Sunday Morning Worship 12/13/26",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=kQInPYT8Od0"
    },
    "lsUFmNcmhiE": {
@@ -13496,6 +13503,11 @@
   "first_seen": "2026-12-03T07:30:44+00:00",
   "source": "yt-transcripts",
   "title": "Sebastian Mallaby\u2019s \u2018The Infinity Machine\u2019 named FT Business Book of the Year | FT #shorts"
+ },
+ "ytv:0PWzqRhk3nQ": {
+  "first_seen": "2026-12-13T22:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Women can't seem to let things go apparently"
  },
  "ytv:0R07hTur1-A": {
   "first_seen": "2026-12-09T15:40:40+00:00",
