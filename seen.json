@@ -1193,12 +1193,26 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=NMHzu1XNeY4"
    },
+   "Vf1Gn5X-wYQ": {
+    "channel": "C-SPAN",
+    "next": "2026-12-13T03:45:26+00:00",
+    "title": "\"Russia's a member of the G20, Zelensky's not. Okay?\"",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Vf1Gn5X-wYQ"
+   },
    "Y2aldRoWnqQ": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-13T08:05:37+00:00",
     "title": "President Trump salutes to the National Anthem for the 127th annual Army-Navy game",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Y2aldRoWnqQ"
+   },
+   "dpQazRNmQ1o": {
+    "channel": "C-SPAN",
+    "next": "2026-12-13T03:45:26+00:00",
+    "title": "\"Something will probably happen with Cuba over the not-too-distant future.\"",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=dpQazRNmQ1o"
    },
    "ndTxgkF5gaQ": {
     "channel": "Right Side Broadcasting Network",
@@ -23187,6 +23201,11 @@
   "source": "yt-transcripts",
   "title": "\u2018BUY NOW OR BUY YESTERDAY\u2019: Real estate expert urges buyers to act"
  },
+ "ytv:Vf1Gn5X-wYQ": {
+  "first_seen": "2026-12-13T03:35:26+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Russia's a member of the G20, Zelensky's not. Okay?\""
+ },
  "ytv:VhLRN_iWiUs": {
   "first_seen": "2026-12-07T16:10:32+00:00",
   "source": "yt-transcripts",
@@ -26021,6 +26040,11 @@
   "first_seen": "2026-11-30T15:10:33+00:00",
   "source": "yt-transcripts",
   "title": "CoinDesk Live at Binance Blockchain Week Day 1 | Replay"
+ },
+ "ytv:dpQazRNmQ1o": {
+  "first_seen": "2026-12-13T03:35:26+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Something will probably happen with Cuba over the not-too-distant future.\""
  },
  "ytv:dpw2UyIqJa8": {
   "first_seen": "2026-12-12T19:05:31+00:00",
