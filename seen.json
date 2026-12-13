@@ -1160,16 +1160,16 @@
   "yt_pending": {
    "-BQg-OyYl5g": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T17:20:44+00:00",
+    "next": "2026-12-13T18:05:41+00:00",
     "title": "they will do their best",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=-BQg-OyYl5g"
    },
    "0j4PX5F2r9Y": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T17:25:33+00:00",
+    "next": "2026-12-13T18:45:41+00:00",
     "title": "dopest guys in school",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=0j4PX5F2r9Y"
    },
    "6Jcu7MkhDCY": {
@@ -1200,33 +1200,12 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Bn3p-V54yjw"
    },
-   "DDBj5pQR-lA": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-13T17:20:40+00:00",
-    "title": "Weekend Update: Trump Diverts Public Funds for D.C. Projects, Netanyahu Replaced by Eisenkot - SNL",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=DDBj5pQR-lA"
-   },
    "GC_7v1MDx2g": {
     "channel": "Saturday Night Live",
     "next": "2026-12-13T18:25:21+00:00",
     "title": "away in a manger",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=GC_7v1MDx2g"
-   },
-   "GQrtuzdYfEM": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-13T17:20:40+00:00",
-    "title": "Home for the Holidays ft. Slayyyter",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=GQrtuzdYfEM"
-   },
-   "II97txqboTw": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-13T17:20:40+00:00",
-    "title": "he\u2019s a natural",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=II97txqboTw"
    },
    "IpXzjIvCvQc": {
     "channel": "Saturday Night Live",
@@ -1255,13 +1234,6 @@
     "title": "she\u2019s the gift",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=R7Zaki8a7f4"
-   },
-   "SYDlGdpG9ss": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-13T17:20:40+00:00",
-    "title": "well, that\u2019s the show!",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=SYDlGdpG9ss"
    },
    "W1lkBUAS6zQ": {
     "channel": "Saturday Night Live",
@@ -1298,26 +1270,12 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=kQInPYT8Od0"
    },
-   "rN68AbNxdOQ": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-13T17:20:40+00:00",
-    "title": "Slayyyter: brand new chanel$ (Live) - SNL",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=rN68AbNxdOQ"
-   },
    "s6jkfduyaDo": {
     "channel": "Saturday Night Live",
     "next": "2026-12-13T17:30:26+00:00",
     "title": "Home for the Holidays ft. Slayyyter - SNL",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=s6jkfduyaDo"
-   },
-   "ttquJJeiW3o": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-13T17:20:40+00:00",
-    "title": "Weekend Update: Guy Who Accidentally Saw The Odyssey in 4D - SNL",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=ttquJJeiW3o"
    },
    "uMWKW8HQFYI": {
     "channel": "Saturday Night Live",
@@ -1328,17 +1286,10 @@
    },
    "yYfwY4LOjbw": {
     "channel": "Guardian News",
-    "next": "2026-12-13T17:20:41+00:00",
+    "next": "2026-12-13T22:45:41+00:00",
     "title": "Escaped tiger in India captured after large-scale search",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=yYfwY4LOjbw"
-   },
-   "z3I0JDg3Egg": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-13T17:20:40+00:00",
-    "title": "weekend update!",
     "tries": 6,
-    "url": "https://www.youtube.com/watch?v=z3I0JDg3Egg"
+    "url": "https://www.youtube.com/watch?v=yYfwY4LOjbw"
    }
   }
  },
@@ -17381,6 +17332,11 @@
   "first_seen": "2026-12-09T22:15:31+00:00",
   "source": "yt-transcripts",
   "title": "What if being young and inexperienced is an advantage in the #AI era? #futureofwork #tech"
+ },
+ "ytv:D471ig0Nv8o": {
+  "first_seen": "2026-12-13T17:25:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Open: This is \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026"
  },
  "ytv:D5-ihvCYPKI": {
   "first_seen": "2026-12-09T20:05:25+00:00",
