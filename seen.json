@@ -1186,6 +1186,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=3MiBm4l6EUg"
    },
+   "6Jcu7MkhDCY": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T07:50:25+00:00",
+    "title": "Astro - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=6Jcu7MkhDCY"
+   },
    "7vDrd-ENqHU": {
     "channel": "Saturday Night Live",
     "next": "2026-12-13T08:05:24+00:00",
@@ -1193,12 +1200,33 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=7vDrd-ENqHU"
    },
+   "AqtK9ie0Tqk": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T07:50:25+00:00",
+    "title": "Slayyyter: CRANK (Live) - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=AqtK9ie0Tqk"
+   },
+   "Bn3p-V54yjw": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T07:50:25+00:00",
+    "title": "clock it twin",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Bn3p-V54yjw"
+   },
    "DDBj5pQR-lA": {
     "channel": "Saturday Night Live",
     "next": "2026-12-13T07:50:42+00:00",
     "title": "Weekend Update: Trump Diverts Public Funds for D.C. Projects, Netanyahu Replaced by Eisenkot - SNL",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=DDBj5pQR-lA"
+   },
+   "GC_7v1MDx2g": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T07:50:25+00:00",
+    "title": "away in a manger",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=GC_7v1MDx2g"
    },
    "GQrtuzdYfEM": {
     "channel": "Saturday Night Live",
@@ -1221,12 +1249,26 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=IpXzjIvCvQc"
    },
+   "LPZhSupQCk8": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T07:50:25+00:00",
+    "title": "CRANK - Slayyyter",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=LPZhSupQCk8"
+   },
    "LvXhTjHbxu4": {
     "channel": "Saturday Night Live",
     "next": "2026-12-13T08:45:24+00:00",
     "title": "You Talkin' to Me? With Bob De Niro - SNL",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=LvXhTjHbxu4"
+   },
+   "O64gRNFS014": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T07:50:25+00:00",
+    "title": "Spotify Audio Twin - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=O64gRNFS014"
    },
    "R7Zaki8a7f4": {
     "channel": "Saturday Night Live",
@@ -1269,6 +1311,13 @@
     "title": "Sebastian Maniscalco: New Mall Santa - SNL",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=aVx3xgrbCyQ"
+   },
+   "d9ZDZURQrZA": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T07:50:25+00:00",
+    "title": "Astro",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=d9ZDZURQrZA"
    },
    "gXPhfMUw0IY": {
     "channel": "Saturday Night Live",
@@ -1325,6 +1374,13 @@
     "title": "Weekend Update: Guy Who Accidentally Saw The Odyssey in 4D - SNL",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=ttquJJeiW3o"
+   },
+   "uMWKW8HQFYI": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T07:50:25+00:00",
+    "title": "this guy accidentally saw the odyssey in 4D",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=uMWKW8HQFYI"
    },
    "z3I0JDg3Egg": {
     "channel": "Saturday Night Live",
@@ -15330,6 +15386,11 @@
   "source": "yt-transcripts",
   "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
  },
+ "ytv:6Jcu7MkhDCY": {
+  "first_seen": "2026-12-13T07:40:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Astro - SNL"
+ },
  "ytv:6LDCUPdJCVo": {
   "first_seen": "2026-11-30T21:10:32+00:00",
   "source": "yt-transcripts",
@@ -16665,6 +16726,11 @@
   "source": "yt-transcripts",
   "title": "Shawn Ryan Warns Against Carrying This Ammo \ud83d\ude33"
  },
+ "ytv:AqtK9ie0Tqk": {
+  "first_seen": "2026-12-13T07:40:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Slayyyter: CRANK (Live) - SNL"
+ },
  "ytv:AvugByrSnNw": {
   "first_seen": "2026-11-25T10:15:24+00:00",
   "source": "yt-transcripts",
@@ -16919,6 +16985,11 @@
   "first_seen": "2026-11-30T19:25:32+00:00",
   "source": "yt-transcripts",
   "title": "Whoop CEO: Your Data Is NOT For Sale."
+ },
+ "ytv:Bn3p-V54yjw": {
+  "first_seen": "2026-12-13T07:40:25+00:00",
+  "source": "yt-transcripts",
+  "title": "clock it twin"
  },
  "ytv:BqdN-P--3k4": {
   "first_seen": "2026-12-11T18:10:42+00:00",
@@ -18279,6 +18350,11 @@
   "first_seen": "2026-12-10T11:10:26+00:00",
   "source": "yt-transcripts",
   "title": "In Pursuit \u2013 America 250: Dr. Carla Hayden on Laura Bush"
+ },
+ "ytv:GC_7v1MDx2g": {
+  "first_seen": "2026-12-13T07:40:25+00:00",
+  "source": "yt-transcripts",
+  "title": "away in a manger"
  },
  "ytv:GEQYv0v5ARI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -20055,6 +20131,11 @@
   "source": "yt-transcripts",
   "title": "Inside the Protests in Europe"
  },
+ "ytv:LPZhSupQCk8": {
+  "first_seen": "2026-12-13T07:40:25+00:00",
+  "source": "yt-transcripts",
+  "title": "CRANK - Slayyyter"
+ },
  "ytv:LPwNLloOD6w": {
   "first_seen": "2026-12-04T08:15:20+00:00",
   "source": "yt-transcripts",
@@ -20899,6 +20980,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "\"Don't Be STUPID!\" Netanyahu Demands US Iran Strikes & Jensen Huang Returns as Nvidia CEO"
+ },
+ "ytv:O64gRNFS014": {
+  "first_seen": "2026-12-13T07:40:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Spotify Audio Twin - SNL"
  },
  "ytv:O72mrEK91tY": {
   "first_seen": "2026-11-28T03:20:36+00:00",
@@ -25999,6 +26085,11 @@
   "first_seen": "2026-12-07T15:45:22+00:00",
   "source": "yt-transcripts",
   "title": "The Second Amendment Exists to Make Oppressing the People Too Costly for the Government #shorts"
+ },
+ "ytv:d9ZDZURQrZA": {
+  "first_seen": "2026-12-13T07:40:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Astro"
  },
  "ytv:d9y30vB88zg": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -31284,6 +31375,11 @@
   "first_seen": "2026-12-11T14:45:38+00:00",
   "source": "yt-transcripts",
   "title": "Reform UK's leader on Bolton council calls disabled man a 'scrounger'"
+ },
+ "ytv:uMWKW8HQFYI": {
+  "first_seen": "2026-12-13T07:40:25+00:00",
+  "source": "yt-transcripts",
+  "title": "this guy accidentally saw the odyssey in 4D"
  },
  "ytv:uNLIfkleowk": {
   "first_seen": "2026-11-28T22:30:28+00:00",
