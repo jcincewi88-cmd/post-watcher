@@ -1165,6 +1165,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=-UPy9XS5qQA"
    },
+   "14xU-A_TnQo": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T05:55:24+00:00",
+    "title": "A Special Gift - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=14xU-A_TnQo"
+   },
    "2icGFnmWx5I": {
     "channel": "Saturday Night Live",
     "next": "2026-12-13T05:50:40+00:00",
@@ -1195,9 +1202,9 @@
    },
    "SbeNfCd5jM8": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T05:40:33+00:00",
+    "next": "2026-12-13T06:05:24+00:00",
     "title": "White House Holiday Party Cold Open - SNL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=SbeNfCd5jM8"
    },
    "Vf1Gn5X-wYQ": {
@@ -1216,9 +1223,9 @@
    },
    "mUylTwNTcC4": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T05:40:33+00:00",
+    "next": "2026-12-13T06:05:24+00:00",
     "title": "hegseth and patel are fired up",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=mUylTwNTcC4"
    },
    "ndTxgkF5gaQ": {
@@ -1227,6 +1234,13 @@
     "title": "Hegseth & America\u2019s top military leaders salute during the National Anthem at 127th Army-Navy Game",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=ndTxgkF5gaQ"
+   },
+   "nvOegwhfLo0": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T05:55:24+00:00",
+    "title": "Robert De Niro Monologue - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=nvOegwhfLo0"
    },
    "oFndleZDkOs": {
     "channel": "Saturday Night Live",
@@ -13617,6 +13631,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Could airplanes make us better people?"
+ },
+ "ytv:14xU-A_TnQo": {
+  "first_seen": "2026-12-13T05:45:24+00:00",
+  "source": "yt-transcripts",
+  "title": "A Special Gift - SNL"
  },
  "ytv:17nJazZRPhU": {
   "first_seen": "2026-11-28T03:15:29+00:00",
@@ -29247,6 +29266,11 @@
   "first_seen": "2026-12-10T00:05:28+00:00",
   "source": "yt-transcripts",
   "title": "Jeff Bezos Went to His Wedding"
+ },
+ "ytv:nvOegwhfLo0": {
+  "first_seen": "2026-12-13T05:45:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Robert De Niro Monologue - SNL"
  },
  "ytv:nvp44nBUwAU": {
   "first_seen": "2026-12-10T16:15:32+00:00",
