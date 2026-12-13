@@ -1200,12 +1200,26 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=FOn9KNCphsM"
    },
+   "IXLNkUHGe1c": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T19:10:34+00:00",
+    "title": "good talk",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=IXLNkUHGe1c"
+   },
    "LRLLB-e5moQ": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T18:55:33+00:00",
+    "next": "2026-12-13T19:40:34+00:00",
     "title": "robert de niro\u2019s photoshoot bts \ud83d\udcf8",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=LRLLB-e5moQ"
+   },
+   "PgmtaoWuALg": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T19:10:34+00:00",
+    "title": "who would have thought!",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=PgmtaoWuALg"
    },
    "Tt1IIXrM9oE": {
     "channel": "Saturday Night Live",
@@ -1251,9 +1265,9 @@
    },
    "oH5diwtSnow": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T18:55:33+00:00",
+    "next": "2026-12-13T19:40:34+00:00",
     "title": "photoshoot bts \ud83d\udcf8 slayyyter!",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=oH5diwtSnow"
    },
    "yYfwY4LOjbw": {
@@ -19140,6 +19154,11 @@
   "source": "yt-transcripts",
   "title": "No matter what you choose, you will lose"
  },
+ "ytv:IXLNkUHGe1c": {
+  "first_seen": "2026-12-13T19:00:34+00:00",
+  "source": "yt-transcripts",
+  "title": "good talk"
+ },
  "ytv:IXTlv2QDgfo": {
   "first_seen": "2026-12-03T14:40:34+00:00",
   "source": "yt-transcripts",
@@ -21499,6 +21518,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Democrats Have Power Again. How Far Will They Go?"
+ },
+ "ytv:PgmtaoWuALg": {
+  "first_seen": "2026-12-13T19:00:34+00:00",
+  "source": "yt-transcripts",
+  "title": "who would have thought!"
  },
  "ytv:PhYEnEyFGnI": {
   "first_seen": "2026-12-02T11:00:52+00:00",
