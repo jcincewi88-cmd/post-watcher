@@ -1207,13 +1207,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=GC_7v1MDx2g"
    },
-   "K7JbbXGRqeg": {
-    "channel": "Face the Nation",
-    "next": "2026-12-13T17:45:32+00:00",
-    "title": "Mom of U.S. soldier killed in Iran war: \"I just want them to be honest with me about what happened\"",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=K7JbbXGRqeg"
-   },
    "LPZhSupQCk8": {
     "channel": "Saturday Night Live",
     "next": "2026-12-13T18:25:21+00:00",
@@ -1228,19 +1221,19 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=O64gRNFS014"
    },
+   "Tt1IIXrM9oE": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T17:55:34+00:00",
+    "title": "this week on update",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Tt1IIXrM9oE"
+   },
    "W1lkBUAS6zQ": {
     "channel": "Saturday Night Live",
     "next": "2026-12-13T18:15:32+00:00",
     "title": "it\u2019s just him and astro",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=W1lkBUAS6zQ"
-   },
-   "YWcT46n7O_E": {
-    "channel": "Face the Nation",
-    "next": "2026-12-13T17:45:32+00:00",
-    "title": "Rep. Himes says Democrats will subpoena Marco Rubio if necessary for memo on Jensen Huang",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=YWcT46n7O_E"
    },
    "d9ZDZURQrZA": {
     "channel": "Saturday Night Live",
@@ -22871,6 +22864,11 @@
   "source": "yt-transcripts",
   "title": "Did the CIA Really Kill JFK?! \ud83d\ude33"
  },
+ "ytv:Tt1IIXrM9oE": {
+  "first_seen": "2026-12-13T17:45:34+00:00",
+  "source": "yt-transcripts",
+  "title": "this week on update"
+ },
  "ytv:Tuv6u7k0fDk": {
   "first_seen": "2026-12-10T18:05:28+00:00",
   "source": "yt-transcripts",
@@ -31755,6 +31753,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "ICE Detains Two Passengers Boarding at Seattle Airport"
+ },
+ "ytv:vTRdM97S2VM": {
+  "first_seen": "2026-12-13T17:45:34+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018I know my brother is a hero\u2019: Brother mourns man killed in mosque shooting"
  },
  "ytv:vTeVRs1xRLs": {
   "first_seen": "2026-11-24T17:10:29+00:00",
