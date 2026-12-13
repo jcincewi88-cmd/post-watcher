@@ -1188,16 +1188,16 @@
    },
    "3rvzNEnZ5mc": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T19:20:24+00:00",
+    "next": "2026-12-13T19:40:26+00:00",
     "title": "Art Across the Ages: Medieval Art Class - SNL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=3rvzNEnZ5mc"
    },
    "BjmWDAhm254": {
     "channel": "Guardian News",
-    "next": "2026-12-13T19:15:23+00:00",
+    "next": "2026-12-13T20:00:26+00:00",
     "title": "Real-life Up house lifts off in world record attempt",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=BjmWDAhm254"
    },
    "FOn9KNCphsM": {
@@ -18506,6 +18506,11 @@
   "source": "yt-transcripts",
   "title": "How Automakers Are Digging Into Used Car Sales To Compete With Carvana"
  },
+ "ytv:Gc5e6AN8bLM": {
+  "first_seen": "2026-12-13T19:20:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Emmy Award-winning actor Stephen Root on why \u201cGrand Theft Auto VI\u201d is such a global phenomenon"
+ },
  "ytv:GcCnbqUiOLI": {
   "first_seen": "2026-11-25T20:10:30+00:00",
   "source": "yt-transcripts",
@@ -28275,6 +28280,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Joe Rogan Experience #2580 - Kenneth Lacovara"
+ },
+ "ytv:jwe07jnFlTI": {
+  "first_seen": "2026-12-13T19:20:26+00:00",
+  "source": "yt-transcripts",
+  "title": "TOM BRADY'S BIG PLAY: Trading cards make a BILLION-DOLLAR comeback"
  },
  "ytv:jxHMOSVsPYM": {
   "first_seen": "2026-12-02T19:15:34+00:00",
