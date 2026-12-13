@@ -1181,9 +1181,9 @@
    },
    "3rvzNEnZ5mc": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T20:20:28+00:00",
+    "next": "2026-12-13T21:40:35+00:00",
     "title": "Art Across the Ages: Medieval Art Class - SNL",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=3rvzNEnZ5mc"
    },
    "BjmWDAhm254": {
@@ -1209,9 +1209,9 @@
    },
    "IXLNkUHGe1c": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T20:15:40+00:00",
+    "next": "2026-12-13T21:40:35+00:00",
     "title": "good talk",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=IXLNkUHGe1c"
    },
    "LRLLB-e5moQ": {
@@ -1230,10 +1230,17 @@
    },
    "PgmtaoWuALg": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T20:15:40+00:00",
+    "next": "2026-12-13T21:40:35+00:00",
     "title": "who would have thought!",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=PgmtaoWuALg"
+   },
+   "TH2AOjVUJ6A": {
+    "channel": "Face the Nation",
+    "next": "2026-12-13T20:30:35+00:00",
+    "title": "Neel Kashkari says Fed is \"focused on long-term success of the U.S. economy\"",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=TH2AOjVUJ6A"
    },
    "Tt1IIXrM9oE": {
     "channel": "Saturday Night Live",
@@ -22826,6 +22833,11 @@
   "first_seen": "2026-12-01T18:15:33+00:00",
   "source": "yt-transcripts",
   "title": "Trump on Jensen Huang return: \"I did the exact right thing\""
+ },
+ "ytv:TH2AOjVUJ6A": {
+  "first_seen": "2026-12-13T20:20:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Neel Kashkari says Fed is \"focused on long-term success of the U.S. economy\""
  },
  "ytv:TKunvvjs3sg": {
   "first_seen": "2026-12-13T17:35:32+00:00",
