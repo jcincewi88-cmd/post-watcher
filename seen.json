@@ -1165,6 +1165,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=-UPy9XS5qQA"
    },
+   "2icGFnmWx5I": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T04:50:24+00:00",
+    "title": "Saturday Night Live Monologue Live Stream",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=2icGFnmWx5I"
+   },
    "3MiBm4l6EUg": {
     "channel": "The New York Times",
     "next": "2026-12-13T07:55:38+00:00",
@@ -14146,6 +14153,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare | Lex Fridman Podcast #504"
+ },
+ "ytv:2icGFnmWx5I": {
+  "first_seen": "2026-12-13T04:40:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Saturday Night Live Monologue Live Stream"
  },
  "ytv:2kx3VIWnzEY": {
   "first_seen": "2026-12-08T20:45:26+00:00",
