@@ -1160,9 +1160,9 @@
   "yt_pending": {
    "-BQg-OyYl5g": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T18:05:41+00:00",
+    "next": "2026-12-13T19:30:27+00:00",
     "title": "they will do their best",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=-BQg-OyYl5g"
    },
    "0j4PX5F2r9Y": {
@@ -1200,6 +1200,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Bn3p-V54yjw"
    },
+   "FOn9KNCphsM": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T18:20:27+00:00",
+    "title": "it\u2019s grandpa!",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=FOn9KNCphsM"
+   },
    "GC_7v1MDx2g": {
     "channel": "Saturday Night Live",
     "next": "2026-12-13T18:25:21+00:00",
@@ -1235,6 +1242,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=W1lkBUAS6zQ"
    },
+   "YqGGBdtoGN0": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T18:20:27+00:00",
+    "title": "Grandpa - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=YqGGBdtoGN0"
+   },
    "d9ZDZURQrZA": {
     "channel": "Saturday Night Live",
     "next": "2026-12-13T18:25:21+00:00",
@@ -1251,9 +1265,9 @@
    },
    "kQInPYT8Od0": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-13T18:10:27+00:00",
+    "next": "2026-12-13T19:30:27+00:00",
     "title": "LIVE Providence Baptist Church on RSBN- Sunday Morning Worship 12/13/26",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=kQInPYT8Od0"
    },
    "lsUFmNcmhiE": {
@@ -18029,6 +18043,11 @@
   "source": "yt-transcripts",
   "title": "US Republican lawmaker accuses Nvidia CEO Jensen Huang of 'wilful blindness'"
  },
+ "ytv:FOn9KNCphsM": {
+  "first_seen": "2026-12-13T18:10:27+00:00",
+  "source": "yt-transcripts",
+  "title": "it\u2019s grandpa!"
+ },
  "ytv:FPAyxvzdMk0": {
   "first_seen": "2026-12-09T01:20:48+00:00",
   "source": "yt-transcripts",
@@ -24423,6 +24442,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Ukraine Strikes Russian Ships Near Libya"
+ },
+ "ytv:YqGGBdtoGN0": {
+  "first_seen": "2026-12-13T18:10:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Grandpa - SNL"
  },
  "ytv:YqTABz83qSs": {
   "first_seen": "2026-11-25T05:20:28+00:00",
