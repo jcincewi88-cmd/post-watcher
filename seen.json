@@ -1237,9 +1237,9 @@
    },
    "Tt1IIXrM9oE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T18:20:36+00:00",
+    "next": "2026-12-13T19:05:19+00:00",
     "title": "this week on update",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=Tt1IIXrM9oE"
    },
    "W1lkBUAS6zQ": {
@@ -1283,6 +1283,13 @@
     "title": "4D changes everything",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=lsUFmNcmhiE"
+   },
+   "oH5diwtSnow": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T18:35:19+00:00",
+    "title": "photoshoot bts \ud83d\udcf8 slayyyter!",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=oH5diwtSnow"
    },
    "uMWKW8HQFYI": {
     "channel": "Saturday Night Live",
@@ -29674,6 +29681,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "The Real-Life Version of Skynet \ud83d\ude33"
+ },
+ "ytv:oH5diwtSnow": {
+  "first_seen": "2026-12-13T18:25:19+00:00",
+  "source": "yt-transcripts",
+  "title": "photoshoot bts \ud83d\udcf8 slayyyter!"
  },
  "ytv:oHjsXH5ORJ0": {
   "first_seen": "2026-12-11T13:15:39+00:00",
