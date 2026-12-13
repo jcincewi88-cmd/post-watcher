@@ -1214,6 +1214,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=Y2aldRoWnqQ"
    },
+   "k5r3oX5Pagg": {
+    "channel": "Washington Post",
+    "next": "2026-12-13T00:30:23+00:00",
+    "title": "Real-life \u2018Up\u2019 house floats across Southern California sky",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=k5r3oX5Pagg"
+   },
    "ndTxgkF5gaQ": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-13T02:41:06+00:00",
@@ -27955,6 +27962,11 @@
   "first_seen": "2026-12-07T20:00:47+00:00",
   "source": "yt-transcripts",
   "title": "French billionaire slapped as he arrives for corruption trial"
+ },
+ "ytv:k5r3oX5Pagg": {
+  "first_seen": "2026-12-13T00:20:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Real-life \u2018Up\u2019 house floats across Southern California sky"
  },
  "ytv:k7BBghwlqVc": {
   "first_seen": "2026-11-25T14:00:46+00:00",
