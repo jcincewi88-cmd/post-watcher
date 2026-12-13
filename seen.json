@@ -1207,6 +1207,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=GLk8qi8hLJc"
    },
+   "GQrtuzdYfEM": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T06:50:23+00:00",
+    "title": "Home for the Holidays ft. Slayyyter",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=GQrtuzdYfEM"
+   },
    "II97txqboTw": {
     "channel": "Saturday Night Live",
     "next": "2026-12-13T06:40:32+00:00",
@@ -1291,12 +1298,26 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=rN68AbNxdOQ"
    },
+   "ttquJJeiW3o": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T06:50:23+00:00",
+    "title": "Weekend Update: Guy Who Accidentally Saw The Odyssey in 4D - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ttquJJeiW3o"
+   },
    "wr1TcF4b0nQ": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-13T06:55:37+00:00",
     "title": "LIVE: President Trump walks onto the field for the 127th annual Army-Navy game. - 12/12/26",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=wr1TcF4b0nQ"
+   },
+   "z3I0JDg3Egg": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T06:50:23+00:00",
+    "title": "weekend update!",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=z3I0JDg3Egg"
    }
   }
  },
@@ -18320,6 +18341,11 @@
   "source": "yt-transcripts",
   "title": "Huang takes the hot seat"
  },
+ "ytv:GQrtuzdYfEM": {
+  "first_seen": "2026-12-13T06:40:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Home for the Holidays ft. Slayyyter"
+ },
  "ytv:GS_qlsBrTMc": {
   "first_seen": "2026-12-04T13:55:26+00:00",
   "source": "yt-transcripts",
@@ -31075,6 +31101,11 @@
   "source": "yt-transcripts",
   "title": "Multiple rescues carried out across Southern California after dangerous storm"
  },
+ "ytv:ttquJJeiW3o": {
+  "first_seen": "2026-12-13T06:40:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Weekend Update: Guy Who Accidentally Saw The Odyssey in 4D - SNL"
+ },
  "ytv:tuRjupT3r4M": {
   "first_seen": "2026-12-04T21:10:29+00:00",
   "source": "yt-transcripts",
@@ -32619,6 +32650,11 @@
   "first_seen": "2026-12-10T17:00:51+00:00",
   "source": "yt-transcripts",
   "title": "President Trump on AOC's Senate bid: \"I give her a lot of credit.\""
+ },
+ "ytv:z3I0JDg3Egg": {
+  "first_seen": "2026-12-13T06:40:23+00:00",
+  "source": "yt-transcripts",
+  "title": "weekend update!"
  },
  "ytv:z3mF9fsXKnE": {
   "first_seen": "2026-11-26T11:25:28+00:00",
