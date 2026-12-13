@@ -1195,9 +1195,9 @@
    },
    "DDBj5pQR-lA": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T06:40:32+00:00",
+    "next": "2026-12-13T07:05:23+00:00",
     "title": "Weekend Update: Trump Diverts Public Funds for D.C. Projects, Netanyahu Replaced by Eisenkot - SNL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=DDBj5pQR-lA"
    },
    "GLk8qi8hLJc": {
@@ -1216,23 +1216,23 @@
    },
    "II97txqboTw": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T06:40:32+00:00",
+    "next": "2026-12-13T07:05:23+00:00",
     "title": "he\u2019s a natural",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=II97txqboTw"
    },
    "LvXhTjHbxu4": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T06:40:24+00:00",
+    "next": "2026-12-13T07:25:23+00:00",
     "title": "You Talkin' to Me? With Bob De Niro - SNL",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=LvXhTjHbxu4"
    },
    "SYDlGdpG9ss": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T06:40:32+00:00",
+    "next": "2026-12-13T07:05:23+00:00",
     "title": "well, that\u2019s the show!",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=SYDlGdpG9ss"
    },
    "SbeNfCd5jM8": {
@@ -1293,10 +1293,17 @@
    },
    "rN68AbNxdOQ": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T06:40:32+00:00",
+    "next": "2026-12-13T07:05:23+00:00",
     "title": "Slayyyter: brand new chanel$ (Live) - SNL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=rN68AbNxdOQ"
+   },
+   "s6jkfduyaDo": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T06:55:23+00:00",
+    "title": "Home for the Holidays ft. Slayyyter - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=s6jkfduyaDo"
    },
    "ttquJJeiW3o": {
     "channel": "Saturday Night Live",
@@ -30655,6 +30662,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Not what you would think"
+ },
+ "ytv:s6jkfduyaDo": {
+  "first_seen": "2026-12-13T06:45:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Home for the Holidays ft. Slayyyter - SNL"
  },
  "ytv:s7d2d8FhevU": {
   "first_seen": "2026-11-23T22:30:30+00:00",
