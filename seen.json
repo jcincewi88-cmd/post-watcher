@@ -1174,16 +1174,16 @@
    },
    "BONQRggJaXY": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T01:35:22+00:00",
+    "next": "2026-12-13T06:55:37+00:00",
     "title": "he\u2019s not impressed",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=BONQRggJaXY"
    },
    "GLk8qi8hLJc": {
     "channel": "Washington Post",
-    "next": "2026-12-13T01:35:22+00:00",
+    "next": "2026-12-13T06:55:37+00:00",
     "title": "He wanted the first thing he heard with his cochlear implant to be",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=GLk8qi8hLJc"
    },
    "NMHzu1XNeY4": {
@@ -1192,13 +1192,6 @@
     "title": "Powerful blast at Serbian explosives factory causes fatalities, injures hundreds",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=NMHzu1XNeY4"
-   },
-   "U8hk-it4_l4": {
-    "channel": "Guardian News",
-    "next": "2026-12-13T01:35:24+00:00",
-    "title": "'We lost everything': Survivors recount Serbia explosives plant blast",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=U8hk-it4_l4"
    },
    "Y2aldRoWnqQ": {
     "channel": "Right Side Broadcasting Network",
@@ -1213,13 +1206,6 @@
     "title": "Hegseth & America\u2019s top military leaders salute during the National Anthem at 127th Army-Navy Game",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=ndTxgkF5gaQ"
-   },
-   "nwttK3heLJs": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-13T01:35:33+00:00",
-    "title": "WATCH: VP Vance remarks at G20 summit in Florida",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=nwttK3heLJs"
    },
    "oFndleZDkOs": {
     "channel": "Saturday Night Live",
@@ -1244,9 +1230,9 @@
    },
    "wr1TcF4b0nQ": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-13T01:35:22+00:00",
+    "next": "2026-12-13T06:55:37+00:00",
     "title": "LIVE: President Trump walks onto the field for the 127th annual Army-Navy game. - 12/12/26",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=wr1TcF4b0nQ"
    }
   }
