@@ -1193,6 +1193,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=GLk8qi8hLJc"
    },
+   "SbeNfCd5jM8": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T05:40:33+00:00",
+    "title": "White House Holiday Party Cold Open - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=SbeNfCd5jM8"
+   },
    "Vf1Gn5X-wYQ": {
     "channel": "C-SPAN",
     "next": "2026-12-13T06:10:35+00:00",
@@ -1206,6 +1213,13 @@
     "title": "President Trump salutes to the National Anthem for the 127th annual Army-Navy game",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Y2aldRoWnqQ"
+   },
+   "mUylTwNTcC4": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T05:40:33+00:00",
+    "title": "hegseth and patel are fired up",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=mUylTwNTcC4"
    },
    "ndTxgkF5gaQ": {
     "channel": "Right Side Broadcasting Network",
@@ -22281,6 +22295,11 @@
   "source": "yt-transcripts",
   "title": "Solana\u2019s Institutional Takeover: Why Japan Matters"
  },
+ "ytv:SbeNfCd5jM8": {
+  "first_seen": "2026-12-13T05:30:33+00:00",
+  "source": "yt-transcripts",
+  "title": "White House Holiday Party Cold Open - SNL"
+ },
  "ytv:ScdgSkazFwM": {
   "first_seen": "2026-12-08T16:45:30+00:00",
   "source": "yt-transcripts",
@@ -28810,6 +28829,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "NEW Ancient Site Found in North America."
+ },
+ "ytv:mUylTwNTcC4": {
+  "first_seen": "2026-12-13T05:30:33+00:00",
+  "source": "yt-transcripts",
+  "title": "hegseth and patel are fired up"
  },
  "ytv:mXEjCWVXMvc": {
   "first_seen": "2026-11-30T17:45:39+00:00",
