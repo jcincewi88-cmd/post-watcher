@@ -1223,9 +1223,9 @@
    },
    "Tt1IIXrM9oE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T17:55:34+00:00",
+    "next": "2026-12-13T18:20:36+00:00",
     "title": "this week on update",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Tt1IIXrM9oE"
    },
    "W1lkBUAS6zQ": {
@@ -29138,6 +29138,11 @@
   "first_seen": "2026-11-26T12:35:20+00:00",
   "source": "yt-transcripts",
   "title": "Fuel tanker erupts, causing deadly fire in Cairo"
+ },
+ "ytv:mkiRVZmZHRU": {
+  "first_seen": "2026-12-13T18:00:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Dan Crenshaw says \"I like this administration's foreign policy\""
  },
  "ytv:ml1hyhqBEJE": {
   "first_seen": "2026-11-23T22:30:30+00:00",
