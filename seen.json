@@ -1200,11 +1200,18 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=GLk8qi8hLJc"
    },
+   "LvXhTjHbxu4": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T06:20:23+00:00",
+    "title": "You Talkin' to Me? With Bob De Niro - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=LvXhTjHbxu4"
+   },
    "SbeNfCd5jM8": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T06:05:24+00:00",
+    "next": "2026-12-13T06:50:23+00:00",
     "title": "White House Holiday Party Cold Open - SNL",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=SbeNfCd5jM8"
    },
    "Vf1Gn5X-wYQ": {
@@ -1223,9 +1230,9 @@
    },
    "mUylTwNTcC4": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T06:05:24+00:00",
+    "next": "2026-12-13T06:50:23+00:00",
     "title": "hegseth and patel are fired up",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=mUylTwNTcC4"
    },
    "ndTxgkF5gaQ": {
@@ -20149,6 +20156,11 @@
   "first_seen": "2026-12-03T21:20:47+00:00",
   "source": "yt-transcripts",
   "title": "CA earthquakes: 4.0 & 2.5 quakes strike"
+ },
+ "ytv:LvXhTjHbxu4": {
+  "first_seen": "2026-12-13T06:10:23+00:00",
+  "source": "yt-transcripts",
+  "title": "You Talkin' to Me? With Bob De Niro - SNL"
  },
  "ytv:LvakBWHH5Wc": {
   "first_seen": "2026-12-04T17:40:23+00:00",
