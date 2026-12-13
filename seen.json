@@ -1179,13 +1179,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=BONQRggJaXY"
    },
-   "DEG1MPNhzpQ": {
-    "channel": "Fox Business",
-    "next": "2026-12-13T01:20:38+00:00",
-    "title": "\u2018I LIKE THE CRITICISM\u2019: Reality star fires back at angry fans over SHOCKING Netflix exit",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=DEG1MPNhzpQ"
-   },
    "GLk8qi8hLJc": {
     "channel": "Washington Post",
     "next": "2026-12-13T01:35:22+00:00",
@@ -1220,6 +1213,13 @@
     "title": "Hegseth & America\u2019s top military leaders salute during the National Anthem at 127th Army-Navy Game",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=ndTxgkF5gaQ"
+   },
+   "nwttK3heLJs": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-13T01:35:33+00:00",
+    "title": "WATCH: VP Vance remarks at G20 summit in Florida",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=nwttK3heLJs"
    },
    "oFndleZDkOs": {
     "channel": "Saturday Night Live",
@@ -29205,6 +29205,11 @@
   "first_seen": "2026-12-03T20:15:23+00:00",
   "source": "yt-transcripts",
   "title": "Senator Kennedy presses Jensen Huang on his security measures and Alice Huang."
+ },
+ "ytv:nwttK3heLJs": {
+  "first_seen": "2026-12-13T01:25:33+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH: VP Vance remarks at G20 summit in Florida"
  },
  "ytv:nzZkbfKBz8k": {
   "first_seen": "2026-12-04T18:00:39+00:00",
