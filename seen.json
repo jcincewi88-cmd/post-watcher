@@ -1202,9 +1202,9 @@
    },
    "FOn9KNCphsM": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T18:20:27+00:00",
+    "next": "2026-12-13T18:40:29+00:00",
     "title": "it\u2019s grandpa!",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=FOn9KNCphsM"
    },
    "GC_7v1MDx2g": {
@@ -1220,6 +1220,13 @@
     "title": "CRANK - Slayyyter",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=LPZhSupQCk8"
+   },
+   "LRLLB-e5moQ": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T18:30:29+00:00",
+    "title": "robert de niro\u2019s photoshoot bts \ud83d\udcf8",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=LRLLB-e5moQ"
    },
    "O64gRNFS014": {
     "channel": "Saturday Night Live",
@@ -1237,16 +1244,16 @@
    },
    "W1lkBUAS6zQ": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T18:15:32+00:00",
+    "next": "2026-12-13T19:40:29+00:00",
     "title": "it\u2019s just him and astro",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=W1lkBUAS6zQ"
    },
    "YqGGBdtoGN0": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T18:20:27+00:00",
+    "next": "2026-12-13T18:40:29+00:00",
     "title": "Grandpa - SNL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=YqGGBdtoGN0"
    },
    "d9ZDZURQrZA": {
@@ -14263,6 +14270,11 @@
   "source": "yt-transcripts",
   "title": "How do you stop the rich from moving abroad to avoid tax?"
  },
+ "ytv:2qGU1N9aXbw": {
+  "first_seen": "2026-12-13T18:20:29+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cThis Could Kill Us All\u201d"
+ },
  "ytv:2qkL5pUIVQs": {
   "first_seen": "2026-12-04T10:35:20+00:00",
   "source": "yt-transcripts",
@@ -20122,6 +20134,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "This Is Alarming"
+ },
+ "ytv:LRLLB-e5moQ": {
+  "first_seen": "2026-12-13T18:20:29+00:00",
+  "source": "yt-transcripts",
+  "title": "robert de niro\u2019s photoshoot bts \ud83d\udcf8"
  },
  "ytv:LSO2b-kaj6w": {
   "first_seen": "2026-12-13T17:15:25+00:00",
