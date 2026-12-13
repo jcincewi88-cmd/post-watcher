@@ -1340,6 +1340,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=uMWKW8HQFYI"
    },
+   "yYfwY4LOjbw": {
+    "channel": "Guardian News",
+    "next": "2026-12-13T12:05:21+00:00",
+    "title": "Escaped tiger in India captured after large-scale search",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=yYfwY4LOjbw"
+   },
    "z3I0JDg3Egg": {
     "channel": "Saturday Night Live",
     "next": "2026-12-13T11:55:25+00:00",
@@ -32608,6 +32615,11 @@
   "first_seen": "2026-12-09T01:10:30+00:00",
   "source": "yt-transcripts",
   "title": "UFC Champion Chased Down the Man Who Hurt His Son \ud83d\ude33"
+ },
+ "ytv:yYfwY4LOjbw": {
+  "first_seen": "2026-12-13T11:55:21+00:00",
+  "source": "yt-transcripts",
+  "title": "Escaped tiger in India captured after large-scale search"
  },
  "ytv:yZ6h1CTY7V0": {
   "first_seen": "2026-12-03T01:50:33+00:00",
