@@ -1286,9 +1286,9 @@
    },
    "h2xncDgrbBY": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-13T17:20:26+00:00",
+    "next": "2026-12-13T18:40:27+00:00",
     "title": "The Dopest Guys in School - SNL",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=h2xncDgrbBY"
    },
    "kQInPYT8Od0": {
@@ -29366,6 +29366,11 @@
   "first_seen": "2026-12-09T03:55:26+00:00",
   "source": "yt-transcripts",
   "title": "Trump says 'outstanding' White House aide Steven Cheung will be missed"
+ },
+ "ytv:nQvsCB1MHO8": {
+  "first_seen": "2026-12-13T17:20:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Robot Mimicks iShowSpeed's Actions"
  },
  "ytv:nRx_7k0tmjs": {
   "first_seen": "2026-12-04T02:20:33+00:00",
