@@ -1172,6 +1172,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=0j4PX5F2r9Y"
    },
+   "2q7D7YIXX2s": {
+    "channel": "Tucker Carlson",
+    "next": "2026-12-13T21:20:26+00:00",
+    "title": "\u201cHe Seems Deranged\"",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=2q7D7YIXX2s"
+   },
    "3_src7v3Oj4": {
     "channel": "Saturday Night Live",
     "next": "2026-12-13T22:50:24+00:00",
@@ -14281,6 +14288,11 @@
   "first_seen": "2026-12-10T17:50:42+00:00",
   "source": "yt-transcripts",
   "title": "How do you stop the rich from moving abroad to avoid tax?"
+ },
+ "ytv:2q7D7YIXX2s": {
+  "first_seen": "2026-12-13T21:10:26+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cHe Seems Deranged\""
  },
  "ytv:2qGU1N9aXbw": {
   "first_seen": "2026-12-13T18:20:29+00:00",
