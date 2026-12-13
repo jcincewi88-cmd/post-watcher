@@ -1270,13 +1270,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=SbeNfCd5jM8"
    },
-   "Vf1Gn5X-wYQ": {
-    "channel": "C-SPAN",
-    "next": "2026-12-13T14:20:34+00:00",
-    "title": "\"Russia's a member of the G20, Zelensky's not. Okay?\"",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=Vf1Gn5X-wYQ"
-   },
    "aVx3xgrbCyQ": {
     "channel": "Saturday Night Live",
     "next": "2026-12-13T17:00:34+00:00",
@@ -16505,6 +16498,11 @@
   "first_seen": "2026-11-25T19:05:28+00:00",
   "source": "yt-transcripts",
   "title": "thanksgiving in california"
+ },
+ "ytv:AHcRfw9wqdM": {
+  "first_seen": "2026-12-13T14:25:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Americans love to spend money, even when they don\u2019t have it"
  },
  "ytv:AKPhVPCIKw4": {
   "first_seen": "2026-12-12T20:15:24+00:00",
