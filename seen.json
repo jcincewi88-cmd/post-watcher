@@ -1179,6 +1179,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=BONQRggJaXY"
    },
+   "DEG1MPNhzpQ": {
+    "channel": "Fox Business",
+    "next": "2026-12-13T01:20:38+00:00",
+    "title": "\u2018I LIKE THE CRITICISM\u2019: Reality star fires back at angry fans over SHOCKING Netflix exit",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=DEG1MPNhzpQ"
+   },
    "GLk8qi8hLJc": {
     "channel": "Washington Post",
     "next": "2026-12-13T01:35:22+00:00",
@@ -1230,9 +1237,9 @@
    },
    "uaBmpVEVZOg": {
     "channel": "Fox Business",
-    "next": "2026-12-13T01:05:37+00:00",
+    "next": "2026-12-13T06:30:38+00:00",
     "title": "WATCH LIVE: President Trump attends the 127th Army-Navy football game",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=uaBmpVEVZOg"
    },
    "wr1TcF4b0nQ": {
@@ -16204,6 +16211,11 @@
   "source": "yt-transcripts",
   "title": "Neuroscientist Who Studies Luck: Unlucky People Walk Right Past Free Money! | Dr Tina Seelig"
  },
+ "ytv:9XTWqNsA3Tc": {
+  "first_seen": "2026-12-13T01:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "'WE'RE ALL FACING BANKRUPTCY': Homeowners reveal DEVASTATING HOA fee hikes"
+ },
  "ytv:9_JHJjugXLU": {
   "first_seen": "2026-12-06T06:00:45+00:00",
   "source": "yt-transcripts",
@@ -17243,6 +17255,11 @@
   "first_seen": "2026-11-30T23:50:39+00:00",
   "source": "yt-transcripts",
   "title": "Careful, you might be racist!"
+ },
+ "ytv:DEG1MPNhzpQ": {
+  "first_seen": "2026-12-13T01:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018I LIKE THE CRITICISM\u2019: Reality star fires back at angry fans over SHOCKING Netflix exit"
  },
  "ytv:DELu9y3kew0": {
   "first_seen": "2026-12-09T19:45:35+00:00",
@@ -23559,6 +23576,11 @@
   "source": "yt-transcripts",
   "title": "USAID Docs Allege Campaign To SILENCE Conservatives | Timcast IRL"
  },
+ "ytv:X5Lvv7q1C1U": {
+  "first_seen": "2026-12-13T01:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "After Words: How the Telephone Reshaped Culture, Business, and Government"
+ },
  "ytv:X7HaegPAusg": {
   "first_seen": "2026-11-24T17:35:23+00:00",
   "source": "yt-transcripts",
@@ -28258,6 +28280,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "\ud83d\udea8 Nvidia reinstates Jensen Huang as CEO, President, and Board Director."
+ },
+ "ytv:ksWzFrE53Hw": {
+  "first_seen": "2026-12-13T01:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Lectures in History: World War II Aircraft Carrier Warfare"
  },
  "ytv:kt7Sut_2sko": {
   "first_seen": "2026-12-02T20:10:25+00:00",
