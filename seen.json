@@ -1263,6 +1263,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=SYDlGdpG9ss"
    },
+   "W1lkBUAS6zQ": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-13T17:15:21+00:00",
+    "title": "it\u2019s just him and astro",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=W1lkBUAS6zQ"
+   },
    "d9ZDZURQrZA": {
     "channel": "Saturday Night Live",
     "next": "2026-12-13T18:25:21+00:00",
@@ -23529,6 +23536,11 @@
   "first_seen": "2026-12-02T23:20:33+00:00",
   "source": "yt-transcripts",
   "title": "Her company ran an experiment on Instacart pricing. Here's what it exposed."
+ },
+ "ytv:W1lkBUAS6zQ": {
+  "first_seen": "2026-12-13T17:05:21+00:00",
+  "source": "yt-transcripts",
+  "title": "it\u2019s just him and astro"
  },
  "ytv:W34bhqqcTXQ": {
   "first_seen": "2026-11-23T22:30:30+00:00",
