@@ -1291,6 +1291,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=h2xncDgrbBY"
    },
+   "kQInPYT8Od0": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-13T17:05:27+00:00",
+    "title": "LIVE Providence Baptist Church on RSBN- Sunday Morning Worship 12/13/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=kQInPYT8Od0"
+   },
    "rN68AbNxdOQ": {
     "channel": "Saturday Night Live",
     "next": "2026-12-13T17:20:40+00:00",
@@ -28404,6 +28411,11 @@
   "first_seen": "2026-11-24T00:10:24+00:00",
   "source": "yt-transcripts",
   "title": "Gen. Keane: Trump is going to finish this once and for all #shorts"
+ },
+ "ytv:kQInPYT8Od0": {
+  "first_seen": "2026-12-13T16:55:27+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE Providence Baptist Church on RSBN- Sunday Morning Worship 12/13/26"
  },
  "ytv:kR-nMDofSVU": {
   "first_seen": "2026-12-02T02:50:28+00:00",
