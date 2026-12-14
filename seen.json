@@ -1167,9 +1167,9 @@
    },
    "0V3mRzs3b-k": {
     "channel": "Guardian News",
-    "next": "2026-12-14T17:35:31+00:00",
+    "next": "2026-12-14T18:20:33+00:00",
     "title": "China earthquake kills scores as rescuers race to find survivors in sub-zero temperatures",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=0V3mRzs3b-k"
    },
    "8Dexbi2GtdM": {
@@ -1178,6 +1178,13 @@
     "title": "President Trump Participates in a G20 Welcome Ceremony and Family Photo, Dec. 14, 2026",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=8Dexbi2GtdM"
+   },
+   "9c37PQCPkwQ": {
+    "channel": "Face the Nation",
+    "next": "2026-12-14T17:50:33+00:00",
+    "title": "H. R. McMaster on G20 as world leaders navigate Trump's growing friendship with Russia's Putin",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=9c37PQCPkwQ"
    },
    "ANDGBjCjzuA": {
     "channel": "Yahoo Finance",
@@ -16520,6 +16527,11 @@
   "source": "yt-transcripts",
   "title": "Hugging Face CEO says OpenAI agent hack makes him \"optimistic\""
  },
+ "ytv:9c37PQCPkwQ": {
+  "first_seen": "2026-12-14T17:40:33+00:00",
+  "source": "yt-transcripts",
+  "title": "H. R. McMaster on G20 as world leaders navigate Trump's growing friendship with Russia's Putin"
+ },
  "ytv:9d3utlOyYPU": {
   "first_seen": "2026-12-07T18:25:25+00:00",
   "source": "yt-transcripts",
@@ -29180,6 +29192,11 @@
   "source": "yt-transcripts",
   "title": "You Shouldn't Do Everything Your Ancestors Did | Dr. Daniel Lieberman"
  },
+ "ytv:kvQtMQAN6Ss": {
+  "first_seen": "2026-12-14T17:40:33+00:00",
+  "source": "yt-transcripts",
+  "title": "US Begs Ships To Transit Hormuz As Tankers EXPLODE"
+ },
  "ytv:kwFO6zGoDZI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -29639,6 +29656,11 @@
   "first_seen": "2026-12-06T04:25:20+00:00",
   "source": "yt-transcripts",
   "title": "Fort Hood Shooter Is Executed by Firing Squad"
+ },
+ "ytv:mSmmOuVvfNA": {
+  "first_seen": "2026-12-14T17:40:33+00:00",
+  "source": "yt-transcripts",
+  "title": "THURSDAY -- Commerce Secretary Howard Lutnick Testifies"
  },
  "ytv:mSop_NV22YM": {
   "first_seen": "2026-11-24T01:35:19+00:00",
