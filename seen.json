@@ -1165,13 +1165,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=0OGVmY1-6CE"
    },
-   "0b36dtEqjfs": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-14T15:30:26+00:00",
-    "title": "World Leaders Begin Arriving in Doral, Florida, for the G20 Summit - 12/14/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=0b36dtEqjfs"
-   },
    "ANDGBjCjzuA": {
     "channel": "Yahoo Finance",
     "next": "2026-12-14T16:30:40+00:00",
@@ -33458,6 +33451,11 @@
   "first_seen": "2026-12-04T14:10:42+00:00",
   "source": "yt-transcripts",
   "title": "Bitcoin PLUNGES After NSA's AI Warning, Lowest Price Since 2024"
+ },
+ "ytv:zUEIwMBmdJM": {
+  "first_seen": "2026-12-14T15:30:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Dr. Ben Carson Shares Powerful Stories & Faith-Based Reflections at Museum of the Bible - 12/14/26"
  },
  "ytv:zWN7v2N0Em4": {
   "first_seen": "2026-11-30T19:00:33+00:00",
