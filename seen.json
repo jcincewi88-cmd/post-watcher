@@ -1165,6 +1165,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=0OGVmY1-6CE"
    },
+   "8Dexbi2GtdM": {
+    "channel": "The White House",
+    "next": "2026-12-14T16:55:42+00:00",
+    "title": "President Trump Participates in a G20 Welcome Ceremony and Family Photo, Dec. 14, 2026",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=8Dexbi2GtdM"
+   },
    "ANDGBjCjzuA": {
     "channel": "Yahoo Finance",
     "next": "2026-12-14T21:55:32+00:00",
@@ -1179,12 +1186,26 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=BBqtdu4nmqI"
    },
+   "BYAaM7vfT2I": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-14T16:55:42+00:00",
+    "title": "FULL SPEECH: President Trump Delivers Opening Remarks at the G20 Plenary Session - 12/14/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=BYAaM7vfT2I"
+   },
    "FAer-D6IGDE": {
     "channel": "Guardian News",
-    "next": "2026-12-14T16:45:34+00:00",
+    "next": "2026-12-14T19:25:42+00:00",
     "title": "Ruins of Serbian explosives factory still smouldering days after fatal blast",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=FAer-D6IGDE"
+   },
+   "GsP9nYjqpxQ": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-14T16:55:42+00:00",
+    "title": "Bitcoin Live: Tuesday's Plan | VirtualBacon 9:00 AM ET",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=GsP9nYjqpxQ"
    },
    "JF8NedHo618": {
     "channel": "Right Side Broadcasting Network",
@@ -1192,6 +1213,13 @@
     "title": "LIVE: President Trump Holds Multiple Bilateral Meetings at G20 Summit - 12/14/26",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=JF8NedHo618"
+   },
+   "Jq341YCe-p4": {
+    "channel": "VICE News",
+    "next": "2026-12-14T16:55:42+00:00",
+    "title": "Labeled a 'Foreign Agent' in Russia for Reporting the Truth",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Jq341YCe-p4"
    },
    "OkeiINyoy4c": {
     "channel": "Guardian News",
@@ -1228,12 +1256,40 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=mOrdP-YIx5o"
    },
+   "oT_80gmgtis": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-14T16:55:42+00:00",
+    "title": "President Xi Outlines Three Key Proposals for Global Economic Growth & Peace - 12/14/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=oT_80gmgtis"
+   },
+   "rHjtjtXOd1c": {
+    "channel": "Guardian News",
+    "next": "2026-12-14T16:55:42+00:00",
+    "title": "Trump host global leaders at G20 summit - watch live",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=rHjtjtXOd1c"
+   },
    "sJvqs_ArrmI": {
     "channel": "The White House",
     "next": "2026-12-14T17:30:30+00:00",
     "title": "Army-Navy Game 2026",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=sJvqs_ArrmI"
+   },
+   "y58EBKb8iuY": {
+    "channel": "Guardian News",
+    "next": "2026-12-14T16:55:42+00:00",
+    "title": "Rescuers race to find survivors after 5.4 magnitude earthquake in China",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=y58EBKb8iuY"
+   },
+   "zKr1_7_rkk4": {
+    "channel": "Guardian News",
+    "next": "2026-12-14T16:55:42+00:00",
+    "title": "Australians mark the one year anniversary of Bondi Beach shooting - watch live",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=zKr1_7_rkk4"
    }
   }
  },
@@ -15987,6 +16043,11 @@
   "source": "yt-transcripts",
   "title": "GETTING THE DEAL DONE\u2019: Benny Johnson defends Trump\u2019s bipartisan approach #trump #shorts #politics"
  },
+ "ytv:8Dexbi2GtdM": {
+  "first_seen": "2026-12-14T16:45:42+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Participates in a G20 Welcome Ceremony and Family Photo, Dec. 14, 2026"
+ },
  "ytv:8G0FY_0XAqM": {
   "first_seen": "2026-12-03T18:05:24+00:00",
   "source": "yt-transcripts",
@@ -16951,6 +17012,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "How the Iran war accidentally boosted clean energy | The Gray Area"
+ },
+ "ytv:BYAaM7vfT2I": {
+  "first_seen": "2026-12-14T16:45:42+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL SPEECH: President Trump Delivers Opening Remarks at the G20 Plenary Session - 12/14/26"
  },
  "ytv:BYbX-WASWo4": {
   "first_seen": "2026-12-02T21:35:31+00:00",
@@ -18727,6 +18793,11 @@
   "source": "yt-transcripts",
   "title": "Kevin Warsh: \u201cMy first look isn\u2019t to what\u2019s happening in the stock market.\u201d"
  },
+ "ytv:GsP9nYjqpxQ": {
+  "first_seen": "2026-12-14T16:45:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin Live: Tuesday's Plan | VirtualBacon 9:00 AM ET"
+ },
  "ytv:Gta2f-eD6mc": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -19731,6 +19802,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "We went searching for the next Dem president | America, Actually"
+ },
+ "ytv:Jq341YCe-p4": {
+  "first_seen": "2026-12-14T16:45:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Labeled a 'Foreign Agent' in Russia for Reporting the Truth"
  },
  "ytv:JrMgCVMIIq8": {
   "first_seen": "2026-12-04T03:10:30+00:00",
@@ -30107,6 +30183,11 @@
   "source": "yt-transcripts",
   "title": "Wait\u2026 the Whole Village?! \ud83d\ude33"
  },
+ "ytv:oT_80gmgtis": {
+  "first_seen": "2026-12-14T16:45:42+00:00",
+  "source": "yt-transcripts",
+  "title": "President Xi Outlines Three Key Proposals for Global Economic Growth & Peace - 12/14/26"
+ },
  "ytv:oTsmlmyiyc8": {
   "first_seen": "2026-11-28T21:05:29+00:00",
   "source": "yt-transcripts",
@@ -31046,6 +31127,11 @@
   "first_seen": "2026-12-01T16:35:39+00:00",
   "source": "yt-transcripts",
   "title": "Tom Cruise Gets Heated Over Scientology Question"
+ },
+ "ytv:rHjtjtXOd1c": {
+  "first_seen": "2026-12-14T16:45:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump host global leaders at G20 summit - watch live"
  },
  "ytv:rIZZE6rSqVU": {
   "first_seen": "2026-12-04T20:05:23+00:00",
@@ -33052,6 +33138,11 @@
   "source": "yt-transcripts",
   "title": "Nvidia Stock Faces New Test as Washington Scrutiny Deepens"
  },
+ "ytv:y58EBKb8iuY": {
+  "first_seen": "2026-12-14T16:45:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Rescuers race to find survivors after 5.4 magnitude earthquake in China"
+ },
  "ytv:y5hnTCW2JRw": {
   "first_seen": "2026-12-03T13:40:38+00:00",
   "source": "yt-transcripts",
@@ -33471,6 +33562,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Explaining the GLP-1 racial gap"
+ },
+ "ytv:zKr1_7_rkk4": {
+  "first_seen": "2026-12-14T16:45:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Australians mark the one year anniversary of Bondi Beach shooting - watch live"
  },
  "ytv:zLWR_XYhvFM": {
   "first_seen": "2026-12-01T02:10:25+00:00",
