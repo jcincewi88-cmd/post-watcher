@@ -1158,6 +1158,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "0MZWhEmu4nA": {
+    "channel": "Paul Barron Network",
+    "next": "2026-12-14T20:25:50+00:00",
+    "title": "$625 Billion TradFi Collapse!?\ud83d\udea8Solana Quantum Proof INTERVIEW",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=0MZWhEmu4nA"
+   },
    "0OGVmY1-6CE": {
     "channel": "Guardian News",
     "next": "2026-12-14T23:40:31+00:00",
@@ -1181,9 +1188,9 @@
    },
    "ADT32rmEWe0": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-14T20:15:31+00:00",
+    "next": "2026-12-14T21:35:50+00:00",
     "title": "Nigeria's President & Norway's Prime Minister Deliver Remarks at Doral G20 Summit - 12/14/26",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=ADT32rmEWe0"
    },
    "ANDGBjCjzuA": {
@@ -1220,6 +1227,13 @@
     "title": "Bitcoin Live: Tuesday's Plan | VirtualBacon 9:00 AM ET",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=GsP9nYjqpxQ"
+   },
+   "I2ftld_3cak": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-14T20:25:50+00:00",
+    "title": "Jimmie Johnson says he\u2019s not really good at quitting, as he enters his 3rd retirement.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=I2ftld_3cak"
    },
    "JF8NedHo618": {
     "channel": "Right Side Broadcasting Network",
@@ -1286,9 +1300,9 @@
    },
    "l0Tj6Z8OgdY": {
     "channel": "Piers Morgan Uncensored",
-    "next": "2026-12-14T20:15:26+00:00",
+    "next": "2026-12-14T20:35:50+00:00",
     "title": "\u2018Sick, DELUSIONAL Loner\u2019 Piers Morgan Responds to Milwaukee Mosque Terrorist Attack \u2018Dedication\u2019",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=l0Tj6Z8OgdY"
    },
    "mOrdP-YIx5o": {
@@ -13574,6 +13588,11 @@
   "source": "yt-transcripts",
   "title": "Trump\u2019s Desperate to Put His Name on Kennedy Center, New Trump Tower in Vietnam & RFK's Measles Mess"
  },
+ "ytv:0MZWhEmu4nA": {
+  "first_seen": "2026-12-14T20:15:50+00:00",
+  "source": "yt-transcripts",
+  "title": "$625 Billion TradFi Collapse!?\ud83d\udea8Solana Quantum Proof INTERVIEW"
+ },
  "ytv:0NDJTW67P6Y": {
   "first_seen": "2026-12-01T19:10:30+00:00",
   "source": "yt-transcripts",
@@ -19423,6 +19442,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Michael Saylor: My Massive Prediction for Anthropic IPO & Bitcoin"
+ },
+ "ytv:I2ftld_3cak": {
+  "first_seen": "2026-12-14T20:15:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Jimmie Johnson says he\u2019s not really good at quitting, as he enters his 3rd retirement."
  },
  "ytv:I2qz963uPL4": {
   "first_seen": "2026-12-09T14:15:30+00:00",
