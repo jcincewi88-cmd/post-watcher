@@ -1237,9 +1237,9 @@
    },
    "ORkAxtrEmT0": {
     "channel": "PBD Podcast",
-    "next": "2026-12-14T01:00:24+00:00",
+    "next": "2026-12-14T01:21:14+00:00",
     "title": "Milwaukee Mosque Attack, 401(k) Blackout & Miami G20 | PBD Podcast #906",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=ORkAxtrEmT0"
    },
    "PgmtaoWuALg": {
@@ -15588,6 +15588,11 @@
   "first_seen": "2026-12-01T20:15:32+00:00",
   "source": "yt-transcripts",
   "title": "Area 51 Raid: What They Don't Want You to Know."
+ },
+ "ytv:6zvm-CGmtHs": {
+  "first_seen": "2026-12-14T01:01:14+00:00",
+  "source": "yt-transcripts",
+  "title": "Q&A Podcast: Victor Davis Hanson, \"The Counterrevolution\""
  },
  "ytv:7-Yv0L2vpz8": {
   "first_seen": "2026-12-01T23:30:40+00:00",
