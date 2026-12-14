@@ -1223,9 +1223,9 @@
    },
    "sJvqs_ArrmI": {
     "channel": "The White House",
-    "next": "2026-12-14T15:00:43+00:00",
+    "next": "2026-12-14T15:25:23+00:00",
     "title": "Army-Navy Game 2026",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=sJvqs_ArrmI"
    },
    "umRXwDOtw-s": {
@@ -13541,6 +13541,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Bitcoin Is the Hedge Against a U.S. Default Nobody Sees Coming"
+ },
+ "ytv:0e2Z00mJO-0": {
+  "first_seen": "2026-12-14T15:05:23+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Speaks to Reporters After Arriving in Palm Beach, FL - 12/12/26"
  },
  "ytv:0ecnMMxA8kM": {
   "first_seen": "2026-12-11T20:10:22+00:00",
