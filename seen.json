@@ -1195,9 +1195,9 @@
    },
    "BBqtdu4nmqI": {
     "channel": "The White House",
-    "next": "2026-12-14T21:45:48+00:00",
+    "next": "2026-12-15T03:10:41+00:00",
     "title": "President Trump Participates in a G20 Plenary Session",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=BBqtdu4nmqI"
    },
    "FAer-D6IGDE": {
@@ -1293,9 +1293,9 @@
    },
    "dj50NDyXhRw": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-14T21:45:30+00:00",
+    "next": "2026-12-14T22:10:41+00:00",
     "title": "LIVE: Day Two of TPUSA\u2019s AmericaFest Conference - 12/18/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=dj50NDyXhRw"
    },
    "mOrdP-YIx5o": {
@@ -1307,9 +1307,9 @@
    },
    "oqGjRTDm_RI": {
     "channel": "The New York Times",
-    "next": "2026-12-14T21:50:32+00:00",
+    "next": "2026-12-15T00:30:41+00:00",
     "title": "Born Into Yemen\u2019s War",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=oqGjRTDm_RI"
    },
    "pLyUmtXYYYs": {
@@ -1349,9 +1349,9 @@
    },
    "w9594Pi4Sig": {
     "channel": "Timcast IRL",
-    "next": "2026-12-14T21:45:37+00:00",
+    "next": "2026-12-15T00:30:41+00:00",
     "title": "TONIGHT: David Pollack | Timcast IRL",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=w9594Pi4Sig"
    },
    "y58EBKb8iuY": {
@@ -15259,6 +15259,11 @@
   "first_seen": "2026-12-02T18:10:33+00:00",
   "source": "yt-transcripts",
   "title": "KRYSTAL: It\u2019s INSANE for Democrats to stick with Chuck Schumer"
+ },
+ "ytv:5DfFNCHr3hs": {
+  "first_seen": "2026-12-14T21:50:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Will the Banks Break First? Sergey Nazarov on Race to Post-Quantum"
  },
  "ytv:5E1XYAxTmvI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
