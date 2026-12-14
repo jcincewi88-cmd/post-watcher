@@ -1312,6 +1312,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=w9594Pi4Sig"
    },
+   "wzhaJjUgVHU": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-14T23:35:33+00:00",
+    "title": "they worked really hard on this sketch",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=wzhaJjUgVHU"
+   },
    "x1a_ddsnEPI": {
     "channel": "Yahoo Finance",
     "next": "2026-12-14T23:45:44+00:00",
@@ -33409,6 +33416,11 @@
   "first_seen": "2026-12-10T17:50:42+00:00",
   "source": "yt-transcripts",
   "title": "Patel names Trump honorary FBI special agent"
+ },
+ "ytv:wzhaJjUgVHU": {
+  "first_seen": "2026-12-14T23:25:33+00:00",
+  "source": "yt-transcripts",
+  "title": "they worked really hard on this sketch"
  },
  "ytv:x0PNQnTY9sQ": {
   "first_seen": "2026-11-26T19:15:40+00:00",
