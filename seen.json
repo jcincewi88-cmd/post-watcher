@@ -1172,6 +1172,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=0j4PX5F2r9Y"
    },
+   "1fCoaH0_c6Q": {
+    "channel": "Washington Post",
+    "next": "2026-12-14T00:25:24+00:00",
+    "title": "Endangered songbird reaches fledging stage for first time in decades",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=1fCoaH0_c6Q"
+   },
    "3_src7v3Oj4": {
     "channel": "Saturday Night Live",
     "next": "2026-12-14T04:10:34+00:00",
@@ -13874,6 +13881,11 @@
   "first_seen": "2026-12-04T17:05:29+00:00",
   "source": "yt-transcripts",
   "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
+ },
+ "ytv:1fCoaH0_c6Q": {
+  "first_seen": "2026-12-14T00:15:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Endangered songbird reaches fledging stage for first time in decades"
  },
  "ytv:1fK7C3aBrUE": {
   "first_seen": "2026-12-04T19:55:29+00:00",
