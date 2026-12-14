@@ -1314,9 +1314,9 @@
    },
    "pLyUmtXYYYs": {
     "channel": "The White House",
-    "next": "2026-12-14T21:50:43+00:00",
+    "next": "2026-12-14T23:15:24+00:00",
     "title": "President Trump Participates in a Bilateral Signing Ceremony with the General Secretary of Vietnam",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=pLyUmtXYYYs"
    },
    "rHjtjtXOd1c": {
@@ -28689,6 +28689,11 @@
   "first_seen": "2026-12-13T15:10:21+00:00",
   "source": "yt-transcripts",
   "title": "Tucker: \u201cYou\u2019re Blowing My Mind\u201d"
+ },
+ "ytv:iiPEHJ9pGcg": {
+  "first_seen": "2026-12-14T21:55:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Iran Responds to the Protests"
  },
  "ytv:iikQsB5Pz64": {
   "first_seen": "2026-12-09T23:15:24+00:00",
