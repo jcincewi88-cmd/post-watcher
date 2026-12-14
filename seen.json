@@ -1307,9 +1307,9 @@
    },
    "z4Em-w1tNlQ": {
     "channel": "C-SPAN",
-    "next": "2026-12-14T18:35:30+00:00",
+    "next": "2026-12-14T18:55:38+00:00",
     "title": "Burnham arrives at G20 summit in Miami",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=z4Em-w1tNlQ"
    },
    "zKr1_7_rkk4": {
@@ -28740,6 +28740,11 @@
   "first_seen": "2026-12-09T20:50:28+00:00",
   "source": "yt-transcripts",
   "title": "White House Press Secretary, Mike Waltz"
+ },
+ "ytv:jcRbUi3ytxE": {
+  "first_seen": "2026-12-14T18:35:38+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Humanity Is Confronted With Multiple Crises\" India PM Modi on State of the World - 12/14/26"
  },
  "ytv:jdj3HPRXcds": {
   "first_seen": "2026-12-04T15:25:22+00:00",
