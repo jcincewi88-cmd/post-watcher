@@ -1291,13 +1291,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=oqGjRTDm_RI"
    },
-   "pLyUmtXYYYs": {
-    "channel": "The White House",
-    "next": "2026-12-14T23:15:24+00:00",
-    "title": "President Trump Participates in a Bilateral Signing Ceremony with the General Secretary of Vietnam",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=pLyUmtXYYYs"
-   },
    "sJvqs_ArrmI": {
     "channel": "The White House",
     "next": "2026-12-15T01:30:45+00:00",
@@ -1307,9 +1300,9 @@
    },
    "uBV0TKQgKK8": {
     "channel": "C-SPAN",
-    "next": "2026-12-14T23:10:32+00:00",
+    "next": "2026-12-15T04:35:24+00:00",
     "title": "Xi arrives at G20 summit in Miami",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=uBV0TKQgKK8"
    },
    "u_lefBbX66E": {
@@ -23273,6 +23266,11 @@
   "first_seen": "2026-11-30T14:35:30+00:00",
   "source": "yt-transcripts",
   "title": "Andy Burnham defends his government's record at parliamentary liaison committee \u2013 watch live"
+ },
+ "ytv:T3MLUFAMB2o": {
+  "first_seen": "2026-12-14T23:15:24+00:00",
+  "source": "yt-transcripts",
+  "title": "The Most Disturbing 911 Call You'll Ever Hear \ud83d\ude33"
  },
  "ytv:T3PprwSOB0k": {
   "first_seen": "2026-12-10T19:15:49+00:00",
