@@ -1167,9 +1167,9 @@
    },
    "0b36dtEqjfs": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-14T15:05:35+00:00",
+    "next": "2026-12-14T15:30:26+00:00",
     "title": "World Leaders Begin Arriving in Doral, Florida, for the G20 Summit - 12/14/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=0b36dtEqjfs"
    },
    "ANDGBjCjzuA": {
@@ -1214,6 +1214,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=SbydwN03s_I"
    },
+   "TOLzSb6S4SU": {
+    "channel": "Fox Business",
+    "next": "2026-12-14T15:20:26+00:00",
+    "title": "WATCH LIVE: Trump joins world leaders for G20 group photo in Miami",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=TOLzSb6S4SU"
+   },
    "mOrdP-YIx5o": {
     "channel": "Saturday Night Live",
     "next": "2026-12-14T15:35:35+00:00",
@@ -1227,13 +1234,6 @@
     "title": "Army-Navy Game 2026",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=sJvqs_ArrmI"
-   },
-   "umRXwDOtw-s": {
-    "channel": "Face the Nation",
-    "next": "2026-12-14T15:05:27+00:00",
-    "title": "Sen. Tammy Duckworth, Rep. Dan Crenshaw, more | Face the Nation Full Broadcast - Dec. 13, 2026",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=umRXwDOtw-s"
    }
   }
  },
@@ -15927,6 +15927,11 @@
   "source": "yt-transcripts",
   "title": "Texas Turned Blue. What\u2019s Next for Elon Musk?"
  },
+ "ytv:8CKyYKiRcT4": {
+  "first_seen": "2026-12-14T15:10:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Economist argues there\u2019s a \u2018BIG DIVIDE\u2019 in the White House"
+ },
  "ytv:8CvIes-mqlI": {
   "first_seen": "2026-12-10T12:40:30+00:00",
   "source": "yt-transcripts",
@@ -22951,6 +22956,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Latest on Jensen Huang's reinstatement as Nvidia CEO, Megaspeed's trade blacklisting"
+ },
+ "ytv:TOLzSb6S4SU": {
+  "first_seen": "2026-12-14T15:10:26+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: Trump joins world leaders for G20 group photo in Miami"
  },
  "ytv:TQJBIfRgAtU": {
   "first_seen": "2026-11-26T21:00:58+00:00",
