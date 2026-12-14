@@ -1158,12 +1158,33 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "ANDGBjCjzuA": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-14T11:20:29+00:00",
+    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ANDGBjCjzuA"
+   },
    "ORkAxtrEmT0": {
     "channel": "PBD Podcast",
     "next": "2026-12-14T11:35:46+00:00",
     "title": "Milwaukee Mosque Attack, 401(k) Blackout & Miami G20 | PBD Podcast #906",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=ORkAxtrEmT0"
+   },
+   "RjGLWAGZbIE": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-14T11:20:29+00:00",
+    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=RjGLWAGZbIE"
+   },
+   "SbydwN03s_I": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-14T11:20:29+00:00",
+    "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=SbydwN03s_I"
    }
   }
  },
@@ -16457,6 +16478,11 @@
   "source": "yt-transcripts",
   "title": "McConnell speaks on floor for first time since hospitalization"
  },
+ "ytv:ANDGBjCjzuA": {
+  "first_seen": "2026-12-14T11:10:29+00:00",
+  "source": "yt-transcripts",
+  "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
+ },
  "ytv:APTd0tHbtuU": {
   "first_seen": "2026-11-26T19:25:27+00:00",
   "source": "yt-transcripts",
@@ -22247,6 +22273,11 @@
   "source": "yt-transcripts",
   "title": "Snoop Dogg on Making His Biopic, Meeting Jimmy Kimmel 30 Years Ago & Christmas with Grandkids"
  },
+ "ytv:RjGLWAGZbIE": {
+  "first_seen": "2026-12-14T11:10:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Market Hang (12:30\u20131:30 p.m. ET)"
+ },
  "ytv:RjSZvJZTqe8": {
   "first_seen": "2026-12-01T11:00:37+00:00",
   "source": "yt-transcripts",
@@ -22536,6 +22567,11 @@
   "first_seen": "2026-12-13T05:30:33+00:00",
   "source": "yt-transcripts",
   "title": "White House Holiday Party Cold Open - SNL"
+ },
+ "ytv:SbydwN03s_I": {
+  "first_seen": "2026-12-14T11:10:29+00:00",
+  "source": "yt-transcripts",
+  "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
  },
  "ytv:ScdgSkazFwM": {
   "first_seen": "2026-12-08T16:45:30+00:00",
@@ -30906,6 +30942,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Why investors are borrowing money to buy stocks"
+ },
+ "ytv:rqpEnbU409w": {
+  "first_seen": "2026-12-14T11:10:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Kid Rock Returns | Club Random with Bill Maher"
  },
  "ytv:rrfOgy6u2IM": {
   "first_seen": "2026-11-25T16:40:36+00:00",
