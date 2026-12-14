@@ -1165,6 +1165,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=0OGVmY1-6CE"
    },
+   "25_O_9LKlm8": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-14T15:50:30+00:00",
+    "title": "\"We Are Very Blessed in America\" Pastor Paula White on America's Religious Freedom - 12/14/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=25_O_9LKlm8"
+   },
    "ANDGBjCjzuA": {
     "channel": "Yahoo Finance",
     "next": "2026-12-14T16:30:40+00:00",
@@ -1181,9 +1188,9 @@
    },
    "JF8NedHo618": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-14T15:35:35+00:00",
+    "next": "2026-12-14T17:00:30+00:00",
     "title": "LIVE: President Trump Holds Multiple Bilateral Meetings at G20 Summit - 12/14/26",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=JF8NedHo618"
    },
    "OkeiINyoy4c": {
@@ -1223,9 +1230,9 @@
    },
    "mOrdP-YIx5o": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-14T15:35:35+00:00",
+    "next": "2026-12-14T17:00:30+00:00",
     "title": "Weekend Update ft. Kenan Thompson - SNL",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=mOrdP-YIx5o"
    },
    "sJvqs_ArrmI": {
@@ -13991,6 +13998,11 @@
   "first_seen": "2026-11-30T00:25:20+00:00",
   "source": "yt-transcripts",
   "title": "Medieval cathedral floor discovered in Sudan"
+ },
+ "ytv:25_O_9LKlm8": {
+  "first_seen": "2026-12-14T15:40:30+00:00",
+  "source": "yt-transcripts",
+  "title": "\"We Are Very Blessed in America\" Pastor Paula White on America's Religious Freedom - 12/14/26"
  },
  "ytv:26L-dQjVab4": {
   "first_seen": "2026-11-25T01:50:23+00:00",
