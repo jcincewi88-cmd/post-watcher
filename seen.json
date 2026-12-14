@@ -1221,6 +1221,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=JF8NedHo618"
    },
+   "JdFaxjtnWqE": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-14T22:15:35+00:00",
+    "title": "joseph\u2019s in-laws are in town",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=JdFaxjtnWqE"
+   },
    "N1Q1oLQ4EoY": {
     "channel": "Matt Walsh",
     "next": "2026-12-14T22:15:34+00:00",
@@ -12599,6 +12606,11 @@
   "source": "sec-speech",
   "title": "Statement on Proposing Release for Executive Compensation Disclosure Reform"
  },
+ "https://www.sec.gov/newsroom/speeches-statements/uyeda-statement-ocm-121426": {
+  "first_seen": "2026-12-14T22:05:35+00:00",
+  "source": "sec-speech",
+  "title": "Statement on the 2027 PCAOB Budget"
+ },
  "https://www.sec.gov/newsroom/speeches-statements/uyeda-statement-proposed-amendments-120926-statement-proposed-amendments-short-position-securities-lending-reporting-requirements": {
   "first_seen": "2026-12-11T21:20:24+00:00",
   "source": "sec-speech",
@@ -15448,6 +15460,11 @@
   "first_seen": "2026-12-06T12:10:38+00:00",
   "source": "yt-transcripts",
   "title": "New York Senator Chuck Schumer has announced he will not seek re-election in 2028. #news"
+ },
+ "ytv:5ud2qzvFatU": {
+  "first_seen": "2026-12-14T22:05:35+00:00",
+  "source": "yt-transcripts",
+  "title": "JD Vance's warning to US corporations draws mixed reactions"
  },
  "ytv:5wDJoMX5obc": {
   "first_seen": "2026-11-25T13:05:27+00:00",
@@ -19948,6 +19965,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "SHOWDOWN: Trump's PRESIDENTIAL VETO hangs over everything #shorts"
+ },
+ "ytv:JdFaxjtnWqE": {
+  "first_seen": "2026-12-14T22:05:35+00:00",
+  "source": "yt-transcripts",
+  "title": "joseph\u2019s in-laws are in town"
  },
  "ytv:JdkWsxW7Mis": {
   "first_seen": "2026-11-25T19:35:29+00:00",
@@ -28259,6 +28281,11 @@
   "source": "yt-transcripts",
   "title": "Enron journalist: beware of the cult of personality in business | FT #shorts"
  },
+ "ytv:hOlw2vO3tzc": {
+  "first_seen": "2026-12-14T22:05:35+00:00",
+  "source": "yt-transcripts",
+  "title": "American sushi restaurant unagi has a huge environmental impact"
+ },
  "ytv:hPFt4Ur-H_A": {
   "first_seen": "2026-12-07T16:50:39+00:00",
   "source": "yt-transcripts",
@@ -32093,6 +32120,11 @@
   "first_seen": "2026-12-09T06:15:34+00:00",
   "source": "yt-transcripts",
   "title": "Nancy Pelosi signs off with emotional speech on House floor"
+ },
+ "ytv:su448OSyedE": {
+  "first_seen": "2026-12-14T22:05:35+00:00",
+  "source": "yt-transcripts",
+  "title": "John Turturro Explains the Moral Code of Pickpockets"
  },
  "ytv:sveARX54HUw": {
   "first_seen": "2026-12-14T17:35:24+00:00",
