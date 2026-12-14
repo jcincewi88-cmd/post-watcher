@@ -1242,6 +1242,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=OkeiINyoy4c"
    },
+   "RbM6e_7YJl4": {
+    "channel": "The Daily Wire",
+    "next": "2026-12-14T23:20:28+00:00",
+    "title": "The liberal brain cannot comprehend \ud83d\ude02\ud83d\ude2d",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=RbM6e_7YJl4"
+   },
    "TOLzSb6S4SU": {
     "channel": "Fox Business",
     "next": "2026-12-15T01:50:32+00:00",
@@ -22762,6 +22769,11 @@
   "source": "yt-transcripts",
   "title": "I dread children\u2019s parties. Is it bad if I skip the birthdays of my friends\u2019 kids?"
  },
+ "ytv:RbM6e_7YJl4": {
+  "first_seen": "2026-12-14T23:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "The liberal brain cannot comprehend \ud83d\ude02\ud83d\ude2d"
+ },
  "ytv:RbN4DQNR-_0": {
   "first_seen": "2026-12-10T16:00:53+00:00",
   "source": "yt-transcripts",
@@ -31666,6 +31678,11 @@
   "first_seen": "2026-12-06T16:20:40+00:00",
   "source": "yt-transcripts",
   "title": "kennedy and warren team up"
+ },
+ "ytv:rFzSn0VTess": {
+  "first_seen": "2026-12-14T23:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Is this the standard now?"
  },
  "ytv:rGPYY2yqNqg": {
   "first_seen": "2026-11-28T11:15:27+00:00",
