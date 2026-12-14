@@ -1186,13 +1186,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=ADT32rmEWe0"
    },
-   "ANDGBjCjzuA": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-14T21:55:32+00:00",
-    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=ANDGBjCjzuA"
-   },
    "BBqtdu4nmqI": {
     "channel": "The White House",
     "next": "2026-12-15T03:10:41+00:00",
@@ -1248,20 +1241,6 @@
     "title": "Lava spews from Hawaii's K\u012blauea volcano during eruption",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=OkeiINyoy4c"
-   },
-   "RjGLWAGZbIE": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-14T21:55:32+00:00",
-    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=RjGLWAGZbIE"
-   },
-   "SbydwN03s_I": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-14T21:55:32+00:00",
-    "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=SbydwN03s_I"
    },
    "TOLzSb6S4SU": {
     "channel": "Fox Business",
@@ -23624,6 +23603,11 @@
   "first_seen": "2026-12-10T10:55:33+00:00",
   "source": "yt-transcripts",
   "title": "Dems descend on Downing Street"
+ },
+ "ytv:U62g-5uzMws": {
+  "first_seen": "2026-12-14T22:00:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump on ending Ukraine war: \"It takes two to tango\""
  },
  "ytv:U8hk-it4_l4": {
   "first_seen": "2026-12-12T14:50:33+00:00",
