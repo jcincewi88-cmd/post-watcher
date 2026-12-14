@@ -1167,9 +1167,9 @@
    },
    "0V3mRzs3b-k": {
     "channel": "Guardian News",
-    "next": "2026-12-14T17:10:34+00:00",
+    "next": "2026-12-14T17:35:31+00:00",
     "title": "China earthquake kills scores as rescuers race to find survivors in sub-zero temperatures",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=0V3mRzs3b-k"
    },
    "8Dexbi2GtdM": {
@@ -1255,6 +1255,13 @@
     "title": "WATCH LIVE: Trump joins world leaders for G20 group photo in Miami",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=TOLzSb6S4SU"
+   },
+   "Vr-rxjbm3u8": {
+    "channel": "C-SPAN",
+    "next": "2026-12-14T17:25:31+00:00",
+    "title": "Russian President Putin Addresses G20, Lists Demands to End War",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Vr-rxjbm3u8"
    },
    "mOrdP-YIx5o": {
     "channel": "Saturday Night Live",
@@ -6697,6 +6704,11 @@
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
   "title": "OpenAI and NORAD team up to bring new magic to \u201cNORAD Tracks Santa\u201d"
+ },
+ "https://openai.com/index/norad-tracks-santa-2026": {
+  "first_seen": "2026-12-14T17:15:31+00:00",
+  "source": "openai-all",
+  "title": "OpenAI and NORAD bring more holiday magic to \u201cNORAD Tracks Santa\u201d"
  },
  "https://openai.com/index/notion": {
   "first_seen": "2026-11-23T21:45:23+00:00",
@@ -22108,6 +22120,11 @@
   "source": "yt-transcripts",
   "title": "'MISSTATEMENT': Litigator details his firm's plans to sue Jensen Huang and Nvidia"
  },
+ "ytv:QQBbmNDEuJc": {
+  "first_seen": "2026-12-14T17:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "WARNING: Vance tells industry leaders to share prosperity or RISK socialism"
+ },
  "ytv:QQwK--2dONA": {
   "first_seen": "2026-12-01T14:45:31+00:00",
   "source": "yt-transcripts",
@@ -22772,6 +22789,11 @@
   "first_seen": "2026-11-29T21:15:31+00:00",
   "source": "yt-transcripts",
   "title": "Elon Musk pledges SpaceX shares to Trump Accounts as contributions hit $1B"
+ },
+ "ytv:SQN52DXNsAQ": {
+  "first_seen": "2026-12-14T17:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "'BIGGEST REGRET': Johnson makes BOLD claim about Trump's agenda"
  },
  "ytv:SQNRk9WDU-g": {
   "first_seen": "2026-11-25T18:55:28+00:00",
@@ -23907,6 +23929,11 @@
   "first_seen": "2026-12-12T17:15:27+00:00",
   "source": "yt-transcripts",
   "title": "It's going to be a LONG TIME before we see this in DC, Steve Forbes says"
+ },
+ "ytv:Vr-rxjbm3u8": {
+  "first_seen": "2026-12-14T17:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Russian President Putin Addresses G20, Lists Demands to End War"
  },
  "ytv:VrAhVJgTa7s": {
   "first_seen": "2026-11-23T22:30:30+00:00",
