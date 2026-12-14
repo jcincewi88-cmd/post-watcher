@@ -1251,9 +1251,9 @@
    },
    "Pz08O1FCX8s": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-14T21:20:43+00:00",
+    "next": "2026-12-14T21:41:02+00:00",
     "title": "FULL EVENT: President Trump Holds Important Bilateral Meeting with To Lam of Vietnam - 12/14/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Pz08O1FCX8s"
    },
    "RjGLWAGZbIE": {
@@ -1286,9 +1286,9 @@
    },
    "UAbI2t_1Rgk": {
     "channel": "The White House",
-    "next": "2026-12-14T21:15:29+00:00",
+    "next": "2026-12-14T21:41:02+00:00",
     "title": "President Trump Participates in a Bilateral Meeting with the Prime Minister of India",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=UAbI2t_1Rgk"
    },
    "cVV7KZhUTiY": {
@@ -13150,6 +13150,11 @@
   "source": "yt-transcripts",
   "title": "From the pulpit to the Senate: \u201cI thought I knew what sin was\u201d"
  },
+ "ytv:-3a1IEji8sQ": {
+  "first_seen": "2026-12-14T21:21:02+00:00",
+  "source": "yt-transcripts",
+  "title": "'SET TO EXPIRE': US-China trade truce faces KEY deadline"
+ },
  "ytv:-4eCcqfn2QE": {
   "first_seen": "2026-12-07T17:05:31+00:00",
   "source": "yt-transcripts",
@@ -17539,6 +17544,11 @@
   "first_seen": "2026-12-03T16:05:22+00:00",
   "source": "yt-transcripts",
   "title": "\"You Have Proven Over & Over You Cannot Be Trusted\" Sen. Reed on Jensen Huang - 12/03/26"
+ },
+ "ytv:CeLhCad1_0w": {
+  "first_seen": "2026-12-14T21:21:02+00:00",
+  "source": "yt-transcripts",
+  "title": "AI Is NOT a Substitute for Parents"
  },
  "ytv:Cf1hlIU6aTA": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -27130,6 +27140,11 @@
   "source": "yt-transcripts",
   "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
  },
+ "ytv:dxlwoeZwZyc": {
+  "first_seen": "2026-12-14T21:21:02+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Gives PM Modi & Press an Exclusive Tour of Special Room in Doral - 12/14/26"
+ },
  "ytv:dyx8HNyOvVU": {
   "first_seen": "2026-12-03T19:55:34+00:00",
   "source": "yt-transcripts",
@@ -30114,6 +30129,11 @@
   "first_seen": "2026-12-04T21:10:29+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Participates in a Groundbreaking Ceremony at TSMC in Phoenix, AZ"
+ },
+ "ytv:mzNcs_80SUM": {
+  "first_seen": "2026-12-14T21:21:02+00:00",
+  "source": "yt-transcripts",
+  "title": "SUMMIT SKEPTICISM: Panelist DOUBTS fourth Trump, Xi meeting will deliver a clearing event"
  },
  "ytv:n-FoOedIFu4": {
   "first_seen": "2026-12-09T21:10:35+00:00",
