@@ -1172,6 +1172,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=ANDGBjCjzuA"
    },
+   "FAer-D6IGDE": {
+    "channel": "Guardian News",
+    "next": "2026-12-14T14:20:28+00:00",
+    "title": "Ruins of Serbian explosives factory still smouldering days after fatal blast",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=FAer-D6IGDE"
+   },
    "OkeiINyoy4c": {
     "channel": "Guardian News",
     "next": "2026-12-14T14:35:27+00:00",
@@ -17992,6 +17999,11 @@
   "source": "yt-transcripts",
   "title": "\"We Need People... To Speak the Truth\" AG Blanche Calls Out Democrat Politicians - 12/03/26"
  },
+ "ytv:FAer-D6IGDE": {
+  "first_seen": "2026-12-14T14:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Ruins of Serbian explosives factory still smouldering days after fatal blast"
+ },
  "ytv:FBwXb0UT_44": {
   "first_seen": "2026-12-11T18:50:32+00:00",
   "source": "yt-transcripts",
@@ -23721,6 +23733,11 @@
   "first_seen": "2026-12-02T20:20:42+00:00",
   "source": "yt-transcripts",
   "title": "HHS Holds Panel on Making Healthcare More Affordable & Accessible to Americans - 12/01/26"
+ },
+ "ytv:W6QOzrmGBVg": {
+  "first_seen": "2026-12-14T14:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "When you can do anything in GTA VI, why are you running errands?"
  },
  "ytv:W7oLxXzyEtw": {
   "first_seen": "2026-12-09T17:05:28+00:00",
