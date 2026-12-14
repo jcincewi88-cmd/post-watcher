@@ -1172,6 +1172,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=ANDGBjCjzuA"
    },
+   "OkeiINyoy4c": {
+    "channel": "Guardian News",
+    "next": "2026-12-14T13:30:54+00:00",
+    "title": "Lava spews from Hawaii's K\u012blauea volcano during eruption",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=OkeiINyoy4c"
+   },
    "RjGLWAGZbIE": {
     "channel": "Yahoo Finance",
     "next": "2026-12-14T13:50:34+00:00",
@@ -21257,6 +21264,11 @@
   "first_seen": "2026-12-13T02:30:36+00:00",
   "source": "yt-transcripts",
   "title": "WATCH: President Trump takes questions from reporters in Miami"
+ },
+ "ytv:OkeiINyoy4c": {
+  "first_seen": "2026-12-14T13:20:54+00:00",
+  "source": "yt-transcripts",
+  "title": "Lava spews from Hawaii's K\u012blauea volcano during eruption"
  },
  "ytv:OlKiTZ7MECU": {
   "first_seen": "2026-12-02T19:50:30+00:00",
