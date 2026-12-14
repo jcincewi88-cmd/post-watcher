@@ -1172,6 +1172,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=0b36dtEqjfs"
    },
+   "6j05Rs-XxrA": {
+    "channel": "20VC with Harry Stebbings",
+    "next": "2026-12-14T15:25:26+00:00",
+    "title": "Tripling Revenue Is No Longer Enough | Tranched Rounds are Ponzi Schemes | Creandum GP, Peter Specht",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=6j05Rs-XxrA"
+   },
    "ANDGBjCjzuA": {
     "channel": "Yahoo Finance",
     "next": "2026-12-14T16:30:40+00:00",
@@ -1220,6 +1227,13 @@
     "title": "WATCH LIVE: Trump joins world leaders for G20 group photo in Miami",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=TOLzSb6S4SU"
+   },
+   "jhmPVc-Kb0w": {
+    "channel": "Washington Post",
+    "next": "2026-12-14T15:25:26+00:00",
+    "title": "Displaced Palestinian farmer grows strawberries in Gaza for first time since war",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=jhmPVc-Kb0w"
    },
    "mOrdP-YIx5o": {
     "channel": "Saturday Night Live",
@@ -15482,6 +15496,11 @@
   "source": "yt-transcripts",
   "title": "The MOST INSANE Phone Call a Landowner Ever Got \ud83d\ude02"
  },
+ "ytv:6j05Rs-XxrA": {
+  "first_seen": "2026-12-14T15:15:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Tripling Revenue Is No Longer Enough | Tranched Rounds are Ponzi Schemes | Creandum GP, Peter Specht"
+ },
  "ytv:6jGWQPYwF5U": {
   "first_seen": "2026-12-08T01:05:24+00:00",
   "source": "yt-transcripts",
@@ -23767,6 +23786,11 @@
   "source": "yt-transcripts",
   "title": "it\u2019s just him and astro"
  },
+ "ytv:W2wkWbWvk1k": {
+  "first_seen": "2026-12-14T15:15:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Are blockchains worse for privacy than the bank?"
+ },
  "ytv:W34bhqqcTXQ": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -28412,6 +28436,11 @@
   "source": "yt-transcripts",
   "title": "Israel\u2019s Eisenkot announces he can form government and oust Netanyahu"
  },
+ "ytv:jhmPVc-Kb0w": {
+  "first_seen": "2026-12-14T15:15:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Displaced Palestinian farmer grows strawberries in Gaza for first time since war"
+ },
  "ytv:jk19_P5fWmo": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -30591,6 +30620,11 @@
   "first_seen": "2026-12-08T11:55:23+00:00",
   "source": "yt-transcripts",
   "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
+ },
+ "ytv:qAC0GUFK2eQ": {
+  "first_seen": "2026-12-14T15:15:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Monica Crowley Continues to Greet Esteemed Leaders From the G20 Countries - 12/14/26"
  },
  "ytv:qAiamrDLZZY": {
   "first_seen": "2026-11-24T17:10:29+00:00",
@@ -33216,6 +33250,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Tucker and Megyn Kelly Speak Out on Russell Brand\u2019s Trial and Netflix\u2019s Smear Campaign"
+ },
+ "ytv:yzIVQ-Vinto": {
+  "first_seen": "2026-12-14T15:15:26+00:00",
+  "source": "yt-transcripts",
+  "title": "\"It'll Be a Very Interesting Two Days\" President Trump Arrives in Miami for G20 Summit - 12/13/26"
  },
  "ytv:z-PwsuivUcI": {
   "first_seen": "2026-12-03T18:30:41+00:00",
