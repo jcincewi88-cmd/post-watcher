@@ -1307,9 +1307,9 @@
    },
    "u_lefBbX66E": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-14T23:05:26+00:00",
+    "next": "2026-12-15T01:45:44+00:00",
     "title": "pov you\u2019re home for the holidays",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=u_lefBbX66E"
    },
    "w9594Pi4Sig": {
@@ -1321,9 +1321,9 @@
    },
    "x1a_ddsnEPI": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-14T23:05:30+00:00",
+    "next": "2026-12-14T23:45:44+00:00",
     "title": "The first round of SpaceX shares are now available in two million Trump Accounts.",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=x1a_ddsnEPI"
    },
    "y58EBKb8iuY": {
@@ -7691,6 +7691,11 @@
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
   "title": "How Preply combines AI and human tutors to personalize learning"
+ },
+ "https://openai.com/index/preserving-human-understanding": {
+  "first_seen": "2026-12-14T23:05:44+00:00",
+  "source": "openai-all",
+  "title": "Preserving human understanding in the age of superintelligence Company Dec 14, 2026"
  },
  "https://openai.com/index/previewing-gpt-5-6-sol": {
   "first_seen": "2026-11-20T20:33:39+00:00",
