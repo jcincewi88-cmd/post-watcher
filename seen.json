@@ -1265,9 +1265,9 @@
    },
    "dj50NDyXhRw": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-14T22:55:32+00:00",
+    "next": "2026-12-15T00:20:40+00:00",
     "title": "LIVE: Day Two of TPUSA\u2019s AmericaFest Conference - 12/18/26",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=dj50NDyXhRw"
    },
    "mOrdP-YIx5o": {
@@ -25552,6 +25552,11 @@
   "source": "yt-transcripts",
   "title": "The Moment a Robbery Plan Fell Apart \ud83d\ude33"
  },
+ "ytv:ZjHnhSqjNgg": {
+  "first_seen": "2026-12-14T23:00:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump on selling chips to China: \"It's a very difficult subject\""
+ },
  "ytv:Zlgza2ZW6GE": {
   "first_seen": "2026-12-09T20:40:43+00:00",
   "source": "yt-transcripts",
@@ -28226,6 +28231,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Footage shows Ukrainian marine drones targeting Russian ships"
+ },
+ "ytv:hGnRYPmYJLw": {
+  "first_seen": "2026-12-14T23:00:40+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump reacts to case against former FBI Director James Comey being dismissed"
  },
  "ytv:hHGF81ll4fI": {
   "first_seen": "2026-11-24T19:05:27+00:00",
