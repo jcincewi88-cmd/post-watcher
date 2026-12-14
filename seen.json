@@ -1237,9 +1237,9 @@
    },
    "OkeiINyoy4c": {
     "channel": "Guardian News",
-    "next": "2026-12-14T18:40:42+00:00",
+    "next": "2026-12-15T00:05:24+00:00",
     "title": "Lava spews from Hawaii's K\u012blauea volcano during eruption",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=OkeiINyoy4c"
    },
    "RjGLWAGZbIE": {
@@ -15410,6 +15410,11 @@
   "first_seen": "2026-12-09T16:55:27+00:00",
   "source": "yt-transcripts",
   "title": "AOC on Senate bid: \"I'm not quite ready to leave New York\""
+ },
+ "ytv:6632CGDDcZo": {
+  "first_seen": "2026-12-14T18:45:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Kyle Vowinkel - Inside America\u2019s Most Elite Law Enforcement Unit: FBI HRT | SRS #365"
  },
  "ytv:667lL3zlBlA": {
   "first_seen": "2026-12-09T13:35:26+00:00",
@@ -30360,6 +30365,11 @@
   "first_seen": "2026-12-13T18:25:19+00:00",
   "source": "yt-transcripts",
   "title": "photoshoot bts \ud83d\udcf8 slayyyter!"
+ },
+ "ytv:oHYnmmuvsJM": {
+  "first_seen": "2026-12-14T18:45:24+00:00",
+  "source": "yt-transcripts",
+  "title": "G20 leaders pose for \"family photo\" in Miami"
  },
  "ytv:oHjsXH5ORJ0": {
   "first_seen": "2026-12-11T13:15:39+00:00",
