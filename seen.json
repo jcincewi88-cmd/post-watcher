@@ -1249,13 +1249,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=OkeiINyoy4c"
    },
-   "Pz08O1FCX8s": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-14T21:41:02+00:00",
-    "title": "FULL EVENT: President Trump Holds Important Bilateral Meeting with To Lam of Vietnam - 12/14/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=Pz08O1FCX8s"
-   },
    "RjGLWAGZbIE": {
     "channel": "Yahoo Finance",
     "next": "2026-12-14T21:55:32+00:00",
@@ -1286,9 +1279,9 @@
    },
    "UAbI2t_1Rgk": {
     "channel": "The White House",
-    "next": "2026-12-14T21:41:02+00:00",
+    "next": "2026-12-14T22:25:26+00:00",
     "title": "President Trump Participates in a Bilateral Meeting with the Prime Minister of India",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=UAbI2t_1Rgk"
    },
    "cVV7KZhUTiY": {
@@ -1349,9 +1342,9 @@
    },
    "u_lefBbX66E": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-14T21:41:07+00:00",
+    "next": "2026-12-14T23:05:26+00:00",
     "title": "pov you\u2019re home for the holidays",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=u_lefBbX66E"
    },
    "w9594Pi4Sig": {
@@ -23911,6 +23904,11 @@
   "first_seen": "2026-12-07T17:25:23+00:00",
   "source": "yt-transcripts",
   "title": "Mark Zuckerberg says Meta\u2019s Muse Charm is now shipping."
+ },
+ "ytv:UqXP9lq4YcU": {
+  "first_seen": "2026-12-14T21:45:26+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump on Russia-Ukraine War: \"It takes two to tango.\""
  },
  "ytv:Uq_dCRWdypA": {
   "first_seen": "2026-12-03T19:55:34+00:00",
