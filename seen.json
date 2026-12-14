@@ -1174,9 +1174,9 @@
    },
    "8Dexbi2GtdM": {
     "channel": "The White House",
-    "next": "2026-12-14T18:00:57+00:00",
+    "next": "2026-12-14T19:21:15+00:00",
     "title": "President Trump Participates in a G20 Welcome Ceremony and Family Photo, Dec. 14, 2026",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=8Dexbi2GtdM"
    },
    "ANDGBjCjzuA": {
@@ -1195,9 +1195,9 @@
    },
    "BCXJHmjNPzk": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-14T17:55:48+00:00",
+    "next": "2026-12-14T18:21:15+00:00",
     "title": "\"Still a Lot of Work\" PM Jetton on Furthering Economic Growth & Spain's PM's Remarks - 12/14/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=BCXJHmjNPzk"
    },
    "FAer-D6IGDE": {
@@ -1216,9 +1216,9 @@
    },
    "GsP9nYjqpxQ": {
     "channel": "VirtualBacon",
-    "next": "2026-12-14T18:00:57+00:00",
+    "next": "2026-12-14T19:21:15+00:00",
     "title": "Bitcoin Live: Tuesday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=GsP9nYjqpxQ"
    },
    "JF8NedHo618": {
@@ -1230,9 +1230,9 @@
    },
    "Jq341YCe-p4": {
     "channel": "VICE News",
-    "next": "2026-12-14T18:00:57+00:00",
+    "next": "2026-12-14T19:21:15+00:00",
     "title": "Labeled a 'Foreign Agent' in Russia for Reporting the Truth",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=Jq341YCe-p4"
    },
    "OkeiINyoy4c": {
@@ -1272,9 +1272,9 @@
    },
    "rHjtjtXOd1c": {
     "channel": "Guardian News",
-    "next": "2026-12-14T18:00:57+00:00",
+    "next": "2026-12-14T19:21:15+00:00",
     "title": "Trump host global leaders at G20 summit - watch live",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=rHjtjtXOd1c"
    },
    "sJvqs_ArrmI": {
@@ -1293,23 +1293,23 @@
    },
    "uBV0TKQgKK8": {
     "channel": "C-SPAN",
-    "next": "2026-12-14T18:00:28+00:00",
+    "next": "2026-12-14T18:21:15+00:00",
     "title": "Xi arrives at G20 summit in Miami",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=uBV0TKQgKK8"
    },
    "y58EBKb8iuY": {
     "channel": "Guardian News",
-    "next": "2026-12-14T18:00:57+00:00",
+    "next": "2026-12-14T19:21:15+00:00",
     "title": "Rescuers race to find survivors after 5.4 magnitude earthquake in China",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=y58EBKb8iuY"
    },
    "zKr1_7_rkk4": {
     "channel": "Guardian News",
-    "next": "2026-12-14T18:00:57+00:00",
+    "next": "2026-12-14T19:21:15+00:00",
     "title": "Australians mark the one year anniversary of Bondi Beach shooting - watch live",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=zKr1_7_rkk4"
    }
   }
@@ -28408,6 +28408,11 @@
   "first_seen": "2026-12-09T23:15:24+00:00",
   "source": "yt-transcripts",
   "title": "WATCH: Trump speaks during White House Hanukkah reception"
+ },
+ "ytv:ikIcXek760o": {
+  "first_seen": "2026-12-14T18:01:15+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Make Africa a Catalyst for Global Growth & Prosperity\" President Ruto of Kenya - 12/14/26"
  },
  "ytv:iktoMYDQDMU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
