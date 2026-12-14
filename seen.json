@@ -1165,13 +1165,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=0OGVmY1-6CE"
    },
-   "25_O_9LKlm8": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-14T15:50:30+00:00",
-    "title": "\"We Are Very Blessed in America\" Pastor Paula White on America's Religious Freedom - 12/14/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=25_O_9LKlm8"
-   },
    "ANDGBjCjzuA": {
     "channel": "Yahoo Finance",
     "next": "2026-12-14T16:30:40+00:00",
@@ -1223,9 +1216,9 @@
    },
    "jhmPVc-Kb0w": {
     "channel": "Washington Post",
-    "next": "2026-12-14T15:45:34+00:00",
+    "next": "2026-12-14T16:30:50+00:00",
     "title": "Displaced Palestinian farmer grows strawberries in Gaza for first time since war",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=jhmPVc-Kb0w"
    },
    "mOrdP-YIx5o": {
@@ -12018,6 +12011,11 @@
   "first_seen": "2026-12-07T21:30:49+00:00",
   "source": "cftc-press",
   "title": "CFTC Staff Extends Temporary No-Action Letter on Capital and Financial Reporting for Certain U.K. Nonbank Swap Dealers"
+ },
+ "https://www.cftc.gov/PressRoom/PressReleases/9336-26": {
+  "first_seen": "2026-12-14T15:50:50+00:00",
+  "source": "cftc-press",
+  "title": "CFTC Announces December 16 Launch Date for Semiweekly Publication of the COT Report"
  },
  "https://www.cftc.gov/PressRoom/SpeechesTestimony/opagunewardena1": {
   "first_seen": "2026-11-25T06:45:34+00:00",
