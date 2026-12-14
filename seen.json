@@ -1158,13 +1158,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "-BQg-OyYl5g": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-14T03:35:30+00:00",
-    "title": "they will do their best",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=-BQg-OyYl5g"
-   },
    "1fCoaH0_c6Q": {
     "channel": "Washington Post",
     "next": "2026-12-14T05:30:41+00:00",
@@ -1262,13 +1255,6 @@
     "title": "Grandpa - SNL",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=YqGGBdtoGN0"
-   },
-   "kQInPYT8Od0": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-14T03:35:30+00:00",
-    "title": "LIVE Providence Baptist Church on RSBN- Sunday Morning Worship 12/13/26",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=kQInPYT8Od0"
    },
    "lsUFmNcmhiE": {
     "channel": "Saturday Night Live",
@@ -17389,6 +17375,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Santa Cruz & Nelk Boys\u2019 CRAZIEST Ayahuasca Trip, Taking N3ON To India & Togi\u2019s $50,000 Gift!"
+ },
+ "ytv:Cyy0rMHDkM0": {
+  "first_seen": "2026-12-14T03:40:35+00:00",
+  "source": "yt-transcripts",
+  "title": "President Donald J. Trump Establishes The National Compact to Defeat Violent Crime"
  },
  "ytv:Cz-sbWva2fA": {
   "first_seen": "2026-11-23T22:30:30+00:00",
