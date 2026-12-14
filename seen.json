@@ -1179,6 +1179,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=0V3mRzs3b-k"
    },
+   "3kDs3J9V3PI": {
+    "channel": "CoinDesk",
+    "next": "2026-12-14T20:35:37+00:00",
+    "title": "Is Bitcoin Close to the Bottom?",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=3kDs3J9V3PI"
+   },
    "8Dexbi2GtdM": {
     "channel": "The White House",
     "next": "2026-12-14T22:05:39+00:00",
@@ -1349,9 +1356,9 @@
    },
    "w9594Pi4Sig": {
     "channel": "Timcast IRL",
-    "next": "2026-12-14T20:20:46+00:00",
+    "next": "2026-12-14T21:45:37+00:00",
     "title": "TONIGHT: David Pollack | Timcast IRL",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=w9594Pi4Sig"
    },
    "y58EBKb8iuY": {
@@ -14774,6 +14781,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "JENSEN IS BACK. MARKETS ARE BACK!"
+ },
+ "ytv:3kDs3J9V3PI": {
+  "first_seen": "2026-12-14T20:25:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Is Bitcoin Close to the Bottom?"
  },
  "ytv:3lC8Af5OozM": {
   "first_seen": "2026-11-25T01:50:23+00:00",
