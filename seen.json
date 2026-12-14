@@ -1174,9 +1174,9 @@
    },
    "8Dexbi2GtdM": {
     "channel": "The White House",
-    "next": "2026-12-14T22:05:39+00:00",
+    "next": "2026-12-15T03:30:25+00:00",
     "title": "President Trump Participates in a G20 Welcome Ceremony and Family Photo, Dec. 14, 2026",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=8Dexbi2GtdM"
    },
    "ADT32rmEWe0": {
@@ -1209,9 +1209,9 @@
    },
    "GsP9nYjqpxQ": {
     "channel": "VirtualBacon",
-    "next": "2026-12-14T22:05:39+00:00",
+    "next": "2026-12-15T03:30:25+00:00",
     "title": "Bitcoin Live: Tuesday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=GsP9nYjqpxQ"
    },
    "JF8NedHo618": {
@@ -1305,13 +1305,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=pLyUmtXYYYs"
    },
-   "rHjtjtXOd1c": {
-    "channel": "Guardian News",
-    "next": "2026-12-14T22:05:39+00:00",
-    "title": "Trump host global leaders at G20 summit - watch live",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=rHjtjtXOd1c"
-   },
    "sJvqs_ArrmI": {
     "channel": "The White House",
     "next": "2026-12-15T01:30:45+00:00",
@@ -1342,16 +1335,16 @@
    },
    "y58EBKb8iuY": {
     "channel": "Guardian News",
-    "next": "2026-12-14T22:05:39+00:00",
+    "next": "2026-12-15T03:30:25+00:00",
     "title": "Rescuers race to find survivors after 5.4 magnitude earthquake in China",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=y58EBKb8iuY"
    },
    "zKr1_7_rkk4": {
     "channel": "Guardian News",
-    "next": "2026-12-14T22:05:39+00:00",
+    "next": "2026-12-15T03:30:25+00:00",
     "title": "Australians mark the one year anniversary of Bondi Beach shooting - watch live",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=zKr1_7_rkk4"
    }
   }
