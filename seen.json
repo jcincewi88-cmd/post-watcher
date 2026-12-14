@@ -1179,6 +1179,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=8Dexbi2GtdM"
    },
+   "ADT32rmEWe0": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-14T19:11:01+00:00",
+    "title": "Nigeria's President & Norway's Prime Minister Deliver Remarks at Doral G20 Summit - 12/14/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ADT32rmEWe0"
+   },
    "ANDGBjCjzuA": {
     "channel": "Yahoo Finance",
     "next": "2026-12-14T21:55:32+00:00",
@@ -1228,19 +1235,19 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=Jq341YCe-p4"
    },
-   "KH4cX-beSBM": {
-    "channel": "POLITICO",
-    "next": "2026-12-14T19:00:38+00:00",
-    "title": "Trump hosts G20 summit as his lame duck period begins",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=KH4cX-beSBM"
-   },
    "OkeiINyoy4c": {
     "channel": "Guardian News",
     "next": "2026-12-15T00:05:24+00:00",
     "title": "Lava spews from Hawaii's K\u012blauea volcano during eruption",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=OkeiINyoy4c"
+   },
+   "PfnrRU_fg30": {
+    "channel": "Danny Jones",
+    "next": "2026-12-14T19:11:01+00:00",
+    "title": "Occult Hollywood, Lost Charles Manson Tapes & RFK Jr's Drug Dealer | Chris Campion",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=PfnrRU_fg30"
    },
    "RjGLWAGZbIE": {
     "channel": "Yahoo Finance",
@@ -1265,9 +1272,9 @@
    },
    "cVV7KZhUTiY": {
     "channel": "C-SPAN",
-    "next": "2026-12-14T19:00:38+00:00",
+    "next": "2026-12-14T19:41:01+00:00",
     "title": "Carney arrives at G20 summit in Miami",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=cVV7KZhUTiY"
    },
    "mOrdP-YIx5o": {
@@ -16699,6 +16706,11 @@
   "source": "yt-transcripts",
   "title": "thanksgiving in california"
  },
+ "ytv:ADT32rmEWe0": {
+  "first_seen": "2026-12-14T19:01:01+00:00",
+  "source": "yt-transcripts",
+  "title": "Nigeria's President & Norway's Prime Minister Deliver Remarks at Doral G20 Summit - 12/14/26"
+ },
  "ytv:AHcRfw9wqdM": {
   "first_seen": "2026-12-13T14:25:22+00:00",
   "source": "yt-transcripts",
@@ -21933,6 +21945,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Democrats Have Power Again. How Far Will They Go?"
+ },
+ "ytv:PfnrRU_fg30": {
+  "first_seen": "2026-12-14T19:01:01+00:00",
+  "source": "yt-transcripts",
+  "title": "Occult Hollywood, Lost Charles Manson Tapes & RFK Jr's Drug Dealer | Chris Campion"
  },
  "ytv:PgmtaoWuALg": {
   "first_seen": "2026-12-13T19:00:34+00:00",
