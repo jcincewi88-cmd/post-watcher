@@ -1160,9 +1160,9 @@
   "yt_pending": {
    "0OGVmY1-6CE": {
     "channel": "Guardian News",
-    "next": "2026-12-14T15:35:32+00:00",
+    "next": "2026-12-14T18:15:33+00:00",
     "title": "serbia blast 3",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=0OGVmY1-6CE"
    },
    "ANDGBjCjzuA": {
@@ -29701,6 +29701,11 @@
   "first_seen": "2026-12-04T02:20:33+00:00",
   "source": "yt-transcripts",
   "title": "GOP lawmaker on Huang hearing: 'We have A LOT of work to do'"
+ },
+ "ytv:nSB5ohh6CDo": {
+  "first_seen": "2026-12-14T15:35:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Every Business Needs to PREPARE for This"
  },
  "ytv:nTABm6j5PlI": {
   "first_seen": "2026-11-25T12:50:22+00:00",
