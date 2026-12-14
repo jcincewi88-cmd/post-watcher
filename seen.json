@@ -1160,9 +1160,9 @@
   "yt_pending": {
    "0OGVmY1-6CE": {
     "channel": "Guardian News",
-    "next": "2026-12-14T14:10:32+00:00",
+    "next": "2026-12-14T15:35:32+00:00",
     "title": "serbia blast 3",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=0OGVmY1-6CE"
    },
    "ANDGBjCjzuA": {
@@ -1178,6 +1178,13 @@
     "title": "Ruins of Serbian explosives factory still smouldering days after fatal blast",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=FAer-D6IGDE"
+   },
+   "JF8NedHo618": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-14T14:25:32+00:00",
+    "title": "LIVE: President Trump Holds Multiple Bilateral Meetings at G20 Summit - 12/14/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=JF8NedHo618"
    },
    "OkeiINyoy4c": {
     "channel": "Guardian News",
@@ -1199,6 +1206,13 @@
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=SbydwN03s_I"
+   },
+   "mOrdP-YIx5o": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-14T14:25:32+00:00",
+    "title": "Weekend Update ft. Kenan Thompson - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=mOrdP-YIx5o"
    },
    "umRXwDOtw-s": {
     "channel": "Face the Nation",
@@ -19469,6 +19483,11 @@
   "source": "yt-transcripts",
   "title": "Jason: \"The leak came from inside the White House.\""
  },
+ "ytv:JF8NedHo618": {
+  "first_seen": "2026-12-14T14:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: President Trump Holds Multiple Bilateral Meetings at G20 Summit - 12/14/26"
+ },
  "ytv:JHzlo0Xpf9s": {
   "first_seen": "2026-12-07T22:15:29+00:00",
   "source": "yt-transcripts",
@@ -27649,6 +27668,11 @@
   "source": "yt-transcripts",
   "title": "Ex-Trump housing chief issues STARK warning as first-time buyer age tops 40"
  },
+ "ytv:hQEP1SXmuwg": {
+  "first_seen": "2026-12-14T14:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Gun Owners FACE OFF With Gun Control Protesters at SCOTUS, AR-15 Bans Could FALL"
+ },
  "ytv:hSliLM0wwZE": {
   "first_seen": "2026-12-07T21:05:27+00:00",
   "source": "yt-transcripts",
@@ -29248,6 +29272,11 @@
   "first_seen": "2026-11-30T15:45:27+00:00",
   "source": "yt-transcripts",
   "title": "'NEW REGULATIONS': Mamdani used Black Friday to TARGET Amazon"
+ },
+ "ytv:mOrdP-YIx5o": {
+  "first_seen": "2026-12-14T14:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Weekend Update ft. Kenan Thompson - SNL"
  },
  "ytv:mQ-wCVR5sJs": {
   "first_seen": "2026-12-09T16:45:29+00:00",
@@ -31133,6 +31162,11 @@
   "first_seen": "2026-12-01T17:35:31+00:00",
   "source": "yt-transcripts",
   "title": "Schumer: \"I'm humbled and gratified\""
+ },
+ "ytv:sE1WUXBYewk": {
+  "first_seen": "2026-12-14T14:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "POLITICAL SHOWDOWN: Trump's tariffs may be IMPOSSIBLE to reverse"
  },
  "ytv:sFFFFIWyu68": {
   "first_seen": "2026-11-25T04:45:27+00:00",
