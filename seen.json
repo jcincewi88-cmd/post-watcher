@@ -1158,13 +1158,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "0MZWhEmu4nA": {
-    "channel": "Paul Barron Network",
-    "next": "2026-12-14T20:25:50+00:00",
-    "title": "$625 Billion TradFi Collapse!?\ud83d\udea8Solana Quantum Proof INTERVIEW",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=0MZWhEmu4nA"
-   },
    "0OGVmY1-6CE": {
     "channel": "Guardian News",
     "next": "2026-12-14T23:40:31+00:00",
@@ -1235,13 +1228,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=GsP9nYjqpxQ"
    },
-   "I2ftld_3cak": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-14T20:25:50+00:00",
-    "title": "Jimmie Johnson says he\u2019s not really good at quitting, as he enters his 3rd retirement.",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=I2ftld_3cak"
-   },
    "JF8NedHo618": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-15T01:00:46+00:00",
@@ -1286,9 +1272,9 @@
    },
    "TOLzSb6S4SU": {
     "channel": "Fox Business",
-    "next": "2026-12-14T20:30:28+00:00",
+    "next": "2026-12-15T01:50:32+00:00",
     "title": "WATCH LIVE: Trump joins world leaders for G20 group photo in Miami",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=TOLzSb6S4SU"
    },
    "TW7X66tsnNg": {
@@ -1321,9 +1307,9 @@
    },
    "oqGjRTDm_RI": {
     "channel": "The New York Times",
-    "next": "2026-12-14T20:30:32+00:00",
+    "next": "2026-12-14T21:50:32+00:00",
     "title": "Born Into Yemen\u2019s War",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=oqGjRTDm_RI"
    },
    "rHjtjtXOd1c": {
@@ -1342,9 +1328,9 @@
    },
    "uBV0TKQgKK8": {
     "channel": "C-SPAN",
-    "next": "2026-12-14T20:25:48+00:00",
+    "next": "2026-12-14T23:10:32+00:00",
     "title": "Xi arrives at G20 summit in Miami",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=uBV0TKQgKK8"
    },
    "u_lefBbX66E": {
@@ -23366,6 +23352,11 @@
   "first_seen": "2026-12-13T17:35:32+00:00",
   "source": "yt-transcripts",
   "title": "What's next for Luigi Mangione after judge's ruling"
+ },
+ "ytv:TMMjwIDxabk": {
+  "first_seen": "2026-12-14T20:30:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Burnham calls on Putin to end war in Ukraine"
  },
  "ytv:TN4nY6xjWkc": {
   "first_seen": "2026-11-24T01:35:19+00:00",
