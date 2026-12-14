@@ -1277,11 +1277,18 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=TW7X66tsnNg"
    },
+   "UAbI2t_1Rgk": {
+    "channel": "The White House",
+    "next": "2026-12-14T21:15:29+00:00",
+    "title": "President Trump Participates in a Bilateral Meeting with the Prime Minister of India",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=UAbI2t_1Rgk"
+   },
    "cVV7KZhUTiY": {
     "channel": "C-SPAN",
-    "next": "2026-12-14T21:05:27+00:00",
+    "next": "2026-12-14T23:45:29+00:00",
     "title": "Carney arrives at G20 summit in Miami",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=cVV7KZhUTiY"
    },
    "mOrdP-YIx5o": {
@@ -23590,6 +23597,11 @@
   "first_seen": "2026-11-24T06:20:28+00:00",
   "source": "yt-transcripts",
   "title": "How Britain bought fake C4 explosives for Ukraine | FT"
+ },
+ "ytv:UAbI2t_1Rgk": {
+  "first_seen": "2026-12-14T21:05:29+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Participates in a Bilateral Meeting with the Prime Minister of India"
  },
  "ytv:UAhWmWLeD4M": {
   "first_seen": "2026-12-01T17:05:31+00:00",
