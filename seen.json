@@ -1192,6 +1192,13 @@
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=SbydwN03s_I"
+   },
+   "umRXwDOtw-s": {
+    "channel": "Face the Nation",
+    "next": "2026-12-14T13:55:38+00:00",
+    "title": "Sen. Tammy Duckworth, Rep. Dan Crenshaw, more | Face the Nation Full Broadcast - Dec. 13, 2026",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=umRXwDOtw-s"
    }
   }
  },
@@ -31804,6 +31811,11 @@
   "first_seen": "2026-12-01T16:50:33+00:00",
   "source": "yt-transcripts",
   "title": "Khanna: \"This is about our national security\""
+ },
+ "ytv:umRXwDOtw-s": {
+  "first_seen": "2026-12-14T13:45:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Tammy Duckworth, Rep. Dan Crenshaw, more | Face the Nation Full Broadcast - Dec. 13, 2026"
  },
  "ytv:umZcBldjhcs": {
   "first_seen": "2026-11-25T11:20:22+00:00",
