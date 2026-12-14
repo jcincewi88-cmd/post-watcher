@@ -1174,9 +1174,9 @@
    },
    "1fCoaH0_c6Q": {
     "channel": "Washington Post",
-    "next": "2026-12-14T00:25:24+00:00",
+    "next": "2026-12-14T00:45:40+00:00",
     "title": "Endangered songbird reaches fledging stage for first time in decades",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=1fCoaH0_c6Q"
    },
    "3_src7v3Oj4": {
@@ -1188,9 +1188,9 @@
    },
    "3rvzNEnZ5mc": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-14T00:25:27+00:00",
+    "next": "2026-12-14T05:45:40+00:00",
     "title": "Art Across the Ages: Medieval Art Class - SNL",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=3rvzNEnZ5mc"
    },
    "BjmWDAhm254": {
@@ -1216,9 +1216,9 @@
    },
    "IXLNkUHGe1c": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-14T00:25:27+00:00",
+    "next": "2026-12-14T05:45:40+00:00",
     "title": "good talk",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=IXLNkUHGe1c"
    },
    "LRLLB-e5moQ": {
@@ -1237,9 +1237,9 @@
    },
    "PgmtaoWuALg": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-14T00:25:27+00:00",
+    "next": "2026-12-14T05:45:40+00:00",
     "title": "who would have thought!",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=PgmtaoWuALg"
    },
    "Tt1IIXrM9oE": {
@@ -15336,6 +15336,11 @@
   "first_seen": "2026-12-01T21:15:23+00:00",
   "source": "yt-transcripts",
   "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506"
+ },
+ "ytv:6DUUnjGAKr8": {
+  "first_seen": "2026-12-14T00:25:40+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH: Trump speaks to reporters in Miami ahead of G20 summit"
  },
  "ytv:6F3-nTrGUGc": {
   "first_seen": "2026-12-12T00:20:26+00:00",
