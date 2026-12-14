@@ -1270,6 +1270,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=dj50NDyXhRw"
    },
+   "g5Idfw8QPbA": {
+    "channel": "Tucker Carlson",
+    "next": "2026-12-14T23:45:41+00:00",
+    "title": "Tucker Is a Threat to National Security?",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=g5Idfw8QPbA"
+   },
    "mOrdP-YIx5o": {
     "channel": "Saturday Night Live",
     "next": "2026-12-15T01:00:46+00:00",
@@ -1283,6 +1290,13 @@
     "title": "Born Into Yemen\u2019s War",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=oqGjRTDm_RI"
+   },
+   "pKwctXGVhIQ": {
+    "channel": "C-SPAN",
+    "next": "2026-12-14T23:45:41+00:00",
+    "title": "Washington Today (12/14/26): POTUS Trump Announces Russia-Ukraine Holiday Ceasefire at G20",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=pKwctXGVhIQ"
    },
    "sJvqs_ArrmI": {
     "channel": "The White House",
@@ -1314,9 +1328,9 @@
    },
    "wzhaJjUgVHU": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-14T23:35:33+00:00",
+    "next": "2026-12-14T23:55:41+00:00",
     "title": "they worked really hard on this sketch",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=wzhaJjUgVHU"
    },
    "x1a_ddsnEPI": {
@@ -10471,6 +10485,11 @@
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "anthropic-news",
   "title": "Paul smith to join anthropic"
+ },
+ "https://www.anthropic.com/news/physical-ai": {
+  "first_seen": "2026-12-14T23:35:41+00:00",
+  "source": "anthropic-news",
+  "title": "Physical AI"
  },
  "https://www.anthropic.com/news/policy": {
   "first_seen": "2026-11-21T00:05:17+00:00",
@@ -19782,6 +19801,11 @@
   "source": "yt-transcripts",
   "title": "How is this #filmmaker making viral satirical videos about tech's biggest names? #tech #AIinsider"
  },
+ "ytv:J01XnlME8Uc": {
+  "first_seen": "2026-12-14T23:35:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Could AI Data Centers Revive Small-Town America?"
+ },
  "ytv:J02n9i_alrc": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -27907,6 +27931,11 @@
   "source": "yt-transcripts",
   "title": "Jensen Huang headed to Capitol Hill to testify about his chips-for-ass policy"
  },
+ "ytv:g5Idfw8QPbA": {
+  "first_seen": "2026-12-14T23:35:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Tucker Is a Threat to National Security?"
+ },
  "ytv:g6J4hMXnRlA": {
   "first_seen": "2026-12-02T21:55:30+00:00",
   "source": "yt-transcripts",
@@ -31011,6 +31040,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "A RECESSION IS COMING!"
+ },
+ "ytv:pKwctXGVhIQ": {
+  "first_seen": "2026-12-14T23:35:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Washington Today (12/14/26): POTUS Trump Announces Russia-Ukraine Holiday Ceasefire at G20"
  },
  "ytv:pLLBnPvuAJA": {
   "first_seen": "2026-11-26T22:15:23+00:00",
