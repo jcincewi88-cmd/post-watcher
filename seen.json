@@ -1167,16 +1167,16 @@
    },
    "ANDGBjCjzuA": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-14T16:30:40+00:00",
+    "next": "2026-12-14T21:55:32+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=ANDGBjCjzuA"
    },
    "BBqtdu4nmqI": {
     "channel": "The White House",
-    "next": "2026-12-14T16:30:50+00:00",
+    "next": "2026-12-14T16:55:32+00:00",
     "title": "President Trump Participates in a G20 Plenary Session",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=BBqtdu4nmqI"
    },
    "FAer-D6IGDE": {
@@ -1202,16 +1202,16 @@
    },
    "RjGLWAGZbIE": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-14T16:30:40+00:00",
+    "next": "2026-12-14T21:55:32+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=RjGLWAGZbIE"
    },
    "SbydwN03s_I": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-14T16:30:40+00:00",
+    "next": "2026-12-14T21:55:32+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=SbydwN03s_I"
    },
    "TOLzSb6S4SU": {
@@ -1220,13 +1220,6 @@
     "title": "WATCH LIVE: Trump joins world leaders for G20 group photo in Miami",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=TOLzSb6S4SU"
-   },
-   "jhmPVc-Kb0w": {
-    "channel": "Washington Post",
-    "next": "2026-12-14T16:30:50+00:00",
-    "title": "Displaced Palestinian farmer grows strawberries in Gaza for first time since war",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=jhmPVc-Kb0w"
    },
    "mOrdP-YIx5o": {
     "channel": "Saturday Night Live",
