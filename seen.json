@@ -1188,9 +1188,9 @@
    },
    "OkeiINyoy4c": {
     "channel": "Guardian News",
-    "next": "2026-12-14T14:35:27+00:00",
+    "next": "2026-12-14T15:55:29+00:00",
     "title": "Lava spews from Hawaii's K\u012blauea volcano during eruption",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=OkeiINyoy4c"
    },
    "RjGLWAGZbIE": {
@@ -16658,6 +16658,11 @@
   "source": "yt-transcripts",
   "title": "Why The Largest U.S. Car Auction Isn\u2019t Worried About Rivals Like Carvana"
  },
+ "ytv:Ai6VRxIbZTg": {
+  "first_seen": "2026-12-14T14:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Why U.S. Navy Sailors Are Obsessed With Uncrustables"
+ },
  "ytv:Air1P1bKgB0": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -29537,6 +29542,11 @@
   "first_seen": "2026-11-25T13:05:27+00:00",
   "source": "yt-transcripts",
   "title": "Barbecue, Anthony Bourdain and the American dream"
+ },
+ "ytv:nCB_ANxynBo": {
+  "first_seen": "2026-12-14T14:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Why DeFi Vaults Might Finally Work"
  },
  "ytv:nCRWg62FurE": {
   "first_seen": "2026-11-25T20:05:26+00:00",
