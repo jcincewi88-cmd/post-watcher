@@ -1228,6 +1228,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=Jq341YCe-p4"
    },
+   "KH4cX-beSBM": {
+    "channel": "POLITICO",
+    "next": "2026-12-14T18:40:31+00:00",
+    "title": "Trump hosts G20 summit as his lame duck period begins",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=KH4cX-beSBM"
+   },
    "OkeiINyoy4c": {
     "channel": "Guardian News",
     "next": "2026-12-14T18:40:42+00:00",
@@ -1255,6 +1262,13 @@
     "title": "WATCH LIVE: Trump joins world leaders for G20 group photo in Miami",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=TOLzSb6S4SU"
+   },
+   "cVV7KZhUTiY": {
+    "channel": "C-SPAN",
+    "next": "2026-12-14T18:40:31+00:00",
+    "title": "Carney arrives at G20 summit in Miami",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=cVV7KZhUTiY"
    },
    "mOrdP-YIx5o": {
     "channel": "Saturday Night Live",
@@ -20032,6 +20046,11 @@
   "source": "yt-transcripts",
   "title": "\u2018Unity is key\u2019: Schumer, Van Hollen pledge to work together during \u2018dark cloud of Trump\u2019"
  },
+ "ytv:KH4cX-beSBM": {
+  "first_seen": "2026-12-14T18:30:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump hosts G20 summit as his lame duck period begins"
+ },
  "ytv:KHE0QoMDsN8": {
   "first_seen": "2026-12-04T20:15:45+00:00",
   "source": "yt-transcripts",
@@ -26426,6 +26445,11 @@
   "first_seen": "2026-12-03T23:05:40+00:00",
   "source": "yt-transcripts",
   "title": "Could be the dumbest thing said... ever"
+ },
+ "ytv:cVV7KZhUTiY": {
+  "first_seen": "2026-12-14T18:30:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Carney arrives at G20 summit in Miami"
  },
  "ytv:cXc57prqfgs": {
   "first_seen": "2026-12-01T15:00:43+00:00",
