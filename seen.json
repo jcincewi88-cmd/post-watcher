@@ -1195,9 +1195,9 @@
    },
    "umRXwDOtw-s": {
     "channel": "Face the Nation",
-    "next": "2026-12-14T13:55:38+00:00",
+    "next": "2026-12-14T14:21:06+00:00",
     "title": "Sen. Tammy Duckworth, Rep. Dan Crenshaw, more | Face the Nation Full Broadcast - Dec. 13, 2026",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=umRXwDOtw-s"
    }
   }
@@ -22956,6 +22956,11 @@
   "first_seen": "2026-12-02T15:15:33+00:00",
   "source": "yt-transcripts",
   "title": "Nvidia CEO Jensen Huang's closed-door testimony frustrates lawmakers"
+ },
+ "ytv:TbmnHQN4YsE": {
+  "first_seen": "2026-12-14T14:01:06+00:00",
+  "source": "yt-transcripts",
+  "title": "NYC subway attack suspects back in court"
  },
  "ytv:TcIFuEiJgmc": {
   "first_seen": "2026-11-28T22:30:28+00:00",
