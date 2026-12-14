@@ -1340,6 +1340,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=uBV0TKQgKK8"
    },
+   "u_lefBbX66E": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-14T20:30:37+00:00",
+    "title": "pov you\u2019re home for the holidays",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=u_lefBbX66E"
+   },
    "w9594Pi4Sig": {
     "channel": "Timcast IRL",
     "next": "2026-12-14T20:20:46+00:00",
@@ -32502,6 +32509,11 @@
   "first_seen": "2026-12-14T19:15:23+00:00",
   "source": "yt-transcripts",
   "title": "Himes says Democrats will subpoena Rubio over Nvidia scandal if necessary #shorts"
+ },
+ "ytv:u_lefBbX66E": {
+  "first_seen": "2026-12-14T20:20:37+00:00",
+  "source": "yt-transcripts",
+  "title": "pov you\u2019re home for the holidays"
  },
  "ytv:uaBmpVEVZOg": {
   "first_seen": "2026-12-12T19:50:30+00:00",
