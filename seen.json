@@ -1307,9 +1307,9 @@
    },
    "w9594Pi4Sig": {
     "channel": "Timcast IRL",
-    "next": "2026-12-14T19:15:48+00:00",
+    "next": "2026-12-14T19:40:34+00:00",
     "title": "TONIGHT: David Pollack | Timcast IRL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=w9594Pi4Sig"
    },
    "y58EBKb8iuY": {
@@ -21263,6 +21263,11 @@
   "source": "yt-transcripts",
   "title": "Raised by the Devil Himself \ud83d\ude14"
  },
+ "ytv:NaMYGrDR6fo": {
+  "first_seen": "2026-12-14T19:20:34+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cWe have reached a point in our politics where there is no humanity.\u201d Michael Lewis on Project 2025"
+ },
  "ytv:NbvuDgxnTRg": {
   "first_seen": "2026-12-04T13:15:23+00:00",
   "source": "yt-transcripts",
@@ -23602,6 +23607,11 @@
   "first_seen": "2026-12-12T00:20:26+00:00",
   "source": "yt-transcripts",
   "title": "'Our nation is in PERIL': GOP senator"
+ },
+ "ytv:UM5ho3icOfY": {
+  "first_seen": "2026-12-14T19:20:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Why AI Chips and Space Tech Are Catching Investors\u2019 Attention"
  },
  "ytv:UMonepWam8U": {
   "first_seen": "2026-12-03T20:35:28+00:00",
