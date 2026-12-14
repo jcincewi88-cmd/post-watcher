@@ -1200,6 +1200,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=GEtIdIGtMV8"
    },
+   "GnZg0u-OWms": {
+    "channel": "Washington Post",
+    "next": "2026-12-14T23:55:44+00:00",
+    "title": "Gaza baby delivered with shrapnel wounds in emergency C-section after Israeli strike kills parents",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=GnZg0u-OWms"
+   },
    "GsP9nYjqpxQ": {
     "channel": "VirtualBacon",
     "next": "2026-12-15T03:30:25+00:00",
@@ -1251,9 +1258,9 @@
    },
    "cVV7KZhUTiY": {
     "channel": "C-SPAN",
-    "next": "2026-12-14T23:45:29+00:00",
+    "next": "2026-12-15T05:05:44+00:00",
     "title": "Carney arrives at G20 summit in Miami",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=cVV7KZhUTiY"
    },
    "dj50NDyXhRw": {
@@ -1262,13 +1269,6 @@
     "title": "LIVE: Day Two of TPUSA\u2019s AmericaFest Conference - 12/18/26",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=dj50NDyXhRw"
-   },
-   "g5Idfw8QPbA": {
-    "channel": "Tucker Carlson",
-    "next": "2026-12-14T23:45:41+00:00",
-    "title": "Tucker Is a Threat to National Security?",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=g5Idfw8QPbA"
    },
    "mOrdP-YIx5o": {
     "channel": "Saturday Night Live",
@@ -1283,13 +1283,6 @@
     "title": "Born Into Yemen\u2019s War",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=oqGjRTDm_RI"
-   },
-   "pKwctXGVhIQ": {
-    "channel": "C-SPAN",
-    "next": "2026-12-14T23:45:41+00:00",
-    "title": "Washington Today (12/14/26): POTUS Trump Announces Russia-Ukraine Holiday Ceasefire at G20",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=pKwctXGVhIQ"
    },
    "sJvqs_ArrmI": {
     "channel": "The White House",
@@ -1328,9 +1321,9 @@
    },
    "x1a_ddsnEPI": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-14T23:45:44+00:00",
+    "next": "2026-12-15T01:05:44+00:00",
     "title": "The first round of SpaceX shares are now available in two million Trump Accounts.",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=x1a_ddsnEPI"
    },
    "y58EBKb8iuY": {
@@ -18973,6 +18966,11 @@
   "first_seen": "2026-12-05T17:25:21+00:00",
   "source": "yt-transcripts",
   "title": "Ben Shapiro and Michael Knowles Debate the JD Vance Speech"
+ },
+ "ytv:GnZg0u-OWms": {
+  "first_seen": "2026-12-14T23:45:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Gaza baby delivered with shrapnel wounds in emergency C-section after Israeli strike kills parents"
  },
  "ytv:GnuMMcjNyUo": {
   "first_seen": "2026-11-24T01:35:19+00:00",
