@@ -1167,9 +1167,9 @@
    },
    "0V3mRzs3b-k": {
     "channel": "Guardian News",
-    "next": "2026-12-14T22:30:32+00:00",
+    "next": "2026-12-15T03:55:24+00:00",
     "title": "China earthquake kills scores as rescuers race to find survivors in sub-zero temperatures",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=0V3mRzs3b-k"
    },
    "8Dexbi2GtdM": {
@@ -1318,6 +1318,13 @@
     "title": "TONIGHT: David Pollack | Timcast IRL",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=w9594Pi4Sig"
+   },
+   "x1a_ddsnEPI": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-14T22:45:24+00:00",
+    "title": "The first round of SpaceX shares are now available in two million Trump Accounts.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=x1a_ddsnEPI"
    },
    "y58EBKb8iuY": {
     "channel": "Guardian News",
@@ -28305,6 +28312,11 @@
   "source": "yt-transcripts",
   "title": "Sen. Richard Blumenthal (D-CT) questions Cyber Director Nominee on post promoting conspiracy theory"
  },
+ "ytv:hTTggLum6zU": {
+  "first_seen": "2026-12-14T22:35:24+00:00",
+  "source": "yt-transcripts",
+  "title": "The Best F**king News Team Pieces Together Whatever the F**k 2026 Was | The Daily Show"
+ },
  "ytv:hU8nYu4u2zw": {
   "first_seen": "2026-12-12T00:40:47+00:00",
   "source": "yt-transcripts",
@@ -33364,6 +33376,11 @@
   "first_seen": "2026-11-26T19:15:40+00:00",
   "source": "yt-transcripts",
   "title": "Consumers look to AI to find best deals ahead of holiday shopping, NRF president says"
+ },
+ "ytv:x1a_ddsnEPI": {
+  "first_seen": "2026-12-14T22:35:24+00:00",
+  "source": "yt-transcripts",
+  "title": "The first round of SpaceX shares are now available in two million Trump Accounts."
  },
  "ytv:x3yDwjDC5gA": {
   "first_seen": "2026-12-04T05:05:25+00:00",
