@@ -1202,9 +1202,9 @@
    },
    "FAer-D6IGDE": {
     "channel": "Guardian News",
-    "next": "2026-12-14T19:25:42+00:00",
+    "next": "2026-12-15T00:50:29+00:00",
     "title": "Ruins of Serbian explosives factory still smouldering days after fatal blast",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=FAer-D6IGDE"
    },
    "GEtIdIGtMV8": {
@@ -1227,6 +1227,13 @@
     "title": "LIVE: President Trump Holds Multiple Bilateral Meetings at G20 Summit - 12/14/26",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=JF8NedHo618"
+   },
+   "NxGB2sChErg": {
+    "channel": "The White House",
+    "next": "2026-12-14T19:40:29+00:00",
+    "title": "2026 G20 Summit Welcome Ceremony",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=NxGB2sChErg"
    },
    "OkeiINyoy4c": {
     "channel": "Guardian News",
@@ -21370,6 +21377,11 @@
   "first_seen": "2026-12-10T01:15:30+00:00",
   "source": "yt-transcripts",
   "title": "Bessent has it RIGHT with Iran, Lt Gen. Kellogg says"
+ },
+ "ytv:NxGB2sChErg": {
+  "first_seen": "2026-12-14T19:30:29+00:00",
+  "source": "yt-transcripts",
+  "title": "2026 G20 Summit Welcome Ceremony"
  },
  "ytv:NxYyv22F0Cg": {
   "first_seen": "2026-12-10T15:20:28+00:00",
