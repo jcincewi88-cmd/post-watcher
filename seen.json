@@ -1179,13 +1179,6 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=8Dexbi2GtdM"
    },
-   "9c37PQCPkwQ": {
-    "channel": "Face the Nation",
-    "next": "2026-12-14T17:50:33+00:00",
-    "title": "H. R. McMaster on G20 as world leaders navigate Trump's growing friendship with Russia's Putin",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=9c37PQCPkwQ"
-   },
    "ANDGBjCjzuA": {
     "channel": "Yahoo Finance",
     "next": "2026-12-14T21:55:32+00:00",
@@ -23570,6 +23563,11 @@
   "first_seen": "2026-11-29T01:15:28+00:00",
   "source": "yt-transcripts",
   "title": "Lectures in History Podcast Kentucky and Slavery From Statehood to the Civil War"
+ },
+ "ytv:UYaoDjH2_YA": {
+  "first_seen": "2026-12-14T17:55:29+00:00",
+  "source": "yt-transcripts",
+  "title": "'A GIGANTIC LEAD': Economist highlights how US economy is DOMINATING the other G20 nations"
  },
  "ytv:UZ3zzBZ7jfE": {
   "first_seen": "2026-12-08T17:15:37+00:00",
