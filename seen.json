@@ -1171,6 +1171,13 @@
     "title": "Milwaukee Mosque Attack, 401(k) Blackout & Miami G20 | PBD Podcast #906",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=ORkAxtrEmT0"
+   },
+   "ZSsPxxpb3Jo": {
+    "channel": "Guardian News",
+    "next": "2026-12-14T07:30:25+00:00",
+    "title": "Australians mark the one year anniversary of Bondi Beach shooting - watch live",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ZSsPxxpb3Jo"
    }
   }
  },
@@ -24768,6 +24775,11 @@
   "first_seen": "2026-12-08T16:10:31+00:00",
   "source": "yt-transcripts",
   "title": "The BIG Question About JD Vance"
+ },
+ "ytv:ZSsPxxpb3Jo": {
+  "first_seen": "2026-12-14T07:20:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Australians mark the one year anniversary of Bondi Beach shooting - watch live"
  },
  "ytv:ZTDC4QmIpJc": {
   "first_seen": "2026-11-28T22:30:28+00:00",
