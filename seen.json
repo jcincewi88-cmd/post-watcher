@@ -1167,9 +1167,9 @@
    },
    "0V3mRzs3b-k": {
     "channel": "Guardian News",
-    "next": "2026-12-14T18:20:33+00:00",
+    "next": "2026-12-14T19:45:30+00:00",
     "title": "China earthquake kills scores as rescuers race to find survivors in sub-zero temperatures",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=0V3mRzs3b-k"
    },
    "8Dexbi2GtdM": {
@@ -1192,13 +1192,6 @@
     "title": "President Trump Participates in a G20 Plenary Session",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=BBqtdu4nmqI"
-   },
-   "BCXJHmjNPzk": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-14T18:21:15+00:00",
-    "title": "\"Still a Lot of Work\" PM Jetton on Furthering Economic Growth & Spain's PM's Remarks - 12/14/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=BCXJHmjNPzk"
    },
    "FAer-D6IGDE": {
     "channel": "Guardian News",
@@ -1286,9 +1279,9 @@
    },
    "uBV0TKQgKK8": {
     "channel": "C-SPAN",
-    "next": "2026-12-14T18:21:15+00:00",
+    "next": "2026-12-14T19:05:30+00:00",
     "title": "Xi arrives at G20 summit in Miami",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=uBV0TKQgKK8"
    },
    "y58EBKb8iuY": {
@@ -1297,6 +1290,13 @@
     "title": "Rescuers race to find survivors after 5.4 magnitude earthquake in China",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=y58EBKb8iuY"
+   },
+   "z4Em-w1tNlQ": {
+    "channel": "C-SPAN",
+    "next": "2026-12-14T18:35:30+00:00",
+    "title": "Burnham arrives at G20 summit in Miami",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=z4Em-w1tNlQ"
    },
    "zKr1_7_rkk4": {
     "channel": "Guardian News",
@@ -1996,6 +1996,11 @@
   "first_seen": "2026-11-24T23:05:25+00:00",
   "source": "openai-all",
   "title": "Clay helps sales teams win with Codex and ChatGPT"
+ },
+ "https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
+  "first_seen": "2026-12-14T18:25:30+00:00",
+  "source": "openai-all",
+  "title": "At CodeRabbit, a designer turns ideas into software with Codex"
  },
  "https://openai.com/business/customer-stories/godaddy": {
   "first_seen": "2026-12-03T01:30:52+00:00",
@@ -28402,6 +28407,11 @@
   "source": "yt-transcripts",
   "title": "Chuck Schumer wins vote for Senate majority leader"
  },
+ "ytv:iey3tUnPP28": {
+  "first_seen": "2026-12-14T18:25:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Jordi Visser: Bitcoin Has No Bailout Button"
+ },
  "ytv:ifiltW09yMU": {
   "first_seen": "2026-12-11T01:25:21+00:00",
   "source": "yt-transcripts",
@@ -29576,6 +29586,11 @@
   "first_seen": "2026-12-07T17:05:31+00:00",
   "source": "yt-transcripts",
   "title": "Gingrich reacts to claims Schumer may be FORCED out #shorts"
+ },
+ "ytv:m3H6VUfvhRI": {
+  "first_seen": "2026-12-14T18:25:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Macron arrives at G20 summit in Miami"
  },
  "ytv:m47uLmvYf7A": {
   "first_seen": "2026-12-12T19:10:27+00:00",
@@ -33681,6 +33696,11 @@
   "first_seen": "2026-11-26T11:25:28+00:00",
   "source": "yt-transcripts",
   "title": "POLITICS MINISTERIAL STATEMENTS OFGEM & MANDELSON"
+ },
+ "ytv:z4Em-w1tNlQ": {
+  "first_seen": "2026-12-14T18:25:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Burnham arrives at G20 summit in Miami"
  },
  "ytv:z4Wc1YDVCMY": {
   "first_seen": "2026-12-10T16:00:53+00:00",
