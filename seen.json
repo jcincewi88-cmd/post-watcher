@@ -1200,6 +1200,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=FAer-D6IGDE"
    },
+   "GEtIdIGtMV8": {
+    "channel": "Guardian News",
+    "next": "2026-12-14T17:05:28+00:00",
+    "title": "Tearful fans gather to mourn Punch the monkey at Ichikawa zoo",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=GEtIdIGtMV8"
+   },
    "GsP9nYjqpxQ": {
     "channel": "VirtualBacon",
     "next": "2026-12-14T16:55:42+00:00",
@@ -12288,6 +12295,11 @@
   "source": "sec-press",
   "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions"
  },
+ "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee": {
+  "first_seen": "2026-12-14T16:55:28+00:00",
+  "source": "sec-press",
+  "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee"
+ },
  "https://www.sec.gov/newsroom/press-releases/2026-93-sec-publishes-updated-market-statistics-highlighting-increase-ipos-proceeds-raised": {
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "sec-press",
@@ -18553,6 +18565,11 @@
   "source": "yt-transcripts",
   "title": "Kudlow: Incentives MATTER"
  },
+ "ytv:GEtIdIGtMV8": {
+  "first_seen": "2026-12-14T16:55:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Tearful fans gather to mourn Punch the monkey at Ichikawa zoo"
+ },
  "ytv:GGMb2wTBEcw": {
   "first_seen": "2026-12-08T15:20:23+00:00",
   "source": "yt-transcripts",
@@ -19672,6 +19689,11 @@
   "first_seen": "2026-12-06T01:20:24+00:00",
   "source": "yt-transcripts",
   "title": "When Your Sergeant Puts You on the Spot \ud83d\udc80"
+ },
+ "ytv:JRZxnDkxEUU": {
+  "first_seen": "2026-12-14T16:55:28+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump delivers opening remarks at a plenary session of the G20 summit in Florida. #news"
  },
  "ytv:JRgL8Yheczo": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -22502,6 +22524,11 @@
   "first_seen": "2026-11-27T19:20:33+00:00",
   "source": "yt-transcripts",
   "title": "Black Friday expected to draw 126 MILLION shoppers #shorts"
+ },
+ "ytv:Ri247t7UcdQ": {
+  "first_seen": "2026-12-14T16:55:28+00:00",
+  "source": "yt-transcripts",
+  "title": "G20 Family Photo"
  },
  "ytv:Rj8Q-YaYZFs": {
   "first_seen": "2026-11-30T21:15:39+00:00",
@@ -27262,6 +27289,11 @@
   "first_seen": "2026-12-09T18:25:36+00:00",
   "source": "yt-transcripts",
   "title": "Robert De Niro Reveals Who He Dreams of Working With - SNL"
+ },
+ "ytv:fUur0lx7lHk": {
+  "first_seen": "2026-12-14T16:55:28+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump welcomes world leaders to G20 Summit"
  },
  "ytv:fW9EL9Al_k0": {
   "first_seen": "2026-11-24T21:35:19+00:00",
