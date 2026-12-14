@@ -1265,9 +1265,9 @@
    },
    "TOLzSb6S4SU": {
     "channel": "Fox Business",
-    "next": "2026-12-14T17:45:57+00:00",
+    "next": "2026-12-14T20:30:28+00:00",
     "title": "WATCH LIVE: Trump joins world leaders for G20 group photo in Miami",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=TOLzSb6S4SU"
    },
    "mOrdP-YIx5o": {
@@ -1297,6 +1297,13 @@
     "title": "Leaders of Korea & Vietnam Speak to Making All Countries Prosperous With New Advancements - 12/14/26",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=sveARX54HUw"
+   },
+   "uBV0TKQgKK8": {
+    "channel": "C-SPAN",
+    "next": "2026-12-14T18:00:28+00:00",
+    "title": "Xi arrives at G20 summit in Miami",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=uBV0TKQgKK8"
    },
    "y58EBKb8iuY": {
     "channel": "Guardian News",
@@ -32138,6 +32145,11 @@
   "first_seen": "2026-12-02T21:05:29+00:00",
   "source": "yt-transcripts",
   "title": "What Warren Buffett's Rules Say About Nvidia Right Now"
+ },
+ "ytv:uBV0TKQgKK8": {
+  "first_seen": "2026-12-14T17:50:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Xi arrives at G20 summit in Miami"
  },
  "ytv:uC_3gYl7vpc": {
   "first_seen": "2026-11-25T17:30:35+00:00",
