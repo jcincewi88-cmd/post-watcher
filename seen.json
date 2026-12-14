@@ -1172,6 +1172,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=ANDGBjCjzuA"
    },
+   "BBqtdu4nmqI": {
+    "channel": "The White House",
+    "next": "2026-12-14T16:30:50+00:00",
+    "title": "President Trump Participates in a G20 Plenary Session",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=BBqtdu4nmqI"
+   },
    "FAer-D6IGDE": {
     "channel": "Guardian News",
     "next": "2026-12-14T16:45:34+00:00",
@@ -16852,6 +16859,11 @@
   "source": "yt-transcripts",
   "title": "Did she just say Koala Bear?! Bwahaha!"
  },
+ "ytv:BBqtdu4nmqI": {
+  "first_seen": "2026-12-14T16:20:50+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Participates in a G20 Plenary Session"
+ },
  "ytv:BE2JqjsN4aY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -22731,6 +22743,11 @@
   "first_seen": "2026-12-08T16:45:30+00:00",
   "source": "yt-transcripts",
   "title": "Bob Woodward on Revealing Sources: \"All of this is for history.\""
+ },
+ "ytv:ScvmAzZLDO8": {
+  "first_seen": "2026-12-14T16:20:50+00:00",
+  "source": "yt-transcripts",
+  "title": "'BE VERY CANDID': GOP rep issues warning to Commerce chief ahead of testimony"
  },
  "ytv:Se2cj74cEv4": {
   "first_seen": "2026-11-25T01:50:23+00:00",
@@ -28956,6 +28973,11 @@
   "first_seen": "2026-11-25T17:30:35+00:00",
   "source": "yt-transcripts",
   "title": "Why Is Bitcoin the Only Thing I'm Buying? #bitcoin #crypto #shorts"
+ },
+ "ytv:ku1fb3yOitA": {
+  "first_seen": "2026-12-14T16:20:50+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Participates in Welcome Photo with Other G20 Leaders - 12/14/26"
  },
  "ytv:kwFO6zGoDZI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
