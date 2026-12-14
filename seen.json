@@ -1298,6 +1298,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=cVV7KZhUTiY"
    },
+   "dj50NDyXhRw": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-14T21:45:30+00:00",
+    "title": "LIVE: Day Two of TPUSA\u2019s AmericaFest Conference - 12/18/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=dj50NDyXhRw"
+   },
    "mOrdP-YIx5o": {
     "channel": "Saturday Night Live",
     "next": "2026-12-15T01:00:46+00:00",
@@ -6084,6 +6091,11 @@
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
   "title": "Simplifying contract reviews with AI"
+ },
+ "https://openai.com/index/is-insurance-the-answer": {
+  "first_seen": "2026-12-14T21:35:30+00:00",
+  "source": "openai-all",
+  "title": "Is insurance the answer? Intelligence Age Dec 14, 2026"
  },
  "https://openai.com/index/itau-generative-ai": {
   "first_seen": "2026-11-23T21:45:23+00:00",
@@ -21485,6 +21497,11 @@
   "source": "yt-transcripts",
   "title": "Retail expert WARNS shoppers against buying TVs on Cyber Monday #tv #shorts #shopping"
  },
+ "ytv:O1yvtsQrX28": {
+  "first_seen": "2026-12-14T21:35:30+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: Historic U.S.-India Trade Agreement Officially Signed at G20 Summit - 12/14/26"
+ },
  "ytv:O37xlMvorgQ": {
   "first_seen": "2026-12-04T22:00:34+00:00",
   "source": "yt-transcripts",
@@ -27039,6 +27056,11 @@
   "first_seen": "2026-11-24T23:20:27+00:00",
   "source": "yt-transcripts",
   "title": "LEAKED: Bibi Wants Tucker Gone"
+ },
+ "ytv:dj50NDyXhRw": {
+  "first_seen": "2026-12-14T21:35:30+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: Day Two of TPUSA\u2019s AmericaFest Conference - 12/18/26"
  },
  "ytv:djCVju_IQfg": {
   "first_seen": "2026-12-13T15:15:28+00:00",
