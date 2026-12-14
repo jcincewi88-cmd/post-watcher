@@ -1223,9 +1223,9 @@
    },
    "JF8NedHo618": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-14T19:40:34+00:00",
+    "next": "2026-12-15T01:00:46+00:00",
     "title": "LIVE: President Trump Holds Multiple Bilateral Meetings at G20 Summit - 12/14/26",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=JF8NedHo618"
    },
    "N1Q1oLQ4EoY": {
@@ -1237,9 +1237,9 @@
    },
    "NxGB2sChErg": {
     "channel": "The White House",
-    "next": "2026-12-14T19:40:29+00:00",
+    "next": "2026-12-14T20:00:46+00:00",
     "title": "2026 G20 Summit Welcome Ceremony",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=NxGB2sChErg"
    },
    "OkeiINyoy4c": {
@@ -1286,9 +1286,9 @@
    },
    "mOrdP-YIx5o": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-14T19:40:34+00:00",
+    "next": "2026-12-15T01:00:46+00:00",
     "title": "Weekend Update ft. Kenan Thompson - SNL",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=mOrdP-YIx5o"
    },
    "oqGjRTDm_RI": {
@@ -1321,9 +1321,9 @@
    },
    "w9594Pi4Sig": {
     "channel": "Timcast IRL",
-    "next": "2026-12-14T19:40:34+00:00",
+    "next": "2026-12-14T20:20:46+00:00",
     "title": "TONIGHT: David Pollack | Timcast IRL",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=w9594Pi4Sig"
    },
    "y58EBKb8iuY": {
@@ -14551,6 +14551,11 @@
   "first_seen": "2026-11-25T20:40:26+00:00",
   "source": "yt-transcripts",
   "title": "Bitcoin vs Cyber Attack Fears!\ud83d\udd25Sentiment Collapses!\ud83d\udea8"
+ },
+ "ytv:3FR9m0KdnR4": {
+  "first_seen": "2026-12-14T19:40:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Presidents of Poland & France Detail the Topics That Are Most Important to Them at G20 - 12/14/26"
  },
  "ytv:3HO-ySTFaBo": {
   "first_seen": "2026-12-01T01:30:35+00:00",
@@ -33481,6 +33486,11 @@
   "first_seen": "2026-12-03T16:20:42+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang: AI visionary, HR nightmare, and master of \u201cI don\u2019t recall\u201d #dailyshow"
+ },
+ "ytv:xvpGfaHgbPs": {
+  "first_seen": "2026-12-14T19:40:46+00:00",
+  "source": "yt-transcripts",
+  "title": "I Sold Every Altcoin When Bitcoin Broke 72K"
  },
  "ytv:xwlI2Xh2us8": {
   "first_seen": "2026-12-10T21:10:43+00:00",
