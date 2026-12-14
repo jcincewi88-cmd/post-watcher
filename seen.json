@@ -1172,13 +1172,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=0V3mRzs3b-k"
    },
-   "3kDs3J9V3PI": {
-    "channel": "CoinDesk",
-    "next": "2026-12-14T20:35:37+00:00",
-    "title": "Is Bitcoin Close to the Bottom?",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=3kDs3J9V3PI"
-   },
    "8Dexbi2GtdM": {
     "channel": "The White House",
     "next": "2026-12-14T22:05:39+00:00",
@@ -1312,6 +1305,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=oqGjRTDm_RI"
    },
+   "pLyUmtXYYYs": {
+    "channel": "The White House",
+    "next": "2026-12-14T20:45:38+00:00",
+    "title": "President Trump Participates in a Bilateral Signing Ceremony with the General Secretary of Vietnam",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=pLyUmtXYYYs"
+   },
    "rHjtjtXOd1c": {
     "channel": "Guardian News",
     "next": "2026-12-14T22:05:39+00:00",
@@ -1335,9 +1335,9 @@
    },
    "u_lefBbX66E": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-14T20:30:37+00:00",
+    "next": "2026-12-14T20:55:38+00:00",
     "title": "pov you\u2019re home for the holidays",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=u_lefBbX66E"
    },
    "w9594Pi4Sig": {
@@ -30872,6 +30872,11 @@
   "first_seen": "2026-11-25T16:10:33+00:00",
   "source": "yt-transcripts",
   "title": "FUNDING THE THREAT? Every dollar sent to China could be used against America"
+ },
+ "ytv:pLyUmtXYYYs": {
+  "first_seen": "2026-12-14T20:35:38+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Participates in a Bilateral Signing Ceremony with the General Secretary of Vietnam"
  },
  "ytv:pMJK4ULm0dA": {
   "first_seen": "2026-12-10T17:45:39+00:00",
