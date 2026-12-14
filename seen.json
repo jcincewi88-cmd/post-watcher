@@ -1195,10 +1195,17 @@
    },
    "BBqtdu4nmqI": {
     "channel": "The White House",
-    "next": "2026-12-14T17:40:34+00:00",
+    "next": "2026-12-14T19:05:48+00:00",
     "title": "President Trump Participates in a G20 Plenary Session",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=BBqtdu4nmqI"
+   },
+   "BCXJHmjNPzk": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-14T17:55:48+00:00",
+    "title": "\"Still a Lot of Work\" PM Jetton on Furthering Economic Growth & Spain's PM's Remarks - 12/14/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=BCXJHmjNPzk"
    },
    "FAer-D6IGDE": {
     "channel": "Guardian News",
@@ -1286,9 +1293,9 @@
    },
    "sveARX54HUw": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-14T17:45:24+00:00",
+    "next": "2026-12-14T18:05:48+00:00",
     "title": "Leaders of Korea & Vietnam Speak to Making All Countries Prosperous With New Advancements - 12/14/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=sveARX54HUw"
    },
    "y58EBKb8iuY": {
@@ -16981,6 +16988,11 @@
   "first_seen": "2026-12-14T16:20:50+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Participates in a G20 Plenary Session"
+ },
+ "ytv:BCXJHmjNPzk": {
+  "first_seen": "2026-12-14T17:45:48+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Still a Lot of Work\" PM Jetton on Furthering Economic Growth & Spain's PM's Remarks - 12/14/26"
  },
  "ytv:BE2JqjsN4aY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
