@@ -1256,13 +1256,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=TW7X66tsnNg"
    },
-   "UAbI2t_1Rgk": {
-    "channel": "The White House",
-    "next": "2026-12-14T22:25:26+00:00",
-    "title": "President Trump Participates in a Bilateral Meeting with the Prime Minister of India",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=UAbI2t_1Rgk"
-   },
    "cVV7KZhUTiY": {
     "channel": "C-SPAN",
     "next": "2026-12-14T23:45:29+00:00",
@@ -17122,6 +17115,11 @@
   "source": "yt-transcripts",
   "title": "Trump on new Epstein bill: \"We'll take a look at it\""
  },
+ "ytv:BINjzWr2B40": {
+  "first_seen": "2026-12-14T22:25:41+00:00",
+  "source": "yt-transcripts",
+  "title": "How I Make $150,000 From 9 Income Streams | The Pay Check"
+ },
  "ytv:BIeLB5Xc61U": {
   "first_seen": "2026-12-01T01:20:31+00:00",
   "source": "yt-transcripts",
@@ -25916,6 +25914,11 @@
   "first_seen": "2026-12-03T18:15:23+00:00",
   "source": "yt-transcripts",
   "title": "Warren Buffett Played the LONG Game"
+ },
+ "ytv:_lJR2QxHQQs": {
+  "first_seen": "2026-12-14T22:25:41+00:00",
+  "source": "yt-transcripts",
+  "title": "#MarkCuban warns against this mistake when using #AI at work. #careeradvice #workplace #careertips"
  },
  "ytv:_nP7wR1Xswo": {
   "first_seen": "2026-12-11T16:15:36+00:00",
