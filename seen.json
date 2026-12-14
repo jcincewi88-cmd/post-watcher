@@ -1202,9 +1202,9 @@
    },
    "GEtIdIGtMV8": {
     "channel": "Guardian News",
-    "next": "2026-12-14T17:05:28+00:00",
+    "next": "2026-12-14T17:30:31+00:00",
     "title": "Tearful fans gather to mourn Punch the monkey at Ichikawa zoo",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=GEtIdIGtMV8"
    },
    "GsP9nYjqpxQ": {
@@ -1477,6 +1477,11 @@
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "nvidia",
   "title": "Ian Buck Kicks Off NVIDIA\u2019s Week at SC26 as Science Enters the Age of Agents"
+ },
+ "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/": {
+  "first_seen": "2026-12-14T17:10:31+00:00",
+  "source": "nvidia",
+  "title": "What Should Companies Invest in When AI Models Keep Getting Better?"
  },
  "https://blogs.nvidia.com/blog/lambda-photonics/": {
   "first_seen": "2026-11-21T00:05:17+00:00",
@@ -14718,6 +14723,11 @@
   "source": "yt-transcripts",
   "title": "Art Across the Ages: Medieval Art Class - SNL"
  },
+ "ytv:3skKME5o8NI": {
+  "first_seen": "2026-12-14T17:10:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Prince of Saudi Arabia & PM Starmer Deliver Powerful Remarks to the Rest of World Leaders - 12/14/26"
+ },
  "ytv:3tKoJmAzDII": {
   "first_seen": "2026-12-11T21:30:37+00:00",
   "source": "yt-transcripts",
@@ -22438,6 +22448,11 @@
   "source": "yt-transcripts",
   "title": "We already get all of this from the left"
  },
+ "ytv:RQ__PxGvmSw": {
+  "first_seen": "2026-12-14T17:10:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Netanyahu Supporters RIOT Against Police, Threaten Palestinians"
+ },
  "ytv:RSMnvjTbp6o": {
   "first_seen": "2026-12-10T18:40:32+00:00",
   "source": "yt-transcripts",
@@ -25892,6 +25907,11 @@
   "first_seen": "2026-11-25T16:20:26+00:00",
   "source": "yt-transcripts",
   "title": "Dan Ives: Why China Market Access Is the Biggest Threat to Tech"
+ },
+ "ytv:azVSlqnk_64": {
+  "first_seen": "2026-12-14T17:10:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Where AI is already helping drug discovery | The 8:30"
  },
  "ytv:b-Ex0nRlzJE": {
   "first_seen": "2026-12-07T11:20:27+00:00",
@@ -31928,6 +31948,11 @@
   "source": "yt-transcripts",
   "title": "\"This Level of Savings Is Really Dramatic\" Gov. DeSantis on Projected Amendment 3 Savings - 12/02/26"
  },
+ "ytv:ty3OdHfCR4c": {
+  "first_seen": "2026-12-14T17:10:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Jimmie Johnson says the sky\u2019s the limit for NASCAR."
+ },
  "ytv:tzHzcS87zrs": {
   "first_seen": "2026-12-09T05:30:33+00:00",
   "source": "yt-transcripts",
@@ -32932,6 +32957,11 @@
   "first_seen": "2026-12-07T18:15:39+00:00",
   "source": "yt-transcripts",
   "title": "82ND Aircraft SHOT DOWN In Iran War: US Claims FRIENDLY FIRE"
+ },
+ "ytv:xQ5AA61GEOM": {
+  "first_seen": "2026-12-14T17:10:31+00:00",
+  "source": "yt-transcripts",
+  "title": "President Putin Delivers Massive Update on Ukraine Negotiations During G20 Remarks - 12/14/26"
  },
  "ytv:xQuH2fo4ECs": {
   "first_seen": "2026-12-11T00:35:29+00:00",
