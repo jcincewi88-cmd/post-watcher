@@ -1237,9 +1237,9 @@
    },
    "ORkAxtrEmT0": {
     "channel": "PBD Podcast",
-    "next": "2026-12-14T01:21:14+00:00",
+    "next": "2026-12-14T02:05:19+00:00",
     "title": "Milwaukee Mosque Attack, 401(k) Blackout & Miami G20 | PBD Podcast #906",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=ORkAxtrEmT0"
    },
    "PgmtaoWuALg": {
@@ -15478,6 +15478,11 @@
   "first_seen": "2026-11-25T12:50:22+00:00",
   "source": "yt-transcripts",
   "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
+ },
+ "ytv:6WoVIE4o71I": {
+  "first_seen": "2026-12-14T01:25:19+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Gaggles with Press Upon Arrival at Miami, FL, Dec. 13, 2026"
  },
  "ytv:6_ZOefbp9F4": {
   "first_seen": "2026-12-03T19:50:25+00:00",
