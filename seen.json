@@ -1172,13 +1172,6 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=0b36dtEqjfs"
    },
-   "6j05Rs-XxrA": {
-    "channel": "20VC with Harry Stebbings",
-    "next": "2026-12-14T15:25:26+00:00",
-    "title": "Tripling Revenue Is No Longer Enough | Tranched Rounds are Ponzi Schemes | Creandum GP, Peter Specht",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=6j05Rs-XxrA"
-   },
    "ANDGBjCjzuA": {
     "channel": "Yahoo Finance",
     "next": "2026-12-14T16:30:40+00:00",
@@ -1188,9 +1181,9 @@
    },
    "FAer-D6IGDE": {
     "channel": "Guardian News",
-    "next": "2026-12-14T15:20:39+00:00",
+    "next": "2026-12-14T16:45:34+00:00",
     "title": "Ruins of Serbian explosives factory still smouldering days after fatal blast",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=FAer-D6IGDE"
    },
    "JF8NedHo618": {
@@ -1230,9 +1223,9 @@
    },
    "jhmPVc-Kb0w": {
     "channel": "Washington Post",
-    "next": "2026-12-14T15:25:26+00:00",
+    "next": "2026-12-14T15:45:34+00:00",
     "title": "Displaced Palestinian farmer grows strawberries in Gaza for first time since war",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=jhmPVc-Kb0w"
    },
    "mOrdP-YIx5o": {
@@ -1244,9 +1237,9 @@
    },
    "sJvqs_ArrmI": {
     "channel": "The White House",
-    "next": "2026-12-14T15:25:23+00:00",
+    "next": "2026-12-14T16:05:34+00:00",
     "title": "Army-Navy Game 2026",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=sJvqs_ArrmI"
    }
   }
@@ -27056,6 +27049,11 @@
   "source": "yt-transcripts",
   "title": "This Alpine Christmas demon will find out if you\u2019ve been naughty \u2014 then hit you with a stick"
  },
+ "ytv:fFkY5vQq-To": {
+  "first_seen": "2026-12-14T15:25:34+00:00",
+  "source": "yt-transcripts",
+  "title": "What Could the Midterm Results Mean for Abortion Rights?"
+ },
  "ytv:fIAJauzFP5M": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -28615,6 +28613,11 @@
   "first_seen": "2026-12-05T23:15:38+00:00",
   "source": "yt-transcripts",
   "title": "\u2018Trump Mortgage\u2019 pitch: How one tax tweak could IMMEDIATELY slash loan rates by 1.5%"
+ },
+ "ytv:k9ib1LR9GBI": {
+  "first_seen": "2026-12-14T15:25:34+00:00",
+  "source": "yt-transcripts",
+  "title": "How a $30 soap kit became a growing brand. #soapmaking #veteranowned #sidehustle #smallbusiness"
  },
  "ytv:k9x14Wz5kCo": {
   "first_seen": "2026-12-09T18:10:25+00:00",
@@ -33490,6 +33493,11 @@
   "first_seen": "2026-12-01T17:05:31+00:00",
   "source": "yt-transcripts",
   "title": "JAW-DROPPING: Nearly 4,800 stock trades reportedly attributed to Democrat lawmaker #shorts"
+ },
+ "ytv:zfHRUBceFmI": {
+  "first_seen": "2026-12-14T15:25:34+00:00",
+  "source": "yt-transcripts",
+  "title": "How Wall Street Is Trading on Prediction Markets"
  },
  "ytv:zg4W0E51t0A": {
   "first_seen": "2026-11-29T22:05:20+00:00",
