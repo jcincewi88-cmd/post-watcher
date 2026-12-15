@@ -1200,9 +1200,9 @@
    },
    "CZmmza-XcNo": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-15T17:55:43+00:00",
+    "next": "2026-12-15T19:20:40+00:00",
     "title": "dress rehearsal with sebastian maniscalco",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=CZmmza-XcNo"
    },
    "FRymkp8bSUM": {
@@ -1246,6 +1246,13 @@
     "title": "President Trump Participates in a G20 Plenary Session, Dec. 15, 2026",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=RlL2907AGDU"
+   },
+   "XDlermX-ilw": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-15T18:10:40+00:00",
+    "title": "Mike Johnson delivers final speech as House Speaker \"no regrets\"",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=XDlermX-ilw"
    },
    "XQxYdw7V-L4": {
     "channel": "Yahoo Finance",
@@ -25094,6 +25101,11 @@
   "first_seen": "2026-12-03T11:15:38+00:00",
   "source": "yt-transcripts",
   "title": "'AMERICAN CAPITALISM': Warren Buffett's legacy lives on"
+ },
+ "ytv:XDlermX-ilw": {
+  "first_seen": "2026-12-15T18:00:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Mike Johnson delivers final speech as House Speaker \"no regrets\""
  },
  "ytv:XE4QS8skMiE": {
   "first_seen": "2026-12-08T19:10:34+00:00",
