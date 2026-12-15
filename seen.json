@@ -1240,13 +1240,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=RlL2907AGDU"
    },
-   "XDlermX-ilw": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-15T18:10:40+00:00",
-    "title": "Mike Johnson delivers final speech as House Speaker \"no regrets\"",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=XDlermX-ilw"
-   },
    "XQxYdw7V-L4": {
     "channel": "Yahoo Finance",
     "next": "2026-12-15T22:21:16+00:00",
@@ -12242,6 +12235,11 @@
   "source": "cftc-speech",
   "title": "Remarks for December 10, 2026 Meeting of the Financial Stability Oversight Council"
  },
+ "https://www.cftc.gov/PressRoom/SpeechesTestimony/opaselig17": {
+  "first_seen": "2026-12-15T18:15:52+00:00",
+  "source": "cftc-speech",
+  "title": "Remarks at 24/7 Roundtable"
+ },
  "https://www.cftc.gov/PressRoom/SpeechesTestimony/seligstatement100526": {
   "first_seen": "2026-11-25T06:45:34+00:00",
   "source": "cftc-speech",
@@ -16022,6 +16020,11 @@
   "source": "yt-transcripts",
   "title": "How are investors playing AI regulation?"
  },
+ "ytv:7H279Hc5gJA": {
+  "first_seen": "2026-12-15T18:15:52+00:00",
+  "source": "yt-transcripts",
+  "title": "How viral videos helped turn a #soapmaking #hobby into a business. #sidehustle #smallbusiness"
+ },
  "ytv:7HN0go_CWQA": {
   "first_seen": "2026-12-06T18:10:44+00:00",
   "source": "yt-transcripts",
@@ -18786,6 +18789,11 @@
   "first_seen": "2026-12-08T01:15:24+00:00",
   "source": "yt-transcripts",
   "title": "WATCH: Trump speaks to press during Kennedy Center Honors arrival"
+ },
+ "ytv:F_GqEnk3ccg": {
+  "first_seen": "2026-12-15T18:15:52+00:00",
+  "source": "yt-transcripts",
+  "title": "William Shatner on What It Was Like to Go to Space"
  },
  "ytv:F_MnH8s97JI": {
   "first_seen": "2026-12-13T17:35:32+00:00",
