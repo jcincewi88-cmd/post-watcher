@@ -1186,9 +1186,9 @@
    },
    "9KzL0BcyWyE": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T16:51:06+00:00",
+    "next": "2026-12-15T17:35:26+00:00",
     "title": "FULL EVENT: President Trump Signs Historic Trade Accords at G20 Summit - 12/15/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=9KzL0BcyWyE"
    },
    "9g_e2BChQCw": {
@@ -1275,13 +1275,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=XQxYdw7V-L4"
    },
-   "Z7Qa9SgIHPM": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-15T16:51:06+00:00",
-    "title": "Tesla Assisted Driving approved across the EU",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=Z7Qa9SgIHPM"
-   },
    "e045uE-QFUo": {
     "channel": "Yahoo Finance",
     "next": "2026-12-15T16:55:39+00:00",
@@ -1305,9 +1298,9 @@
    },
    "lTRb3ZvxS00": {
     "channel": "C-SPAN",
-    "next": "2026-12-15T16:51:06+00:00",
+    "next": "2026-12-15T17:35:26+00:00",
     "title": "Sherrod Brown sworn back into Senate",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=lTRb3ZvxS00"
    },
    "mK_SRxcuC9s": {
@@ -1359,12 +1352,12 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=szI46Xg2LCM"
    },
-   "xBHuq9l56sk": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T16:51:06+00:00",
-    "title": "Energy Sec. Chris Wright Speaks to G20 Leaders on Importance of Energy Growth Worldwide - 12/15/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=xBHuq9l56sk"
+   "zGc2OeqQ3JA": {
+    "channel": "C-SPAN",
+    "next": "2026-12-15T17:05:26+00:00",
+    "title": "Sen. Sherrod Brown (D-OH) Sworn Back into U.S. Senate",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=zGc2OeqQ3JA"
    }
   }
  },
@@ -34962,6 +34955,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang reinstated as Nvidia's CEO less than 2 weeks after resignation"
+ },
+ "ytv:zGc2OeqQ3JA": {
+  "first_seen": "2026-12-15T16:55:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Sherrod Brown (D-OH) Sworn Back into U.S. Senate"
  },
  "ytv:zHPtLxXQQk0": {
   "first_seen": "2026-12-02T17:30:48+00:00",
