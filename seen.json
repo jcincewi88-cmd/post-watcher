@@ -1172,9 +1172,9 @@
    },
    "0Bcdka6VZ6Q": {
     "channel": "Guardian News",
-    "next": "2026-12-15T23:20:32+00:00",
+    "next": "2026-12-16T00:40:44+00:00",
     "title": "Trump holds news conference at G20 - watch live",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=0Bcdka6VZ6Q"
    },
    "5fLUauhqIhs": {
@@ -1256,9 +1256,9 @@
    },
    "Xd6HYucmWQ0": {
     "channel": "Guardian News",
-    "next": "2026-12-15T23:20:32+00:00",
+    "next": "2026-12-16T00:40:44+00:00",
     "title": "Video shows moments before Jacky Liang was attacked on subway",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=Xd6HYucmWQ0"
    },
    "cFtm-s-p3Ms": {
@@ -1365,6 +1365,13 @@
     "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:00 AM ET",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=szI46Xg2LCM"
+   },
+   "vVrBN1m_sk8": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-15T23:30:44+00:00",
+    "title": "The Kidnapper's Bunker Had Only One Way In \ud83d\ude33",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=vVrBN1m_sk8"
    },
    "zGc2OeqQ3JA": {
     "channel": "C-SPAN",
@@ -17039,6 +17046,11 @@
   "first_seen": "2026-12-08T23:05:21+00:00",
   "source": "yt-transcripts",
   "title": "CREDIBILITY ON THE LINE: Faulkender says Warsh needs hike rates"
+ },
+ "ytv:9rvYM_omG3U": {
+  "first_seen": "2026-12-15T23:20:44+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump: \"America is respected again.\""
  },
  "ytv:9wI9jWn4-Vw": {
   "first_seen": "2026-11-26T15:20:39+00:00",
@@ -33085,6 +33097,11 @@
   "source": "yt-transcripts",
   "title": "FULL EVENT: Melania Trump Speaks at & Assists During Marine Toys for Tots Event - 12/02/26"
  },
+ "ytv:rUFCkVMz_d0": {
+  "first_seen": "2026-12-15T23:20:44+00:00",
+  "source": "yt-transcripts",
+  "title": "China's Not Even Hiding Its Spies Anymore \ud83d\ude02"
+ },
  "ytv:rUbPgxJi1vw": {
   "first_seen": "2026-12-01T22:25:29+00:00",
   "source": "yt-transcripts",
@@ -34369,6 +34386,11 @@
   "first_seen": "2026-12-03T18:35:21+00:00",
   "source": "yt-transcripts",
   "title": "Kennedy to Jensen Huang: \"Does this amuse you?\""
+ },
+ "ytv:vVrBN1m_sk8": {
+  "first_seen": "2026-12-15T23:20:44+00:00",
+  "source": "yt-transcripts",
+  "title": "The Kidnapper's Bunker Had Only One Way In \ud83d\ude33"
  },
  "ytv:vYwb-ONFuBY": {
   "first_seen": "2026-12-09T16:05:23+00:00",
