@@ -1212,6 +1212,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=FRymkp8bSUM"
    },
+   "Ieo6-WkxNxE": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-15T20:45:50+00:00",
+    "title": "Was Muhammad a Bad Person?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Ieo6-WkxNxE"
+   },
    "Ij76vxaXtYw": {
     "channel": "Washington Post",
     "next": "2026-12-15T20:45:22+00:00",
@@ -1352,6 +1359,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=nA3thC-pFJ4"
    },
+   "ob_arNBQnSU": {
+    "channel": "IMPAULSIVE",
+    "next": "2026-12-15T20:45:50+00:00",
+    "title": "Breckie Hill Exposes Jynxzi & Corinna Kopf, Athletes in Her DMs, $12,000,000 Payday",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=ob_arNBQnSU"
+   },
    "pZYBQPsK5D4": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-16T01:55:22+00:00",
@@ -1372,6 +1386,13 @@
     "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:00 AM ET",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=szI46Xg2LCM"
+   },
+   "w-E07G8La5w": {
+    "channel": "C-SPAN",
+    "next": "2026-12-15T20:45:50+00:00",
+    "title": "Rep. Omar speak out against anti-Muslim violence following deadly shooting at Islamic center",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=w-E07G8La5w"
    },
    "zGc2OeqQ3JA": {
     "channel": "C-SPAN",
@@ -20107,6 +20128,11 @@
   "source": "yt-transcripts",
   "title": "AI Company Reported User's Bomb JOKE to FBI, He Got RAIDED"
  },
+ "ytv:Ieo6-WkxNxE": {
+  "first_seen": "2026-12-15T20:45:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Was Muhammad a Bad Person?"
+ },
  "ytv:IfnVAU_12Mk": {
   "first_seen": "2026-12-03T20:30:38+00:00",
   "source": "yt-transcripts",
@@ -31782,6 +31808,11 @@
   "source": "yt-transcripts",
   "title": "photoshoot bts \ud83d\udcf8 phoebe bridgers!!!"
  },
+ "ytv:ob_arNBQnSU": {
+  "first_seen": "2026-12-15T20:45:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Breckie Hill Exposes Jynxzi & Corinna Kopf, Athletes in Her DMs, $12,000,000 Payday"
+ },
  "ytv:obmRZlKLL0U": {
   "first_seen": "2026-12-11T13:15:39+00:00",
   "source": "yt-transcripts",
@@ -34226,6 +34257,11 @@
   "first_seen": "2026-11-25T13:45:25+00:00",
   "source": "yt-transcripts",
   "title": "Does Jensen Huang\u2019s return signal a crisis for capitalism? | FT #shorts"
+ },
+ "ytv:w-E07G8La5w": {
+  "first_seen": "2026-12-15T20:45:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Omar speak out against anti-Muslim violence following deadly shooting at Islamic center"
  },
  "ytv:w-HXhVNGAfE": {
   "first_seen": "2026-12-15T17:25:43+00:00",
