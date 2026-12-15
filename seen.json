@@ -1200,9 +1200,9 @@
    },
    "IYJnEVPvAz4": {
     "channel": "The White House",
-    "next": "2026-12-15T21:45:22+00:00",
+    "next": "2026-12-15T22:25:33+00:00",
     "title": "President Trump Hosts a Press Conference",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=IYJnEVPvAz4"
    },
    "Ij76vxaXtYw": {
@@ -1256,9 +1256,9 @@
    },
    "Uwrg9gEApwc": {
     "channel": "C-SPAN",
-    "next": "2026-12-15T21:45:22+00:00",
+    "next": "2026-12-15T22:25:33+00:00",
     "title": "Sen. Susan Collins Farewell Address",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=Uwrg9gEApwc"
    },
    "XQxYdw7V-L4": {
@@ -1267,13 +1267,6 @@
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=XQxYdw7V-L4"
-   },
-   "Y5pvOkbPy2A": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T21:45:22+00:00",
-    "title": "\"Our Job Is to Represent Real People\" Congressman-Elect Gabe Firment - 12/15/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=Y5pvOkbPy2A"
    },
    "cJQU4W_vYTk": {
     "channel": "Guardian News",
@@ -1305,9 +1298,9 @@
    },
    "fxe9qEdhIW4": {
     "channel": "Washington Post",
-    "next": "2026-12-15T21:45:27+00:00",
+    "next": "2026-12-15T22:05:33+00:00",
     "title": "Entire police force resigns after 70-year-old woman is pepper-sprayed and tased during traffic stop",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=fxe9qEdhIW4"
    },
    "ji5gqic0SkA": {
@@ -1372,13 +1365,6 @@
     "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:00 AM ET",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=szI46Xg2LCM"
-   },
-   "yPXMtQr1g9w": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T21:45:22+00:00",
-    "title": "Louisiana GOP Chairman Derek Babcock on the Greatness of America - 12/15/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=yPXMtQr1g9w"
    },
    "zGc2OeqQ3JA": {
     "channel": "C-SPAN",
@@ -23654,6 +23640,11 @@
   "source": "yt-transcripts",
   "title": "The XRP \"complete loss\" warning is from 2024"
  },
+ "ytv:SIzEa8QvfN4": {
+  "first_seen": "2026-12-15T21:45:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Your Paycheck vs. the Quantum Threat"
+ },
  "ytv:SJd2WEiYNMM": {
   "first_seen": "2026-12-08T10:55:27+00:00",
   "source": "yt-transcripts",
@@ -30588,6 +30579,11 @@
   "first_seen": "2026-12-05T23:30:42+00:00",
   "source": "yt-transcripts",
   "title": "Journalists Describe Nidal Hasan Execution at Fort Hood"
+ },
+ "ytv:kxUtyi4Kymg": {
+  "first_seen": "2026-12-15T21:45:33+00:00",
+  "source": "yt-transcripts",
+  "title": "this is what obama took from us \ud83d\ude14\u270a"
  },
  "ytv:ky1A--Q0jZM": {
   "first_seen": "2026-12-10T23:05:30+00:00",
