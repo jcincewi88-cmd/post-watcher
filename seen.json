@@ -1179,9 +1179,9 @@
    },
    "9iAaT7uyQ-g": {
     "channel": "The White House",
-    "next": "2026-12-15T18:35:38+00:00",
+    "next": "2026-12-15T18:55:38+00:00",
     "title": "President Trump Participates in a G20 Plenary Session and Working Lunch",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=9iAaT7uyQ-g"
    },
    "Ajheoxhv01U": {
@@ -1319,9 +1319,9 @@
    },
    "qVmHs4pBFuo": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T18:30:40+00:00",
+    "next": "2026-12-15T18:55:38+00:00",
     "title": "FULL EVENT: G20 Holds Day Two Plenary Session Discussing Energy and AI - 12/15/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=qVmHs4pBFuo"
    },
    "sFBi5pgxVho": {
@@ -17586,6 +17586,11 @@
   "first_seen": "2026-12-10T21:45:40+00:00",
   "source": "yt-transcripts",
   "title": "President Zelensky on U.S. Support to Ukraine"
+ },
+ "ytv:C1IZp2XFmBo": {
+  "first_seen": "2026-12-15T18:35:38+00:00",
+  "source": "yt-transcripts",
+  "title": "\"PERFECT STORM\": NASA, Nuke Facility HACKED In Latest AI Incidents"
  },
  "ytv:C3r7Koa1KPc": {
   "first_seen": "2026-12-07T11:45:27+00:00",
