@@ -1207,13 +1207,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=eiCy5gl6wIk"
    },
-   "u_lefBbX66E": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-15T07:10:35+00:00",
-    "title": "pov you\u2019re home for the holidays",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=u_lefBbX66E"
-   },
    "wzhaJjUgVHU": {
     "channel": "Saturday Night Live",
     "next": "2026-12-15T10:05:47+00:00",
@@ -16758,6 +16751,11 @@
   "first_seen": "2026-12-12T20:15:24+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Gaggles with Press Upon Arrival at Newark, NJ, Dec. 12, 2026"
+ },
+ "ytv:ALIE5rx1q5g": {
+  "first_seen": "2026-12-15T07:10:42+00:00",
+  "source": "yt-transcripts",
+  "title": "The Bank of Mum and Dad has a 'Neets' problem | FT #shorts"
  },
  "ytv:AM24ySze8cE": {
   "first_seen": "2026-12-12T00:25:34+00:00",
