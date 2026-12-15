@@ -1179,16 +1179,16 @@
    },
    "9KzL0BcyWyE": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T16:25:32+00:00",
+    "next": "2026-12-15T16:51:06+00:00",
     "title": "FULL EVENT: President Trump Signs Historic Trade Accords at G20 Summit - 12/15/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=9KzL0BcyWyE"
    },
    "Ajheoxhv01U": {
     "channel": "The White House",
-    "next": "2026-12-15T16:25:40+00:00",
+    "next": "2026-12-15T19:11:06+00:00",
     "title": "President Trump Participates in a Multilateral Signing Ceremony",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=Ajheoxhv01U"
    },
    "Bx9iNKSgokk": {
@@ -1197,6 +1197,13 @@
     "title": "President Trump and the First Lady Participate in a G20 Leaders and Spouses Family Photo",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=Bx9iNKSgokk"
+   },
+   "CZmmza-XcNo": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-15T16:41:06+00:00",
+    "title": "dress rehearsal with sebastian maniscalco",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=CZmmza-XcNo"
    },
    "FRymkp8bSUM": {
     "channel": "Guardian News",
@@ -1256,9 +1263,9 @@
    },
    "Z7Qa9SgIHPM": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-15T16:25:32+00:00",
+    "next": "2026-12-15T16:51:06+00:00",
     "title": "Tesla Assisted Driving approved across the EU",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Z7Qa9SgIHPM"
    },
    "e045uE-QFUo": {
@@ -1284,9 +1291,9 @@
    },
    "lTRb3ZvxS00": {
     "channel": "C-SPAN",
-    "next": "2026-12-15T16:25:32+00:00",
+    "next": "2026-12-15T16:51:06+00:00",
     "title": "Sherrod Brown sworn back into Senate",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=lTRb3ZvxS00"
    },
    "mK_SRxcuC9s": {
@@ -1312,9 +1319,9 @@
    },
    "pZYBQPsK5D4": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T16:25:47+00:00",
+    "next": "2026-12-15T17:51:06+00:00",
     "title": "\"We Are Learning to Live in Peace\" President Aliyev Discusses Historic Peace with Armenia - 12/15/26",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=pZYBQPsK5D4"
    },
    "sFBi5pgxVho": {
@@ -1326,9 +1333,9 @@
    },
    "xBHuq9l56sk": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T16:30:32+00:00",
+    "next": "2026-12-15T16:51:06+00:00",
     "title": "Energy Sec. Chris Wright Speaks to G20 Leaders on Importance of Energy Growth Worldwide - 12/15/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=xBHuq9l56sk"
    }
   }
@@ -17663,6 +17670,11 @@
   "source": "yt-transcripts",
   "title": "HE COULD WALK AWAY WITH BILLIONS. HE SAID NO"
  },
+ "ytv:CZmmza-XcNo": {
+  "first_seen": "2026-12-15T16:31:06+00:00",
+  "source": "yt-transcripts",
+  "title": "dress rehearsal with sebastian maniscalco"
+ },
  "ytv:C_gsFUPacgg": {
   "first_seen": "2026-11-30T21:50:24+00:00",
   "source": "yt-transcripts",
@@ -26117,6 +26129,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Behind the Sketch: Dru Can See Everything"
+ },
+ "ytv:_278oFZI1KM": {
+  "first_seen": "2026-12-15T16:31:06+00:00",
+  "source": "yt-transcripts",
+  "title": "Outgoing Speaker Johnson: \"I live with no regrets...I know I did my best every day.\""
  },
  "ytv:_2cn92NEgAA": {
   "first_seen": "2026-12-15T15:20:29+00:00",
