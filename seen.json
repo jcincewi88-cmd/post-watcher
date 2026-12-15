@@ -1165,9 +1165,9 @@
   "yt_pending": {
    "-lnvA9jq__0": {
     "channel": "The White House",
-    "next": "2026-12-15T21:10:30+00:00",
+    "next": "2026-12-15T21:50:34+00:00",
     "title": "President Trump Signs Trade Deals With Vietnam and India",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=-lnvA9jq__0"
    },
    "5fLUauhqIhs": {
@@ -1176,6 +1176,13 @@
     "title": "WATCH LIVE: Trump signs peace and trade pact with central Asian leaders",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=5fLUauhqIhs"
+   },
+   "AIA2U-EQayE": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-15T21:20:34+00:00",
+    "title": "Mandy Gunasekara Joins Matthew Alvarez for an Exclusive RSBN Interview - 12/15/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=AIA2U-EQayE"
    },
    "Bx9iNKSgokk": {
     "channel": "The White House",
@@ -1198,11 +1205,18 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=FRymkp8bSUM"
    },
+   "IYJnEVPvAz4": {
+    "channel": "The White House",
+    "next": "2026-12-15T21:20:34+00:00",
+    "title": "President Trump Hosts a Press Conference",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=IYJnEVPvAz4"
+   },
    "Ij76vxaXtYw": {
     "channel": "Washington Post",
-    "next": "2026-12-15T21:10:30+00:00",
+    "next": "2026-12-15T21:50:34+00:00",
     "title": "Birds sweep across Roman sky in murmuration",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=Ij76vxaXtYw"
    },
    "K5iR9may1As": {
@@ -1247,12 +1261,26 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=RlL2907AGDU"
    },
+   "Uwrg9gEApwc": {
+    "channel": "C-SPAN",
+    "next": "2026-12-15T21:20:34+00:00",
+    "title": "Sen. Susan Collins Farewell Address",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Uwrg9gEApwc"
+   },
    "XQxYdw7V-L4": {
     "channel": "Yahoo Finance",
     "next": "2026-12-15T22:21:16+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=XQxYdw7V-L4"
+   },
+   "Y5pvOkbPy2A": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-15T21:20:34+00:00",
+    "title": "\"Our Job Is to Represent Real People\" Congressman-Elect Gabe Firment - 12/15/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Y5pvOkbPy2A"
    },
    "c5eoLeAzmYc": {
     "channel": "Right Side Broadcasting Network",
@@ -1291,9 +1319,9 @@
    },
    "ji5gqic0SkA": {
     "channel": "Face the Nation",
-    "next": "2026-12-15T21:10:30+00:00",
+    "next": "2026-12-15T21:50:34+00:00",
     "title": "Watch Live: Trump takes questions from G20 summit",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=ji5gqic0SkA"
    },
    "lPG5wdBupJg": {
@@ -1358,6 +1386,13 @@
     "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:00 AM ET",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=szI46Xg2LCM"
+   },
+   "yPXMtQr1g9w": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-15T21:20:34+00:00",
+    "title": "Louisiana GOP Chairman Derek Babcock on the Greatness of America - 12/15/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=yPXMtQr1g9w"
    },
    "zGc2OeqQ3JA": {
     "channel": "C-SPAN",
@@ -17068,6 +17103,11 @@
   "source": "yt-transcripts",
   "title": "Why Americans love to spend money, even when they don\u2019t have it"
  },
+ "ytv:AIA2U-EQayE": {
+  "first_seen": "2026-12-15T21:10:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Mandy Gunasekara Joins Matthew Alvarez for an Exclusive RSBN Interview - 12/15/26"
+ },
  "ytv:AKPhVPCIKw4": {
   "first_seen": "2026-12-12T20:15:24+00:00",
   "source": "yt-transcripts",
@@ -19218,6 +19258,11 @@
   "source": "yt-transcripts",
   "title": "Has the CIA Ever Gone Rogue?"
  },
+ "ytv:GQ_wgaFkpts": {
+  "first_seen": "2026-12-15T21:10:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Suppressed SIG MCX vs. Steel Plates \ud83d\ude33"
+ },
  "ytv:GQbhkX4yR5g": {
   "first_seen": "2026-12-03T11:10:38+00:00",
   "source": "yt-transcripts",
@@ -20047,6 +20092,11 @@
   "first_seen": "2026-12-04T06:45:31+00:00",
   "source": "yt-transcripts",
   "title": "Zscaler CEO: I don\u2019t think recent outages are a complete coincidence"
+ },
+ "ytv:IYJnEVPvAz4": {
+  "first_seen": "2026-12-15T21:10:34+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Hosts a Press Conference"
  },
  "ytv:I_CG-e0Z6sg": {
   "first_seen": "2026-12-01T22:55:27+00:00",
@@ -21512,6 +21562,11 @@
   "first_seen": "2026-12-15T01:05:40+00:00",
   "source": "yt-transcripts",
   "title": "Runners compete in first-ever marathon inside an IKEA store"
+ },
+ "ytv:MUYt6PB6pIg": {
+  "first_seen": "2026-12-15T21:10:34+00:00",
+  "source": "yt-transcripts",
+  "title": "This #BuddytheElf #impersonator expects to make over $80K in one #holiday season. #sidehustles"
  },
  "ytv:MUtgp2ixLyk": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -24608,6 +24663,11 @@
   "source": "yt-transcripts",
   "title": "Why Ukraine\u2019s refinery strikes backfired | The Economist"
  },
+ "ytv:Uwrg9gEApwc": {
+  "first_seen": "2026-12-15T21:10:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Susan Collins Farewell Address"
+ },
  "ytv:Ux77OqM4kjI": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -25637,6 +25697,11 @@
   "first_seen": "2026-12-03T21:50:24+00:00",
   "source": "yt-transcripts",
   "title": "Sen. Britt reacts after Nvidia CEO Jensen Huang's hearing"
+ },
+ "ytv:Y5pvOkbPy2A": {
+  "first_seen": "2026-12-15T21:10:34+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Our Job Is to Represent Real People\" Congressman-Elect Gabe Firment - 12/15/26"
  },
  "ytv:Y6KMl-ZXpFA": {
   "first_seen": "2026-12-11T01:25:21+00:00",
@@ -33703,6 +33768,11 @@
   "source": "yt-transcripts",
   "title": "The Demon That Talks Is Never the One in Charge \ud83d\ude33"
  },
+ "ytv:uKav2lxesJw": {
+  "first_seen": "2026-12-15T21:10:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Breckie Hill\u2019s Earnings \ud83e\udd11\ud83d\udcb0"
+ },
  "ytv:uKgMlKRBz14": {
   "first_seen": "2026-12-03T17:35:21+00:00",
   "source": "yt-transcripts",
@@ -35097,6 +35167,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Did Nixon Really Get Rid of All US Biological Weapons?"
+ },
+ "ytv:yPXMtQr1g9w": {
+  "first_seen": "2026-12-15T21:10:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Louisiana GOP Chairman Derek Babcock on the Greatness of America - 12/15/26"
  },
  "ytv:yPii16h4tD0": {
   "first_seen": "2026-12-15T09:10:32+00:00",
