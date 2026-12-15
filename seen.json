@@ -1186,9 +1186,9 @@
    },
    "FRymkp8bSUM": {
     "channel": "Guardian News",
-    "next": "2026-12-15T15:05:41+00:00",
+    "next": "2026-12-15T15:30:27+00:00",
     "title": "English man aged 98 becomes oldest person to complete 25 push-ups",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=FRymkp8bSUM"
    },
    "K5iR9may1As": {
@@ -1253,6 +1253,13 @@
     "title": "WATCH LIVE: NY Gov. Hochul announces new subway safety measures after Jacky Liang's death",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=nA3thC-pFJ4"
+   },
+   "pZYBQPsK5D4": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-15T15:20:27+00:00",
+    "title": "\"We Are Learning to Live in Peace\" President Aliyev Discusses Historic Peace with Armenia - 12/15/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=pZYBQPsK5D4"
    }
   }
  },
@@ -13866,6 +13873,11 @@
   "source": "yt-transcripts",
   "title": "Why should we care?"
  },
+ "ytv:1Hi5H9OcS5k": {
+  "first_seen": "2026-12-15T15:10:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Why \u2018You Can See Everything\u2019 Changed How People See Amanda Seyfried"
+ },
  "ytv:1I16PILJe9Y": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -22180,6 +22192,11 @@
   "first_seen": "2026-12-07T17:55:19+00:00",
   "source": "yt-transcripts",
   "title": "Market Hang (12:30\u20131:30 p.m. ET)"
+ },
+ "ytv:PQee7qQlbBQ": {
+  "first_seen": "2026-12-15T15:10:27+00:00",
+  "source": "yt-transcripts",
+  "title": "NYC's Nightmare Tenant Allegedly Lived Rent Free for a Decade"
  },
  "ytv:PREavRhSv6c": {
   "first_seen": "2026-12-02T01:00:49+00:00",
@@ -31490,6 +31507,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Could Jon Ossoff be America\u2019s next president?"
+ },
+ "ytv:pZYBQPsK5D4": {
+  "first_seen": "2026-12-15T15:10:27+00:00",
+  "source": "yt-transcripts",
+  "title": "\"We Are Learning to Live in Peace\" President Aliyev Discusses Historic Peace with Armenia - 12/15/26"
  },
  "ytv:p_S6zQOGL2E": {
   "first_seen": "2026-11-25T20:05:26+00:00",
