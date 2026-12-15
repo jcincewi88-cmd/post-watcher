@@ -1256,6 +1256,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=dj50NDyXhRw"
    },
+   "ehT9nm1z8II": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-15T02:25:25+00:00",
+    "title": "LIVE: President Trump and First Lady Melania Host G20 Leaders for Banquet Dinner - 12/14/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ehT9nm1z8II"
+   },
    "oqGjRTDm_RI": {
     "channel": "The New York Times",
     "next": "2026-12-15T05:50:51+00:00",
@@ -27555,6 +27562,11 @@
   "first_seen": "2026-12-08T21:45:25+00:00",
   "source": "yt-transcripts",
   "title": "AG Blanche Details the Steps Pres. Trump Has Taken to Counter Cartels' Dangerous Actions - 12/08/26"
+ },
+ "ytv:ehT9nm1z8II": {
+  "first_seen": "2026-12-15T02:15:25+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: President Trump and First Lady Melania Host G20 Leaders for Banquet Dinner - 12/14/26"
  },
  "ytv:ejGG0p2n7Ks": {
   "first_seen": "2026-12-08T22:15:31+00:00",
