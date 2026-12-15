@@ -1212,13 +1212,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=FRymkp8bSUM"
    },
-   "HZgQr2UE4r4": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-15T22:35:24+00:00",
-    "title": "Minnesota Senator Amy Klobuchar reacts to news of murder charges in Alex Pretti\u2019s killing. #news",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=HZgQr2UE4r4"
-   },
    "IYJnEVPvAz4": {
     "channel": "The White House",
     "next": "2026-12-15T23:50:38+00:00",
@@ -34434,6 +34427,11 @@
   "first_seen": "2026-12-15T17:25:43+00:00",
   "source": "yt-transcripts",
   "title": "\"We Are Witnessing... the Indispensable Importance of Energy\" President Erdo\u011fan of Turkey - 12/15/26"
+ },
+ "ytv:w-I2gLg_Mt4": {
+  "first_seen": "2026-12-15T22:35:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Ellison on Pretti killing: \"Donald Trump lit the fuse\""
  },
  "ytv:w-JLU6Bictg": {
   "first_seen": "2026-11-23T22:30:30+00:00",
