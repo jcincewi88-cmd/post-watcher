@@ -1195,9 +1195,9 @@
    },
    "GnZg0u-OWms": {
     "channel": "Washington Post",
-    "next": "2026-12-15T01:05:29+00:00",
+    "next": "2026-12-15T02:25:40+00:00",
     "title": "Gaza baby delivered with shrapnel wounds in emergency C-section after Israeli strike kills parents",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=GnZg0u-OWms"
    },
    "GsP9nYjqpxQ": {
@@ -1214,19 +1214,19 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=IgNaoGOwhcA"
    },
-   "JF8NedHo618": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T01:00:46+00:00",
-    "title": "LIVE: President Trump Holds Multiple Bilateral Meetings at G20 Summit - 12/14/26",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=JF8NedHo618"
-   },
    "JdFaxjtnWqE": {
     "channel": "Saturday Night Live",
     "next": "2026-12-15T03:25:25+00:00",
     "title": "joseph\u2019s in-laws are in town",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=JdFaxjtnWqE"
+   },
+   "MRIWRS2H3vY": {
+    "channel": "Washington Post",
+    "next": "2026-12-15T01:15:40+00:00",
+    "title": "Runners compete in first-ever marathon inside an IKEA store",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=MRIWRS2H3vY"
    },
    "NxGB2sChErg": {
     "channel": "The White House",
@@ -1262,13 +1262,6 @@
     "title": "LIVE: Day Two of TPUSA\u2019s AmericaFest Conference - 12/18/26",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=dj50NDyXhRw"
-   },
-   "mOrdP-YIx5o": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-15T01:00:46+00:00",
-    "title": "Weekend Update ft. Kenan Thompson - SNL",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=mOrdP-YIx5o"
    },
    "oqGjRTDm_RI": {
     "channel": "The New York Times",
@@ -21050,6 +21043,11 @@
   "source": "yt-transcripts",
   "title": "Archaeologist Reveals the Horrific Human Sacrifices in Ancient America"
  },
+ "ytv:MRIWRS2H3vY": {
+  "first_seen": "2026-12-15T01:05:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Runners compete in first-ever marathon inside an IKEA store"
+ },
  "ytv:MUtgp2ixLyk": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -22164,6 +22162,11 @@
   "first_seen": "2026-12-01T16:50:33+00:00",
   "source": "yt-transcripts",
   "title": "Sen. Chuck Schumer Elected Senate Majority Leader"
+ },
+ "ytv:PpEnT1w_J1Y": {
+  "first_seen": "2026-12-15T01:05:40+00:00",
+  "source": "yt-transcripts",
+  "title": "When the Boston Bomber Grabs Your Hand \ud83d\ude33"
  },
  "ytv:PqCgYcQoI3Y": {
   "first_seen": "2026-12-06T07:30:36+00:00",
@@ -24489,6 +24492,11 @@
   "first_seen": "2026-12-08T17:15:37+00:00",
   "source": "yt-transcripts",
   "title": "\"Never Even Thought of It\" President Trump on Inviting Zelensky to the G20 Summit - 12/07/26"
+ },
+ "ytv:WTgYtbH0V8U": {
+  "first_seen": "2026-12-15T01:05:40+00:00",
+  "source": "yt-transcripts",
+  "title": "STOP Letting Tablets Raise Your Kids"
  },
  "ytv:WU3EcguMa-U": {
   "first_seen": "2026-12-09T20:05:25+00:00",
