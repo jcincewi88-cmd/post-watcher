@@ -1163,6 +1163,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "-lnvA9jq__0": {
+    "channel": "The White House",
+    "next": "2026-12-15T20:45:22+00:00",
+    "title": "President Trump Signs Trade Deals With Vietnam and India",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=-lnvA9jq__0"
+   },
    "5fLUauhqIhs": {
     "channel": "Fox Business",
     "next": "2026-12-16T00:20:42+00:00",
@@ -1193,9 +1200,9 @@
    },
    "E4YnpYgGP6M": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T20:35:22+00:00",
+    "next": "2026-12-15T20:55:22+00:00",
     "title": "FULL EVENT: House Republicans Hold Final Press Conference of 119th Congress - 12/15/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=E4YnpYgGP6M"
    },
    "FRymkp8bSUM": {
@@ -1204,6 +1211,13 @@
     "title": "English man aged 98 becomes oldest person to complete 25 push-ups",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=FRymkp8bSUM"
+   },
+   "Ij76vxaXtYw": {
+    "channel": "Washington Post",
+    "next": "2026-12-15T20:45:22+00:00",
+    "title": "Birds sweep across Roman sky in murmuration",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Ij76vxaXtYw"
    },
    "K5iR9may1As": {
     "channel": "The White House",
@@ -1282,6 +1296,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=erhqQ_V8v60"
    },
+   "ji5gqic0SkA": {
+    "channel": "Face the Nation",
+    "next": "2026-12-15T20:45:22+00:00",
+    "title": "Watch Live: Trump takes questions from G20 summit",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ji5gqic0SkA"
+   },
    "lPG5wdBupJg": {
     "channel": "Matt Walsh",
     "next": "2026-12-15T20:35:32+00:00",
@@ -1324,18 +1345,11 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=nA3thC-pFJ4"
    },
-   "p78C3l6qJ-4": {
-    "channel": "VICE News",
-    "next": "2026-12-15T20:35:22+00:00",
-    "title": "Former Russian Deputy Prime Minister: This is a Conflict Between Russia and the West",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=p78C3l6qJ-4"
-   },
    "pZYBQPsK5D4": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T20:35:21+00:00",
+    "next": "2026-12-16T01:55:22+00:00",
     "title": "\"We Are Learning to Live in Peace\" President Aliyev Discusses Historic Peace with Armenia - 12/15/26",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=pZYBQPsK5D4"
    },
    "sFBi5pgxVho": {
@@ -13456,6 +13470,11 @@
   "source": "yt-transcripts",
   "title": "Vance defends Huang, calls for stronger chip export controls"
  },
+ "ytv:-lnvA9jq__0": {
+  "first_seen": "2026-12-15T20:35:22+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Signs Trade Deals With Vietnam and India"
+ },
  "ytv:-mfl0IH2_9g": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -20120,6 +20139,11 @@
   "first_seen": "2026-11-25T15:05:33+00:00",
   "source": "yt-transcripts",
   "title": "WATCH LIVE: U.S. Army detonates unstable explosives at Iowa Army Ammunition Plant"
+ },
+ "ytv:Ij76vxaXtYw": {
+  "first_seen": "2026-12-15T20:35:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Birds sweep across Roman sky in murmuration"
  },
  "ytv:IjSIhNhwI_Q": {
   "first_seen": "2026-12-13T21:16:04+00:00",
@@ -29920,6 +29944,11 @@
   "first_seen": "2026-12-14T15:15:26+00:00",
   "source": "yt-transcripts",
   "title": "Displaced Palestinian farmer grows strawberries in Gaza for first time since war"
+ },
+ "ytv:ji5gqic0SkA": {
+  "first_seen": "2026-12-15T20:35:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Watch Live: Trump takes questions from G20 summit"
  },
  "ytv:jk19_P5fWmo": {
   "first_seen": "2026-11-23T22:30:30+00:00",
