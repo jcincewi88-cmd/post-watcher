@@ -1177,13 +1177,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=5fLUauhqIhs"
    },
-   "9g_e2BChQCw": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T18:05:43+00:00",
-    "title": "FULL SPEECH: President Trump Delivers Opening Remarks at Day Two G20 Plenary Session - 12/15/26",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=9g_e2BChQCw"
-   },
    "Ajheoxhv01U": {
     "channel": "The White House",
     "next": "2026-12-15T19:11:06+00:00",
@@ -1193,9 +1186,9 @@
    },
    "Bx9iNKSgokk": {
     "channel": "The White House",
-    "next": "2026-12-15T18:05:31+00:00",
+    "next": "2026-12-15T23:30:32+00:00",
     "title": "President Trump and the First Lady Participate in a G20 Leaders and Spouses Family Photo",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=Bx9iNKSgokk"
    },
    "CZmmza-XcNo": {
@@ -1214,9 +1207,9 @@
    },
    "K5iR9may1As": {
     "channel": "The White House",
-    "next": "2026-12-15T18:05:31+00:00",
+    "next": "2026-12-15T23:30:32+00:00",
     "title": "President Trump and the First Lady Greet the President of the People's Republic of China",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=K5iR9may1As"
    },
    "KhVaZsB5GqQ": {
@@ -1275,6 +1268,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=e045uE-QFUo"
    },
+   "eIFE_y9pyVQ": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-15T18:20:32+00:00",
+    "title": "Bitcoin fell to $43,658 while America was asleep",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=eIFE_y9pyVQ"
+   },
    "erhqQ_V8v60": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-15T19:31:00+00:00",
@@ -1305,9 +1305,9 @@
    },
    "mqZKNMsKPd8": {
     "channel": "Guardian News",
-    "next": "2026-12-15T18:05:43+00:00",
+    "next": "2026-12-15T19:30:32+00:00",
     "title": "Three people injured when planes collide at JFK airport",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=mqZKNMsKPd8"
    },
    "nA3thC-pFJ4": {
@@ -1333,16 +1333,16 @@
    },
    "szI46Xg2LCM": {
     "channel": "VirtualBacon",
-    "next": "2026-12-15T18:05:43+00:00",
+    "next": "2026-12-15T19:30:32+00:00",
     "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=szI46Xg2LCM"
    },
    "zGc2OeqQ3JA": {
     "channel": "C-SPAN",
-    "next": "2026-12-15T18:05:43+00:00",
+    "next": "2026-12-15T19:30:32+00:00",
     "title": "Sen. Sherrod Brown (D-OH) Sworn Back into U.S. Senate",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=zGc2OeqQ3JA"
    }
   }
@@ -4226,6 +4226,11 @@
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
   "title": "Filling crucial language learning gaps"
+ },
+ "https://openai.com/index/dynamic-weird-machine-programming": {
+  "first_seen": "2026-12-15T18:10:32+00:00",
+  "source": "openai-all",
+  "title": "Dynamic Weird Machine Programming Research Dec 15, 2026"
  },
  "https://openai.com/index/economic-impacts": {
   "first_seen": "2026-11-23T21:45:23+00:00",
@@ -18302,6 +18307,11 @@
   "source": "yt-transcripts",
   "title": "Jensen Huang reveals how many times Trump called him before his return to Nvidia."
  },
+ "ytv:E900lqlwI6I": {
+  "first_seen": "2026-12-15T18:10:32+00:00",
+  "source": "yt-transcripts",
+  "title": "The Word That Broke the Boston Bomber \ud83d\ude33"
+ },
  "ytv:E9SJdZ-Ke_M": {
   "first_seen": "2026-12-01T18:15:33+00:00",
   "source": "yt-transcripts",
@@ -19886,6 +19896,11 @@
   "first_seen": "2026-12-15T03:15:28+00:00",
   "source": "yt-transcripts",
   "title": "China Hacked an FBI Agent's Phone in One Hour \ud83d\ude33"
+ },
+ "ytv:IU1QtivpykM": {
+  "first_seen": "2026-12-15T18:10:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump Transforms G20 Into North Korean HUMILIATION Of US"
  },
  "ytv:IXLNkUHGe1c": {
   "first_seen": "2026-12-13T19:00:34+00:00",
@@ -24892,6 +24907,11 @@
   "source": "yt-transcripts",
   "title": "XRP could go PARABOLIC from 86 cents to $10!"
  },
+ "ytv:WT2BsI7brsM": {
+  "first_seen": "2026-12-15T18:10:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Our New Media Columnist Looks to the Future"
+ },
  "ytv:WTKL9e4UYlo": {
   "first_seen": "2026-12-08T17:15:37+00:00",
   "source": "yt-transcripts",
@@ -27806,6 +27826,11 @@
   "first_seen": "2026-12-02T16:35:29+00:00",
   "source": "yt-transcripts",
   "title": "This should be illegal"
+ },
+ "ytv:eIFE_y9pyVQ": {
+  "first_seen": "2026-12-15T18:10:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin fell to $43,658 while America was asleep"
  },
  "ytv:eIgQMVtjCO0": {
   "first_seen": "2026-11-24T01:35:19+00:00",
