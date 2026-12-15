@@ -1214,9 +1214,9 @@
    },
    "KhVaZsB5GqQ": {
     "channel": "C-SPAN",
-    "next": "2026-12-15T18:45:43+00:00",
+    "next": "2026-12-15T21:30:42+00:00",
     "title": "President Trump G20 Press Conference",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=KhVaZsB5GqQ"
    },
    "N0aGMSgY420": {
@@ -1277,9 +1277,9 @@
    },
    "mL5XVdjFfEE": {
     "channel": "Fox Business",
-    "next": "2026-12-15T18:45:43+00:00",
+    "next": "2026-12-15T21:30:42+00:00",
     "title": "WATCH LIVE: Trump hosts Xi Jinping for high-stakes talks at G20 summit",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=mL5XVdjFfEE"
    },
    "mqZKNMsKPd8": {
@@ -1312,9 +1312,9 @@
    },
    "sFBi5pgxVho": {
     "channel": "Washington Post",
-    "next": "2026-12-15T18:45:43+00:00",
+    "next": "2026-12-15T21:30:42+00:00",
     "title": "Tiny octopuses are turning trash into homes, surprising scientists and highlighting ocean threats",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=sFBi5pgxVho"
    },
    "szI46Xg2LCM": {
@@ -26359,6 +26359,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Do you feel like you can\u2019t afford to have kids?"
+ },
+ "ytv:_L3u-9Q3oks": {
+  "first_seen": "2026-12-15T18:50:42+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Take a Look at What He Accomplished\" Lisa McClain Showers Praise on Mike Johnson - 12/15/26"
  },
  "ytv:_MQtxnB5XpM": {
   "first_seen": "2026-11-25T01:50:23+00:00",
