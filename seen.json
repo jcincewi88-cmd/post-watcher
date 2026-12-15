@@ -1177,13 +1177,6 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=9iAaT7uyQ-g"
    },
-   "Ajheoxhv01U": {
-    "channel": "The White House",
-    "next": "2026-12-15T19:11:06+00:00",
-    "title": "President Trump Participates in a Multilateral Signing Ceremony",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=Ajheoxhv01U"
-   },
    "Bx9iNKSgokk": {
     "channel": "The White House",
     "next": "2026-12-15T23:30:32+00:00",
@@ -1261,6 +1254,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=erhqQ_V8v60"
    },
+   "gw4neOs-n8Y": {
+    "channel": "C-SPAN",
+    "next": "2026-12-15T19:25:39+00:00",
+    "title": "Russian Foreign Minister calls Ukrainian government a \"Nazi regime.\"",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=gw4neOs-n8Y"
+   },
    "lTRb3ZvxS00": {
     "channel": "C-SPAN",
     "next": "2026-12-15T21:40:42+00:00",
@@ -1316,20 +1316,6 @@
     "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:00 AM ET",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=szI46Xg2LCM"
-   },
-   "wHciOr9RfeM": {
-    "channel": "Fox Business",
-    "next": "2026-12-15T19:15:29+00:00",
-    "title": "'KILL IT FOR EVERYBODY': Warning shot fired over Medicare COST EXPLOSION",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=wHciOr9RfeM"
-   },
-   "yQXqoJJDynM": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T19:15:29+00:00",
-    "title": "\"AI Is Going to Destroy Us... If We Don't Do It Together\" Finland's President Stubb - 12/15/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=yQXqoJJDynM"
    },
    "zGc2OeqQ3JA": {
     "channel": "C-SPAN",
@@ -20795,6 +20781,11 @@
   "source": "yt-transcripts",
   "title": "Market Hang (12:30\u20131:30 p.m. ET)"
  },
+ "ytv:KxF693AgMlA": {
+  "first_seen": "2026-12-15T19:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Acclaimed documentary filmmaker Bao Nguyen on being a fly on the wall while making \u201cBTS: The Return\u201d"
+ },
  "ytv:KxKDBjyB_8c": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -26005,6 +25996,11 @@
   "source": "yt-transcripts",
   "title": "Ben Shapiro Braves the Internet So You Don't Have To"
  },
+ "ytv:ZOmGwb708mo": {
+  "first_seen": "2026-12-15T19:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "The Iraq War Had One Winner \ud83d\ude21"
+ },
  "ytv:ZQ2miHUW4Ow": {
   "first_seen": "2026-12-12T01:15:29+00:00",
   "source": "yt-transcripts",
@@ -26649,6 +26645,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "EU officials reject Cop31 deal as it 'doesn't speak to reality of the climate crisis'"
+ },
+ "ytv:aF4V6ACH-IQ": {
+  "first_seen": "2026-12-15T19:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Dollar Breakout?\ud83d\udcb5Stocks and Bitcoin On Alert\ud83d\udea8"
  },
  "ytv:aFP6FcEgSJM": {
   "first_seen": "2026-12-08T23:35:26+00:00",
@@ -28819,6 +28820,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Nick Offerman Calls Out \u201cThe Dipshit Elon Mentality\u201d"
+ },
+ "ytv:gw4neOs-n8Y": {
+  "first_seen": "2026-12-15T19:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Russian Foreign Minister calls Ukrainian government a \"Nazi regime.\""
  },
  "ytv:gw79PLE0O2w": {
   "first_seen": "2026-11-24T02:30:41+00:00",
