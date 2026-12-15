@@ -1261,13 +1261,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=erhqQ_V8v60"
    },
-   "gw4neOs-n8Y": {
-    "channel": "C-SPAN",
-    "next": "2026-12-15T19:25:39+00:00",
-    "title": "Russian Foreign Minister calls Ukrainian government a \"Nazi regime.\"",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=gw4neOs-n8Y"
-   },
    "lTRb3ZvxS00": {
     "channel": "C-SPAN",
     "next": "2026-12-15T21:40:42+00:00",
@@ -1291,9 +1284,9 @@
    },
    "mqZKNMsKPd8": {
     "channel": "Guardian News",
-    "next": "2026-12-15T19:30:32+00:00",
+    "next": "2026-12-15T22:10:38+00:00",
     "title": "Three people injured when planes collide at JFK airport",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=mqZKNMsKPd8"
    },
    "nA3thC-pFJ4": {
@@ -1319,16 +1312,16 @@
    },
    "szI46Xg2LCM": {
     "channel": "VirtualBacon",
-    "next": "2026-12-15T19:30:32+00:00",
+    "next": "2026-12-15T22:10:38+00:00",
     "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=szI46Xg2LCM"
    },
    "zGc2OeqQ3JA": {
     "channel": "C-SPAN",
-    "next": "2026-12-15T19:30:32+00:00",
+    "next": "2026-12-15T22:10:38+00:00",
     "title": "Sen. Sherrod Brown (D-OH) Sworn Back into U.S. Senate",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=zGc2OeqQ3JA"
    }
   }
@@ -14612,6 +14605,11 @@
   "first_seen": "2026-11-27T19:15:38+00:00",
   "source": "yt-transcripts",
   "title": "Erica Chenoweth explains why nonviolent resistance is the key to building a democracy"
+ },
+ "ytv:3-AkTQWoj4s": {
+  "first_seen": "2026-12-15T19:30:38+00:00",
+  "source": "yt-transcripts",
+  "title": "WHAT ACTUALLY DETERMINES IF YOUR BRAIN CAN REWIRE?"
  },
  "ytv:30IXYPmz-M8": {
   "first_seen": "2026-12-01T21:10:24+00:00",
