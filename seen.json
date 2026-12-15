@@ -1163,25 +1163,11 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "0p2IRZjLSI4": {
-    "channel": "Face the Nation",
-    "next": "2026-12-15T14:55:35+00:00",
-    "title": "G20 leaders criticize Putin for his war in Ukraine. Trump says \"it takes two to tango\" and end it.",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=0p2IRZjLSI4"
-   },
-   "27r9PnStclY": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T14:55:24+00:00",
-    "title": "The Impact of South Florida Football Brings College National Championship Game to Miami - 12/14/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=27r9PnStclY"
-   },
    "5fLUauhqIhs": {
     "channel": "Fox Business",
-    "next": "2026-12-15T14:55:39+00:00",
+    "next": "2026-12-15T16:15:41+00:00",
     "title": "WATCH LIVE: Trump signs peace and trade pact with central Asian leaders",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=5fLUauhqIhs"
    },
    "Ajheoxhv01U": {
@@ -1198,6 +1184,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=Bx9iNKSgokk"
    },
+   "FRymkp8bSUM": {
+    "channel": "Guardian News",
+    "next": "2026-12-15T15:05:41+00:00",
+    "title": "English man aged 98 becomes oldest person to complete 25 push-ups",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=FRymkp8bSUM"
+   },
    "K5iR9may1As": {
     "channel": "The White House",
     "next": "2026-12-15T15:25:26+00:00",
@@ -1207,9 +1200,9 @@
    },
    "NDt5OQKJVx8": {
     "channel": "Guardian News",
-    "next": "2026-12-15T14:55:35+00:00",
+    "next": "2026-12-15T15:15:41+00:00",
     "title": "Donald Trump participates in multilateral signing ceremony during G20 leaders' summit \u2013 watch live",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=NDt5OQKJVx8"
    },
    "XQxYdw7V-L4": {
@@ -1249,9 +1242,9 @@
    },
    "nA3thC-pFJ4": {
     "channel": "Fox Business",
-    "next": "2026-12-15T14:55:35+00:00",
+    "next": "2026-12-15T15:15:41+00:00",
     "title": "WATCH LIVE: NY Gov. Hochul announces new subway safety measures after Jacky Liang's death",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=nA3thC-pFJ4"
    }
   }
@@ -18541,6 +18534,11 @@
   "source": "yt-transcripts",
   "title": "GTA VI Is Finally Out: Here\u2019s How Big It Could Get"
  },
+ "ytv:FRymkp8bSUM": {
+  "first_seen": "2026-12-15T14:55:41+00:00",
+  "source": "yt-transcripts",
+  "title": "English man aged 98 becomes oldest person to complete 25 push-ups"
+ },
  "ytv:FTCrGVmoj7I": {
   "first_seen": "2026-12-06T00:40:25+00:00",
   "source": "yt-transcripts",
@@ -32290,6 +32288,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Thunderbirds Shot Corn Kernels Like Bullets?! \ud83e\udd2f"
+ },
+ "ytv:s2LvSjrAVzU": {
+  "first_seen": "2026-12-15T14:55:41+00:00",
+  "source": "yt-transcripts",
+  "title": "A judge threw out classified leak charges against James Comey, but his \"86 47\" seashell case looms"
  },
  "ytv:s2kETaNQeeY": {
   "first_seen": "2026-11-28T22:05:27+00:00",
