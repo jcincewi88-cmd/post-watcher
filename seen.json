@@ -1158,6 +1158,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "5fLUauhqIhs": {
+    "channel": "Fox Business",
+    "next": "2026-12-15T13:50:32+00:00",
+    "title": "WATCH LIVE: Trump signs peace and trade pact with central Asian leaders",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=5fLUauhqIhs"
+   },
    "Bx9iNKSgokk": {
     "channel": "The White House",
     "next": "2026-12-15T14:05:25+00:00",
@@ -15293,6 +15300,11 @@
   "first_seen": "2026-12-08T23:10:22+00:00",
   "source": "yt-transcripts",
   "title": "Probably the ugliest name every created"
+ },
+ "ytv:5fLUauhqIhs": {
+  "first_seen": "2026-12-15T13:40:32+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: Trump signs peace and trade pact with central Asian leaders"
  },
  "ytv:5fVWcERxPSQ": {
   "first_seen": "2026-12-14T17:20:57+00:00",
