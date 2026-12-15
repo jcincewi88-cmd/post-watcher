@@ -1165,6 +1165,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=5fLUauhqIhs"
    },
+   "Ajheoxhv01U": {
+    "channel": "The White House",
+    "next": "2026-12-15T14:00:31+00:00",
+    "title": "President Trump Participates in a Multilateral Signing Ceremony",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Ajheoxhv01U"
+   },
    "Bx9iNKSgokk": {
     "channel": "The White House",
     "next": "2026-12-15T14:05:25+00:00",
@@ -16935,6 +16942,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "When Will Bitcoin Go Up Again?"
+ },
+ "ytv:Ajheoxhv01U": {
+  "first_seen": "2026-12-15T13:50:31+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Participates in a Multilateral Signing Ceremony"
  },
  "ytv:Ajw9jzCiuR4": {
   "first_seen": "2026-11-24T01:35:19+00:00",
