@@ -1179,13 +1179,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=ADT32rmEWe0"
    },
-   "BBqtdu4nmqI": {
-    "channel": "The White House",
-    "next": "2026-12-15T03:10:41+00:00",
-    "title": "President Trump Participates in a G20 Plenary Session",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=BBqtdu4nmqI"
-   },
    "DxP6RUHF9_o": {
     "channel": "The White House",
     "next": "2026-12-15T03:20:39+00:00",
@@ -1328,9 +1321,9 @@
    },
    "ylQxAFj78PU": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T03:10:39+00:00",
+    "next": "2026-12-15T03:55:28+00:00",
     "title": "LIVE: President Trump Hosts a Press Conference as G20 Comes to a Close - 12/15/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=ylQxAFj78PU"
    },
    "zKr1_7_rkk4": {
@@ -19662,6 +19655,11 @@
   "source": "yt-transcripts",
   "title": "No matter what you choose, you will lose"
  },
+ "ytv:ISgHbUhqlPo": {
+  "first_seen": "2026-12-15T03:15:28+00:00",
+  "source": "yt-transcripts",
+  "title": "China Hacked an FBI Agent's Phone in One Hour \ud83d\ude33"
+ },
  "ytv:IXLNkUHGe1c": {
   "first_seen": "2026-12-13T19:00:34+00:00",
   "source": "yt-transcripts",
@@ -23516,6 +23514,11 @@
   "first_seen": "2026-12-13T20:20:35+00:00",
   "source": "yt-transcripts",
   "title": "Neel Kashkari says Fed is \"focused on long-term success of the U.S. economy\""
+ },
+ "ytv:TK24AIyV4g0": {
+  "first_seen": "2026-12-15T03:15:28+00:00",
+  "source": "yt-transcripts",
+  "title": "I think it's INSANE: Sen Ron Johnson on today's economic policies"
  },
  "ytv:TKunvvjs3sg": {
   "first_seen": "2026-12-13T17:35:32+00:00",
@@ -33381,6 +33384,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "How GTA VI Took Over America"
+ },
+ "ytv:wKDAe_HZo9k": {
+  "first_seen": "2026-12-15T03:15:28+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018TRUE STRANGULATION\u2019: Expert warns Iran faces breaking point"
  },
  "ytv:wLJ_jy3wyN8": {
   "first_seen": "2026-11-23T22:30:30+00:00",
