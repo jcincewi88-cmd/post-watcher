@@ -1223,16 +1223,16 @@
    },
    "ehT9nm1z8II": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T04:50:33+00:00",
+    "next": "2026-12-15T07:35:53+00:00",
     "title": "LIVE: President Trump and First Lady Melania Host G20 Leaders for Banquet Dinner - 12/14/26",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=ehT9nm1z8II"
    },
    "eiCy5gl6wIk": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T04:55:26+00:00",
+    "next": "2026-12-15T07:35:53+00:00",
     "title": "Presidents Trump & Xi Jinping Mingle With Guests as They Enter Banquet - 12/14/26",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=eiCy5gl6wIk"
    },
    "oqGjRTDm_RI": {
@@ -28870,6 +28870,11 @@
   "first_seen": "2026-12-13T15:10:21+00:00",
   "source": "yt-transcripts",
   "title": "Tucker: \u201cYou\u2019re Blowing My Mind\u201d"
+ },
+ "ytv:ihtoO5-UbWg": {
+  "first_seen": "2026-12-15T04:55:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump Forces World Leaders to Visit His Golf Course, Brags Nonstop & Marital Tension with Melania?"
  },
  "ytv:iiPEHJ9pGcg": {
   "first_seen": "2026-12-14T21:55:24+00:00",
