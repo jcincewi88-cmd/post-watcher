@@ -1184,13 +1184,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=5fLUauhqIhs"
    },
-   "Bx9iNKSgokk": {
-    "channel": "The White House",
-    "next": "2026-12-15T23:30:32+00:00",
-    "title": "President Trump and the First Lady Participate in a G20 Leaders and Spouses Family Photo",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=Bx9iNKSgokk"
-   },
    "CZmmza-XcNo": {
     "channel": "Saturday Night Live",
     "next": "2026-12-16T03:25:34+00:00",
@@ -1218,13 +1211,6 @@
     "title": "Birds sweep across Roman sky in murmuration",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=Ij76vxaXtYw"
-   },
-   "K5iR9may1As": {
-    "channel": "The White House",
-    "next": "2026-12-15T23:30:32+00:00",
-    "title": "President Trump and the First Lady Greet the President of the People's Republic of China",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=K5iR9may1As"
    },
    "KhVaZsB5GqQ": {
     "channel": "C-SPAN",
@@ -28863,6 +28849,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Who is actually buying your crypto right now?"
+ },
+ "ytv:fdZvOaV0eio": {
+  "first_seen": "2026-12-15T23:30:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Is 23andMe Dangerous?"
  },
  "ytv:feBzGcHH2Oo": {
   "first_seen": "2026-11-24T17:20:32+00:00",
