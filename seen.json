@@ -1200,9 +1200,9 @@
    },
    "NDt5OQKJVx8": {
     "channel": "Guardian News",
-    "next": "2026-12-15T15:15:41+00:00",
+    "next": "2026-12-15T16:00:29+00:00",
     "title": "Donald Trump participates in multilateral signing ceremony during G20 leaders' summit \u2013 watch live",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=NDt5OQKJVx8"
    },
    "Q0_X_tE4Llk": {
@@ -1249,16 +1249,16 @@
    },
    "nA3thC-pFJ4": {
     "channel": "Fox Business",
-    "next": "2026-12-15T15:15:41+00:00",
+    "next": "2026-12-15T16:00:29+00:00",
     "title": "WATCH LIVE: NY Gov. Hochul announces new subway safety measures after Jacky Liang's death",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=nA3thC-pFJ4"
    },
    "pZYBQPsK5D4": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T15:20:27+00:00",
+    "next": "2026-12-15T15:40:29+00:00",
     "title": "\"We Are Learning to Live in Peace\" President Aliyev Discusses Historic Peace with Armenia - 12/15/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=pZYBQPsK5D4"
    }
   }
@@ -25972,6 +25972,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Behind the Sketch: Dru Can See Everything"
+ },
+ "ytv:_2cn92NEgAA": {
+  "first_seen": "2026-12-15T15:20:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Factory\u2019s CRO Stopped Asking Sales Reps About Their Biggest Deal"
  },
  "ytv:_2wsuSTrv3Q": {
   "first_seen": "2026-12-07T17:30:45+00:00",
