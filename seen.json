@@ -1233,6 +1233,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=OyXIjPjipKs"
    },
+   "QbxP0Uber00": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-15T20:00:27+00:00",
+    "title": "TONIGHT: Jack Gordon | Timcast IRL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=QbxP0Uber00"
+   },
    "RlL2907AGDU": {
     "channel": "The White House",
     "next": "2026-12-15T21:20:26+00:00",
@@ -22875,6 +22882,11 @@
   "first_seen": "2026-11-24T22:05:27+00:00",
   "source": "yt-transcripts",
   "title": "The $1 Trillion Trust Tax You Pay Every Day"
+ },
+ "ytv:QbxP0Uber00": {
+  "first_seen": "2026-12-15T19:50:27+00:00",
+  "source": "yt-transcripts",
+  "title": "TONIGHT: Jack Gordon | Timcast IRL"
  },
  "ytv:QeH2bBxv0Ho": {
   "first_seen": "2026-12-13T03:10:22+00:00",
