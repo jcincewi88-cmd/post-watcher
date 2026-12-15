@@ -1207,9 +1207,9 @@
    },
    "Q0_X_tE4Llk": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-15T15:35:27+00:00",
+    "next": "2026-12-15T16:20:26+00:00",
     "title": "LIVE: NY Gov. Hochul on subway safety after death of Jacky Liang",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=Q0_X_tE4Llk"
    },
    "XQxYdw7V-L4": {
@@ -19573,6 +19573,11 @@
   "source": "yt-transcripts",
   "title": "\"We Are Very Passionate About Holding States Accountable\" Ally Triolo of the RNC - 12/03/26"
  },
+ "ytv:I2A49PgKleQ": {
+  "first_seen": "2026-12-15T15:40:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Russia-Ukraine war discussed at G20 Summit"
+ },
  "ytv:I2OatwLLsbU": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -34372,6 +34377,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Krystal reacts to Abdul El-Sayed and Hakeem Jeffries\u2019 wildly different statements on Iran war"
+ },
+ "ytv:yNYxZSfO64I": {
+  "first_seen": "2026-12-15T15:40:26+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump announces Trump Route Accords Declaration with West Asia countries"
  },
  "ytv:yOvsNcxJCxs": {
   "first_seen": "2026-12-12T03:25:23+00:00",
