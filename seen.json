@@ -1181,9 +1181,9 @@
    },
    "Bx9iNKSgokk": {
     "channel": "The White House",
-    "next": "2026-12-15T14:05:25+00:00",
+    "next": "2026-12-15T15:25:26+00:00",
     "title": "President Trump and the First Lady Participate in a G20 Leaders and Spouses Family Photo",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=Bx9iNKSgokk"
    },
    "GOi8a-mj-EU": {
@@ -1195,9 +1195,9 @@
    },
    "K5iR9may1As": {
     "channel": "The White House",
-    "next": "2026-12-15T14:05:25+00:00",
+    "next": "2026-12-15T15:25:26+00:00",
     "title": "President Trump and the First Lady Greet the President of the People's Republic of China",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=K5iR9may1As"
    },
    "XQxYdw7V-L4": {
@@ -4199,6 +4199,11 @@
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
   "title": "Enhancing news in ChatGPT with The Atlantic"
+ },
+ "https://openai.com/index/enterprise-ai-in-2027": {
+  "first_seen": "2026-12-15T14:05:26+00:00",
+  "source": "openai-all",
+  "title": "AI use is accelerating. So is the gap between companies. Company Dec 15, 2026"
  },
  "https://openai.com/index/equip-responses-api-computer-environment": {
   "first_seen": "2026-11-23T21:45:23+00:00",
