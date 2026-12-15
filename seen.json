@@ -1193,9 +1193,9 @@
    },
    "FRymkp8bSUM": {
     "channel": "Guardian News",
-    "next": "2026-12-15T20:15:40+00:00",
+    "next": "2026-12-16T01:40:37+00:00",
     "title": "English man aged 98 becomes oldest person to complete 25 push-ups",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=FRymkp8bSUM"
    },
    "K5iR9may1As": {
@@ -1253,6 +1253,13 @@
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=XQxYdw7V-L4"
+   },
+   "c5eoLeAzmYc": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-15T20:30:37+00:00",
+    "title": "FULL EVENT: G20 Leaders Deliver Closing Remarks at the Summit in Doral, FL - 12/15/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=c5eoLeAzmYc"
    },
    "e045uE-QFUo": {
     "channel": "Yahoo Finance",
@@ -18680,6 +18687,11 @@
   "source": "yt-transcripts",
   "title": "Fed DEFIES Trump with UNANIMOUS rate hike"
  },
+ "ytv:FDueQHp7oCU": {
+  "first_seen": "2026-12-15T20:20:37+00:00",
+  "source": "yt-transcripts",
+  "title": "The Biotech Company Bringing Magic Mushrooms to Big Pharma | WSJ"
+ },
  "ytv:FFncEDrl0yI": {
   "first_seen": "2026-12-04T18:15:30+00:00",
   "source": "yt-transcripts",
@@ -26510,6 +26522,11 @@
   "source": "yt-transcripts",
   "title": "Paddy Pimblett on His Feud with Ilia Topuria and How It Started"
  },
+ "ytv:_UcdWivgz8U": {
+  "first_seen": "2026-12-15T20:20:37+00:00",
+  "source": "yt-transcripts",
+  "title": "iPhone Crypto Hack Warning!\ud83d\udea8Solana Stimulus\ud83d\udd25INTERVIEW"
+ },
  "ytv:_XmkT6CEWUA": {
   "first_seen": "2026-12-15T13:15:36+00:00",
   "source": "yt-transcripts",
@@ -27274,6 +27291,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "TRUMPCARE FOR ALL: Trump FLOATS Abdul M4A Scheme"
+ },
+ "ytv:c5eoLeAzmYc": {
+  "first_seen": "2026-12-15T20:20:37+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: G20 Leaders Deliver Closing Remarks at the Summit in Doral, FL - 12/15/26"
  },
  "ytv:c8eFnMjSScA": {
   "first_seen": "2026-11-24T14:35:34+00:00",
