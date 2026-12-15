@@ -1163,13 +1163,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "00IjHPAL18U": {
-    "channel": "C-SPAN",
-    "next": "2026-12-15T18:35:43+00:00",
-    "title": "House Speaker Mike Johnson Farewell Address",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=00IjHPAL18U"
-   },
    "5fLUauhqIhs": {
     "channel": "Fox Business",
     "next": "2026-12-15T19:00:32+00:00",
@@ -1228,9 +1221,9 @@
    },
    "N0aGMSgY420": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-15T18:35:43+00:00",
+    "next": "2026-12-15T21:20:26+00:00",
     "title": "December 15, 2026",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=N0aGMSgY420"
    },
    "NDt5OQKJVx8": {
@@ -1242,9 +1235,9 @@
    },
    "RlL2907AGDU": {
     "channel": "The White House",
-    "next": "2026-12-15T18:35:43+00:00",
+    "next": "2026-12-15T21:20:26+00:00",
     "title": "President Trump Participates in a G20 Plenary Session, Dec. 15, 2026",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=RlL2907AGDU"
    },
    "XQxYdw7V-L4": {
