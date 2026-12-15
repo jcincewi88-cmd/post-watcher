@@ -1237,9 +1237,9 @@
    },
    "VEw5LfWtt2A": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T02:15:37+00:00",
+    "next": "2026-12-15T02:40:32+00:00",
     "title": "President Xi Is Greeted by President Trump & First Lady Melania at G20 Banquet - 12/14/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=VEw5LfWtt2A"
    },
    "cVV7KZhUTiY": {
@@ -1262,6 +1262,13 @@
     "title": "LIVE: President Trump and First Lady Melania Host G20 Leaders for Banquet Dinner - 12/14/26",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=ehT9nm1z8II"
+   },
+   "eiCy5gl6wIk": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-15T02:30:32+00:00",
+    "title": "Presidents Trump & Xi Jinping Mingle With Guests as They Enter Banquet - 12/14/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=eiCy5gl6wIk"
    },
    "oqGjRTDm_RI": {
     "channel": "The New York Times",
@@ -1314,9 +1321,9 @@
    },
    "yIJYcU3nYGw": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T02:15:37+00:00",
+    "next": "2026-12-15T02:40:32+00:00",
     "title": "LIVE: President Trump Holds Multilateral Signing & Attends G20 Plenary Session - 12/15/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=yIJYcU3nYGw"
    },
    "zKr1_7_rkk4": {
@@ -27567,6 +27574,11 @@
   "first_seen": "2026-12-15T02:15:25+00:00",
   "source": "yt-transcripts",
   "title": "LIVE: President Trump and First Lady Melania Host G20 Leaders for Banquet Dinner - 12/14/26"
+ },
+ "ytv:eiCy5gl6wIk": {
+  "first_seen": "2026-12-15T02:20:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Presidents Trump & Xi Jinping Mingle With Guests as They Enter Banquet - 12/14/26"
  },
  "ytv:ejGG0p2n7Ks": {
   "first_seen": "2026-12-08T22:15:31+00:00",
