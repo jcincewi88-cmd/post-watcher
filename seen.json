@@ -1099,8 +1099,7 @@
    "yt-transcripts"
   ],
   "warned": [
-   "usmint",
-   "yt-transcripts"
+   "usmint"
   ],
   "yt_channels": [
    "UC0p5jTq6Xx_DosDFxVXnWaQ",
@@ -1231,9 +1230,9 @@
    },
    "ylQxAFj78PU": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T08:00:30+00:00",
+    "next": "2026-12-15T13:20:35+00:00",
     "title": "LIVE: President Trump Hosts a Press Conference as G20 Comes to a Close - 12/15/26",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=ylQxAFj78PU"
    }
   }
@@ -24192,6 +24191,11 @@
   "first_seen": "2026-12-10T21:45:40+00:00",
   "source": "yt-transcripts",
   "title": "President Zelensky on the Trump Administration"
+ },
+ "ytv:VSmzCsXbW9U": {
+  "first_seen": "2026-12-15T08:00:35+00:00",
+  "source": "yt-transcripts",
+  "title": "JD Vance: We're fighting for REAL economic growth"
  },
  "ytv:VT_3o-Xr41Q": {
   "first_seen": "2026-12-03T18:18:16+00:00",
