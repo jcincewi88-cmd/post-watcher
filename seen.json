@@ -1160,9 +1160,9 @@
   "yt_pending": {
    "27r9PnStclY": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T14:30:47+00:00",
+    "next": "2026-12-15T14:55:24+00:00",
     "title": "The Impact of South Florida Football Brings College National Championship Game to Miami - 12/14/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=27r9PnStclY"
    },
    "5fLUauhqIhs": {
@@ -1185,6 +1185,13 @@
     "title": "President Trump and the First Lady Participate in a G20 Leaders and Spouses Family Photo",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=Bx9iNKSgokk"
+   },
+   "Fhec9Tp-nrY": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-15T14:45:24+00:00",
+    "title": "FULL EVENT: Gov. DeSantis Announces Florida to Host 2030 College Football Championship - 12/14/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Fhec9Tp-nrY"
    },
    "GOi8a-mj-EU": {
     "channel": "C-SPAN",
@@ -18636,6 +18643,11 @@
   "first_seen": "2026-12-04T19:01:03+00:00",
   "source": "yt-transcripts",
   "title": "\"Mass Murder And Barbarism!\" Eisenkot REJECTS Netanyahu | Feat Benjamin Moser & Trita Parsi"
+ },
+ "ytv:Fhec9Tp-nrY": {
+  "first_seen": "2026-12-15T14:35:24+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: Gov. DeSantis Announces Florida to Host 2030 College Football Championship - 12/14/26"
  },
  "ytv:Fin8r_5bUH8": {
   "first_seen": "2026-11-26T18:15:32+00:00",
