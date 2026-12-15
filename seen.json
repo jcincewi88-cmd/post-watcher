@@ -1184,6 +1184,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=5fLUauhqIhs"
    },
+   "67CkxphACTs": {
+    "channel": "Washington Post",
+    "next": "2026-12-15T22:15:34+00:00",
+    "title": "Peru declares national emergency in face of infectious diseases linked to El Ni\u00f1o",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=67CkxphACTs"
+   },
    "Bx9iNKSgokk": {
     "channel": "The White House",
     "next": "2026-12-15T23:30:32+00:00",
@@ -1193,9 +1200,9 @@
    },
    "CZmmza-XcNo": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-15T22:05:30+00:00",
+    "next": "2026-12-16T03:25:34+00:00",
     "title": "dress rehearsal with sebastian maniscalco",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=CZmmza-XcNo"
    },
    "FRymkp8bSUM": {
@@ -1305,9 +1312,9 @@
    },
    "fxe9qEdhIW4": {
     "channel": "Washington Post",
-    "next": "2026-12-15T22:05:33+00:00",
+    "next": "2026-12-15T22:45:34+00:00",
     "title": "Entire police force resigns after 70-year-old woman is pepper-sprayed and tased during traffic stop",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=fxe9qEdhIW4"
    },
    "ji5gqic0SkA": {
@@ -15727,6 +15734,11 @@
   "source": "yt-transcripts",
   "title": "LIVE UPDATES: Supreme Court rules on Trump's immigration crackdown"
  },
+ "ytv:67CkxphACTs": {
+  "first_seen": "2026-12-15T22:05:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Peru declares national emergency in face of infectious diseases linked to El Ni\u00f1o"
+ },
  "ytv:68j6bvaiLsk": {
   "first_seen": "2026-12-06T18:50:39+00:00",
   "source": "yt-transcripts",
@@ -27711,6 +27723,11 @@
   "first_seen": "2026-12-08T20:45:26+00:00",
   "source": "yt-transcripts",
   "title": "Johnson denies rift with Thune over government funding"
+ },
+ "ytv:cn8y2B4XA4A": {
+  "first_seen": "2026-12-15T22:05:34+00:00",
+  "source": "yt-transcripts",
+  "title": "How Investment in A.I. Is Driving Up Costs"
  },
  "ytv:coDR48NLmzA": {
   "first_seen": "2026-11-30T18:25:20+00:00",
