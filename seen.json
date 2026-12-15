@@ -1254,13 +1254,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=e045uE-QFUo"
    },
-   "eIFE_y9pyVQ": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-15T18:40:40+00:00",
-    "title": "Bitcoin fell to $43,658 while America was asleep",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=eIFE_y9pyVQ"
-   },
    "erhqQ_V8v60": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-15T19:31:00+00:00",
@@ -1330,6 +1323,13 @@
     "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:00 AM ET",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=szI46Xg2LCM"
+   },
+   "yfZhLotICms": {
+    "channel": "Vox",
+    "next": "2026-12-15T18:55:33+00:00",
+    "title": "Can LED lights replicate vintage Christmas lights?",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=yfZhLotICms"
    },
    "zGc2OeqQ3JA": {
     "channel": "C-SPAN",
@@ -34869,6 +34869,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "a hero will rise"
+ },
+ "ytv:yfZhLotICms": {
+  "first_seen": "2026-12-15T18:45:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Can LED lights replicate vintage Christmas lights?"
  },
  "ytv:yiTGtLH9t3g": {
   "first_seen": "2026-11-25T23:45:31+00:00",
