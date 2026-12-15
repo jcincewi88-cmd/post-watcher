@@ -1212,6 +1212,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=FRymkp8bSUM"
    },
+   "HZgQr2UE4r4": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-15T22:35:24+00:00",
+    "title": "Minnesota Senator Amy Klobuchar reacts to news of murder charges in Alex Pretti\u2019s killing. #news",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=HZgQr2UE4r4"
+   },
    "IYJnEVPvAz4": {
     "channel": "The White House",
     "next": "2026-12-15T22:25:33+00:00",
@@ -1268,13 +1275,6 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=Uwrg9gEApwc"
    },
-   "XQxYdw7V-L4": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-15T22:21:16+00:00",
-    "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=XQxYdw7V-L4"
-   },
    "Xd6HYucmWQ0": {
     "channel": "Guardian News",
     "next": "2026-12-15T22:35:48+00:00",
@@ -1289,18 +1289,11 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=cJQU4W_vYTk"
    },
-   "e045uE-QFUo": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-15T22:21:16+00:00",
-    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=e045uE-QFUo"
-   },
    "eMEqM49Y_5k": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-15T22:20:54+00:00",
+    "next": "2026-12-15T23:45:24+00:00",
     "title": "LIVE: Hennepin County Attorney\u2019s Office to provide update on Metro Surge case",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=eMEqM49Y_5k"
    },
    "erhqQ_V8v60": {
@@ -1337,13 +1330,6 @@
     "title": "Sherrod Brown sworn back into Senate",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=lTRb3ZvxS00"
-   },
-   "mK_SRxcuC9s": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-15T22:21:16+00:00",
-    "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=mK_SRxcuC9s"
    },
    "mL5XVdjFfEE": {
     "channel": "Fox Business",
@@ -12051,6 +12037,31 @@
   "source": "anthropic-news",
   "title": "Search"
  },
+ "https://www.cftc.gov/PressRoom/PressReleases/8916-24": {
+  "first_seen": "2026-12-15T22:25:24+00:00",
+  "source": "cftc-press",
+  "title": "Commissioner Pham Announces Agenda for Global Markets Advisory Committee Meeting on June 4"
+ },
+ "https://www.cftc.gov/PressRoom/PressReleases/8918-24": {
+  "first_seen": "2026-12-15T22:25:24+00:00",
+  "source": "cftc-press",
+  "title": "CFTC\u2019s Global Markets Advisory Committee Advances Recommendations on Basel III Endgame and Variation Margin Processes"
+ },
+ "https://www.cftc.gov/PressRoom/PressReleases/9002-24": {
+  "first_seen": "2026-12-15T22:25:24+00:00",
+  "source": "cftc-press",
+  "title": "Commissioner Pham Announces CFTC Global Markets Advisory Committee Meeting on November 21"
+ },
+ "https://www.cftc.gov/PressRoom/PressReleases/9009-24": {
+  "first_seen": "2026-12-15T22:25:24+00:00",
+  "source": "cftc-press",
+  "title": "CFTC\u2019s Global Markets Advisory Committee Advances Recommendation on Tokenized Non-Cash Collateral"
+ },
+ "https://www.cftc.gov/PressRoom/PressReleases/9128-25": {
+  "first_seen": "2026-12-15T22:25:24+00:00",
+  "source": "cftc-press",
+  "title": "Acting Chairman Pham Announces New Leadership, Members of Global Markets Advisory Committee and Subcommittees"
+ },
  "https://www.cftc.gov/PressRoom/PressReleases/9295-26": {
   "first_seen": "2026-11-25T06:45:34+00:00",
   "source": "cftc-press",
@@ -19286,6 +19297,11 @@
   "source": "yt-transcripts",
   "title": "Has the CIA Ever Gone Rogue?"
  },
+ "ytv:GQ8_SeGj_K0": {
+  "first_seen": "2026-12-15T22:25:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Border Patrol agent charged with murder in Alex Pretti killing"
+ },
  "ytv:GQ_wgaFkpts": {
   "first_seen": "2026-12-15T21:10:34+00:00",
   "source": "yt-transcripts",
@@ -19795,6 +19811,11 @@
   "first_seen": "2026-12-09T16:15:32+00:00",
   "source": "yt-transcripts",
   "title": "Speaker Johnson on Sen. Thune and Possible Government Shutdown"
+ },
+ "ytv:HZgQr2UE4r4": {
+  "first_seen": "2026-12-15T22:25:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Minnesota Senator Amy Klobuchar reacts to news of murder charges in Alex Pretti\u2019s killing. #news"
  },
  "ytv:H_0uaXX1ceY": {
   "first_seen": "2026-12-08T21:15:38+00:00",
