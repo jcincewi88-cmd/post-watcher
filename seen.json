@@ -1216,9 +1216,9 @@
    },
    "IgNaoGOwhcA": {
     "channel": "Washington Post",
-    "next": "2026-12-15T00:40:29+00:00",
+    "next": "2026-12-15T01:25:25+00:00",
     "title": "16 critically endangered birds released into Australian grasslands",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=IgNaoGOwhcA"
    },
    "JF8NedHo618": {
@@ -1230,9 +1230,9 @@
    },
    "JdFaxjtnWqE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-15T00:40:30+00:00",
+    "next": "2026-12-15T03:25:25+00:00",
     "title": "joseph\u2019s in-laws are in town",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=JdFaxjtnWqE"
    },
    "NxGB2sChErg": {
@@ -13548,6 +13548,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "How the Ultrarich Left Everyone Behind"
+ },
+ "ytv:0B-hdwKV3_o": {
+  "first_seen": "2026-12-15T00:45:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Police footage shows officer pepper-spraying and tasing 70-year-old woman"
  },
  "ytv:0Bq_cFZeF_0": {
   "first_seen": "2026-12-01T19:50:23+00:00",
