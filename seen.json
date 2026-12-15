@@ -1158,6 +1158,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "27r9PnStclY": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-15T14:30:47+00:00",
+    "title": "The Impact of South Florida Football Brings College National Championship Game to Miami - 12/14/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=27r9PnStclY"
+   },
    "5fLUauhqIhs": {
     "channel": "Fox Business",
     "next": "2026-12-15T14:55:39+00:00",
@@ -1167,9 +1174,9 @@
    },
    "Ajheoxhv01U": {
     "channel": "The White House",
-    "next": "2026-12-15T14:20:38+00:00",
+    "next": "2026-12-15T15:00:47+00:00",
     "title": "President Trump Participates in a Multilateral Signing Ceremony",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=Ajheoxhv01U"
    },
    "Bx9iNKSgokk": {
@@ -1216,9 +1223,9 @@
    },
    "erhqQ_V8v60": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-15T14:20:26+00:00",
+    "next": "2026-12-15T14:40:47+00:00",
     "title": "LIVE NEWS: Trump hosts G20 summit day 2, Tracking FL & Midwest storms, JFK jet collision & more",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=erhqQ_V8v60"
    },
    "jrehMz6ggjs": {
@@ -14166,6 +14173,11 @@
   "first_seen": "2026-12-10T17:05:33+00:00",
   "source": "yt-transcripts",
   "title": "Bitcoin Live: Friday's Plan | VirtualBacon 9:00 AM ET"
+ },
+ "ytv:27r9PnStclY": {
+  "first_seen": "2026-12-15T14:20:47+00:00",
+  "source": "yt-transcripts",
+  "title": "The Impact of South Florida Football Brings College National Championship Game to Miami - 12/14/26"
  },
  "ytv:28PbpfKNs1I": {
   "first_seen": "2026-11-25T01:50:23+00:00",
