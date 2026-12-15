@@ -1291,9 +1291,9 @@
    },
    "cJQU4W_vYTk": {
     "channel": "Guardian News",
-    "next": "2026-12-15T21:15:26+00:00",
+    "next": "2026-12-15T21:55:33+00:00",
     "title": "Australians mark the one year anniversary of Bondi Beach shooting - watch live",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=cJQU4W_vYTk"
    },
    "e045uE-QFUo": {
@@ -1305,9 +1305,9 @@
    },
    "eMEqM49Y_5k": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-15T21:10:41+00:00",
+    "next": "2026-12-15T21:35:33+00:00",
     "title": "LIVE: Hennepin County Attorney\u2019s Office to provide update on Metro Surge case",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=eMEqM49Y_5k"
    },
    "erhqQ_V8v60": {
@@ -33607,6 +33607,11 @@
   "first_seen": "2026-12-01T04:15:29+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang Returns to Nvidia & Jon Stewart Asks Why Our Future Rests on AI CEOs | The Daily Show"
+ },
+ "ytv:trFZxu9bzac": {
+  "first_seen": "2026-12-15T21:15:33+00:00",
+  "source": "yt-transcripts",
+  "title": "'EFFECTIVELY A DEADBEAT': GOP rep unloads on California over $20B loan"
  },
  "ytv:tru-j8JHAAU": {
   "first_seen": "2026-11-23T22:30:30+00:00",
