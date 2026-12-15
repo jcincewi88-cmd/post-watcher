@@ -1233,6 +1233,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=NDt5OQKJVx8"
    },
+   "OyXIjPjipKs": {
+    "channel": "Matt Walsh",
+    "next": "2026-12-15T19:45:29+00:00",
+    "title": "Watch: New Surveillance Video Shows Harassment Leading Up To Jacky Liang's Murder | Ep. 1890",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=OyXIjPjipKs"
+   },
    "RlL2907AGDU": {
     "channel": "The White House",
     "next": "2026-12-15T21:20:26+00:00",
@@ -1256,9 +1263,9 @@
    },
    "erhqQ_V8v60": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-15T19:31:00+00:00",
+    "next": "2026-12-16T00:55:29+00:00",
     "title": "LIVE NEWS: Trump hosts G20 summit day 2, Tracking FL & Midwest storms, JFK jet collision & more",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=erhqQ_V8v60"
    },
    "lTRb3ZvxS00": {
@@ -16706,6 +16713,11 @@
   "source": "yt-transcripts",
   "title": "Kudlow: What did Mr Huang know, and when did he know it?"
  },
+ "ytv:991Ip_4eERI": {
+  "first_seen": "2026-12-15T19:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "If Congress Bursts the AI Bubble, Do AI Coins Die?"
+ },
  "ytv:99VfAqhSpqc": {
   "first_seen": "2026-12-09T19:30:41+00:00",
   "source": "yt-transcripts",
@@ -22250,6 +22262,11 @@
   "first_seen": "2026-11-25T17:25:30+00:00",
   "source": "yt-transcripts",
   "title": "live from newark airport"
+ },
+ "ytv:OyXIjPjipKs": {
+  "first_seen": "2026-12-15T19:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Watch: New Surveillance Video Shows Harassment Leading Up To Jacky Liang's Murder | Ep. 1890"
  },
  "ytv:OzLZVI8HVac": {
   "first_seen": "2026-11-30T12:35:26+00:00",
