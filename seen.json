@@ -1191,6 +1191,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=CZmmza-XcNo"
    },
+   "E4YnpYgGP6M": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-15T20:35:22+00:00",
+    "title": "FULL EVENT: House Republicans Hold Final Press Conference of 119th Congress - 12/15/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=E4YnpYgGP6M"
+   },
    "FRymkp8bSUM": {
     "channel": "Guardian News",
     "next": "2026-12-16T01:40:37+00:00",
@@ -1235,9 +1242,9 @@
    },
    "QbxP0Uber00": {
     "channel": "Timcast IRL",
-    "next": "2026-12-15T20:20:52+00:00",
+    "next": "2026-12-15T21:05:22+00:00",
     "title": "TONIGHT: Jack Gordon | Timcast IRL",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=QbxP0Uber00"
    },
    "RlL2907AGDU": {
@@ -1316,6 +1323,13 @@
     "title": "WATCH LIVE: NY Gov. Hochul announces new subway safety measures after Jacky Liang's death",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=nA3thC-pFJ4"
+   },
+   "p78C3l6qJ-4": {
+    "channel": "VICE News",
+    "next": "2026-12-15T20:35:22+00:00",
+    "title": "Former Russian Deputy Prime Minister: This is a Conflict Between Russia and the West",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=p78C3l6qJ-4"
    },
    "pZYBQPsK5D4": {
     "channel": "Right Side Broadcasting Network",
@@ -16957,6 +16971,11 @@
   "source": "yt-transcripts",
   "title": "November\u2019s inflation report is in. \ud83d\udea8"
  },
+ "ytv:9yTorh2zYsw": {
+  "first_seen": "2026-12-15T20:25:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Johnson on regrets: \"I live without them\""
+ },
  "ytv:9ylSqTbqwkU": {
   "first_seen": "2026-12-03T17:30:46+00:00",
   "source": "yt-transcripts",
@@ -18341,6 +18360,11 @@
   "first_seen": "2026-12-15T02:05:37+00:00",
   "source": "yt-transcripts",
   "title": "AI Didn't Break Bitcoin. FEAR Did."
+ },
+ "ytv:E4YnpYgGP6M": {
+  "first_seen": "2026-12-15T20:25:22+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: House Republicans Hold Final Press Conference of 119th Congress - 12/15/26"
  },
  "ytv:E5bsrEkP8Yo": {
   "first_seen": "2026-11-24T14:05:19+00:00",
@@ -31871,6 +31895,11 @@
   "first_seen": "2026-12-10T19:55:22+00:00",
   "source": "yt-transcripts",
   "title": "JD Vance: Solve problems with 'smart,' conservative policy \u2014 NOT SOCIALISM"
+ },
+ "ytv:p78C3l6qJ-4": {
+  "first_seen": "2026-12-15T20:25:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Former Russian Deputy Prime Minister: This is a Conflict Between Russia and the West"
  },
  "ytv:p7rkxJaMYWc": {
   "first_seen": "2026-12-08T15:25:28+00:00",
