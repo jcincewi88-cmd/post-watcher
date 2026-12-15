@@ -1282,6 +1282,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=erhqQ_V8v60"
    },
+   "fQfuAZCnQAQ": {
+    "channel": "C-SPAN",
+    "next": "2026-12-15T16:50:39+00:00",
+    "title": "Sen. Warren grills Comptroller Jonathan Gould",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=fQfuAZCnQAQ"
+   },
    "jrehMz6ggjs": {
     "channel": "Yahoo Finance",
     "next": "2026-12-15T16:55:39+00:00",
@@ -1337,6 +1344,13 @@
     "title": "Energy Sec. Chris Wright Speaks to G20 Leaders on Importance of Energy Growth Worldwide - 12/15/26",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=xBHuq9l56sk"
+   },
+   "zRhnQLeD8vQ": {
+    "channel": "C-SPAN",
+    "next": "2026-12-15T16:50:39+00:00",
+    "title": "Sen. Sherrod Brown (D-OH) on Sen. Bernie Moreno (R-OH)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=zRhnQLeD8vQ"
    }
   }
  },
@@ -23300,6 +23314,11 @@
   "source": "yt-transcripts",
   "title": "Recapping Nvidia CEO Jensen Huang's Senate testimony"
  },
+ "ytv:SEd5mI4phjY": {
+  "first_seen": "2026-12-15T16:40:39+00:00",
+  "source": "yt-transcripts",
+  "title": "NY Gov. Hochul on offers of assistance from President Trump"
+ },
  "ytv:SFrR3IjzvrA": {
   "first_seen": "2026-12-07T20:35:30+00:00",
   "source": "yt-transcripts",
@@ -28159,6 +28178,11 @@
   "first_seen": "2026-11-25T19:10:28+00:00",
   "source": "yt-transcripts",
   "title": "'PROTECT YOURSELF': Dem senator THREATENS Jensen Huang about future risks #shorts"
+ },
+ "ytv:fQfuAZCnQAQ": {
+  "first_seen": "2026-12-15T16:40:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Warren grills Comptroller Jonathan Gould"
  },
  "ytv:fRijRVV6lwI": {
   "first_seen": "2026-12-01T01:10:31+00:00",
@@ -34974,6 +34998,11 @@
   "first_seen": "2026-12-06T13:15:43+00:00",
   "source": "yt-transcripts",
   "title": "This Week in Unnecessary Censorship"
+ },
+ "ytv:zRhnQLeD8vQ": {
+  "first_seen": "2026-12-15T16:40:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Sherrod Brown (D-OH) on Sen. Bernie Moreno (R-OH)"
  },
  "ytv:zRiB1XOdyaw": {
   "first_seen": "2026-12-07T21:55:27+00:00",
