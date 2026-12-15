@@ -1165,13 +1165,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=GOi8a-mj-EU"
    },
-   "IgNaoGOwhcA": {
-    "channel": "Washington Post",
-    "next": "2026-12-15T10:55:33+00:00",
-    "title": "16 critically endangered birds released into Australian grasslands",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=IgNaoGOwhcA"
-   },
    "VEw5LfWtt2A": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-15T12:50:27+00:00",
@@ -27403,6 +27396,11 @@
   "first_seen": "2026-12-09T08:00:37+00:00",
   "source": "yt-transcripts",
   "title": "Lily-Rose Depp on Hating Cheese, Being From America and France & New Movie Werwulf"
+ },
+ "ytv:eLGI5B_5ftE": {
+  "first_seen": "2026-12-15T11:00:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Diplomacy by day, glitz by night"
  },
  "ytv:eM6IuMMZ8Fk": {
   "first_seen": "2026-11-30T17:20:33+00:00",
