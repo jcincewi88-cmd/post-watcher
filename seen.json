@@ -12200,6 +12200,11 @@
   "source": "cftc-press",
   "title": "CFTC Announces December 16 Launch Date for Semiweekly Publication of the COT Report"
  },
+ "https://www.cftc.gov/PressRoom/PressReleases/9337-26": {
+  "first_seen": "2026-12-15T18:55:29+00:00",
+  "source": "cftc-press",
+  "title": "Joint Readout of CFTC-SEC Examinations Summit with FINRA and NFA"
+ },
  "https://www.cftc.gov/PressRoom/SpeechesTestimony/opagunewardena1": {
   "first_seen": "2026-11-25T06:45:34+00:00",
   "source": "cftc-speech",
@@ -12424,6 +12429,11 @@
   "first_seen": "2026-12-14T16:55:28+00:00",
   "source": "sec-press",
   "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee"
+ },
+ "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa": {
+  "first_seen": "2026-12-15T18:55:29+00:00",
+  "source": "sec-press",
+  "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA"
  },
  "https://www.sec.gov/newsroom/press-releases/2026-93-sec-publishes-updated-market-statistics-highlighting-increase-ipos-proceeds-raised": {
   "first_seen": "2026-11-20T20:33:39+00:00",
