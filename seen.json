@@ -1172,6 +1172,20 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=VEw5LfWtt2A"
    },
+   "XQxYdw7V-L4": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-15T11:35:32+00:00",
+    "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=XQxYdw7V-L4"
+   },
+   "e045uE-QFUo": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-15T11:35:32+00:00",
+    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=e045uE-QFUo"
+   },
    "ehT9nm1z8II": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-15T13:00:27+00:00",
@@ -1185,6 +1199,20 @@
     "title": "Presidents Trump & Xi Jinping Mingle With Guests as They Enter Banquet - 12/14/26",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=eiCy5gl6wIk"
+   },
+   "jrehMz6ggjs": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-15T11:35:32+00:00",
+    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=jrehMz6ggjs"
+   },
+   "mK_SRxcuC9s": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-15T11:35:32+00:00",
+    "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=mK_SRxcuC9s"
    },
    "yIJYcU3nYGw": {
     "channel": "Right Side Broadcasting Network",
@@ -24797,6 +24825,11 @@
   "source": "yt-transcripts",
   "title": "How Cheap Clothing Got So Expensive"
  },
+ "ytv:XQxYdw7V-L4": {
+  "first_seen": "2026-12-15T11:25:32+00:00",
+  "source": "yt-transcripts",
+  "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
+ },
  "ytv:XRUCa6snYE4": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -27312,6 +27345,11 @@
   "source": "yt-transcripts",
   "title": "The Wall Street Veteran Turning Alternative Data Into Infrastructure for Everyone"
  },
+ "ytv:e045uE-QFUo": {
+  "first_seen": "2026-12-15T11:25:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Market Hang (12:30\u20131:30 p.m. ET)"
+ },
  "ytv:e2NhitEdC68": {
   "first_seen": "2026-12-14T01:05:20+00:00",
   "source": "yt-transcripts",
@@ -29252,6 +29290,11 @@
   "source": "yt-transcripts",
   "title": "Mike Rowe | Club Random with Bill Maher"
  },
+ "ytv:jrehMz6ggjs": {
+  "first_seen": "2026-12-15T11:25:32+00:00",
+  "source": "yt-transcripts",
+  "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
+ },
  "ytv:jrlwEg3G8sk": {
   "first_seen": "2026-12-02T19:15:34+00:00",
   "source": "yt-transcripts",
@@ -30141,6 +30184,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "How Bitcoin Can Pay You 15% Forever"
+ },
+ "ytv:mK_SRxcuC9s": {
+  "first_seen": "2026-12-15T11:25:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)"
  },
  "ytv:mM0_Z7BxCks": {
   "first_seen": "2026-11-25T01:50:23+00:00",
@@ -32726,6 +32774,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "WORLD WAR 3, NATO Calls EMERGENCY Meeting, Germany Says PEACE IS OVER"
+ },
+ "ytv:u8gYpdTxBQo": {
+  "first_seen": "2026-12-15T11:25:32+00:00",
+  "source": "yt-transcripts",
+  "title": "TWO AIRPLANES COLLIDE AT JFK AIRPORT"
  },
  "ytv:u8nqH6ZI494": {
   "first_seen": "2026-12-04T16:35:29+00:00",
