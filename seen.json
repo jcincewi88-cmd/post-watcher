@@ -1172,9 +1172,9 @@
    },
    "9iAaT7uyQ-g": {
     "channel": "The White House",
-    "next": "2026-12-15T19:40:42+00:00",
+    "next": "2026-12-15T21:00:44+00:00",
     "title": "President Trump Participates in a G20 Plenary Session and Working Lunch",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=9iAaT7uyQ-g"
    },
    "Bx9iNKSgokk": {
@@ -1197,13 +1197,6 @@
     "title": "English man aged 98 becomes oldest person to complete 25 push-ups",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=FRymkp8bSUM"
-   },
-   "Gi62t4E5UPw": {
-    "channel": "C-SPAN",
-    "next": "2026-12-15T19:35:30+00:00",
-    "title": "In Pursuit \u2013 America 250: Douglas Brinkley on Barack Obama",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=Gi62t4E5UPw"
    },
    "K5iR9may1As": {
     "channel": "The White House",
@@ -14547,6 +14540,11 @@
   "first_seen": "2026-12-05T11:15:27+00:00",
   "source": "yt-transcripts",
   "title": "'DUMBEST SMART GUY': GOP lawmaker HAMMERS Huang over testimony"
+ },
+ "ytv:2lWeUZWnGAc": {
+  "first_seen": "2026-12-15T19:40:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Brazil & Netherlands Leaders Deliver Closing Remarks After Successful G20 Summit - 12/15/26"
  },
  "ytv:2mBhx4aYoAY": {
   "first_seen": "2026-12-08T19:45:35+00:00",
