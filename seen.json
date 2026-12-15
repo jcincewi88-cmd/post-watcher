@@ -1177,13 +1177,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=5fLUauhqIhs"
    },
-   "79JIo_jHO50": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T17:21:16+00:00",
-    "title": "Chancellor Merz & President Trump Discuss Benefits of Nuclear Fusion for Energy - 12/15/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=79JIo_jHO50"
-   },
    "9KzL0BcyWyE": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-15T17:35:26+00:00",
@@ -1193,9 +1186,9 @@
    },
    "9g_e2BChQCw": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T17:21:16+00:00",
+    "next": "2026-12-15T18:05:43+00:00",
     "title": "FULL SPEECH: President Trump Delivers Opening Remarks at Day Two G20 Plenary Session - 12/15/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=9g_e2BChQCw"
    },
    "Ajheoxhv01U": {
@@ -1235,9 +1228,9 @@
    },
    "KhVaZsB5GqQ": {
     "channel": "C-SPAN",
-    "next": "2026-12-15T17:25:42+00:00",
+    "next": "2026-12-15T18:45:43+00:00",
     "title": "President Trump G20 Press Conference",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=KhVaZsB5GqQ"
    },
    "N0aGMSgY420": {
@@ -1270,9 +1263,9 @@
    },
    "bOmIqQGCKZs": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-15T17:25:43+00:00",
+    "next": "2026-12-15T17:45:43+00:00",
     "title": "Trump rests his eyes during G20 Summit",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=bOmIqQGCKZs"
    },
    "e045uE-QFUo": {
@@ -1305,16 +1298,16 @@
    },
    "mL5XVdjFfEE": {
     "channel": "Fox Business",
-    "next": "2026-12-15T17:25:42+00:00",
+    "next": "2026-12-15T18:45:43+00:00",
     "title": "WATCH LIVE: Trump hosts Xi Jinping for high-stakes talks at G20 summit",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=mL5XVdjFfEE"
    },
    "mqZKNMsKPd8": {
     "channel": "Guardian News",
-    "next": "2026-12-15T17:21:16+00:00",
+    "next": "2026-12-15T18:05:43+00:00",
     "title": "Three people injured when planes collide at JFK airport",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=mqZKNMsKPd8"
    },
    "nA3thC-pFJ4": {
@@ -1333,9 +1326,9 @@
    },
    "sFBi5pgxVho": {
     "channel": "Washington Post",
-    "next": "2026-12-15T17:25:42+00:00",
+    "next": "2026-12-15T18:45:43+00:00",
     "title": "Tiny octopuses are turning trash into homes, surprising scientists and highlighting ocean threats",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=sFBi5pgxVho"
    },
    "sca6UaNiYgw": {
@@ -1347,16 +1340,16 @@
    },
    "szI46Xg2LCM": {
     "channel": "VirtualBacon",
-    "next": "2026-12-15T17:21:16+00:00",
+    "next": "2026-12-15T18:05:43+00:00",
     "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=szI46Xg2LCM"
    },
    "zGc2OeqQ3JA": {
     "channel": "C-SPAN",
-    "next": "2026-12-15T17:25:27+00:00",
+    "next": "2026-12-15T18:05:43+00:00",
     "title": "Sen. Sherrod Brown (D-OH) Sworn Back into U.S. Senate",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=zGc2OeqQ3JA"
    }
   }
@@ -2100,6 +2093,11 @@
   "first_seen": "2026-12-03T00:20:24+00:00",
   "source": "openai-all",
   "title": "How Leave a Nest\u2019s CIO caught an outdated slide with his dot"
+ },
+ "https://openai.com/business/customer-stories/meesho-code-review-codex": {
+  "first_seen": "2026-12-15T17:25:43+00:00",
+  "source": "openai-all",
+  "title": "How Meesho lets AI clear low-risk pull requests"
  },
  "https://openai.com/business/customer-stories/mixi-codex": {
   "first_seen": "2026-12-15T00:05:33+00:00",
@@ -30521,6 +30519,11 @@
   "source": "yt-transcripts",
   "title": "What Happens to Altcoins When Bitcoin Goes Sideways? #bitcoin #shorts"
  },
+ "ytv:lsxqNAICFlY": {
+  "first_seen": "2026-12-15T17:25:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump gets sleepy during G20 summit"
+ },
  "ytv:luXX7Poynmo": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -33845,6 +33848,11 @@
   "first_seen": "2026-11-25T13:45:25+00:00",
   "source": "yt-transcripts",
   "title": "Does Jensen Huang\u2019s return signal a crisis for capitalism? | FT #shorts"
+ },
+ "ytv:w-HXhVNGAfE": {
+  "first_seen": "2026-12-15T17:25:43+00:00",
+  "source": "yt-transcripts",
+  "title": "\"We Are Witnessing... the Indispensable Importance of Energy\" President Erdo\u011fan of Turkey - 12/15/26"
  },
  "ytv:w-JLU6Bictg": {
   "first_seen": "2026-11-23T22:30:30+00:00",
