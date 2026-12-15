@@ -1226,13 +1226,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=KhVaZsB5GqQ"
    },
-   "ML5nzXnhFXk": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T21:50:54+00:00",
-    "title": "FULL EVENT: Secretary Rubio Signs Space Cooperation Deal With Argentina - 12/15/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=ML5nzXnhFXk"
-   },
    "N0aGMSgY420": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-16T02:40:30+00:00",
@@ -23484,6 +23477,11 @@
   "first_seen": "2026-12-03T23:50:32+00:00",
   "source": "yt-transcripts",
   "title": "President Trump and First Lady Melania Trump Light National Christmas Tree"
+ },
+ "ytv:Rpv1ToFuFTM": {
+  "first_seen": "2026-12-15T21:55:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Breckie Hill Vs Corinna Kopf \ud83d\ude33\ud83d\udc4a"
  },
  "ytv:RubAyGXq6zk": {
   "first_seen": "2026-12-04T02:30:26+00:00",
