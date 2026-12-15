@@ -1205,6 +1205,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=NDt5OQKJVx8"
    },
+   "Q0_X_tE4Llk": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-15T15:10:37+00:00",
+    "title": "LIVE: NY Gov. Hochul on subway safety after death of Jacky Liang",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Q0_X_tE4Llk"
+   },
    "XQxYdw7V-L4": {
     "channel": "Yahoo Finance",
     "next": "2026-12-15T16:55:39+00:00",
@@ -22363,6 +22370,11 @@
   "first_seen": "2026-12-01T16:30:50+00:00",
   "source": "yt-transcripts",
   "title": "Jon Stewart recaps NYC\u2019s belated Thanksgiving parade, vengeful turkeys, and Aaron Rodgers\u2019s rant"
+ },
+ "ytv:Q0_X_tE4Llk": {
+  "first_seen": "2026-12-15T15:00:37+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: NY Gov. Hochul on subway safety after death of Jacky Liang"
  },
  "ytv:Q1DtUkzh7J4": {
   "first_seen": "2026-11-30T20:05:20+00:00",
