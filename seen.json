@@ -1235,6 +1235,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=NxGB2sChErg"
    },
+   "SIXiN3hdQ1c": {
+    "channel": "Face the Nation",
+    "next": "2026-12-15T01:20:40+00:00",
+    "title": "Hawley moves to stop chips from being diverted to China",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=SIXiN3hdQ1c"
+   },
    "TOLzSb6S4SU": {
     "channel": "Fox Business",
     "next": "2026-12-15T01:50:32+00:00",
@@ -1262,6 +1269,13 @@
     "title": "LIVE: Day Two of TPUSA\u2019s AmericaFest Conference - 12/18/26",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=dj50NDyXhRw"
+   },
+   "jKbK1KGdS7E": {
+    "channel": "Face the Nation",
+    "next": "2026-12-15T01:20:40+00:00",
+    "title": "What to expect from Trump's meeting with China's Xi at G20 summit",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=jKbK1KGdS7E"
    },
    "oqGjRTDm_RI": {
     "channel": "The New York Times",
@@ -1307,9 +1321,9 @@
    },
    "x1a_ddsnEPI": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-15T01:05:44+00:00",
+    "next": "2026-12-15T03:50:40+00:00",
     "title": "The first round of SpaceX shares are now available in two million Trump Accounts.",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=x1a_ddsnEPI"
    },
    "y58EBKb8iuY": {
@@ -17233,6 +17247,11 @@
   "source": "yt-transcripts",
   "title": "Anthony Albanese on Trump, AI regulation and Australia\u2019s social media ban"
  },
+ "ytv:BaytdQ4tR4k": {
+  "first_seen": "2026-12-15T01:10:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Joe Kent on Directed Energy Weapons"
+ },
  "ytv:BeYGUrsGym4": {
   "first_seen": "2026-12-03T04:10:40+00:00",
   "source": "yt-transcripts",
@@ -23047,6 +23066,11 @@
   "first_seen": "2026-12-11T01:25:21+00:00",
   "source": "yt-transcripts",
   "title": "Former U.S. ambassador to Israel on Netanyahu's ousting, Eisenkot's new government"
+ },
+ "ytv:SIXiN3hdQ1c": {
+  "first_seen": "2026-12-15T01:10:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Hawley moves to stop chips from being diverted to China"
  },
  "ytv:SIwMtrkQEUU": {
   "first_seen": "2026-11-27T09:00:35+00:00",
@@ -29037,6 +29061,11 @@
   "first_seen": "2026-12-02T17:30:48+00:00",
   "source": "yt-transcripts",
   "title": "the more you know"
+ },
+ "ytv:jKbK1KGdS7E": {
+  "first_seen": "2026-12-15T01:10:40+00:00",
+  "source": "yt-transcripts",
+  "title": "What to expect from Trump's meeting with China's Xi at G20 summit"
  },
  "ytv:jLpbi5CAa7g": {
   "first_seen": "2026-11-28T20:20:24+00:00",
