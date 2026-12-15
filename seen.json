@@ -1172,9 +1172,9 @@
    },
    "5fLUauhqIhs": {
     "channel": "Fox Business",
-    "next": "2026-12-15T16:15:41+00:00",
+    "next": "2026-12-15T19:00:32+00:00",
     "title": "WATCH LIVE: Trump signs peace and trade pact with central Asian leaders",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=5fLUauhqIhs"
    },
    "9KzL0BcyWyE": {
@@ -1232,13 +1232,6 @@
     "title": "Donald Trump participates in multilateral signing ceremony during G20 leaders' summit \u2013 watch live",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=NDt5OQKJVx8"
-   },
-   "Q0_X_tE4Llk": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-15T16:20:26+00:00",
-    "title": "LIVE: NY Gov. Hochul on subway safety after death of Jacky Liang",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=Q0_X_tE4Llk"
    },
    "RlL2907AGDU": {
     "channel": "The White House",
@@ -1330,6 +1323,13 @@
     "title": "Tiny octopuses are turning trash into homes, surprising scientists and highlighting ocean threats",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=sFBi5pgxVho"
+   },
+   "xBHuq9l56sk": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-15T16:30:32+00:00",
+    "title": "Energy Sec. Chris Wright Speaks to G20 Leaders on Importance of Energy Growth Worldwide - 12/15/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=xBHuq9l56sk"
    }
   }
  },
@@ -34077,6 +34077,11 @@
   "first_seen": "2026-11-28T19:20:28+00:00",
   "source": "yt-transcripts",
   "title": "Chang: Clearly there's been a COMPROMISE of national security #shorts"
+ },
+ "ytv:xBHuq9l56sk": {
+  "first_seen": "2026-12-15T16:20:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Energy Sec. Chris Wright Speaks to G20 Leaders on Importance of Energy Growth Worldwide - 12/15/26"
  },
  "ytv:xCStUUhLcVk": {
   "first_seen": "2026-11-29T18:50:22+00:00",
