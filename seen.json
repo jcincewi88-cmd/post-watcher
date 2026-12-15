@@ -1170,6 +1170,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=-lnvA9jq__0"
    },
+   "0Bcdka6VZ6Q": {
+    "channel": "Guardian News",
+    "next": "2026-12-15T22:10:49+00:00",
+    "title": "Trump holds news conference at G20 - watch live",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=0Bcdka6VZ6Q"
+   },
    "5fLUauhqIhs": {
     "channel": "Fox Business",
     "next": "2026-12-16T00:20:42+00:00",
@@ -1261,11 +1268,18 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=XQxYdw7V-L4"
    },
+   "Xd6HYucmWQ0": {
+    "channel": "Guardian News",
+    "next": "2026-12-15T22:10:49+00:00",
+    "title": "Video shows moments before Jacky Liang was attacked on subway",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Xd6HYucmWQ0"
+   },
    "cJQU4W_vYTk": {
     "channel": "Guardian News",
-    "next": "2026-12-15T21:55:33+00:00",
+    "next": "2026-12-15T23:20:49+00:00",
     "title": "Australians mark the one year anniversary of Bondi Beach shooting - watch live",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=cJQU4W_vYTk"
    },
    "e045uE-QFUo": {
@@ -13293,6 +13307,11 @@
   "source": "yt-transcripts",
   "title": "they will do their best"
  },
+ "ytv:-CImqOxhfOI": {
+  "first_seen": "2026-12-15T22:00:49+00:00",
+  "source": "yt-transcripts",
+  "title": "'PART OF THE SYSTEM': Steve Hilton exposes glaring irony regarding LA mayor"
+ },
  "ytv:-DHM4LSPgZs": {
   "first_seen": "2026-11-26T19:05:27+00:00",
   "source": "yt-transcripts",
@@ -13657,6 +13676,11 @@
   "first_seen": "2026-12-15T00:45:25+00:00",
   "source": "yt-transcripts",
   "title": "Police footage shows officer pepper-spraying and tasing 70-year-old woman"
+ },
+ "ytv:0Bcdka6VZ6Q": {
+  "first_seen": "2026-12-15T22:00:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump holds news conference at G20 - watch live"
  },
  "ytv:0Bq_cFZeF_0": {
   "first_seen": "2026-12-01T19:50:23+00:00",
@@ -25517,6 +25541,11 @@
   "first_seen": "2026-12-04T19:25:19+00:00",
   "source": "yt-transcripts",
   "title": "'F' GRADE: Senator SLAMS Nvidia board of directors after Huang hearing"
+ },
+ "ytv:Xd6HYucmWQ0": {
+  "first_seen": "2026-12-15T22:00:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Video shows moments before Jacky Liang was attacked on subway"
  },
  "ytv:Xfltx5ucI2M": {
   "first_seen": "2026-11-25T17:45:32+00:00",
