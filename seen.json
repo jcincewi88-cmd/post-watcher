@@ -1198,13 +1198,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=CZmmza-XcNo"
    },
-   "E4YnpYgGP6M": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T20:55:22+00:00",
-    "title": "FULL EVENT: House Republicans Hold Final Press Conference of 119th Congress - 12/15/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=E4YnpYgGP6M"
-   },
    "FRymkp8bSUM": {
     "channel": "Guardian News",
     "next": "2026-12-16T01:40:37+00:00",
@@ -1270,16 +1263,16 @@
    },
    "c5eoLeAzmYc": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T20:50:45+00:00",
+    "next": "2026-12-15T21:35:26+00:00",
     "title": "FULL EVENT: G20 Leaders Deliver Closing Remarks at the Summit in Doral, FL - 12/15/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=c5eoLeAzmYc"
    },
    "cJQU4W_vYTk": {
     "channel": "Guardian News",
-    "next": "2026-12-15T20:50:32+00:00",
+    "next": "2026-12-15T21:15:26+00:00",
     "title": "Australians mark the one year anniversary of Bondi Beach shooting - watch live",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=cJQU4W_vYTk"
    },
    "e045uE-QFUo": {
@@ -28949,6 +28942,11 @@
   "first_seen": "2026-11-24T18:15:37+00:00",
   "source": "yt-transcripts",
   "title": "Eddie Bravo Questions AI, The Space Station, and The Moon Landing"
+ },
+ "ytv:gmyUYnTMV1Q": {
+  "first_seen": "2026-12-15T20:55:26+00:00",
+  "source": "yt-transcripts",
+  "title": "SC Kohl's shooting: new details revealed after 4 men shot"
  },
  "ytv:gof1NS_jGUo": {
   "first_seen": "2026-11-23T22:30:30+00:00",
