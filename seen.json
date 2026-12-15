@@ -1186,9 +1186,9 @@
    },
    "CZmmza-XcNo": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-15T19:20:40+00:00",
+    "next": "2026-12-15T22:05:30+00:00",
     "title": "dress rehearsal with sebastian maniscalco",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=CZmmza-XcNo"
    },
    "FRymkp8bSUM": {
@@ -1197,6 +1197,13 @@
     "title": "English man aged 98 becomes oldest person to complete 25 push-ups",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=FRymkp8bSUM"
+   },
+   "Gi62t4E5UPw": {
+    "channel": "C-SPAN",
+    "next": "2026-12-15T19:35:30+00:00",
+    "title": "In Pursuit \u2013 America 250: Douglas Brinkley on Barack Obama",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Gi62t4E5UPw"
    },
    "K5iR9may1As": {
     "channel": "The White House",
@@ -19236,6 +19243,11 @@
   "source": "yt-transcripts",
   "title": "Man and dog rescued from raging river in California"
  },
+ "ytv:Gi62t4E5UPw": {
+  "first_seen": "2026-12-15T19:25:30+00:00",
+  "source": "yt-transcripts",
+  "title": "In Pursuit \u2013 America 250: Douglas Brinkley on Barack Obama"
+ },
  "ytv:GiXy9NZLMfA": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -21190,6 +21202,11 @@
   "first_seen": "2026-12-10T04:40:31+00:00",
   "source": "yt-transcripts",
   "title": "Market strategists stay CONFIDENT despite another Fed rate hike"
+ },
+ "ytv:LsPY_ImWL_I": {
+  "first_seen": "2026-12-15T19:25:30+00:00",
+  "source": "yt-transcripts",
+  "title": "China's President Xi Jinping Delivers Powerful Closing Remarks at G20 Summit - 12/15/26"
  },
  "ytv:LtOz162KzKE": {
   "first_seen": "2026-11-30T18:20:36+00:00",
