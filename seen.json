@@ -1191,6 +1191,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=CZmmza-XcNo"
    },
+   "D5D5XQY4SjE": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-15T23:55:25+00:00",
+    "title": "FULL EVENT: President Trump Closes G20 Summit with Press Conference - 12/15/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=D5D5XQY4SjE"
+   },
    "FRymkp8bSUM": {
     "channel": "Guardian News",
     "next": "2026-12-16T01:40:37+00:00",
@@ -1270,9 +1277,9 @@
    },
    "eMEqM49Y_5k": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-15T23:45:24+00:00",
+    "next": "2026-12-16T02:25:25+00:00",
     "title": "LIVE: Hennepin County Attorney\u2019s Office to provide update on Metro Surge case",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=eMEqM49Y_5k"
    },
    "erhqQ_V8v60": {
@@ -18138,6 +18145,11 @@
   "first_seen": "2026-12-09T20:05:25+00:00",
   "source": "yt-transcripts",
   "title": "'WE\u2019RE IN TROUBLE\u2019: Former senator sends WARNING if Schumer is \u2018pulled to the left\u2019"
+ },
+ "ytv:D5D5XQY4SjE": {
+  "first_seen": "2026-12-15T23:45:25+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: President Trump Closes G20 Summit with Press Conference - 12/15/26"
  },
  "ytv:D5F2Ee0i8WQ": {
   "first_seen": "2026-12-02T22:20:32+00:00",
