@@ -1177,13 +1177,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=5fLUauhqIhs"
    },
-   "9KzL0BcyWyE": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T17:35:26+00:00",
-    "title": "FULL EVENT: President Trump Signs Historic Trade Accords at G20 Summit - 12/15/26",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=9KzL0BcyWyE"
-   },
    "9g_e2BChQCw": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-15T18:05:43+00:00",
@@ -1214,9 +1207,9 @@
    },
    "FRymkp8bSUM": {
     "channel": "Guardian News",
-    "next": "2026-12-15T17:35:32+00:00",
+    "next": "2026-12-15T20:15:40+00:00",
     "title": "English man aged 98 becomes oldest person to complete 25 push-ups",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=FRymkp8bSUM"
    },
    "K5iR9may1As": {
@@ -1284,9 +1277,9 @@
    },
    "lTRb3ZvxS00": {
     "channel": "C-SPAN",
-    "next": "2026-12-15T17:35:26+00:00",
+    "next": "2026-12-15T18:55:40+00:00",
     "title": "Sherrod Brown sworn back into Senate",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=lTRb3ZvxS00"
    },
    "mK_SRxcuC9s": {
@@ -27114,6 +27107,11 @@
   "source": "yt-transcripts",
   "title": "Trump \"placed Nvidia's share price above all other concerns,\" lawmaker says of Huang's return"
  },
+ "ytv:c8fSZfkumDE": {
+  "first_seen": "2026-12-15T17:35:40+00:00",
+  "source": "yt-transcripts",
+  "title": "'INSTITUTIONAL FAILURE': Scathing accusation ROCKS Commerce Department's handling of Nvidia"
+ },
  "ytv:c9SgigRXtwg": {
   "first_seen": "2026-12-08T16:15:32+00:00",
   "source": "yt-transcripts",
@@ -27763,6 +27761,11 @@
   "first_seen": "2026-12-02T03:15:26+00:00",
   "source": "yt-transcripts",
   "title": "Jim Norton\u2019s NSFW Marriage Joke for Bill Maher"
+ },
+ "ytv:eAY7XDBi7nM": {
+  "first_seen": "2026-12-15T17:35:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Thanks to this President's efforts, America is now exporting more energy than ever before. \ud83d\udcc8\ud83c\uddfa\ud83c\uddf8"
  },
  "ytv:eB4VdXGb-nk": {
   "first_seen": "2026-12-07T19:10:37+00:00",
