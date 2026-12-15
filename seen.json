@@ -1165,9 +1165,9 @@
   "yt_pending": {
    "-lnvA9jq__0": {
     "channel": "The White House",
-    "next": "2026-12-15T21:50:34+00:00",
+    "next": "2026-12-15T23:10:35+00:00",
     "title": "President Trump Signs Trade Deals With Vietnam and India",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=-lnvA9jq__0"
    },
    "5fLUauhqIhs": {
@@ -1207,9 +1207,9 @@
    },
    "Ij76vxaXtYw": {
     "channel": "Washington Post",
-    "next": "2026-12-15T21:50:34+00:00",
+    "next": "2026-12-15T23:10:35+00:00",
     "title": "Birds sweep across Roman sky in murmuration",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=Ij76vxaXtYw"
    },
    "K5iR9may1As": {
@@ -1305,9 +1305,9 @@
    },
    "ji5gqic0SkA": {
     "channel": "Face the Nation",
-    "next": "2026-12-15T21:50:34+00:00",
+    "next": "2026-12-15T23:10:35+00:00",
     "title": "Watch Live: Trump takes questions from G20 summit",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=ji5gqic0SkA"
    },
    "lPG5wdBupJg": {
@@ -27179,6 +27179,11 @@
   "first_seen": "2026-12-07T13:15:22+00:00",
   "source": "yt-transcripts",
   "title": "My husband says I can\u2019t correct my nephew\u2019s behavior when he\u2019s at our house. Can I?"
+ },
+ "ytv:bFVIEqFBjbA": {
+  "first_seen": "2026-12-15T21:50:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Climate change affects your insurance"
  },
  "ytv:bGo422iWows": {
   "first_seen": "2026-12-09T00:15:31+00:00",
