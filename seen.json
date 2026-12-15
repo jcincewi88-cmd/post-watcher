@@ -1158,18 +1158,11 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "0il61tfeeHo": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T14:10:38+00:00",
-    "title": "Bryan Avila & Governor DeSantis Discuss Bringing National Championship Game to Miami - 12/14/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=0il61tfeeHo"
-   },
    "5fLUauhqIhs": {
     "channel": "Fox Business",
-    "next": "2026-12-15T14:15:26+00:00",
+    "next": "2026-12-15T14:55:39+00:00",
     "title": "WATCH LIVE: Trump signs peace and trade pact with central Asian leaders",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=5fLUauhqIhs"
    },
    "Ajheoxhv01U": {
@@ -1200,18 +1193,25 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=K5iR9may1As"
    },
+   "N74MOzeZ1oo": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-15T14:25:39+00:00",
+    "title": "FULL SPEECH: President Trump Delivers Remarks at G20 Leaders' Banquet Dinner - 12/14/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=N74MOzeZ1oo"
+   },
    "XQxYdw7V-L4": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-15T14:15:22+00:00",
+    "next": "2026-12-15T16:55:39+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=XQxYdw7V-L4"
    },
    "e045uE-QFUo": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-15T14:15:22+00:00",
+    "next": "2026-12-15T16:55:39+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=e045uE-QFUo"
    },
    "erhqQ_V8v60": {
@@ -1223,16 +1223,16 @@
    },
    "jrehMz6ggjs": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-15T14:15:22+00:00",
+    "next": "2026-12-15T16:55:39+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=jrehMz6ggjs"
    },
    "mK_SRxcuC9s": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-15T14:15:22+00:00",
+    "next": "2026-12-15T16:55:39+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=mK_SRxcuC9s"
    }
   }
@@ -17647,6 +17647,11 @@
   "source": "yt-transcripts",
   "title": "How a little-known court system in Louisiana churns out thousands of evictions"
  },
+ "ytv:CrM0yaZpIOM": {
+  "first_seen": "2026-12-15T14:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Owning a Laundromat Can Be So Hard"
+ },
  "ytv:Crj_QKkNabA": {
   "first_seen": "2026-12-05T15:50:26+00:00",
   "source": "yt-transcripts",
@@ -21301,6 +21306,11 @@
   "first_seen": "2026-12-03T08:40:26+00:00",
   "source": "yt-transcripts",
   "title": "US trade rep explains Trump admin's NEWLY proposed TARIFFS"
+ },
+ "ytv:N74MOzeZ1oo": {
+  "first_seen": "2026-12-15T14:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL SPEECH: President Trump Delivers Remarks at G20 Leaders' Banquet Dinner - 12/14/26"
  },
  "ytv:N7Aw_feYpGg": {
   "first_seen": "2026-12-11T19:05:30+00:00",
@@ -34386,6 +34396,11 @@
   "first_seen": "2026-12-11T18:05:27+00:00",
   "source": "yt-transcripts",
   "title": "This Phone Has a Hidden Self-Destruct Code \ud83e\udd2f"
+ },
+ "ytv:ynW27LC8tk8": {
+  "first_seen": "2026-12-15T14:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "NEW FOOTAGE of Jacky Liang Attack Drops, Prosecutors Say Teens Started It"
  },
  "ytv:yoOWUOES4lM": {
   "first_seen": "2026-11-29T18:05:30+00:00",
