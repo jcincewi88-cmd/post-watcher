@@ -1165,13 +1165,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=0V3mRzs3b-k"
    },
-   "8Dexbi2GtdM": {
-    "channel": "The White House",
-    "next": "2026-12-15T03:30:25+00:00",
-    "title": "President Trump Participates in a G20 Welcome Ceremony and Family Photo, Dec. 14, 2026",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=8Dexbi2GtdM"
-   },
    "ADT32rmEWe0": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-15T05:45:29+00:00",
@@ -1185,13 +1178,6 @@
     "title": "Tearful fans gather to mourn Punch the monkey at Ichikawa zoo",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=GEtIdIGtMV8"
-   },
-   "GsP9nYjqpxQ": {
-    "channel": "VirtualBacon",
-    "next": "2026-12-15T03:30:25+00:00",
-    "title": "Bitcoin Live: Tuesday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=GsP9nYjqpxQ"
    },
    "IgNaoGOwhcA": {
     "channel": "Washington Post",
@@ -1244,9 +1230,9 @@
    },
    "ehT9nm1z8II": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T03:25:27+00:00",
+    "next": "2026-12-15T04:50:33+00:00",
     "title": "LIVE: President Trump and First Lady Melania Host G20 Leaders for Banquet Dinner - 12/14/26",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=ehT9nm1z8II"
    },
    "eiCy5gl6wIk": {
@@ -1298,13 +1284,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=x1a_ddsnEPI"
    },
-   "y58EBKb8iuY": {
-    "channel": "Guardian News",
-    "next": "2026-12-15T03:30:25+00:00",
-    "title": "Rescuers race to find survivors after 5.4 magnitude earthquake in China",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=y58EBKb8iuY"
-   },
    "yIJYcU3nYGw": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-15T04:40:34+00:00",
@@ -1318,13 +1297,6 @@
     "title": "LIVE: President Trump Hosts a Press Conference as G20 Comes to a Close - 12/15/26",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=ylQxAFj78PU"
-   },
-   "zKr1_7_rkk4": {
-    "channel": "Guardian News",
-    "next": "2026-12-15T03:30:25+00:00",
-    "title": "Australians mark the one year anniversary of Bondi Beach shooting - watch live",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=zKr1_7_rkk4"
    }
   }
  },
