@@ -1172,9 +1172,9 @@
    },
    "0Bcdka6VZ6Q": {
     "channel": "Guardian News",
-    "next": "2026-12-15T22:35:48+00:00",
+    "next": "2026-12-15T23:20:32+00:00",
     "title": "Trump holds news conference at G20 - watch live",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=0Bcdka6VZ6Q"
    },
    "5fLUauhqIhs": {
@@ -1183,13 +1183,6 @@
     "title": "WATCH LIVE: Trump signs peace and trade pact with central Asian leaders",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=5fLUauhqIhs"
-   },
-   "67CkxphACTs": {
-    "channel": "Washington Post",
-    "next": "2026-12-15T22:35:48+00:00",
-    "title": "Peru declares national emergency in face of infectious diseases linked to El Ni\u00f1o",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=67CkxphACTs"
    },
    "Bx9iNKSgokk": {
     "channel": "The White House",
@@ -1204,6 +1197,13 @@
     "title": "dress rehearsal with sebastian maniscalco",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=CZmmza-XcNo"
+   },
+   "DJdIcHVZ5R4": {
+    "channel": "VICE News",
+    "next": "2026-12-15T22:50:32+00:00",
+    "title": "Nobel Peace Prize laureate: \"Peace is possible\"",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=DJdIcHVZ5R4"
    },
    "FRymkp8bSUM": {
     "channel": "Guardian News",
@@ -1263,10 +1263,17 @@
    },
    "Xd6HYucmWQ0": {
     "channel": "Guardian News",
-    "next": "2026-12-15T22:35:48+00:00",
+    "next": "2026-12-15T23:20:32+00:00",
     "title": "Video shows moments before Jacky Liang was attacked on subway",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=Xd6HYucmWQ0"
+   },
+   "cFtm-s-p3Ms": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-15T22:50:32+00:00",
+    "title": "President Trump Addresses Canada Trade Deficit, AI Regulations & Ukraine War - 12/15/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=cFtm-s-p3Ms"
    },
    "cJQU4W_vYTk": {
     "channel": "Guardian News",
@@ -1274,6 +1281,13 @@
     "title": "Australians mark the one year anniversary of Bondi Beach shooting - watch live",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=cJQU4W_vYTk"
+   },
+   "d4sixToYNtk": {
+    "channel": "C-SPAN",
+    "next": "2026-12-15T22:50:32+00:00",
+    "title": "Rep. Pat Harrigan on Congressional News of the Day",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=d4sixToYNtk"
    },
    "eMEqM49Y_5k": {
     "channel": "LiveNOW from FOX",
@@ -16648,6 +16662,11 @@
   "source": "yt-transcripts",
   "title": "MACV-SOG Operator's Most Haunting Memory \ud83d\ude14"
  },
+ "ytv:8i1MCjAOWPI": {
+  "first_seen": "2026-12-15T22:40:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump open to AI guardrails if China agrees"
+ },
  "ytv:8jYCV2CfTFA": {
   "first_seen": "2026-12-10T19:15:49+00:00",
   "source": "yt-transcripts",
@@ -18187,6 +18206,11 @@
   "first_seen": "2026-11-28T15:10:23+00:00",
   "source": "yt-transcripts",
   "title": "Message-Market vs Product-Market Fit | Founders Should Launch Broken Products | Juicebox Co-founder"
+ },
+ "ytv:DJdIcHVZ5R4": {
+  "first_seen": "2026-12-15T22:40:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Nobel Peace Prize laureate: \"Peace is possible\""
  },
  "ytv:DKEtz_S5QB4": {
   "first_seen": "2026-12-12T17:20:25+00:00",
@@ -20737,6 +20761,11 @@
   "first_seen": "2026-11-25T17:15:23+00:00",
   "source": "yt-transcripts",
   "title": "Army holds press conference after detonation in Iowa"
+ },
+ "ytv:KI02o7uk0gM": {
+  "first_seen": "2026-12-15T22:40:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Alex Pretti shooting: Minnesota officials speak after federal officer charged"
  },
  "ytv:KIXzMGR6tw4": {
   "first_seen": "2026-12-08T16:45:30+00:00",
@@ -23458,6 +23487,11 @@
   "source": "yt-transcripts",
   "title": "President Trump Hosts a Trump Kennedy Center Honors Medallion Ceremony"
  },
+ "ytv:RfPy_Qm3kHY": {
+  "first_seen": "2026-12-15T22:40:32+00:00",
+  "source": "yt-transcripts",
+  "title": "\"These are the big countries. This is the G20.... and they know that we're the boss.\" - POTUS \ud83c\uddfa\ud83c\uddf8"
+ },
  "ytv:Rg8fiEo2ul8": {
   "first_seen": "2026-12-11T07:15:31+00:00",
   "source": "yt-transcripts",
@@ -25663,6 +25697,11 @@
   "source": "yt-transcripts",
   "title": "Cathie Wood Sells ETH and Solana \ud83d\udcc9 Loads Up on $ANT"
  },
+ "ytv:XpZtlpy5_q4": {
+  "first_seen": "2026-12-15T22:40:32+00:00",
+  "source": "yt-transcripts",
+  "title": "We NEEDED some Christmas protest music \ud83e\udd29"
+ },
  "ytv:XqnCIG9BZd0": {
   "first_seen": "2026-11-30T15:40:30+00:00",
   "source": "yt-transcripts",
@@ -27543,6 +27582,11 @@
   "source": "yt-transcripts",
   "title": "The Crypto Market Could Stay Flat While These Coins Win"
  },
+ "ytv:cFtm-s-p3Ms": {
+  "first_seen": "2026-12-15T22:40:32+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Addresses Canada Trade Deficit, AI Regulations & Ukraine War - 12/15/26"
+ },
  "ytv:cGlc3mNvarg": {
   "first_seen": "2026-12-10T21:25:34+00:00",
   "source": "yt-transcripts",
@@ -27847,6 +27891,11 @@
   "first_seen": "2026-12-05T22:25:29+00:00",
   "source": "yt-transcripts",
   "title": "Binance CMO Eowyn Chen: Payments, Not Trading, Is Binance's Biggest Use Case"
+ },
+ "ytv:d4sixToYNtk": {
+  "first_seen": "2026-12-15T22:40:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Pat Harrigan on Congressional News of the Day"
  },
  "ytv:d5KGw1LSEbA": {
   "first_seen": "2026-11-25T22:40:29+00:00",
@@ -29087,6 +29136,11 @@
   "first_seen": "2026-12-10T18:50:38+00:00",
   "source": "yt-transcripts",
   "title": "Ron Howard urges Congress to pass film and TV production tax incentives"
+ },
+ "ytv:ggzIKcld9Ms": {
+  "first_seen": "2026-12-15T22:40:32+00:00",
+  "source": "yt-transcripts",
+  "title": "What the coverage of the Nolan Wells story says about us"
  },
  "ytv:gh8yj07nnp0": {
   "first_seen": "2026-12-04T20:35:28+00:00",
