@@ -1177,6 +1177,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=5fLUauhqIhs"
    },
+   "9iAaT7uyQ-g": {
+    "channel": "The White House",
+    "next": "2026-12-15T18:35:38+00:00",
+    "title": "President Trump Participates in a G20 Plenary Session and Working Lunch",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=9iAaT7uyQ-g"
+   },
    "Ajheoxhv01U": {
     "channel": "The White House",
     "next": "2026-12-15T19:11:06+00:00",
@@ -16847,6 +16854,11 @@
   "source": "yt-transcripts",
   "title": "Joe Rogan Experience #2579 - Gary Sinise"
  },
+ "ytv:9iAaT7uyQ-g": {
+  "first_seen": "2026-12-15T18:25:38+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Participates in a G20 Plenary Session and Working Lunch"
+ },
  "ytv:9k47sQ0CT18": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -25526,6 +25538,11 @@
   "first_seen": "2026-12-11T16:05:33+00:00",
   "source": "yt-transcripts",
   "title": "What does the Super El Ni\u00f1o mean for you?"
+ },
+ "ytv:YLH0TNtTuxQ": {
+  "first_seen": "2026-12-15T18:25:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Oil CEO highlights MAJOR plan to tackle California's $5 gas problem"
  },
  "ytv:YLJXfBHVzxA": {
   "first_seen": "2026-12-02T18:45:32+00:00",
