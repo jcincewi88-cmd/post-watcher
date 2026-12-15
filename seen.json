@@ -1165,9 +1165,9 @@
   "yt_pending": {
    "00IjHPAL18U": {
     "channel": "C-SPAN",
-    "next": "2026-12-15T16:35:32+00:00",
+    "next": "2026-12-15T17:15:43+00:00",
     "title": "House Speaker Mike Johnson Farewell Address",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=00IjHPAL18U"
    },
    "5fLUauhqIhs": {
@@ -1228,9 +1228,9 @@
    },
    "N0aGMSgY420": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-15T16:35:32+00:00",
+    "next": "2026-12-15T17:15:43+00:00",
     "title": "December 15, 2026",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=N0aGMSgY420"
    },
    "NDt5OQKJVx8": {
@@ -1242,16 +1242,16 @@
    },
    "RlL2907AGDU": {
     "channel": "The White House",
-    "next": "2026-12-15T16:35:32+00:00",
+    "next": "2026-12-15T17:15:43+00:00",
     "title": "President Trump Participates in a G20 Plenary Session, Dec. 15, 2026",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=RlL2907AGDU"
    },
    "WCKnN5-uhbo": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-15T16:35:32+00:00",
+    "next": "2026-12-15T17:15:43+00:00",
     "title": "Trump participates in multilateral signing ceremony",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=WCKnN5-uhbo"
    },
    "XQxYdw7V-L4": {
@@ -33919,6 +33919,11 @@
   "first_seen": "2026-12-05T17:40:21+00:00",
   "source": "yt-transcripts",
   "title": "CCTV shows Russian drone strike on people next to Christmas tree in Ukraine"
+ },
+ "ytv:weKeOJfMkH8": {
+  "first_seen": "2026-12-15T16:35:43+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump shares a humorous story with the President of Kazakhstan about UFC fighters. #news"
  },
  "ytv:weclfF5o3-E": {
   "first_seen": "2026-12-02T20:10:25+00:00",
