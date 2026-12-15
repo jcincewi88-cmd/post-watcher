@@ -1270,9 +1270,9 @@
    },
    "cJQU4W_vYTk": {
     "channel": "Guardian News",
-    "next": "2026-12-15T23:20:49+00:00",
+    "next": "2026-12-16T02:05:22+00:00",
     "title": "Australians mark the one year anniversary of Bondi Beach shooting - watch live",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=cJQU4W_vYTk"
    },
    "d4sixToYNtk": {
@@ -1365,6 +1365,13 @@
     "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:00 AM ET",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=szI46Xg2LCM"
+   },
+   "tJpLNk55Nw8": {
+    "channel": "C-SPAN",
+    "next": "2026-12-15T23:35:22+00:00",
+    "title": "President Trump: \"Greenland is now ours.\"",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=tJpLNk55Nw8"
    },
    "vVrBN1m_sk8": {
     "channel": "Shawn Ryan Show",
@@ -17567,6 +17574,11 @@
   "source": "yt-transcripts",
   "title": "I've been making a silly mistake with my card for years, says credit expert"
  },
+ "ytv:BTzKZKGFms0": {
+  "first_seen": "2026-12-15T23:25:22+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Says Nvidia CEO Huang Has Learned His Lesson"
+ },
  "ytv:BUjyDLYFONM": {
   "first_seen": "2026-12-15T22:15:48+00:00",
   "source": "yt-transcripts",
@@ -33701,6 +33713,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Nick Offerman: Our Generation \"Shat The Bed\""
+ },
+ "ytv:tJpLNk55Nw8": {
+  "first_seen": "2026-12-15T23:25:22+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump: \"Greenland is now ours.\""
  },
  "ytv:tODJOKqUvsA": {
   "first_seen": "2026-12-15T21:40:54+00:00",
