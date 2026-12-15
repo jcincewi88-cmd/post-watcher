@@ -1235,9 +1235,9 @@
    },
    "N0aGMSgY420": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-15T21:20:26+00:00",
+    "next": "2026-12-16T02:40:30+00:00",
     "title": "December 15, 2026",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=N0aGMSgY420"
    },
    "NDt5OQKJVx8": {
@@ -1253,13 +1253,6 @@
     "title": "TONIGHT: Jack Gordon | Timcast IRL",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=QbxP0Uber00"
-   },
-   "RlL2907AGDU": {
-    "channel": "The White House",
-    "next": "2026-12-15T21:20:26+00:00",
-    "title": "President Trump Participates in a G20 Plenary Session, Dec. 15, 2026",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=RlL2907AGDU"
    },
    "Uwrg9gEApwc": {
     "channel": "C-SPAN",
@@ -25877,6 +25870,11 @@
   "first_seen": "2026-12-10T15:10:33+00:00",
   "source": "yt-transcripts",
   "title": "OpenAI Burns $45BN with Flat Revenue | Cognition Raises $3BN at $78BN | Tesla\u2013SpaceX Merger Off"
+ },
+ "ytv:Yh1oYx2yPYI": {
+  "first_seen": "2026-12-15T21:20:30+00:00",
+  "source": "yt-transcripts",
+  "title": "What 35 Years In The Military Taught Navy Federal's CEO About Building Trust"
  },
  "ytv:YhAD44avW9w": {
   "first_seen": "2026-12-10T17:50:42+00:00",
