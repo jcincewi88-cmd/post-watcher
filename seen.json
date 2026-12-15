@@ -2095,6 +2095,11 @@
   "source": "openai-all",
   "title": "Netomi unlocks the agentic web for the enterprise"
  },
+ "https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
+  "first_seen": "2026-12-15T00:55:20+00:00",
+  "source": "openai-all",
+  "title": "Ollive AI keeps agents in check with the Decisions API and Codex"
+ },
  "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
   "first_seen": "2026-12-08T18:35:27+00:00",
   "source": "openai-all",
