@@ -1221,9 +1221,9 @@
    },
    "KhVaZsB5GqQ": {
     "channel": "C-SPAN",
-    "next": "2026-12-15T21:30:42+00:00",
+    "next": "2026-12-16T02:55:27+00:00",
     "title": "President Trump G20 Press Conference",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=KhVaZsB5GqQ"
    },
    "N0aGMSgY420": {
@@ -1268,13 +1268,6 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=Y5pvOkbPy2A"
    },
-   "c5eoLeAzmYc": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T21:35:26+00:00",
-    "title": "FULL EVENT: G20 Leaders Deliver Closing Remarks at the Summit in Doral, FL - 12/15/26",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=c5eoLeAzmYc"
-   },
    "cJQU4W_vYTk": {
     "channel": "Guardian News",
     "next": "2026-12-15T21:55:33+00:00",
@@ -1302,6 +1295,13 @@
     "title": "LIVE NEWS: Trump hosts G20 summit day 2, Tracking FL & Midwest storms, JFK jet collision & more",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=erhqQ_V8v60"
+   },
+   "fxe9qEdhIW4": {
+    "channel": "Washington Post",
+    "next": "2026-12-15T21:45:27+00:00",
+    "title": "Entire police force resigns after 70-year-old woman is pepper-sprayed and tased during traffic stop",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=fxe9qEdhIW4"
    },
    "ji5gqic0SkA": {
     "channel": "Face the Nation",
@@ -1333,9 +1333,9 @@
    },
    "mL5XVdjFfEE": {
     "channel": "Fox Business",
-    "next": "2026-12-15T21:30:42+00:00",
+    "next": "2026-12-16T02:55:27+00:00",
     "title": "WATCH LIVE: Trump hosts Xi Jinping for high-stakes talks at G20 summit",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=mL5XVdjFfEE"
    },
    "mqZKNMsKPd8": {
@@ -1358,13 +1358,6 @@
     "title": "\"We Are Learning to Live in Peace\" President Aliyev Discusses Historic Peace with Armenia - 12/15/26",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=pZYBQPsK5D4"
-   },
-   "sFBi5pgxVho": {
-    "channel": "Washington Post",
-    "next": "2026-12-15T21:30:42+00:00",
-    "title": "Tiny octopuses are turning trash into homes, surprising scientists and highlighting ocean threats",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=sFBi5pgxVho"
    },
    "szI46Xg2LCM": {
     "channel": "VirtualBacon",
@@ -28773,6 +28766,11 @@
   "first_seen": "2026-12-07T22:50:30+00:00",
   "source": "yt-transcripts",
   "title": "Pinkchyu Calls Piers Morgan \"A GOOD Boy!\""
+ },
+ "ytv:fxe9qEdhIW4": {
+  "first_seen": "2026-12-15T21:35:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Entire police force resigns after 70-year-old woman is pepper-sprayed and tased during traffic stop"
  },
  "ytv:fygO4s2UY6g": {
   "first_seen": "2026-12-03T21:50:24+00:00",
