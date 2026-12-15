@@ -1177,13 +1177,6 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=0Bcdka6VZ6Q"
    },
-   "28tDMmJ04p8": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T23:00:44+00:00",
-    "title": "\"Maybe There Would Be a WW3 If It Wasn't for Me\" President Trump Answers More Questions - 12/15/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=28tDMmJ04p8"
-   },
    "5fLUauhqIhs": {
     "channel": "Fox Business",
     "next": "2026-12-16T00:20:42+00:00",
@@ -1218,6 +1211,13 @@
     "title": "English man aged 98 becomes oldest person to complete 25 push-ups",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=FRymkp8bSUM"
+   },
+   "H08Diwrq8Wo": {
+    "channel": "C-SPAN",
+    "next": "2026-12-15T23:10:52+00:00",
+    "title": "Sen. Durbin delivers farewell address",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=H08Diwrq8Wo"
    },
    "IYJnEVPvAz4": {
     "channel": "The White House",
@@ -1309,6 +1309,13 @@
     "title": "LIVE NEWS: Trump hosts G20 summit day 2, Tracking FL & Midwest storms, JFK jet collision & more",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=erhqQ_V8v60"
+   },
+   "jHkfOK9ods0": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-15T23:10:52+00:00",
+    "title": "timoth\u00e9e chalamet\u2019s 2020 monologue!",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=jHkfOK9ods0"
    },
    "ji5gqic0SkA": {
     "channel": "Face the Nation",
@@ -19560,6 +19567,11 @@
   "source": "yt-transcripts",
   "title": "Can Nvidia survive without Jensen Huang? | The Economist"
  },
+ "ytv:H08Diwrq8Wo": {
+  "first_seen": "2026-12-15T23:00:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Durbin delivers farewell address"
+ },
  "ytv:H09zz0PMOIQ": {
   "first_seen": "2026-12-03T08:25:21+00:00",
   "source": "yt-transcripts",
@@ -30065,6 +30077,11 @@
   "source": "yt-transcripts",
   "title": "Chamath: The Market is BAD for Stocks Right Now"
  },
+ "ytv:jHkfOK9ods0": {
+  "first_seen": "2026-12-15T23:00:52+00:00",
+  "source": "yt-transcripts",
+  "title": "timoth\u00e9e chalamet\u2019s 2020 monologue!"
+ },
  "ytv:jI5bsLodV0I": {
   "first_seen": "2026-12-11T19:00:50+00:00",
   "source": "yt-transcripts",
@@ -34624,6 +34641,11 @@
   "first_seen": "2026-12-12T17:05:25+00:00",
   "source": "yt-transcripts",
   "title": "Trump is the biggest fattest hypocrite in the history of planet Earth\u2026"
+ },
+ "ytv:wYgrsA65vFQ": {
+  "first_seen": "2026-12-15T23:00:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump pressed on refusal to condemn Putin over Ukraine"
  },
  "ytv:wZFwjr65_Sg": {
   "first_seen": "2026-11-26T13:55:30+00:00",
