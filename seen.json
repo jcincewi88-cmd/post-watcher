@@ -1221,9 +1221,9 @@
    },
    "NDt5OQKJVx8": {
     "channel": "Guardian News",
-    "next": "2026-12-15T20:00:45+00:00",
+    "next": "2026-12-16T01:20:52+00:00",
     "title": "Donald Trump participates in multilateral signing ceremony during G20 leaders' summit \u2013 watch live",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=NDt5OQKJVx8"
    },
    "OyXIjPjipKs": {
@@ -1235,9 +1235,9 @@
    },
    "QbxP0Uber00": {
     "channel": "Timcast IRL",
-    "next": "2026-12-15T20:00:27+00:00",
+    "next": "2026-12-15T20:20:52+00:00",
     "title": "TONIGHT: Jack Gordon | Timcast IRL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=QbxP0Uber00"
    },
    "RlL2907AGDU": {
@@ -1267,6 +1267,13 @@
     "title": "LIVE NEWS: Trump hosts G20 summit day 2, Tracking FL & Midwest storms, JFK jet collision & more",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=erhqQ_V8v60"
+   },
+   "lPG5wdBupJg": {
+    "channel": "Matt Walsh",
+    "next": "2026-12-15T20:10:52+00:00",
+    "title": "Absolute trash",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=lPG5wdBupJg"
    },
    "lTRb3ZvxS00": {
     "channel": "C-SPAN",
@@ -1298,9 +1305,9 @@
    },
    "nA3thC-pFJ4": {
     "channel": "Fox Business",
-    "next": "2026-12-15T20:00:45+00:00",
+    "next": "2026-12-16T01:20:52+00:00",
     "title": "WATCH LIVE: NY Gov. Hochul announces new subway safety measures after Jacky Liang's death",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=nA3thC-pFJ4"
    },
    "pZYBQPsK5D4": {
@@ -27528,6 +27535,11 @@
   "source": "yt-transcripts",
   "title": "Dr. Peter McCullough on Strokes, Cancer, and the Covid Vaccine"
  },
+ "ytv:cv_h-KS6cPM": {
+  "first_seen": "2026-12-15T20:00:52+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Officially Hands Over G20 Presidency to UK Prime Minister - 12/15/26"
+ },
  "ytv:cvqaIVwnDPE": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -30493,6 +30505,11 @@
   "source": "yt-transcripts",
   "title": "Trump's mid-meeting snooze gave him plenty of energy to bro out with Putin and Xi"
  },
+ "ytv:lPG5wdBupJg": {
+  "first_seen": "2026-12-15T20:00:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Absolute trash"
+ },
  "ytv:lQTbO6A98pM": {
   "first_seen": "2026-11-27T19:45:34+00:00",
   "source": "yt-transcripts",
@@ -31897,6 +31914,11 @@
   "first_seen": "2026-12-11T20:10:22+00:00",
   "source": "yt-transcripts",
   "title": "What Happened to the OLD California?"
+ },
+ "ytv:pOUwEYWH6Hg": {
+  "first_seen": "2026-12-15T20:00:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Shawn Ryan Shoots with an FBI Hostage Rescue Team Operator"
  },
  "ytv:pOccDD4koC8": {
   "first_seen": "2026-12-03T15:40:29+00:00",
