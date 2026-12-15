@@ -1205,6 +1205,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=K5iR9may1As"
    },
+   "KhVaZsB5GqQ": {
+    "channel": "C-SPAN",
+    "next": "2026-12-15T16:20:45+00:00",
+    "title": "President Trump G20 Press Conference",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=KhVaZsB5GqQ"
+   },
    "N0aGMSgY420": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-15T16:15:27+00:00",
@@ -1275,6 +1282,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=mK_SRxcuC9s"
    },
+   "mL5XVdjFfEE": {
+    "channel": "Fox Business",
+    "next": "2026-12-15T16:20:45+00:00",
+    "title": "WATCH LIVE: Trump hosts Xi Jinping for high-stakes talks at G20 summit",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=mL5XVdjFfEE"
+   },
    "nA3thC-pFJ4": {
     "channel": "Fox Business",
     "next": "2026-12-15T17:20:32+00:00",
@@ -1288,6 +1302,13 @@
     "title": "\"We Are Learning to Live in Peace\" President Aliyev Discusses Historic Peace with Armenia - 12/15/26",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=pZYBQPsK5D4"
+   },
+   "sFBi5pgxVho": {
+    "channel": "Washington Post",
+    "next": "2026-12-15T16:20:45+00:00",
+    "title": "Tiny octopuses are turning trash into homes, surprising scientists and highlighting ocean threats",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=sFBi5pgxVho"
    }
   }
  },
@@ -18311,6 +18332,11 @@
   "source": "yt-transcripts",
   "title": "JENSEN IS BACK...NOW WHAT?"
  },
+ "ytv:EZ9gNb2uwNk": {
+  "first_seen": "2026-12-15T16:10:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump-Appointed Judge TOSSES James Comey Leak Case, Trump Says They'll REFILE"
+ },
  "ytv:EZP1OperVmI": {
   "first_seen": "2026-12-11T19:10:48+00:00",
   "source": "yt-transcripts",
@@ -20511,6 +20537,11 @@
   "source": "yt-transcripts",
   "title": "What Bitcoin holders can learn from Warren Buffett"
  },
+ "ytv:KhVaZsB5GqQ": {
+  "first_seen": "2026-12-15T16:10:45+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump G20 Press Conference"
+ },
  "ytv:KhpEscb6EUw": {
   "first_seen": "2026-12-07T23:45:23+00:00",
   "source": "yt-transcripts",
@@ -20905,6 +20936,11 @@
   "first_seen": "2026-12-02T18:35:29+00:00",
   "source": "yt-transcripts",
   "title": "Trump against stripping of John Wayne's name from Orange County airport"
+ },
+ "ytv:Lb2JXM5lOwE": {
+  "first_seen": "2026-12-15T16:10:45+00:00",
+  "source": "yt-transcripts",
+  "title": "RECESSION ALARM: Could the Fed push America over the edge?"
  },
  "ytv:LbZHGEJqLYU": {
   "first_seen": "2026-11-25T19:40:31+00:00",
@@ -30451,6 +30487,11 @@
   "source": "yt-transcripts",
   "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)"
  },
+ "ytv:mL5XVdjFfEE": {
+  "first_seen": "2026-12-15T16:10:45+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: Trump hosts Xi Jinping for high-stakes talks at G20 summit"
+ },
  "ytv:mM0_Z7BxCks": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -32480,6 +32521,11 @@
   "first_seen": "2026-12-14T14:15:32+00:00",
   "source": "yt-transcripts",
   "title": "POLITICAL SHOWDOWN: Trump's tariffs may be IMPOSSIBLE to reverse"
+ },
+ "ytv:sFBi5pgxVho": {
+  "first_seen": "2026-12-15T16:10:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Tiny octopuses are turning trash into homes, surprising scientists and highlighting ocean threats"
  },
  "ytv:sFFFFIWyu68": {
   "first_seen": "2026-11-25T04:45:27+00:00",
