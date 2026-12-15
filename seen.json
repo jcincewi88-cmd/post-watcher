@@ -1177,6 +1177,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=0Bcdka6VZ6Q"
    },
+   "28tDMmJ04p8": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-15T23:00:44+00:00",
+    "title": "\"Maybe There Would Be a WW3 If It Wasn't for Me\" President Trump Answers More Questions - 12/15/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=28tDMmJ04p8"
+   },
    "5fLUauhqIhs": {
     "channel": "Fox Business",
     "next": "2026-12-16T00:20:42+00:00",
@@ -1200,9 +1207,9 @@
    },
    "DJdIcHVZ5R4": {
     "channel": "VICE News",
-    "next": "2026-12-15T22:50:32+00:00",
+    "next": "2026-12-15T23:10:44+00:00",
     "title": "Nobel Peace Prize laureate: \"Peace is possible\"",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=DJdIcHVZ5R4"
    },
    "FRymkp8bSUM": {
@@ -1270,9 +1277,9 @@
    },
    "cFtm-s-p3Ms": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T22:50:32+00:00",
+    "next": "2026-12-15T23:10:44+00:00",
     "title": "President Trump Addresses Canada Trade Deficit, AI Regulations & Ukraine War - 12/15/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=cFtm-s-p3Ms"
    },
    "cJQU4W_vYTk": {
@@ -1284,9 +1291,9 @@
    },
    "d4sixToYNtk": {
     "channel": "C-SPAN",
-    "next": "2026-12-15T22:50:32+00:00",
+    "next": "2026-12-15T23:10:44+00:00",
     "title": "Rep. Pat Harrigan on Congressional News of the Day",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=d4sixToYNtk"
    },
    "eMEqM49Y_5k": {
@@ -1302,13 +1309,6 @@
     "title": "LIVE NEWS: Trump hosts G20 summit day 2, Tracking FL & Midwest storms, JFK jet collision & more",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=erhqQ_V8v60"
-   },
-   "fxe9qEdhIW4": {
-    "channel": "Washington Post",
-    "next": "2026-12-15T22:45:34+00:00",
-    "title": "Entire police force resigns after 70-year-old woman is pepper-sprayed and tased during traffic stop",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=fxe9qEdhIW4"
    },
    "ji5gqic0SkA": {
     "channel": "Face the Nation",
@@ -1365,13 +1365,6 @@
     "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:00 AM ET",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=szI46Xg2LCM"
-   },
-   "z9-e0-cmenc": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T22:50:38+00:00",
-    "title": "\"We United the World's Largest Economies\" President Trump on Success of G20 Summit - 12/15/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=z9-e0-cmenc"
    },
    "zGc2OeqQ3JA": {
     "channel": "C-SPAN",
@@ -14432,6 +14425,11 @@
   "source": "yt-transcripts",
   "title": "Bill Maher Tells Piers Morgan Why He NEVER Married"
  },
+ "ytv:28tDMmJ04p8": {
+  "first_seen": "2026-12-15T22:50:44+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Maybe There Would Be a WW3 If It Wasn't for Me\" President Trump Answers More Questions - 12/15/26"
+ },
  "ytv:29fNDAWv8qo": {
   "first_seen": "2026-12-01T17:40:34+00:00",
   "source": "yt-transcripts",
@@ -20991,6 +20989,11 @@
   "first_seen": "2026-12-03T12:55:22+00:00",
   "source": "yt-transcripts",
   "title": "LIVE: Nvidia CEO Jensen Huang testifies to the Senate Banking Committee on chip export controls"
+ },
+ "ytv:Ktxq231rz0Q": {
+  "first_seen": "2026-12-15T22:50:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Klobuchar reacts to charges in Pretti killing"
  },
  "ytv:KviHGrvqETM": {
   "first_seen": "2026-12-04T15:55:27+00:00",
