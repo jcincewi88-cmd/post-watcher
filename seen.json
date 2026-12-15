@@ -1256,6 +1256,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=TW7X66tsnNg"
    },
+   "beUfXOI3-vA": {
+    "channel": "Fox Business",
+    "next": "2026-12-15T00:50:26+00:00",
+    "title": "AUTO PLUNGE: Why the electric vehicle market is powering DOWN",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=beUfXOI3-vA"
+   },
    "cVV7KZhUTiY": {
     "channel": "C-SPAN",
     "next": "2026-12-15T05:05:44+00:00",
@@ -1314,9 +1321,9 @@
    },
    "wzhaJjUgVHU": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-15T00:35:42+00:00",
+    "next": "2026-12-15T02:00:26+00:00",
     "title": "they worked really hard on this sketch",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=wzhaJjUgVHU"
    },
    "x1a_ddsnEPI": {
@@ -24767,6 +24774,11 @@
   "source": "yt-transcripts",
   "title": "'GO GET THE ANSWERS': GOP senator DEMANDS CLARITY over Nvidia controversy"
  },
+ "ytv:XS_-x-dYIs8": {
+  "first_seen": "2026-12-15T00:40:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Russia, Spain, & More Are Greeted by President Trump & First Lady at G20 Banquet - 12/14/26"
+ },
  "ytv:XSttDyGBfZ0": {
   "first_seen": "2026-12-10T01:20:29+00:00",
   "source": "yt-transcripts",
@@ -26506,6 +26518,11 @@
   "first_seen": "2026-11-25T04:45:27+00:00",
   "source": "yt-transcripts",
   "title": "Sam and The Pink Notes \u2013 Yellow Rambler"
+ },
+ "ytv:beUfXOI3-vA": {
+  "first_seen": "2026-12-15T00:40:26+00:00",
+  "source": "yt-transcripts",
+  "title": "AUTO PLUNGE: Why the electric vehicle market is powering DOWN"
  },
  "ytv:bgtArBJXPcQ": {
   "first_seen": "2026-12-07T18:45:31+00:00",
