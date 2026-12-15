@@ -1263,9 +1263,9 @@
    },
    "c5eoLeAzmYc": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T20:30:37+00:00",
+    "next": "2026-12-15T20:50:45+00:00",
     "title": "FULL EVENT: G20 Leaders Deliver Closing Remarks at the Summit in Doral, FL - 12/15/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=c5eoLeAzmYc"
    },
    "e045uE-QFUo": {
@@ -25925,6 +25925,11 @@
   "first_seen": "2026-12-05T18:05:38+00:00",
   "source": "yt-transcripts",
   "title": "Will Gen Z Save America?"
+ },
+ "ytv:YzYTGi7Yv3Q": {
+  "first_seen": "2026-12-15T20:30:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Why I'm Short Biased on AI Stocks After NVIDIA's Low"
  },
  "ytv:YzZr_2I6j9g": {
   "first_seen": "2026-11-25T23:10:30+00:00",
