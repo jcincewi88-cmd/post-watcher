@@ -1172,9 +1172,9 @@
    },
    "Ajheoxhv01U": {
     "channel": "The White House",
-    "next": "2026-12-15T15:00:47+00:00",
+    "next": "2026-12-15T16:25:40+00:00",
     "title": "President Trump Participates in a Multilateral Signing Ceremony",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=Ajheoxhv01U"
    },
    "Bx9iNKSgokk": {
@@ -26275,6 +26275,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Joe Rogan Experience #2574 - Francis Foster & Konstantin Kisin"
+ },
+ "ytv:a3gpVsuU8PE": {
+  "first_seen": "2026-12-15T15:05:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Pres. Trump Announces \"Trump Route Accords\" Allowing Booming Trade for Multiple Countries - 12/15/26"
  },
  "ytv:a5eLJH9xyNU": {
   "first_seen": "2026-12-09T16:35:24+00:00",
