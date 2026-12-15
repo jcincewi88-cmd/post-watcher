@@ -1282,6 +1282,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=e045uE-QFUo"
    },
+   "eMEqM49Y_5k": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-15T21:10:41+00:00",
+    "title": "LIVE: Hennepin County Attorney\u2019s Office to provide update on Metro Surge case",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=eMEqM49Y_5k"
+   },
    "erhqQ_V8v60": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-16T00:55:29+00:00",
@@ -17718,6 +17725,11 @@
   "source": "yt-transcripts",
   "title": "Zohran Mamdani Traded 1,100 Officers for 30 Unarmed Civilians #shorts"
  },
+ "ytv:CH8IhnmF764": {
+  "first_seen": "2026-12-15T21:00:41+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018OPPENHEIMER MOMENT\u2019: Altman, Amodei actually believe this garbage, Gasparino says"
+ },
  "ytv:CHAWvrTI7W4": {
   "first_seen": "2026-12-07T19:05:22+00:00",
   "source": "yt-transcripts",
@@ -28108,6 +28120,11 @@
   "source": "yt-transcripts",
   "title": "CIA, AIR FORCE HACKED In Mass Cyberattack WAVE"
  },
+ "ytv:eMEqM49Y_5k": {
+  "first_seen": "2026-12-15T21:00:41+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: Hennepin County Attorney\u2019s Office to provide update on Metro Surge case"
+ },
  "ytv:eNHebFdwWgc": {
   "first_seen": "2026-12-03T18:00:52+00:00",
   "source": "yt-transcripts",
@@ -30162,6 +30179,11 @@
   "first_seen": "2026-12-14T11:05:32+00:00",
   "source": "yt-transcripts",
   "title": "Trump takes the G20 stage"
+ },
+ "ytv:kASYQLifecM": {
+  "first_seen": "2026-12-15T21:00:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Rubio defends US engagement with Russia amid Ukraine war"
  },
  "ytv:kAiFNM09czA": {
   "first_seen": "2026-11-23T22:30:30+00:00",
