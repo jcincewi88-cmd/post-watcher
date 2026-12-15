@@ -1167,9 +1167,9 @@
    },
    "GOi8a-mj-EU": {
     "channel": "C-SPAN",
-    "next": "2026-12-15T05:15:42+00:00",
+    "next": "2026-12-15T06:40:30+00:00",
     "title": "Trump greets Russian Foreign Minister Lavrov at G20 dinner",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=GOi8a-mj-EU"
    },
    "IgNaoGOwhcA": {
@@ -1272,9 +1272,9 @@
    },
    "ylQxAFj78PU": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T05:20:29+00:00",
+    "next": "2026-12-15T08:00:30+00:00",
     "title": "LIVE: President Trump Hosts a Press Conference as G20 Comes to a Close - 12/15/26",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=ylQxAFj78PU"
    }
   }
