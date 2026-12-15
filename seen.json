@@ -1186,9 +1186,9 @@
    },
    "FRymkp8bSUM": {
     "channel": "Guardian News",
-    "next": "2026-12-15T15:30:27+00:00",
+    "next": "2026-12-15T16:10:51+00:00",
     "title": "English man aged 98 becomes oldest person to complete 25 push-ups",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=FRymkp8bSUM"
    },
    "K5iR9may1As": {
@@ -1228,9 +1228,9 @@
    },
    "erhqQ_V8v60": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-15T15:25:35+00:00",
+    "next": "2026-12-15T16:50:51+00:00",
     "title": "LIVE NEWS: Trump hosts G20 summit day 2, Tracking FL & Midwest storms, JFK jet collision & more",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=erhqQ_V8v60"
    },
    "jrehMz6ggjs": {
@@ -15332,6 +15332,11 @@
   "first_seen": "2026-12-10T15:50:42+00:00",
   "source": "yt-transcripts",
   "title": "\"I Like a Beautiful Building\" President Trump on Building Southern Border Wall - 12/10/26"
+ },
+ "ytv:5YNy9s4Ase0": {
+  "first_seen": "2026-12-15T15:30:51+00:00",
+  "source": "yt-transcripts",
+  "title": "'DEADBEAT': GOP rep UNLOADS on California over unpaid $20 BILLION loan"
  },
  "ytv:5_-ld_50mDU": {
   "first_seen": "2026-12-02T18:25:21+00:00",
