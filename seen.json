@@ -1186,13 +1186,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=BBqtdu4nmqI"
    },
-   "FAer-D6IGDE": {
-    "channel": "Guardian News",
-    "next": "2026-12-15T00:50:29+00:00",
-    "title": "Ruins of Serbian explosives factory still smouldering days after fatal blast",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=FAer-D6IGDE"
-   },
    "GEtIdIGtMV8": {
     "channel": "Guardian News",
     "next": "2026-12-15T03:35:32+00:00",
@@ -1255,13 +1248,6 @@
     "title": "(cough cough ilhan)",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=TW7X66tsnNg"
-   },
-   "beUfXOI3-vA": {
-    "channel": "Fox Business",
-    "next": "2026-12-15T00:50:26+00:00",
-    "title": "AUTO PLUNGE: Why the electric vehicle market is powering DOWN",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=beUfXOI3-vA"
    },
    "cVV7KZhUTiY": {
     "channel": "C-SPAN",
@@ -32159,6 +32145,11 @@
   "source": "yt-transcripts",
   "title": "Jenson Huang denies sharing confidential information with alleged Chinese spy Alice Huang. #news"
  },
+ "ytv:sZmCixFDnC8": {
+  "first_seen": "2026-12-15T00:50:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Arc\u2019teryx CEO: \"Our jackets are expensive.\""
+ },
  "ytv:s_Rl6MLYg3A": {
   "first_seen": "2026-11-25T19:20:37+00:00",
   "source": "yt-transcripts",
@@ -33073,6 +33064,11 @@
   "first_seen": "2026-11-25T01:10:29+00:00",
   "source": "yt-transcripts",
   "title": "Gregg Jarrett: This is a 'TOUGH SELL' by Omar #shorts"
+ },
+ "ytv:vZjW5KeUGhM": {
+  "first_seen": "2026-12-15T00:50:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Judge dismisses criminal leak case against ex-FBI chief James Comey"
  },
  "ytv:vb9UdanNr9M": {
   "first_seen": "2026-11-23T22:30:30+00:00",
