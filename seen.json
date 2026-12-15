@@ -1256,13 +1256,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=dj50NDyXhRw"
    },
-   "jKbK1KGdS7E": {
-    "channel": "Face the Nation",
-    "next": "2026-12-15T01:45:20+00:00",
-    "title": "What to expect from Trump's meeting with China's Xi at G20 summit",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=jKbK1KGdS7E"
-   },
    "oqGjRTDm_RI": {
     "channel": "The New York Times",
     "next": "2026-12-15T05:50:51+00:00",
@@ -19030,6 +19023,11 @@
   "first_seen": "2026-12-02T01:15:30+00:00",
   "source": "yt-transcripts",
   "title": "This Company HIRED a Hacker!"
+ },
+ "ytv:GvZ-kBA7LyU": {
+  "first_seen": "2026-12-15T01:45:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Iran's economy is reaching an 'UNPRECEDENTED' breaking point: Victoria Coates"
  },
  "ytv:Gwxgblw23O0": {
   "first_seen": "2026-12-01T18:15:33+00:00",
