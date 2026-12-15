@@ -1163,6 +1163,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "00IjHPAL18U": {
+    "channel": "C-SPAN",
+    "next": "2026-12-15T16:15:27+00:00",
+    "title": "House Speaker Mike Johnson Farewell Address",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=00IjHPAL18U"
+   },
    "5fLUauhqIhs": {
     "channel": "Fox Business",
     "next": "2026-12-15T16:15:41+00:00",
@@ -1198,6 +1205,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=K5iR9may1As"
    },
+   "N0aGMSgY420": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-15T16:15:27+00:00",
+    "title": "December 15, 2026",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=N0aGMSgY420"
+   },
    "NDt5OQKJVx8": {
     "channel": "Guardian News",
     "next": "2026-12-15T17:20:32+00:00",
@@ -1211,6 +1225,20 @@
     "title": "LIVE: NY Gov. Hochul on subway safety after death of Jacky Liang",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=Q0_X_tE4Llk"
+   },
+   "RlL2907AGDU": {
+    "channel": "The White House",
+    "next": "2026-12-15T16:15:27+00:00",
+    "title": "President Trump Participates in a G20 Plenary Session, Dec. 15, 2026",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=RlL2907AGDU"
+   },
+   "WCKnN5-uhbo": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-15T16:15:27+00:00",
+    "title": "Trump participates in multilateral signing ceremony",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=WCKnN5-uhbo"
    },
    "XQxYdw7V-L4": {
     "channel": "Yahoo Finance",
@@ -13428,6 +13456,11 @@
   "source": "yt-transcripts",
   "title": "Elon Musk is pitching \u201cuniversal high income,\u201d not just basic income."
  },
+ "ytv:00IjHPAL18U": {
+  "first_seen": "2026-12-15T16:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "House Speaker Mike Johnson Farewell Address"
+ },
  "ytv:03Gb7jofr9E": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -16592,6 +16625,11 @@
   "first_seen": "2026-12-14T23:30:32+00:00",
   "source": "yt-transcripts",
   "title": "We are NOT at \u2018SUPREMACY AI\u2019: HubSpot CEO"
+ },
+ "ytv:9ENxmTUs3rw": {
+  "first_seen": "2026-12-15T16:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Should Christians Stay Out of Politics?"
  },
  "ytv:9ICknigz18Y": {
   "first_seen": "2026-12-01T18:25:26+00:00",
@@ -21343,6 +21381,11 @@
   "source": "yt-transcripts",
   "title": "bubbie 2.0"
  },
+ "ytv:N0aGMSgY420": {
+  "first_seen": "2026-12-15T16:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "December 15, 2026"
+ },
  "ytv:N1Q1oLQ4EoY": {
   "first_seen": "2026-12-14T19:35:31+00:00",
   "source": "yt-transcripts",
@@ -23048,6 +23091,11 @@
   "source": "yt-transcripts",
   "title": "Chris Christie says Trump has 'no character'"
  },
+ "ytv:RlL2907AGDU": {
+  "first_seen": "2026-12-15T16:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Participates in a G20 Plenary Session, Dec. 15, 2026"
+ },
  "ytv:RlM0xx_JmJ4": {
   "first_seen": "2026-12-02T22:10:32+00:00",
   "source": "yt-transcripts",
@@ -24602,6 +24650,11 @@
   "first_seen": "2026-12-10T22:40:25+00:00",
   "source": "yt-transcripts",
   "title": "Israel Votes on New Government, Unseating Netanyahu"
+ },
+ "ytv:WCKnN5-uhbo": {
+  "first_seen": "2026-12-15T16:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump participates in multilateral signing ceremony"
  },
  "ytv:WD3tegSwSwg": {
   "first_seen": "2026-11-25T01:50:23+00:00",
@@ -32722,6 +32775,11 @@
   "first_seen": "2026-11-27T06:20:33+00:00",
   "source": "yt-transcripts",
   "title": "Why Nvidia Needed Jensen to Step Down"
+ },
+ "ytv:t8Wlg-jqNi8": {
+  "first_seen": "2026-12-15T16:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Sam Shamoun on the Rise of Islam, Biblical Israel & the Future of Christianity | PBD Podcast #907"
  },
  "ytv:t9mjxFqGMSo": {
   "first_seen": "2026-11-23T22:30:30+00:00",
