@@ -1179,9 +1179,9 @@
    },
    "79JIo_jHO50": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T16:55:42+00:00",
+    "next": "2026-12-15T17:21:16+00:00",
     "title": "Chancellor Merz & President Trump Discuss Benefits of Nuclear Fusion for Energy - 12/15/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=79JIo_jHO50"
    },
    "9KzL0BcyWyE": {
@@ -1193,9 +1193,9 @@
    },
    "9g_e2BChQCw": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T16:55:42+00:00",
+    "next": "2026-12-15T17:21:16+00:00",
     "title": "FULL SPEECH: President Trump Delivers Opening Remarks at Day Two G20 Plenary Session - 12/15/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=9g_e2BChQCw"
    },
    "Ajheoxhv01U": {
@@ -1270,16 +1270,16 @@
    },
    "XQxYdw7V-L4": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-15T16:55:39+00:00",
+    "next": "2026-12-15T22:21:16+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=XQxYdw7V-L4"
    },
    "e045uE-QFUo": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-15T16:55:39+00:00",
+    "next": "2026-12-15T22:21:16+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=e045uE-QFUo"
    },
    "erhqQ_V8v60": {
@@ -1288,13 +1288,6 @@
     "title": "LIVE NEWS: Trump hosts G20 summit day 2, Tracking FL & Midwest storms, JFK jet collision & more",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=erhqQ_V8v60"
-   },
-   "jrehMz6ggjs": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-15T16:55:39+00:00",
-    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=jrehMz6ggjs"
    },
    "lTRb3ZvxS00": {
     "channel": "C-SPAN",
@@ -1305,9 +1298,9 @@
    },
    "mK_SRxcuC9s": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-15T16:55:39+00:00",
+    "next": "2026-12-15T22:21:16+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=mK_SRxcuC9s"
    },
    "mL5XVdjFfEE": {
@@ -1319,9 +1312,9 @@
    },
    "mqZKNMsKPd8": {
     "channel": "Guardian News",
-    "next": "2026-12-15T17:01:00+00:00",
+    "next": "2026-12-15T17:21:16+00:00",
     "title": "Three people injured when planes collide at JFK airport",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=mqZKNMsKPd8"
    },
    "nA3thC-pFJ4": {
@@ -1347,9 +1340,9 @@
    },
    "szI46Xg2LCM": {
     "channel": "VirtualBacon",
-    "next": "2026-12-15T17:01:00+00:00",
+    "next": "2026-12-15T17:21:16+00:00",
     "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=szI46Xg2LCM"
    },
    "zGc2OeqQ3JA": {
@@ -13736,6 +13729,11 @@
   "source": "yt-transcripts",
   "title": "Supreme Court weighs green cards after asylum loss Monday"
  },
+ "ytv:0XVs76x7f8Q": {
+  "first_seen": "2026-12-15T17:01:16+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump must pressure Putin to end Russia-Ukraine war, former ambassador says"
+ },
  "ytv:0XsaTllNaJA": {
   "first_seen": "2026-12-05T10:50:40+00:00",
   "source": "yt-transcripts",
@@ -17150,6 +17148,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "When Will Bitcoin Go Up Again?"
+ },
+ "ytv:AizA1nB4SCA": {
+  "first_seen": "2026-12-15T17:01:16+00:00",
+  "source": "yt-transcripts",
+  "title": "BUTTIGIEG, KAMALA, ABDUL, RO: Dem 2028 WIDE OPEN"
  },
  "ytv:Ajheoxhv01U": {
   "first_seen": "2026-12-15T13:50:31+00:00",
@@ -21710,6 +21713,11 @@
   "first_seen": "2026-12-03T14:55:30+00:00",
   "source": "yt-transcripts",
   "title": "'ARE YOU CORRUPT OR DUMB?' GOP senator blasts Jensen Huang's testimony"
+ },
+ "ytv:NfGfVZkEllg": {
+  "first_seen": "2026-12-15T17:01:16+00:00",
+  "source": "yt-transcripts",
+  "title": "This is what it's come to"
  },
  "ytv:NfLY9V5zfRY": {
   "first_seen": "2026-12-06T04:40:37+00:00",
@@ -34280,6 +34288,11 @@
   "first_seen": "2026-11-24T00:05:28+00:00",
   "source": "yt-transcripts",
   "title": "'TREMENDOUS TAX': Trump LEVIES THREAT to companies regarding overseas data centers"
+ },
+ "ytv:xUThBfec8HU": {
+  "first_seen": "2026-12-15T17:01:16+00:00",
+  "source": "yt-transcripts",
+  "title": "Russian Journalist on Why Russians Approve of Trump"
  },
  "ytv:xUVU8SIPkvw": {
   "first_seen": "2026-12-14T14:55:35+00:00",
