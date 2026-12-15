@@ -1207,9 +1207,9 @@
    },
    "IYJnEVPvAz4": {
     "channel": "The White House",
-    "next": "2026-12-15T23:50:38+00:00",
+    "next": "2026-12-16T02:30:49+00:00",
     "title": "President Trump Hosts a Press Conference",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=IYJnEVPvAz4"
    },
    "Ij76vxaXtYw": {
@@ -1254,12 +1254,12 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=Xd6HYucmWQ0"
    },
-   "cFtm-s-p3Ms": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T23:50:44+00:00",
-    "title": "President Trump Addresses Canada Trade Deficit, AI Regulations & Ukraine War - 12/15/26",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=cFtm-s-p3Ms"
+   "Yi53sW22-Uk": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-16T00:00:49+00:00",
+    "title": "WATCH: Trump takes questions as G20 summit ends in Florida",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Yi53sW22-Uk"
    },
    "cJQU4W_vYTk": {
     "channel": "Guardian News",
@@ -1267,13 +1267,6 @@
     "title": "Australians mark the one year anniversary of Bondi Beach shooting - watch live",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=cJQU4W_vYTk"
-   },
-   "d4sixToYNtk": {
-    "channel": "C-SPAN",
-    "next": "2026-12-15T23:50:44+00:00",
-    "title": "Rep. Pat Harrigan on Congressional News of the Day",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=d4sixToYNtk"
    },
    "eMEqM49Y_5k": {
     "channel": "LiveNOW from FOX",
@@ -26015,6 +26008,11 @@
   "first_seen": "2026-12-10T17:50:42+00:00",
   "source": "yt-transcripts",
   "title": "'CORROSIVE': There HAS TO BE accountability for Jensen Huang's actions, Chang says"
+ },
+ "ytv:Yi53sW22-Uk": {
+  "first_seen": "2026-12-15T23:50:49+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH: Trump takes questions as G20 summit ends in Florida"
  },
  "ytv:YiHiurGuczE": {
   "first_seen": "2026-11-23T22:30:30+00:00",
