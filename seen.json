@@ -1235,6 +1235,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=TW7X66tsnNg"
    },
+   "VEw5LfWtt2A": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-15T02:15:37+00:00",
+    "title": "President Xi Is Greeted by President Trump & First Lady Melania at G20 Banquet - 12/14/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=VEw5LfWtt2A"
+   },
    "cVV7KZhUTiY": {
     "channel": "C-SPAN",
     "next": "2026-12-15T05:05:44+00:00",
@@ -1297,6 +1304,13 @@
     "title": "Rescuers race to find survivors after 5.4 magnitude earthquake in China",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=y58EBKb8iuY"
+   },
+   "yIJYcU3nYGw": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-15T02:15:37+00:00",
+    "title": "LIVE: President Trump Holds Multilateral Signing & Attends G20 Plenary Session - 12/15/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=yIJYcU3nYGw"
    },
    "zKr1_7_rkk4": {
     "channel": "Guardian News",
@@ -18047,6 +18061,11 @@
   "source": "yt-transcripts",
   "title": "Mayor Mamdani Is Injured in a Soccer Game"
  },
+ "ytv:E2mWSPs1sIo": {
+  "first_seen": "2026-12-15T02:05:37+00:00",
+  "source": "yt-transcripts",
+  "title": "AI Didn't Break Bitcoin. FEAR Did."
+ },
  "ytv:E5bsrEkP8Yo": {
   "first_seen": "2026-11-24T14:05:19+00:00",
   "source": "yt-transcripts",
@@ -24121,6 +24140,11 @@
   "first_seen": "2026-12-04T09:05:23+00:00",
   "source": "yt-transcripts",
   "title": "Jean-No\u00ebl Barrot and Ed Miliband deliver joint statement on Russia \u2013 watch live"
+ },
+ "ytv:VEw5LfWtt2A": {
+  "first_seen": "2026-12-15T02:05:37+00:00",
+  "source": "yt-transcripts",
+  "title": "President Xi Is Greeted by President Trump & First Lady Melania at G20 Banquet - 12/14/26"
  },
  "ytv:VL7FjffcDC8": {
   "first_seen": "2026-12-10T12:35:22+00:00",
@@ -33986,6 +34010,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "Netanyahu\u2019s political future still unclear"
+ },
+ "ytv:yIJYcU3nYGw": {
+  "first_seen": "2026-12-15T02:05:37+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: President Trump Holds Multilateral Signing & Attends G20 Plenary Session - 12/15/26"
  },
  "ytv:yJE-mU3kur8": {
   "first_seen": "2026-11-24T18:15:37+00:00",
