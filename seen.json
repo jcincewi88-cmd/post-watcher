@@ -1214,9 +1214,9 @@
    },
    "KhVaZsB5GqQ": {
     "channel": "C-SPAN",
-    "next": "2026-12-15T16:20:45+00:00",
+    "next": "2026-12-15T16:45:30+00:00",
     "title": "President Trump G20 Press Conference",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=KhVaZsB5GqQ"
    },
    "N0aGMSgY420": {
@@ -1298,9 +1298,9 @@
    },
    "mL5XVdjFfEE": {
     "channel": "Fox Business",
-    "next": "2026-12-15T16:20:45+00:00",
+    "next": "2026-12-15T16:45:30+00:00",
     "title": "WATCH LIVE: Trump hosts Xi Jinping for high-stakes talks at G20 summit",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=mL5XVdjFfEE"
    },
    "nA3thC-pFJ4": {
@@ -1319,9 +1319,9 @@
    },
    "sFBi5pgxVho": {
     "channel": "Washington Post",
-    "next": "2026-12-15T16:20:45+00:00",
+    "next": "2026-12-15T16:45:30+00:00",
     "title": "Tiny octopuses are turning trash into homes, surprising scientists and highlighting ocean threats",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=sFBi5pgxVho"
    },
    "xBHuq9l56sk": {
@@ -15557,6 +15557,11 @@
   "first_seen": "2026-11-27T16:30:35+00:00",
   "source": "yt-transcripts",
   "title": "Turkey that refused to be on Thanksgiving menu leads police down highway chase"
+ },
+ "ytv:5xeUL-6lu-g": {
+  "first_seen": "2026-12-15T16:25:30+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Gaggles with Press During the 2026 G20 Summit"
  },
  "ytv:6-cv-vTBWFo": {
   "first_seen": "2026-11-28T22:30:28+00:00",
