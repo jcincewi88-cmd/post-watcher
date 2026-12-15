@@ -1193,13 +1193,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=eiCy5gl6wIk"
    },
-   "wzhaJjUgVHU": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-15T10:05:47+00:00",
-    "title": "they worked really hard on this sketch",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=wzhaJjUgVHU"
-   },
    "yIJYcU3nYGw": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-15T12:50:27+00:00",
@@ -11130,6 +11123,16 @@
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "anthropic",
   "title": "Ecdsa curve origins"
+ },
+ "https://www.anthropic.com/research/economic-index-data-release-december-2026": {
+  "first_seen": "2026-12-15T10:10:25+00:00",
+  "source": "anthropic",
+  "title": "Anthropic Economic Index data release: December 2026"
+ },
+ "https://www.anthropic.com/research/economic-index-december-2026-report": {
+  "first_seen": "2026-12-15T10:10:25+00:00",
+  "source": "anthropic",
+  "title": "Anthropic Economic Index report: Undercurrents"
  },
  "https://www.anthropic.com/research/economic-index-geography": {
   "first_seen": "2026-11-21T00:05:17+00:00",
