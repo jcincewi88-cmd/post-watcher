@@ -1158,12 +1158,26 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "Bx9iNKSgokk": {
+    "channel": "The White House",
+    "next": "2026-12-15T12:55:30+00:00",
+    "title": "President Trump and the First Lady Participate in a G20 Leaders and Spouses Family Photo",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Bx9iNKSgokk"
+   },
    "GOi8a-mj-EU": {
     "channel": "C-SPAN",
     "next": "2026-12-15T14:45:23+00:00",
     "title": "Trump greets Russian Foreign Minister Lavrov at G20 dinner",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=GOi8a-mj-EU"
+   },
+   "K5iR9may1As": {
+    "channel": "The White House",
+    "next": "2026-12-15T12:55:30+00:00",
+    "title": "President Trump and the First Lady Greet the President of the People's Republic of China",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=K5iR9may1As"
    },
    "VEw5LfWtt2A": {
     "channel": "Right Side Broadcasting Network",
@@ -17315,6 +17329,11 @@
   "source": "yt-transcripts",
   "title": "Episode 20: Blockchains Are Currently Worse for Privacy Than Your Bank | Privacy in Motion"
  },
+ "ytv:Bx9iNKSgokk": {
+  "first_seen": "2026-12-15T12:45:30+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump and the First Lady Participate in a G20 Leaders and Spouses Family Photo"
+ },
  "ytv:Bxc0kAhILiA": {
   "first_seen": "2026-11-30T17:10:32+00:00",
   "source": "yt-transcripts",
@@ -20159,6 +20178,11 @@
   "first_seen": "2026-12-13T04:20:42+00:00",
   "source": "yt-transcripts",
   "title": "RPT: Netflix wins rights to 2030 & 2034 Men\u2019s World Cup"
+ },
+ "ytv:K5iR9may1As": {
+  "first_seen": "2026-12-15T12:45:30+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump and the First Lady Greet the President of the People's Republic of China"
  },
  "ytv:K5t3ULrvDmY": {
   "first_seen": "2026-12-06T01:00:51+00:00",
