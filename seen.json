@@ -1165,9 +1165,9 @@
   "yt_pending": {
    "00IjHPAL18U": {
     "channel": "C-SPAN",
-    "next": "2026-12-15T17:15:43+00:00",
+    "next": "2026-12-15T18:35:43+00:00",
     "title": "House Speaker Mike Johnson Farewell Address",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=00IjHPAL18U"
    },
    "5fLUauhqIhs": {
@@ -1214,9 +1214,9 @@
    },
    "CZmmza-XcNo": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-15T17:05:42+00:00",
+    "next": "2026-12-15T17:55:43+00:00",
     "title": "dress rehearsal with sebastian maniscalco",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=CZmmza-XcNo"
    },
    "FRymkp8bSUM": {
@@ -1242,9 +1242,9 @@
    },
    "N0aGMSgY420": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-15T17:15:43+00:00",
+    "next": "2026-12-15T18:35:43+00:00",
     "title": "December 15, 2026",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=N0aGMSgY420"
    },
    "NDt5OQKJVx8": {
@@ -1256,17 +1256,10 @@
    },
    "RlL2907AGDU": {
     "channel": "The White House",
-    "next": "2026-12-15T17:15:43+00:00",
+    "next": "2026-12-15T18:35:43+00:00",
     "title": "President Trump Participates in a G20 Plenary Session, Dec. 15, 2026",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=RlL2907AGDU"
-   },
-   "WCKnN5-uhbo": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-15T17:15:43+00:00",
-    "title": "Trump participates in multilateral signing ceremony",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=WCKnN5-uhbo"
    },
    "XQxYdw7V-L4": {
     "channel": "Yahoo Finance",
@@ -1274,6 +1267,13 @@
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=XQxYdw7V-L4"
+   },
+   "bOmIqQGCKZs": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-15T17:25:43+00:00",
+    "title": "Trump rests his eyes during G20 Summit",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=bOmIqQGCKZs"
    },
    "e045uE-QFUo": {
     "channel": "Yahoo Finance",
@@ -10069,6 +10069,11 @@
   "source": "anthropic-news",
   "title": "Disrupting ai espionage"
  },
+ "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": {
+  "first_seen": "2026-12-15T17:15:43+00:00",
+  "source": "anthropic-news",
+  "title": "Disrupting a deceptive recruitment operation"
+ },
  "https://www.anthropic.com/news/distillation-defenses": {
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "anthropic-news",
@@ -13393,6 +13398,11 @@
   "first_seen": "2026-12-03T19:35:32+00:00",
   "source": "yt-transcripts",
   "title": "Nvidia CEO's contentious Senate hearing in three minutes"
+ },
+ "ytv:-i1SjbSeE_k": {
+  "first_seen": "2026-12-15T17:15:43+00:00",
+  "source": "yt-transcripts",
+  "title": "'TAKES 2 TO TANGO': Trump pushes back on Putin-only blame"
  },
  "ytv:-iocagLdmFI": {
   "first_seen": "2026-12-07T20:15:39+00:00",
@@ -26893,6 +26903,11 @@
   "first_seen": "2026-12-03T13:05:26+00:00",
   "source": "yt-transcripts",
   "title": "It's Not Over | This Past Weekend w/ Theo Von #698"
+ },
+ "ytv:bOmIqQGCKZs": {
+  "first_seen": "2026-12-15T17:15:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump rests his eyes during G20 Summit"
  },
  "ytv:bOxeqJtWJAY": {
   "first_seen": "2026-12-15T01:30:30+00:00",
