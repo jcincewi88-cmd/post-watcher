@@ -1249,9 +1249,9 @@
    },
    "NDt5OQKJVx8": {
     "channel": "Guardian News",
-    "next": "2026-12-15T17:20:32+00:00",
+    "next": "2026-12-15T20:00:45+00:00",
     "title": "Donald Trump participates in multilateral signing ceremony during G20 leaders' summit \u2013 watch live",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=NDt5OQKJVx8"
    },
    "RlL2907AGDU": {
@@ -1319,9 +1319,9 @@
    },
    "nA3thC-pFJ4": {
     "channel": "Fox Business",
-    "next": "2026-12-15T17:20:32+00:00",
+    "next": "2026-12-15T20:00:45+00:00",
     "title": "WATCH LIVE: NY Gov. Hochul announces new subway safety measures after Jacky Liang's death",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=nA3thC-pFJ4"
    },
    "pZYBQPsK5D4": {
@@ -1337,6 +1337,13 @@
     "title": "Tiny octopuses are turning trash into homes, surprising scientists and highlighting ocean threats",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=sFBi5pgxVho"
+   },
+   "sca6UaNiYgw": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-15T17:30:45+00:00",
+    "title": "PM Takaichi of Japan Lays Out Japan's Energy Strategy to Improve Production & Reserves - 12/15/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=sca6UaNiYgw"
    },
    "szI46Xg2LCM": {
     "channel": "VirtualBacon",
@@ -32783,6 +32790,11 @@
   "first_seen": "2026-12-12T15:05:21+00:00",
   "source": "yt-transcripts",
   "title": "Migrant caravans DISPERSE after Trump weilds TARIFF THREAT | Recap"
+ },
+ "ytv:sca6UaNiYgw": {
+  "first_seen": "2026-12-15T17:20:45+00:00",
+  "source": "yt-transcripts",
+  "title": "PM Takaichi of Japan Lays Out Japan's Energy Strategy to Improve Production & Reserves - 12/15/26"
  },
  "ytv:sdm4cmq-QgY": {
   "first_seen": "2026-12-03T18:20:38+00:00",
