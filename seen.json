@@ -1165,9 +1165,9 @@
   "yt_pending": {
    "-lnvA9jq__0": {
     "channel": "The White House",
-    "next": "2026-12-15T23:10:35+00:00",
+    "next": "2026-12-16T01:50:44+00:00",
     "title": "President Trump Signs Trade Deals With Vietnam and India",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=-lnvA9jq__0"
    },
    "0Bcdka6VZ6Q": {
@@ -1198,13 +1198,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=CZmmza-XcNo"
    },
-   "DJdIcHVZ5R4": {
-    "channel": "VICE News",
-    "next": "2026-12-15T23:10:44+00:00",
-    "title": "Nobel Peace Prize laureate: \"Peace is possible\"",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=DJdIcHVZ5R4"
-   },
    "FRymkp8bSUM": {
     "channel": "Guardian News",
     "next": "2026-12-16T01:40:37+00:00",
@@ -1228,9 +1221,9 @@
    },
    "Ij76vxaXtYw": {
     "channel": "Washington Post",
-    "next": "2026-12-15T23:10:35+00:00",
+    "next": "2026-12-16T01:50:44+00:00",
     "title": "Birds sweep across Roman sky in murmuration",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=Ij76vxaXtYw"
    },
    "K5iR9may1As": {
@@ -1284,9 +1277,9 @@
    },
    "cFtm-s-p3Ms": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-15T23:10:44+00:00",
+    "next": "2026-12-15T23:50:44+00:00",
     "title": "President Trump Addresses Canada Trade Deficit, AI Regulations & Ukraine War - 12/15/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=cFtm-s-p3Ms"
    },
    "cJQU4W_vYTk": {
@@ -1298,9 +1291,9 @@
    },
    "d4sixToYNtk": {
     "channel": "C-SPAN",
-    "next": "2026-12-15T23:10:44+00:00",
+    "next": "2026-12-15T23:50:44+00:00",
     "title": "Rep. Pat Harrigan on Congressional News of the Day",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=d4sixToYNtk"
    },
    "eMEqM49Y_5k": {
@@ -1333,9 +1326,9 @@
    },
    "ji5gqic0SkA": {
     "channel": "Face the Nation",
-    "next": "2026-12-15T23:10:35+00:00",
+    "next": "2026-12-16T01:50:44+00:00",
     "title": "Watch Live: Trump takes questions from G20 summit",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=ji5gqic0SkA"
    },
    "lPG5wdBupJg": {
@@ -24356,6 +24349,11 @@
   "source": "yt-transcripts",
   "title": "Moment dog and owner get swept by king tide on Oregon beach"
  },
+ "ytv:Tobats6hpNo": {
+  "first_seen": "2026-12-15T23:10:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Piers Morgan Responds to Mosque Terrorist's 'Dedication'"
+ },
  "ytv:TosJ3krjN-g": {
   "first_seen": "2026-12-09T18:15:29+00:00",
   "source": "yt-transcripts",
@@ -28250,6 +28248,11 @@
   "first_seen": "2026-12-14T01:05:20+00:00",
   "source": "yt-transcripts",
   "title": "Varney TORCHES NYC's tax hike: Why would anyone move here? | The Week Unfiltered"
+ },
+ "ytv:e2yqR2lQb7c": {
+  "first_seen": "2026-12-15T23:10:44+00:00",
+  "source": "yt-transcripts",
+  "title": "She will be remembered for generations"
  },
  "ytv:e5Bj-6Hp4Mg": {
   "first_seen": "2026-12-10T23:15:41+00:00",
