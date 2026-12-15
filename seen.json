@@ -1172,9 +1172,9 @@
    },
    "0Bcdka6VZ6Q": {
     "channel": "Guardian News",
-    "next": "2026-12-15T22:10:49+00:00",
+    "next": "2026-12-15T22:35:48+00:00",
     "title": "Trump holds news conference at G20 - watch live",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=0Bcdka6VZ6Q"
    },
    "5fLUauhqIhs": {
@@ -1186,9 +1186,9 @@
    },
    "67CkxphACTs": {
     "channel": "Washington Post",
-    "next": "2026-12-15T22:15:34+00:00",
+    "next": "2026-12-15T22:35:48+00:00",
     "title": "Peru declares national emergency in face of infectious diseases linked to El Ni\u00f1o",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=67CkxphACTs"
    },
    "Bx9iNKSgokk": {
@@ -1277,9 +1277,9 @@
    },
    "Xd6HYucmWQ0": {
     "channel": "Guardian News",
-    "next": "2026-12-15T22:10:49+00:00",
+    "next": "2026-12-15T22:35:48+00:00",
     "title": "Video shows moments before Jacky Liang was attacked on subway",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Xd6HYucmWQ0"
    },
    "cJQU4W_vYTk": {
@@ -1354,9 +1354,9 @@
    },
    "mqZKNMsKPd8": {
     "channel": "Guardian News",
-    "next": "2026-12-15T22:10:38+00:00",
+    "next": "2026-12-16T03:35:48+00:00",
     "title": "Three people injured when planes collide at JFK airport",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=mqZKNMsKPd8"
    },
    "nA3thC-pFJ4": {
@@ -1375,16 +1375,23 @@
    },
    "szI46Xg2LCM": {
     "channel": "VirtualBacon",
-    "next": "2026-12-15T22:10:38+00:00",
+    "next": "2026-12-16T03:35:48+00:00",
     "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=szI46Xg2LCM"
+   },
+   "z9-e0-cmenc": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-15T22:25:48+00:00",
+    "title": "\"We United the World's Largest Economies\" President Trump on Success of G20 Summit - 12/15/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=z9-e0-cmenc"
    },
    "zGc2OeqQ3JA": {
     "channel": "C-SPAN",
-    "next": "2026-12-15T22:10:38+00:00",
+    "next": "2026-12-16T03:35:48+00:00",
     "title": "Sen. Sherrod Brown (D-OH) Sworn Back into U.S. Senate",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=zGc2OeqQ3JA"
    }
   }
@@ -16859,6 +16866,11 @@
   "source": "yt-transcripts",
   "title": "\u201cWe Are Never Going to Come After You for That Money\u201d"
  },
+ "ytv:9Mr7ZrrHsH4": {
+  "first_seen": "2026-12-15T22:15:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Collins delivers farewell address"
+ },
  "ytv:9N-4EPBDS74": {
   "first_seen": "2026-12-04T17:05:29+00:00",
   "source": "yt-transcripts",
@@ -17523,6 +17535,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "I've been making a silly mistake with my card for years, says credit expert"
+ },
+ "ytv:BUjyDLYFONM": {
+  "first_seen": "2026-12-15T22:15:48+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump on the Strength of the G20 and the Historic Nature of the Florida Summit - 12/15/26"
  },
  "ytv:BXDr1AhgGpY": {
   "first_seen": "2026-12-04T15:20:32+00:00",
@@ -30669,6 +30686,11 @@
   "source": "yt-transcripts",
   "title": "Sen. Kennedy questions FDIC on sexual assault allegations within the organization"
  },
+ "ytv:l3FUPXMgfjI": {
+  "first_seen": "2026-12-15T22:15:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Modern Israel vs. Biblical Israel"
+ },
  "ytv:l3iSBPVayk8": {
   "first_seen": "2026-11-27T00:20:28+00:00",
   "source": "yt-transcripts",
@@ -34964,6 +34986,11 @@
   "source": "yt-transcripts",
   "title": "How Alpaca Runs the Infrastructure Behind the Biggest IPOs"
  },
+ "ytv:xjIRmM1Ae7I": {
+  "first_seen": "2026-12-15T22:15:48+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cI Still Cannot Sleep - I Saw The Kid Stomp On His Head\u2026\u201d Jacky Liang's Cousin Is Lost For Words"
+ },
  "ytv:xjN5uifK2n4": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -35528,6 +35555,11 @@
   "first_seen": "2026-12-08T03:05:20+00:00",
   "source": "yt-transcripts",
   "title": "The Moment a Gang Member Found God \ud83d\ude33"
+ },
+ "ytv:z9-e0-cmenc": {
+  "first_seen": "2026-12-15T22:15:48+00:00",
+  "source": "yt-transcripts",
+  "title": "\"We United the World's Largest Economies\" President Trump on Success of G20 Summit - 12/15/26"
  },
  "ytv:z9Cd0WqlFwQ": {
   "first_seen": "2026-11-25T17:20:53+00:00",
