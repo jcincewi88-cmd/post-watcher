@@ -1275,9 +1275,9 @@
    },
    "mBjpyDnbM_g": {
     "channel": "C-SPAN",
-    "next": "2026-12-16T20:55:33+00:00",
+    "next": "2026-12-17T02:15:40+00:00",
     "title": "Sen. Mitch McConnell (R-KY) Portrait Unveiling",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=mBjpyDnbM_g"
    },
    "nAEU4GuAhbw": {
@@ -14757,6 +14757,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Inside Drakes 20v1 Stream & Barstool Internet Invitational - Nelk Boys Reveal All!"
+ },
+ "ytv:3243XA9cL9U": {
+  "first_seen": "2026-12-16T20:55:40+00:00",
+  "source": "yt-transcripts",
+  "title": "A parade of stupidity"
  },
  "ytv:344IbovyCUA": {
   "first_seen": "2026-12-04T23:25:27+00:00",
