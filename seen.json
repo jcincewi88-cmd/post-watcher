@@ -1177,13 +1177,6 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=FWengR6SzRE"
    },
-   "RLBPzmrXv-A": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-16T13:40:55+00:00",
-    "title": "President Trump Greets President Xi Jinping Before Important Dinner & Meeting - 12/15/26",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=RLBPzmrXv-A"
-   },
    "cqRapqMOXsI": {
     "channel": "Guardian News",
     "next": "2026-12-16T14:25:27+00:00",
@@ -17443,6 +17436,11 @@
   "first_seen": "2026-11-30T20:55:29+00:00",
   "source": "yt-transcripts",
   "title": "Here's what folks are missing over Nvidia controversy: Ex-White House official"
+ },
+ "ytv:BSyhb5mXhAc": {
+  "first_seen": "2026-12-16T13:45:58+00:00",
+  "source": "yt-transcripts",
+  "title": "Steve Witkoff and Jared Kushner discuss the largest prisoner exchange between Russia and Ukraine."
  },
  "ytv:BTGXbSYwnt0": {
   "first_seen": "2026-11-24T01:35:19+00:00",
