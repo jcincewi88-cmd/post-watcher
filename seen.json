@@ -1165,9 +1165,9 @@
   "yt_pending": {
    "BPTM78NSNf0": {
     "channel": "C-SPAN",
-    "next": "2026-12-16T16:15:24+00:00",
+    "next": "2026-12-16T16:35:30+00:00",
     "title": "Sen. Dan Sullivan (R-AK) delivers farewell address",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=BPTM78NSNf0"
    },
    "EENtoGG5ktU": {
@@ -1207,9 +1207,9 @@
    },
    "aCk7uhZsgaY": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-16T16:15:26+00:00",
+    "next": "2026-12-16T16:55:30+00:00",
     "title": "Gov. DeSantis Speaks on Financial Literacy in Students & Plans After Governorship - 12/15/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=aCk7uhZsgaY"
    },
    "cqRapqMOXsI": {
@@ -1242,9 +1242,9 @@
    },
    "mBjpyDnbM_g": {
     "channel": "C-SPAN",
-    "next": "2026-12-16T16:10:35+00:00",
+    "next": "2026-12-16T16:55:30+00:00",
     "title": "Sen. Mitch McConnell (R-KY) Portrait Unveiling",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=mBjpyDnbM_g"
    },
    "r1IG8c1CEzs": {
@@ -33397,6 +33397,11 @@
   "first_seen": "2026-12-02T15:50:28+00:00",
   "source": "yt-transcripts",
   "title": "FULL EVENT: Melania Trump Speaks at & Assists During Marine Toys for Tots Event - 12/02/26"
+ },
+ "ytv:rRx4V-cJGSY": {
+  "first_seen": "2026-12-16T16:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Grammy-winning artist Tom Morello on creating \u201ca world of unity\u201d when he performs each night"
  },
  "ytv:rUFCkVMz_d0": {
   "first_seen": "2026-12-15T23:20:44+00:00",
