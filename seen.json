@@ -1219,6 +1219,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=QbxP0Uber00"
    },
+   "UZw_TZN-SvE": {
+    "channel": "Face the Nation",
+    "next": "2026-12-16T02:20:24+00:00",
+    "title": "Deadline approaches for Congress to pass final legislation before holiday recess",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=UZw_TZN-SvE"
+   },
    "Xd6HYucmWQ0": {
     "channel": "Guardian News",
     "next": "2026-12-16T03:20:49+00:00",
@@ -24572,6 +24579,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "The AI Compute Crisis: Why We Need Thousands of Times More Computing Power | Fractile Founder"
+ },
+ "ytv:UZw_TZN-SvE": {
+  "first_seen": "2026-12-16T02:10:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Deadline approaches for Congress to pass final legislation before holiday recess"
  },
  "ytv:Ua9grg2dbhk": {
   "first_seen": "2026-12-09T22:35:28+00:00",
