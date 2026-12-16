@@ -1184,13 +1184,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=CZmmza-XcNo"
    },
-   "IYJnEVPvAz4": {
-    "channel": "The White House",
-    "next": "2026-12-16T02:30:49+00:00",
-    "title": "President Trump Hosts a Press Conference",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=IYJnEVPvAz4"
-   },
    "Ij76vxaXtYw": {
     "channel": "Washington Post",
     "next": "2026-12-16T07:10:45+00:00",
@@ -1225,6 +1218,13 @@
     "title": "Video shows moments before Jacky Liang was attacked on subway",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=Xd6HYucmWQ0"
+   },
+   "Yb9OYc7eWts": {
+    "channel": "The White House",
+    "next": "2026-12-16T02:45:37+00:00",
+    "title": "President Trump Greets the President of the People's Republic of China",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Yb9OYc7eWts"
    },
    "cJQU4W_vYTk": {
     "channel": "Guardian News",
@@ -25987,6 +25987,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "New Info Surfaces In Jensen Huang Cheating Scandal - The Tim Dillon Show"
+ },
+ "ytv:Yb9OYc7eWts": {
+  "first_seen": "2026-12-16T02:35:37+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Greets the President of the People's Republic of China"
  },
  "ytv:YbgLIGf4lQQ": {
   "first_seen": "2026-12-10T18:15:47+00:00",
