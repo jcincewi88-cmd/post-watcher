@@ -1177,9 +1177,9 @@
    },
    "4wutTZdXTaw": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-16T23:15:26+00:00",
+    "next": "2026-12-17T00:35:48+00:00",
     "title": "LIVE: Lutnick testifies amid NVIDIA scandal following Senate GOP's subpoena threat",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=4wutTZdXTaw"
    },
    "5Cwh80TTpy8": {
@@ -1289,9 +1289,9 @@
    },
    "uo19NmHed0k": {
     "channel": "The White House",
-    "next": "2026-12-16T23:15:21+00:00",
+    "next": "2026-12-17T04:35:48+00:00",
     "title": "Andrea Bocelli Performs Ode to Joy at the 2026 G20 Summit",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=uo19NmHed0k"
    }
   }
@@ -16041,6 +16041,11 @@
   "source": "yt-transcripts",
   "title": "President Trump Gaggles with Press Upon Arrival at Miami, FL, Dec. 13, 2026"
  },
+ "ytv:6YzLXbkwP3o": {
+  "first_seen": "2026-12-16T23:15:48+00:00",
+  "source": "yt-transcripts",
+  "title": "The Internet Is Protected by Lava Lamps?! \ud83e\udd2f"
+ },
  "ytv:6_ZOefbp9F4": {
   "first_seen": "2026-12-03T19:50:25+00:00",
   "source": "yt-transcripts",
@@ -26176,6 +26181,11 @@
   "source": "yt-transcripts",
   "title": "Essentials: The Science of Meditation & Effective Meditation Practices"
  },
+ "ytv:XYDRMyo50eY": {
+  "first_seen": "2026-12-16T23:15:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Elizabeth Warren takes on the tech gods"
+ },
  "ytv:XYO9beX6eq0": {
   "first_seen": "2026-12-13T16:05:21+00:00",
   "source": "yt-transcripts",
@@ -28605,6 +28615,11 @@
   "first_seen": "2026-12-03T16:55:29+00:00",
   "source": "yt-transcripts",
   "title": "NVIDIA CEO Huang & Senator Hagerty Have a Heated Back-and-Forth at Hearing - 12/03/26"
+ },
+ "ytv:d1Uiypa2Zz8": {
+  "first_seen": "2026-12-16T23:15:48+00:00",
+  "source": "yt-transcripts",
+  "title": "I've never shared this before..."
  },
  "ytv:d24KbJ-RIeA": {
   "first_seen": "2026-12-03T21:10:28+00:00",
