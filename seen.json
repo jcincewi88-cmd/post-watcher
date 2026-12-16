@@ -1170,9 +1170,9 @@
   "yt_pending": {
    "4aqtRwxRTCA": {
     "channel": "VirtualBacon",
-    "next": "2026-12-16T21:50:32+00:00",
+    "next": "2026-12-17T03:10:51+00:00",
     "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=4aqtRwxRTCA"
    },
    "7pNTWunY8a0": {
@@ -1251,13 +1251,6 @@
     "title": "British PM Andy Burnham takes questions in parliament - watch live",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=cqRapqMOXsI"
-   },
-   "f4wAIMY8eDw": {
-    "channel": "Matt Walsh",
-    "next": "2026-12-16T21:46:23+00:00",
-    "title": "Nutcase Prosecutors Lynch ICE Agent In Minnesota | Ep. 1891",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=f4wAIMY8eDw"
    },
    "g53pNIVW-I4": {
     "channel": "Yahoo Finance",
@@ -33398,6 +33391,11 @@
   "source": "yt-transcripts",
   "title": "President Trump answers question on Jensen Huang"
  },
+ "ytv:pxU7GmfKlvc": {
+  "first_seen": "2026-12-16T21:50:51+00:00",
+  "source": "yt-transcripts",
+  "title": "How Nvidia\u2019s Chips Transformed A.I. Technology"
+ },
  "ytv:pxbC84DDz8o": {
   "first_seen": "2026-12-05T16:05:24+00:00",
   "source": "yt-transcripts",
@@ -34307,6 +34305,11 @@
   "first_seen": "2026-12-12T15:05:21+00:00",
   "source": "yt-transcripts",
   "title": "Migrant caravans DISPERSE after Trump weilds TARIFF THREAT | Recap"
+ },
+ "ytv:sawhBGIdtfs": {
+  "first_seen": "2026-12-16T21:50:51+00:00",
+  "source": "yt-transcripts",
+  "title": "Another Lone Gunman? Seriously?"
  },
  "ytv:sca6UaNiYgw": {
   "first_seen": "2026-12-15T17:20:45+00:00",
