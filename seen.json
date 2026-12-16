@@ -1165,9 +1165,9 @@
   "yt_pending": {
    "4aqtRwxRTCA": {
     "channel": "VirtualBacon",
-    "next": "2026-12-16T16:45:28+00:00",
+    "next": "2026-12-16T17:05:28+00:00",
     "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=4aqtRwxRTCA"
    },
    "7cLzLqyKAUQ": {
@@ -1207,9 +1207,9 @@
    },
    "K6msIxkwna4": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-16T16:41:07+00:00",
+    "next": "2026-12-16T18:05:28+00:00",
     "title": "LIVE: House hearing on U.S. competition with China",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=K6msIxkwna4"
    },
    "SuY8VJNRNKY": {
@@ -16017,6 +16017,11 @@
   "source": "yt-transcripts",
   "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk"
  },
+ "ytv:6xCqbOqI3c4": {
+  "first_seen": "2026-12-16T16:45:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Kevin McCarthy & Jake Sullivan on Pres. Trump's relationship with Pres. Xi"
+ },
  "ytv:6xkPXzcQEiY": {
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
@@ -20911,6 +20916,11 @@
   "first_seen": "2026-12-04T20:45:31+00:00",
   "source": "yt-transcripts",
   "title": "Trump: \"Without him, I don't believe you have much of a company\""
+ },
+ "ytv:KKXrMMOQ5Lc": {
+  "first_seen": "2026-12-16T16:45:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Tommy Tuberville (R-AL) delivers farewell address"
  },
  "ytv:KLoKOHNrlv4": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -26191,6 +26201,11 @@
   "first_seen": "2026-12-13T17:35:32+00:00",
   "source": "yt-transcripts",
   "title": "Rep. Himes says Democrats will subpoena Marco Rubio if necessary for memo on Jensen Huang"
+ },
+ "ytv:YXERACaF4cg": {
+  "first_seen": "2026-12-16T16:45:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Are investors not pessimistic enough? | FT #shorts"
  },
  "ytv:YYNTzUHobU0": {
   "first_seen": "2026-11-24T01:35:19+00:00",
