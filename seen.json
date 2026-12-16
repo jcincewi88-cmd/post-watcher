@@ -1203,13 +1203,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=K6msIxkwna4"
    },
-   "SuY8VJNRNKY": {
-    "channel": "Fox Business",
-    "next": "2026-12-16T18:10:32+00:00",
-    "title": "WATCH LIVE: Pirro unveils findings of debanking probe involving Trump",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=SuY8VJNRNKY"
-   },
    "TawvK3K5WpA": {
     "channel": "Guardian News",
     "next": "2026-12-16T18:20:41+00:00",
@@ -1247,9 +1240,9 @@
    },
    "mBjpyDnbM_g": {
     "channel": "C-SPAN",
-    "next": "2026-12-16T18:15:33+00:00",
+    "next": "2026-12-16T20:55:33+00:00",
     "title": "Sen. Mitch McConnell (R-KY) Portrait Unveiling",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=mBjpyDnbM_g"
    },
    "nAEU4GuAhbw": {
@@ -14519,6 +14512,11 @@
   "source": "yt-transcripts",
   "title": "President Trump Awards Rudy Giuliani the Medal of Freedom"
  },
+ "ytv:2V2HCpoFcVE": {
+  "first_seen": "2026-12-16T18:15:33+00:00",
+  "source": "yt-transcripts",
+  "title": "\"MOHAMMED, BE SAFE\": Trump Reassures Visibly DISTRAUGHT MBS Amid COUP FEARS"
+ },
  "ytv:2V67_63XVNo": {
   "first_seen": "2026-11-25T21:35:27+00:00",
   "source": "yt-transcripts",
@@ -25599,6 +25597,11 @@
   "source": "yt-transcripts",
   "title": "XRP's 2025 record was only 29% above 2018"
  },
+ "ytv:WcrFRihnBYg": {
+  "first_seen": "2026-12-16T18:15:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Coinbase just changed how Americans trade stocks"
+ },
  "ytv:WeYMg6mp0uA": {
   "first_seen": "2026-11-25T18:45:24+00:00",
   "source": "yt-transcripts",
@@ -35228,6 +35231,11 @@
   "first_seen": "2026-12-03T19:15:31+00:00",
   "source": "yt-transcripts",
   "title": "White House Asked GOP to BLOCK Epstein Bill, Not ONE Senator Would"
+ },
+ "ytv:wQuEILnq5iQ": {
+  "first_seen": "2026-12-16T18:15:33+00:00",
+  "source": "yt-transcripts",
+  "title": "#AI is changing #computerscience. What's left for the next generation of developers? #tech #stanford"
  },
  "ytv:wRm66UfjkIg": {
   "first_seen": "2026-12-03T17:10:33+00:00",
