@@ -1212,9 +1212,9 @@
    },
    "K6msIxkwna4": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-16T20:45:28+00:00",
+    "next": "2026-12-17T02:05:40+00:00",
     "title": "LIVE: House hearing on U.S. competition with China",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=K6msIxkwna4"
    },
    "SL3PH6LTvdg": {
@@ -27213,6 +27213,11 @@
   "source": "yt-transcripts",
   "title": "'UNBELIEVABLE MOMENTUM': Inside the strategy FUELING Nike's comeback"
  },
+ "ytv:_K65EXaz0GE": {
+  "first_seen": "2026-12-16T20:45:40+00:00",
+  "source": "yt-transcripts",
+  "title": "AI Could Make Us Forget How to Read, Write, and Think #shorts"
+ },
  "ytv:_KbbfoFtWZU": {
   "first_seen": "2026-12-09T13:40:36+00:00",
   "source": "yt-transcripts",
@@ -31227,6 +31232,11 @@
   "first_seen": "2026-11-26T21:50:31+00:00",
   "source": "yt-transcripts",
   "title": "Why is the return of Nvidia\u2019s Jensen Huang uniting Taiwan and China? | FT #shorts"
+ },
+ "ytv:kTIGLb0OBto": {
+  "first_seen": "2026-12-16T20:45:40+00:00",
+  "source": "yt-transcripts",
+  "title": "'WIN WIN': How Indiana CUT UTILITY COSTS with data centers"
  },
  "ytv:kUZ3TOlfCpA": {
   "first_seen": "2026-11-25T17:30:35+00:00",
