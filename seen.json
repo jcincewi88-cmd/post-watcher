@@ -1217,6 +1217,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=TawvK3K5WpA"
    },
+   "V6UgxlpHQh4": {
+    "channel": "Fox Business",
+    "next": "2026-12-16T18:55:57+00:00",
+    "title": "WATCH LIVE: NYPD, FBI make major NYC subway safety announcement",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=V6UgxlpHQh4"
+   },
    "clCGRIznpQs": {
     "channel": "The New York Times",
     "next": "2026-12-16T19:30:24+00:00",
@@ -25144,6 +25151,11 @@
   "source": "yt-transcripts",
   "title": "NYPD deploys 100 troops to patrol subway after deadly beating, Natl guard deployed"
  },
+ "ytv:V6UgxlpHQh4": {
+  "first_seen": "2026-12-16T18:45:57+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: NYPD, FBI make major NYC subway safety announcement"
+ },
  "ytv:V7JxpNKFaKw": {
   "first_seen": "2026-11-30T18:10:33+00:00",
   "source": "yt-transcripts",
@@ -35088,6 +35100,11 @@
   "first_seen": "2026-11-27T19:05:31+00:00",
   "source": "yt-transcripts",
   "title": "The Evidence for Sodom and Gomorrah \ud83d\ude33"
+ },
+ "ytv:vmq-blZOJXo": {
+  "first_seen": "2026-12-16T18:45:57+00:00",
+  "source": "yt-transcripts",
+  "title": "Fire breaks out at petrochemical facility near Houston"
  },
  "ytv:vnsG_XMUwVE": {
   "first_seen": "2026-11-30T20:00:50+00:00",
