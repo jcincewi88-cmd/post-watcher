@@ -1200,17 +1200,10 @@
    },
    "SuY8VJNRNKY": {
     "channel": "Fox Business",
-    "next": "2026-12-16T16:05:26+00:00",
+    "next": "2026-12-16T16:50:26+00:00",
     "title": "WATCH LIVE: Pirro unveils findings of debanking probe involving Trump",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=SuY8VJNRNKY"
-   },
-   "VILi8VOmXbw": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-16T16:05:26+00:00",
-    "title": "\"We Have Seen Increased Performance in Our Schools\" Gov. DeSantis on Education - 12/15/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=VILi8VOmXbw"
    },
    "aCk7uhZsgaY": {
     "channel": "Right Side Broadcasting Network",
@@ -1225,6 +1218,13 @@
     "title": "British PM Andy Burnham takes questions in parliament - watch live",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=cqRapqMOXsI"
+   },
+   "dhzCBgy-lpM": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-16T16:20:26+00:00",
+    "title": "FULL EVENT: Governor DeSantis Holds Florida Education Event in Clearwater - 12/15/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=dhzCBgy-lpM"
    },
    "g53pNIVW-I4": {
     "channel": "Yahoo Finance",
@@ -1256,9 +1256,9 @@
    },
    "tYrSs4WtoFw": {
     "channel": "Fox Business",
-    "next": "2026-12-16T16:05:29+00:00",
+    "next": "2026-12-16T17:30:26+00:00",
     "title": "WATCH LIVE: House hearing on US competition with China",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=tYrSs4WtoFw"
    }
   }
@@ -28322,6 +28322,11 @@
   "first_seen": "2026-11-24T23:20:27+00:00",
   "source": "yt-transcripts",
   "title": "LEAKED: Bibi Wants Tucker Gone"
+ },
+ "ytv:dhzCBgy-lpM": {
+  "first_seen": "2026-12-16T16:10:26+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: Governor DeSantis Holds Florida Education Event in Clearwater - 12/15/26"
  },
  "ytv:dj50NDyXhRw": {
   "first_seen": "2026-12-14T21:35:30+00:00",
