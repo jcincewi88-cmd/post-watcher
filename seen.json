@@ -1317,6 +1317,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=szI46Xg2LCM"
    },
+   "vYIpwhHv1Y4": {
+    "channel": "C-SPAN",
+    "next": "2026-12-16T01:20:29+00:00",
+    "title": "Washington Today (12-15-26): POTUS wraps G20 on AI, energy | Border Patrol agent charged with murder",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=vYIpwhHv1Y4"
+   },
    "zGc2OeqQ3JA": {
     "channel": "C-SPAN",
     "next": "2026-12-16T03:35:48+00:00",
@@ -34395,6 +34402,11 @@
   "first_seen": "2026-12-15T23:20:44+00:00",
   "source": "yt-transcripts",
   "title": "The Kidnapper's Bunker Had Only One Way In \ud83d\ude33"
+ },
+ "ytv:vYIpwhHv1Y4": {
+  "first_seen": "2026-12-16T01:10:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Washington Today (12-15-26): POTUS wraps G20 on AI, energy | Border Patrol agent charged with murder"
  },
  "ytv:vYwb-ONFuBY": {
   "first_seen": "2026-12-09T16:05:23+00:00",
