@@ -1177,6 +1177,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=FWengR6SzRE"
    },
+   "IiqHYyw6K9U": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-16T14:50:25+00:00",
+    "title": "LIVE: President Trump Rejects Global AI Regulation, Nvidia Slumps & Markets Slide - 12/16/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=IiqHYyw6K9U"
+   },
    "cqRapqMOXsI": {
     "channel": "Guardian News",
     "next": "2026-12-16T17:05:42+00:00",
@@ -20191,6 +20198,11 @@
   "first_seen": "2026-11-25T15:05:33+00:00",
   "source": "yt-transcripts",
   "title": "WATCH LIVE: U.S. Army detonates unstable explosives at Iowa Army Ammunition Plant"
+ },
+ "ytv:IiqHYyw6K9U": {
+  "first_seen": "2026-12-16T14:40:25+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: President Trump Rejects Global AI Regulation, Nvidia Slumps & Markets Slide - 12/16/26"
  },
  "ytv:Ij76vxaXtYw": {
   "first_seen": "2026-12-15T20:35:22+00:00",
