@@ -1191,9 +1191,9 @@
    },
    "FGv3q8Vnrns": {
     "channel": "Timcast IRL",
-    "next": "2026-12-16T20:35:46+00:00",
+    "next": "2026-12-16T22:00:24+00:00",
     "title": "TONIGHT: John Koufos | Timcast IRL",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=FGv3q8Vnrns"
    },
    "FWengR6SzRE": {
@@ -13283,6 +13283,11 @@
   "source": "yt-transcripts",
   "title": "they will do their best"
  },
+ "ytv:-Bbo1ZVqMvM": {
+  "first_seen": "2026-12-16T20:40:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Is 43K the Bitcoin Bottom?"
+ },
  "ytv:-CImqOxhfOI": {
   "first_seen": "2026-12-15T22:00:49+00:00",
   "source": "yt-transcripts",
@@ -16842,6 +16847,11 @@
   "first_seen": "2026-11-26T23:10:24+00:00",
   "source": "yt-transcripts",
   "title": "Why this influencer REJECTED a massive brand deal over ONE strict rule #shorts"
+ },
+ "ytv:8ugPTpzTBls": {
+  "first_seen": "2026-12-16T20:40:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Is Crypto Sentiment Worse Than After FTX?"
  },
  "ytv:8v6mu5OH5ag": {
   "first_seen": "2026-12-16T10:05:20+00:00",
@@ -36227,6 +36237,11 @@
   "first_seen": "2026-11-26T21:15:43+00:00",
   "source": "yt-transcripts",
   "title": "The Exact Moment God Spoke to Shawn Ryan \ud83d\ude33"
+ },
+ "ytv:yMuOjzCXpaQ": {
+  "first_seen": "2026-12-16T20:40:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Why I Never Set a Hard Stop Loss on Bitcoin"
  },
  "ytv:yNSPqdtMqQQ": {
   "first_seen": "2026-11-23T22:30:30+00:00",
