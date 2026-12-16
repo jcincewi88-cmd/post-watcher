@@ -1198,9 +1198,9 @@
    },
    "FGv3q8Vnrns": {
     "channel": "Timcast IRL",
-    "next": "2026-12-16T22:00:24+00:00",
+    "next": "2026-12-17T00:41:17+00:00",
     "title": "TONIGHT: John Koufos | Timcast IRL",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=FGv3q8Vnrns"
    },
    "FWengR6SzRE": {
@@ -21212,6 +21212,11 @@
   "first_seen": "2026-12-09T18:10:25+00:00",
   "source": "yt-transcripts",
   "title": "Sens. Bernie Sanders (I-VT) & Ron Wyden (D-OR) Announce Democratic Agenda on Affordable Health Care"
+ },
+ "ytv:KcECZ6_PPmw": {
+  "first_seen": "2026-12-16T22:01:17+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Elizabeth Warren thinks the Jensen Huang hearing was a wake-up call"
  },
  "ytv:KePWZoOkg6A": {
   "first_seen": "2026-12-08T18:55:31+00:00",
