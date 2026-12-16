@@ -1231,6 +1231,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=K6msIxkwna4"
    },
+   "Ox_QDuJszrE": {
+    "channel": "C-SPAN",
+    "next": "2026-12-16T21:15:26+00:00",
+    "title": "Sen. Mitch McConnell's portrait is unveiled",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Ox_QDuJszrE"
+   },
    "SL3PH6LTvdg": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-16T21:30:50+00:00",
@@ -22862,6 +22869,11 @@
   "source": "yt-transcripts",
   "title": "America\u2019s about to build fast. Will it help you or hurt you?"
  },
+ "ytv:Ox_QDuJszrE": {
+  "first_seen": "2026-12-16T21:05:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Mitch McConnell's portrait is unveiled"
+ },
  "ytv:OxmJ4jreNWM": {
   "first_seen": "2026-12-03T16:05:22+00:00",
   "source": "yt-transcripts",
@@ -25386,6 +25398,11 @@
   "first_seen": "2026-12-10T11:10:26+00:00",
   "source": "yt-transcripts",
   "title": "'HORRIFIC': Mamdani fails to mention subway killing at rally"
+ },
+ "ytv:VV8u21U3PWc": {
+  "first_seen": "2026-12-16T21:05:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Kourtney Kardashian Barker's Lemme signs $1 billion acquisition deal."
  },
  "ytv:VViENaakj-4": {
   "first_seen": "2026-12-02T18:35:29+00:00",
@@ -27981,6 +27998,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "What Happens to Your E-Meter When You Leave Scientology."
+ },
+ "ytv:baNsRh5Mld4": {
+  "first_seen": "2026-12-16T21:05:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Retiring Sen. Mitch McConnell speaks at official portrait unveiling"
  },
  "ytv:bapo2CrcRT0": {
   "first_seen": "2026-12-12T05:20:24+00:00",
