@@ -1170,9 +1170,9 @@
   "yt_pending": {
    "4aqtRwxRTCA": {
     "channel": "VirtualBacon",
-    "next": "2026-12-16T17:45:30+00:00",
+    "next": "2026-12-16T19:06:07+00:00",
     "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=4aqtRwxRTCA"
    },
    "EENtoGG5ktU": {
@@ -1261,9 +1261,9 @@
    },
    "o5dYQV_O6pE": {
     "channel": "Fox Business",
-    "next": "2026-12-16T17:45:45+00:00",
+    "next": "2026-12-16T18:26:07+00:00",
     "title": "WATCH LIVE: NYPD Detectives\u2019 Union holds press conference after killing of Jacky Liang",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=o5dYQV_O6pE"
    },
    "r1IG8c1CEzs": {
@@ -29592,6 +29592,11 @@
   "source": "yt-transcripts",
   "title": "A Father's Love That Needed NO Words"
  },
+ "ytv:gioJQ6Mapx0": {
+  "first_seen": "2026-12-16T17:46:07+00:00",
+  "source": "yt-transcripts",
+  "title": "Tucker to Trump \u201cDumbo!\u201d"
+ },
  "ytv:gj4uvNkffY8": {
   "first_seen": "2026-12-15T23:05:22+00:00",
   "source": "yt-transcripts",
@@ -29931,6 +29936,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "the truth about \"dynamic\" pricing"
+ },
+ "ytv:hgmI26irPJQ": {
+  "first_seen": "2026-12-16T17:46:07+00:00",
+  "source": "yt-transcripts",
+  "title": "'MAGIC WORDS': What China REALLY wants to hear from Trump"
  },
  "ytv:hhgzoppLOZ0": {
   "first_seen": "2026-12-02T17:10:38+00:00",
