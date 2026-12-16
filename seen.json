@@ -1175,13 +1175,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=4aqtRwxRTCA"
    },
-   "Bwd3owCUnjI": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-16T19:40:40+00:00",
-    "title": "Carla Sands Explores the Future of Superintelligence & American Manufacturing - 12/16/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=Bwd3owCUnjI"
-   },
    "EENtoGG5ktU": {
     "channel": "Yahoo Finance",
     "next": "2026-12-16T23:00:41+00:00",
@@ -1219,9 +1212,9 @@
    },
    "TawvK3K5WpA": {
     "channel": "Guardian News",
-    "next": "2026-12-16T19:45:21+00:00",
+    "next": "2026-12-16T22:25:32+00:00",
     "title": "Mexico\u2019s Claudia Sheinbaum responds to Trump calling her a 'great ballet dancer'",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=TawvK3K5WpA"
    },
    "V6UgxlpHQh4": {
@@ -1247,9 +1240,9 @@
    },
    "f4wAIMY8eDw": {
     "channel": "Matt Walsh",
-    "next": "2026-12-16T19:41:00+00:00",
+    "next": "2026-12-16T20:25:32+00:00",
     "title": "Nutcase Prosecutors Lynch ICE Agent In Minnesota | Ep. 1891",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=f4wAIMY8eDw"
    },
    "g53pNIVW-I4": {
@@ -32060,6 +32053,11 @@
   "source": "yt-transcripts",
   "title": "Michael Knowles Laughs At People Cognitive Impairment"
  },
+ "ytv:muzAy-I9g_8": {
+  "first_seen": "2026-12-16T19:45:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Sullivan: U.S. should not sell chips to China"
+ },
  "ytv:mvRCh1d-57k": {
   "first_seen": "2026-11-24T20:05:39+00:00",
   "source": "yt-transcripts",
@@ -32774,6 +32772,11 @@
   "first_seen": "2026-12-14T19:10:44+00:00",
   "source": "yt-transcripts",
   "title": "Born Into Yemen\u2019s War"
+ },
+ "ytv:oqKlMSxGU0Y": {
+  "first_seen": "2026-12-16T19:45:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Japan\u2019s Population Crisis: Even Standing Up Is Becoming High-Tech | WSJ"
  },
  "ytv:oqdknMrYoc0": {
   "first_seen": "2026-12-01T20:05:32+00:00",
