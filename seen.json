@@ -1168,13 +1168,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "-DKCjfJRA30": {
-    "channel": "C-SPAN",
-    "next": "2026-12-16T21:11:09+00:00",
-    "title": "Former Speaker Ryan honors retiring Sen. Mitch McConnell (R-KY) at portrait unveiling",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=-DKCjfJRA30"
-   },
    "4aqtRwxRTCA": {
     "channel": "VirtualBacon",
     "next": "2026-12-16T21:50:32+00:00",
@@ -1184,17 +1177,10 @@
    },
    "7pNTWunY8a0": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-16T21:15:21+00:00",
+    "next": "2026-12-16T22:35:48+00:00",
     "title": "LIVE: Day Three of TPUSA\u2019s AmericaFest Conference Ft. VP JD Vance & Tom Homan - 12/19/26",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=7pNTWunY8a0"
-   },
-   "CcXABa1iybA": {
-    "channel": "C-SPAN",
-    "next": "2026-12-16T21:11:09+00:00",
-    "title": "Sen. Schumer pokes fun at retiring Sen. Mitch McConnell (R-KY)",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=CcXABa1iybA"
    },
    "EENtoGG5ktU": {
     "channel": "Yahoo Finance",
@@ -1233,9 +1219,9 @@
    },
    "Ox_QDuJszrE": {
     "channel": "C-SPAN",
-    "next": "2026-12-16T21:15:26+00:00",
+    "next": "2026-12-16T21:35:48+00:00",
     "title": "Sen. Mitch McConnell's portrait is unveiled",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Ox_QDuJszrE"
    },
    "SL3PH6LTvdg": {
@@ -22884,6 +22870,11 @@
   "source": "yt-transcripts",
   "title": "live from newark airport"
  },
+ "ytv:Oy19ITSi2ro": {
+  "first_seen": "2026-12-16T21:15:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Massive rockslide hits vehicles on Virginia interstate"
+ },
  "ytv:OyXIjPjipKs": {
   "first_seen": "2026-12-15T19:35:29+00:00",
   "source": "yt-transcripts",
@@ -33369,6 +33360,11 @@
   "source": "yt-transcripts",
   "title": "Chris Christie says anyone 'Trump adjacent' can't win in 2028"
  },
+ "ytv:ptmhGQI6sOQ": {
+  "first_seen": "2026-12-16T21:15:48+00:00",
+  "source": "yt-transcripts",
+  "title": "CS Lewis and Tolkien would both hate this \ud83d\ude2d"
+ },
  "ytv:pv1TUJSEM2k": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -36419,6 +36415,11 @@
   "source": "yt-transcripts",
   "title": "\u2018LONG-TERM HOLDINGS\u2019: Strategist revisits Buffett\u2019s investing playbook"
  },
+ "ytv:y_bbX9zQR64": {
+  "first_seen": "2026-12-16T21:15:48+00:00",
+  "source": "yt-transcripts",
+  "title": "FBI Hostage Rescue Operator Gets a Brand New SIG MCX \ud83d\ude33"
+ },
  "ytv:yawHhhUA0Hk": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -36868,6 +36869,11 @@
   "first_seen": "2026-11-29T22:05:20+00:00",
   "source": "yt-transcripts",
   "title": "President Trump takes questions from reporters"
+ },
+ "ytv:zg9Q9Pk3oyE": {
+  "first_seen": "2026-12-16T21:15:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Up to half of AI companies could fail, ex-Cisco CEO says"
  },
  "ytv:zj-w3f0FHp0": {
   "first_seen": "2026-12-13T10:10:28+00:00",
