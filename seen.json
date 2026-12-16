@@ -1214,9 +1214,9 @@
    },
    "tYrSs4WtoFw": {
     "channel": "Fox Business",
-    "next": "2026-12-16T15:00:25+00:00",
+    "next": "2026-12-16T15:20:37+00:00",
     "title": "WATCH LIVE: House hearing on US competition with China",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=tYrSs4WtoFw"
    }
   }
@@ -12351,6 +12351,11 @@
   "source": "sec-press",
   "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA"
  },
+ "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested": {
+  "first_seen": "2026-12-16T15:00:37+00:00",
+  "source": "sec-press",
+  "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election"
+ },
  "https://www.sec.gov/newsroom/press-releases/2026-93-sec-publishes-updated-market-statistics-highlighting-increase-ipos-proceeds-raised": {
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "sec-press",
@@ -16395,6 +16400,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Mike Rowe on What\u2019s Actually Wrong With America"
+ },
+ "ytv:8L86BugNX7Q": {
+  "first_seen": "2026-12-16T15:00:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Triple H Details the Importance of Building the WWE Performance Center in Orlando - 12/15/26"
  },
  "ytv:8NOv9ndauSU": {
   "first_seen": "2026-12-01T13:45:24+00:00",
@@ -29450,6 +29460,11 @@
   "first_seen": "2026-11-26T17:20:24+00:00",
   "source": "yt-transcripts",
   "title": "The True Meaning of Thanksgiving (It\u2019s Not What You Think)"
+ },
+ "ytv:hAFp6tGbgDs": {
+  "first_seen": "2026-12-16T15:00:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Nvidia losing Jensen Huang could sink the U.S. economy"
  },
  "ytv:hAST0eRBmSQ": {
   "first_seen": "2026-12-04T17:15:30+00:00",
