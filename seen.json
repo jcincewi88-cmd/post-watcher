@@ -1219,13 +1219,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=N0aGMSgY420"
    },
-   "NDt5OQKJVx8": {
-    "channel": "Guardian News",
-    "next": "2026-12-16T01:20:52+00:00",
-    "title": "Donald Trump participates in multilateral signing ceremony during G20 leaders' summit \u2013 watch live",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=NDt5OQKJVx8"
-   },
    "QbxP0Uber00": {
     "channel": "Timcast IRL",
     "next": "2026-12-16T06:35:30+00:00",
@@ -1295,13 +1288,6 @@
     "title": "Three people injured when planes collide at JFK airport",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=mqZKNMsKPd8"
-   },
-   "nA3thC-pFJ4": {
-    "channel": "Fox Business",
-    "next": "2026-12-16T01:20:52+00:00",
-    "title": "WATCH LIVE: NY Gov. Hochul announces new subway safety measures after Jacky Liang's death",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=nA3thC-pFJ4"
    },
    "pZYBQPsK5D4": {
     "channel": "Right Side Broadcasting Network",
@@ -14352,6 +14338,11 @@
   "first_seen": "2026-12-14T15:40:30+00:00",
   "source": "yt-transcripts",
   "title": "\"We Are Very Blessed in America\" Pastor Paula White on America's Religious Freedom - 12/14/26"
+ },
+ "ytv:26Bm_erYoVY": {
+  "first_seen": "2026-12-16T01:25:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump snaps at reporter: \u2018Not a corrupt person\u2019"
  },
  "ytv:26L-dQjVab4": {
   "first_seen": "2026-11-25T01:50:23+00:00",
