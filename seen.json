@@ -1207,9 +1207,9 @@
    },
    "aCk7uhZsgaY": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-16T15:55:26+00:00",
+    "next": "2026-12-16T16:15:26+00:00",
     "title": "Gov. DeSantis Speaks on Financial Literacy in Students & Plans After Governorship - 12/15/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=aCk7uhZsgaY"
    },
    "cqRapqMOXsI": {
@@ -10340,6 +10340,11 @@
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "anthropic-news",
   "title": "Model context protocol"
+ },
+ "https://www.anthropic.com/news/model-hardware-standard-arm": {
+  "first_seen": "2026-12-16T15:55:26+00:00",
+  "source": "anthropic-news",
+  "title": "We\u2019re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
  },
  "https://www.anthropic.com/news/model-hardware-standard-research-preview": {
   "first_seen": "2026-11-21T00:05:17+00:00",
