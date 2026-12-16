@@ -1256,9 +1256,9 @@
    },
    "Yi53sW22-Uk": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-16T00:00:49+00:00",
+    "next": "2026-12-16T00:21:11+00:00",
     "title": "WATCH: Trump takes questions as G20 summit ends in Florida",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Yi53sW22-Uk"
    },
    "cJQU4W_vYTk": {
@@ -16778,6 +16778,11 @@
   "first_seen": "2026-12-03T18:35:21+00:00",
   "source": "yt-transcripts",
   "title": "Saagar MOCKS Boomers Who CUT Property Tax, SUFFER Services CUT"
+ },
+ "ytv:927QagEtY2I": {
+  "first_seen": "2026-12-16T00:01:11+00:00",
+  "source": "yt-transcripts",
+  "title": "Bill Maher and Kid Rock Can\u2019t Agree on Donald Trump"
  },
  "ytv:93EWjJL_Lxg": {
   "first_seen": "2026-12-08T23:40:30+00:00",
