@@ -1168,6 +1168,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "-DKCjfJRA30": {
+    "channel": "C-SPAN",
+    "next": "2026-12-16T21:11:09+00:00",
+    "title": "Former Speaker Ryan honors retiring Sen. Mitch McConnell (R-KY) at portrait unveiling",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=-DKCjfJRA30"
+   },
    "4aqtRwxRTCA": {
     "channel": "VirtualBacon",
     "next": "2026-12-16T21:50:32+00:00",
@@ -1181,6 +1188,13 @@
     "title": "LIVE: Day Three of TPUSA\u2019s AmericaFest Conference Ft. VP JD Vance & Tom Homan - 12/19/26",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=7pNTWunY8a0"
+   },
+   "CcXABa1iybA": {
+    "channel": "C-SPAN",
+    "next": "2026-12-16T21:11:09+00:00",
+    "title": "Sen. Schumer pokes fun at retiring Sen. Mitch McConnell (R-KY)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=CcXABa1iybA"
    },
    "EENtoGG5ktU": {
     "channel": "Yahoo Finance",
@@ -12578,6 +12592,11 @@
   "source": "sec-speech",
   "title": "Statement on Proposing Release for Executive Compensation Disclosure Reform"
  },
+ "https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626": {
+  "first_seen": "2026-12-16T21:01:09+00:00",
+  "source": "sec-speech",
+  "title": "Statement on Onchain Lending Pools"
+ },
  "https://www.sec.gov/newsroom/speeches-statements/daly-remarks-stanford-roundtable-101626": {
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "sec-speech",
@@ -13297,6 +13316,11 @@
   "first_seen": "2026-11-26T19:05:27+00:00",
   "source": "yt-transcripts",
   "title": "What sent #Nvidia's stock soaring $950 billion in a single day? #JensenHuang #AI #firsttrade"
+ },
+ "ytv:-DKCjfJRA30": {
+  "first_seen": "2026-12-16T21:01:09+00:00",
+  "source": "yt-transcripts",
+  "title": "Former Speaker Ryan honors retiring Sen. Mitch McConnell (R-KY) at portrait unveiling"
  },
  "ytv:-EvR0V2Eyos": {
   "first_seen": "2026-12-07T13:35:21+00:00",
@@ -15342,6 +15366,11 @@
   "first_seen": "2026-12-05T04:50:36+00:00",
   "source": "yt-transcripts",
   "title": "BREAKING: Mike Waltz named new White House press secretary"
+ },
+ "ytv:4ct7Z7-68Xg": {
+  "first_seen": "2026-12-16T21:01:09+00:00",
+  "source": "yt-transcripts",
+  "title": "How to use reputation to drive tangible business value"
  },
  "ytv:4dN302jGCoM": {
   "first_seen": "2026-12-04T22:05:32+00:00",
@@ -18127,6 +18156,11 @@
   "first_seen": "2026-11-29T15:20:35+00:00",
   "source": "yt-transcripts",
   "title": "Gen Keane: Trump is going to FINISH this ONCE AND FOR ALL | Foreign Policy Highlights"
+ },
+ "ytv:CcXABa1iybA": {
+  "first_seen": "2026-12-16T21:01:09+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Schumer pokes fun at retiring Sen. Mitch McConnell (R-KY)"
  },
  "ytv:CcvNbvYAPZc": {
   "first_seen": "2026-12-03T16:05:22+00:00",
@@ -31137,6 +31171,11 @@
   "first_seen": "2026-11-30T20:20:33+00:00",
   "source": "yt-transcripts",
   "title": "Former Salesforce CFO says Salesforce's early Anthropic bet paid off beautifully | Sozzi Unleashed"
+ },
+ "ytv:kEvxHyQmi-Q": {
+  "first_seen": "2026-12-16T21:01:09+00:00",
+  "source": "yt-transcripts",
+  "title": "Former President George W. Bush honors retiring Sen. Mitch McConnell (R-KY) at portrait unveiling"
  },
  "ytv:kFyy79-bs2Q": {
   "first_seen": "2026-11-30T06:20:29+00:00",
