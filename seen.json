@@ -1179,9 +1179,9 @@
    },
    "IiqHYyw6K9U": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-16T14:50:25+00:00",
+    "next": "2026-12-16T15:10:25+00:00",
     "title": "LIVE: President Trump Rejects Global AI Regulation, Nvidia Slumps & Markets Slide - 12/16/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=IiqHYyw6K9U"
    },
    "cqRapqMOXsI": {
@@ -1211,6 +1211,13 @@
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=r1IG8c1CEzs"
+   },
+   "tYrSs4WtoFw": {
+    "channel": "Fox Business",
+    "next": "2026-12-16T15:00:25+00:00",
+    "title": "WATCH LIVE: House hearing on US competition with China",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=tYrSs4WtoFw"
    }
   }
  },
@@ -33893,6 +33900,11 @@
   "first_seen": "2026-12-10T18:05:28+00:00",
   "source": "yt-transcripts",
   "title": "Jamal Khashoggi shows how repressive states \u2018get away\u2019 with murder"
+ },
+ "ytv:tYrSs4WtoFw": {
+  "first_seen": "2026-12-16T14:50:25+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: House hearing on US competition with China"
  },
  "ytv:tZ1p9CR_-HI": {
   "first_seen": "2026-12-02T12:10:24+00:00",
