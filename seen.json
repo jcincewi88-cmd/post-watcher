@@ -1198,6 +1198,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=QbxP0Uber00"
    },
+   "RLBPzmrXv-A": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-16T03:15:21+00:00",
+    "title": "President Trump Greets President Xi Jinping Before Important Dinner & Meeting - 12/15/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=RLBPzmrXv-A"
+   },
    "Xd6HYucmWQ0": {
     "channel": "Guardian News",
     "next": "2026-12-16T03:20:49+00:00",
@@ -1246,13 +1253,6 @@
     "title": "Absolute trash",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=lPG5wdBupJg"
-   },
-   "lTRb3ZvxS00": {
-    "channel": "C-SPAN",
-    "next": "2026-12-16T03:00:54+00:00",
-    "title": "Sherrod Brown sworn back into Senate",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=lTRb3ZvxS00"
    },
    "mqZKNMsKPd8": {
     "channel": "Guardian News",
@@ -23352,6 +23352,11 @@
   "source": "yt-transcripts",
   "title": "President Trump Says \"Not my name, it's the administration\" being added to Kennedy Center"
  },
+ "ytv:RLBPzmrXv-A": {
+  "first_seen": "2026-12-16T03:05:21+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Greets President Xi Jinping Before Important Dinner & Meeting - 12/15/26"
+ },
  "ytv:RLLoYUAkpN4": {
   "first_seen": "2026-12-11T04:20:44+00:00",
   "source": "yt-transcripts",
@@ -30716,6 +30721,11 @@
   "first_seen": "2026-12-06T23:15:22+00:00",
   "source": "yt-transcripts",
   "title": "Former MLB player Keith Hernandez reacts to lockout after failed labor deal"
+ },
+ "ytv:kpsHhUoL2Vw": {
+  "first_seen": "2026-12-16T03:05:21+00:00",
+  "source": "yt-transcripts",
+  "title": "NEW: House passes revised Protect College Sports Act"
  },
  "ytv:krHKlV-O7Ds": {
   "first_seen": "2026-12-04T19:20:29+00:00",
