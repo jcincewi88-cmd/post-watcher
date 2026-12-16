@@ -1182,6 +1182,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=EENtoGG5ktU"
    },
+   "FGv3q8Vnrns": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-16T19:35:24+00:00",
+    "title": "TONIGHT: John Koufos | Timcast IRL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=FGv3q8Vnrns"
+   },
    "FWengR6SzRE": {
     "channel": "Yahoo Finance",
     "next": "2026-12-17T00:25:37+00:00",
@@ -18991,6 +18998,11 @@
   "source": "yt-transcripts",
   "title": "Taiwan: The Most Epic Night Market Experience w/ Jensen Huang | Lex Fridman"
  },
+ "ytv:FGv3q8Vnrns": {
+  "first_seen": "2026-12-16T19:25:24+00:00",
+  "source": "yt-transcripts",
+  "title": "TONIGHT: John Koufos | Timcast IRL"
+ },
  "ytv:FHE3DAJXsMM": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -21390,6 +21402,11 @@
   "first_seen": "2026-12-11T19:45:30+00:00",
   "source": "yt-transcripts",
   "title": "Is your portfolio ready for 2027?"
+ },
+ "ytv:LHQeQJDhZF4": {
+  "first_seen": "2026-12-16T19:25:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Crypto Great Depression?\ud83d\udcc9Macro Warning Signs"
  },
  "ytv:LH_3AAxLXtk": {
   "first_seen": "2026-12-01T20:05:32+00:00",
