@@ -1219,13 +1219,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=QbxP0Uber00"
    },
-   "UZw_TZN-SvE": {
-    "channel": "Face the Nation",
-    "next": "2026-12-16T02:20:24+00:00",
-    "title": "Deadline approaches for Congress to pass final legislation before holiday recess",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=UZw_TZN-SvE"
-   },
    "Xd6HYucmWQ0": {
     "channel": "Guardian News",
     "next": "2026-12-16T03:20:49+00:00",
@@ -20904,6 +20897,11 @@
   "first_seen": "2026-12-02T20:40:25+00:00",
   "source": "yt-transcripts",
   "title": "The Case for Capitalism Needs a Better Messenger #shorts"
+ },
+ "ytv:KjRrVaz4chw": {
+  "first_seen": "2026-12-16T02:20:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Alex Pretti murder case could move to federal court after border patrol agent charged"
  },
  "ytv:KjZXkSqLkdQ": {
   "first_seen": "2026-12-01T00:45:31+00:00",
