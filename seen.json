@@ -1184,9 +1184,9 @@
    },
    "FGv3q8Vnrns": {
     "channel": "Timcast IRL",
-    "next": "2026-12-16T19:55:26+00:00",
+    "next": "2026-12-16T20:35:46+00:00",
     "title": "TONIGHT: John Koufos | Timcast IRL",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=FGv3q8Vnrns"
    },
    "FWengR6SzRE": {
@@ -1198,9 +1198,9 @@
    },
    "IiqHYyw6K9U": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-16T19:55:32+00:00",
+    "next": "2026-12-17T01:15:46+00:00",
     "title": "LIVE: President Trump Rejects Global AI Regulation, Nvidia Slumps & Markets Slide - 12/16/26",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=IiqHYyw6K9U"
    },
    "K6msIxkwna4": {
@@ -1223,6 +1223,13 @@
     "title": "WATCH LIVE: NYPD, FBI make major NYC subway safety announcement",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=V6UgxlpHQh4"
+   },
+   "_anp3mjnauc": {
+    "channel": "C-SPAN",
+    "next": "2026-12-16T20:05:46+00:00",
+    "title": "U.N. chief calls for Security Council reform",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=_anp3mjnauc"
    },
    "clCGRIznpQs": {
     "channel": "The New York Times",
@@ -27246,6 +27253,11 @@
   "source": "yt-transcripts",
   "title": "AOC Wants a Senate Seat, Trump Wants a Nobel & Paul Anka Wants His Song Title Back | The Daily Show"
  },
+ "ytv:_anp3mjnauc": {
+  "first_seen": "2026-12-16T19:55:46+00:00",
+  "source": "yt-transcripts",
+  "title": "U.N. chief calls for Security Council reform"
+ },
  "ytv:_cXNuXUvC5c": {
   "first_seen": "2026-11-24T22:50:25+00:00",
   "source": "yt-transcripts",
@@ -30005,6 +30017,11 @@
   "first_seen": "2026-12-14T22:05:35+00:00",
   "source": "yt-transcripts",
   "title": "American sushi restaurant unagi has a huge environmental impact"
+ },
+ "ytv:hOpDgme4cM4": {
+  "first_seen": "2026-12-16T19:55:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Big Oil Attacks 24/7 Crypto\ud83d\udea8Ripple INTERVIEW\ud83d\udd25Stuart Alderoty"
  },
  "ytv:hPFt4Ur-H_A": {
   "first_seen": "2026-12-07T16:50:39+00:00",
