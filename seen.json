@@ -1226,9 +1226,9 @@
    },
    "J0A5xOS19e8": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-16T23:20:28+00:00",
+    "next": "2026-12-16T23:40:47+00:00",
     "title": "be free \ud83d\udc0e",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=J0A5xOS19e8"
    },
    "K6msIxkwna4": {
@@ -26330,6 +26330,11 @@
   "first_seen": "2026-12-09T16:10:30+00:00",
   "source": "yt-transcripts",
   "title": "How Lululemon was MADE"
+ },
+ "ytv:XsztCgy-IUE": {
+  "first_seen": "2026-12-16T23:20:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump says Canada, Mexico are 'TAKING ADVANTAGE' of the US"
  },
  "ytv:Xt4zEhQYa-Y": {
   "first_seen": "2026-12-06T16:25:19+00:00",
