@@ -1170,9 +1170,9 @@
   "yt_pending": {
    "4aqtRwxRTCA": {
     "channel": "VirtualBacon",
-    "next": "2026-12-16T17:05:28+00:00",
+    "next": "2026-12-16T17:45:30+00:00",
     "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=4aqtRwxRTCA"
    },
    "7cLzLqyKAUQ": {
@@ -1223,6 +1223,13 @@
     "title": "WATCH LIVE: Pirro unveils findings of debanking probe involving Trump",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=SuY8VJNRNKY"
+   },
+   "TawvK3K5WpA": {
+    "channel": "Guardian News",
+    "next": "2026-12-16T17:15:30+00:00",
+    "title": "Mexico\u2019s Claudia Sheinbaum responds to Trump calling her a 'great ballet dancer'",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=TawvK3K5WpA"
    },
    "clCGRIznpQs": {
     "channel": "The New York Times",
@@ -1959,6 +1966,11 @@
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
   "title": "Blue J\u2019s approach for scaling fast in complex, regulated domains"
+ },
+ "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
+  "first_seen": "2026-12-16T17:05:30+00:00",
+  "source": "openai-all",
+  "title": "How Brex is testing Daybreak to speed up security reviews"
  },
  "https://openai.com/business/customer-stories/clay-plugins-openai": {
   "first_seen": "2026-11-24T23:05:25+00:00",
@@ -24484,6 +24496,11 @@
   "first_seen": "2026-12-02T15:15:33+00:00",
   "source": "yt-transcripts",
   "title": "Nvidia CEO Jensen Huang's closed-door testimony frustrates lawmakers"
+ },
+ "ytv:TawvK3K5WpA": {
+  "first_seen": "2026-12-16T17:05:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Mexico\u2019s Claudia Sheinbaum responds to Trump calling her a 'great ballet dancer'"
  },
  "ytv:TbmnHQN4YsE": {
   "first_seen": "2026-12-14T14:01:06+00:00",
