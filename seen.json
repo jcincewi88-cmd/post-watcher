@@ -1165,17 +1165,10 @@
   "yt_pending": {
    "7cLzLqyKAUQ": {
     "channel": "C-SPAN",
-    "next": "2026-12-16T16:30:49+00:00",
+    "next": "2026-12-16T16:51:09+00:00",
     "title": "Steve Witkoff and Jared Kushner Hold News Conference in Ukraine",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=7cLzLqyKAUQ"
-   },
-   "AfLF-dmmgrQ": {
-    "channel": "C-SPAN",
-    "next": "2026-12-16T16:30:49+00:00",
-    "title": "Rep. Nancy Mace (R-SC) delivers farewell address",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=AfLF-dmmgrQ"
    },
    "BPTM78NSNf0": {
     "channel": "C-SPAN",
@@ -1211,13 +1204,6 @@
     "title": "LIVE: House hearing on U.S. competition with China",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=K6msIxkwna4"
-   },
-   "Qz1aTFHNqNk": {
-    "channel": "C-SPAN",
-    "next": "2026-12-16T16:30:49+00:00",
-    "title": "Rep. Scalise delivers his final floor speech as House Majority Leader",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=Qz1aTFHNqNk"
    },
    "SuY8VJNRNKY": {
     "channel": "Fox Business",
@@ -1277,9 +1263,9 @@
    },
    "uAARLh7_Mhc": {
     "channel": "C-SPAN",
-    "next": "2026-12-16T16:30:49+00:00",
+    "next": "2026-12-16T16:51:09+00:00",
     "title": "Rep. Mark Pocan on Year-End Funding Priorities in Congress and the G20 Summit",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=uAARLh7_Mhc"
    }
   }
@@ -32518,6 +32504,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "The Conan Advice Nick Offerman Uses When America Feels Broken"
+ },
+ "ytv:otsaDNfiBuI": {
+  "first_seen": "2026-12-16T16:31:09+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump presses Zelensky on elections, not Putin"
  },
  "ytv:otuejGKZFfU": {
   "first_seen": "2026-12-08T18:10:37+00:00",
