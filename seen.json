@@ -1217,6 +1217,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=K6msIxkwna4"
    },
+   "SL3PH6LTvdg": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-16T20:25:33+00:00",
+    "title": "LIVE: Day Four of TPUSA\u2019s AmericaFest Conference Ft. Erika Kirk & Anna Paulina Luna - 12/20/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=SL3PH6LTvdg"
+   },
    "TawvK3K5WpA": {
     "channel": "Guardian News",
     "next": "2026-12-16T22:25:32+00:00",
@@ -24123,6 +24130,11 @@
   "source": "yt-transcripts",
   "title": "Democrats renew their union advantage with voters"
  },
+ "ytv:SL3PH6LTvdg": {
+  "first_seen": "2026-12-16T20:15:33+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: Day Four of TPUSA\u2019s AmericaFest Conference Ft. Erika Kirk & Anna Paulina Luna - 12/20/26"
+ },
  "ytv:SMWSqTYMRWo": {
   "first_seen": "2026-12-08T07:50:28+00:00",
   "source": "yt-transcripts",
@@ -31497,6 +31509,11 @@
   "first_seen": "2026-11-26T04:10:25+00:00",
   "source": "yt-transcripts",
   "title": "Trump tried to say \u201cseditious\u201d and it sounded like he was mispronouncing a new Black friend\u2019s name"
+ },
+ "ytv:lCpRZ1ZgJUM": {
+  "first_seen": "2026-12-16T20:15:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Why They're Putting Date Centers Close to Your Neighborhood."
  },
  "ytv:lHMgbuVbOho": {
   "first_seen": "2026-11-24T22:50:25+00:00",
