@@ -1177,9 +1177,9 @@
    },
    "7pNTWunY8a0": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-16T20:31:47+00:00",
+    "next": "2026-12-16T21:15:21+00:00",
     "title": "LIVE: Day Three of TPUSA\u2019s AmericaFest Conference Ft. VP JD Vance & Tom Homan - 12/19/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=7pNTWunY8a0"
    },
    "EENtoGG5ktU": {
@@ -1237,13 +1237,6 @@
     "title": "WATCH LIVE: NYPD, FBI make major NYC subway safety announcement",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=V6UgxlpHQh4"
-   },
-   "_anp3mjnauc": {
-    "channel": "C-SPAN",
-    "next": "2026-12-16T20:31:47+00:00",
-    "title": "U.N. chief calls for Security Council reform",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=_anp3mjnauc"
    },
    "clCGRIznpQs": {
     "channel": "The New York Times",
@@ -1303,9 +1296,9 @@
    },
    "uo19NmHed0k": {
     "channel": "The White House",
-    "next": "2026-12-16T20:30:32+00:00",
+    "next": "2026-12-16T23:15:21+00:00",
     "title": "Andrea Bocelli Performs Ode to Joy at the 2026 G20 Summit",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=uo19NmHed0k"
    }
   }
@@ -30669,6 +30662,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "WORST Crypto News Ever.... I\u2019m In Trouble"
+ },
+ "ytv:j5xFPS945XY": {
+  "first_seen": "2026-12-16T20:35:21+00:00",
+  "source": "yt-transcripts",
+  "title": "NYPD commissioner, FBI on subway attacks"
  },
  "ytv:j79zo1Tx_20": {
   "first_seen": "2026-12-10T21:05:22+00:00",
