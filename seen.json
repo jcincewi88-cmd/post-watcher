@@ -1191,9 +1191,9 @@
    },
    "6ej9BbEnbp0": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-16T23:25:27+00:00",
+    "next": "2026-12-17T00:45:36+00:00",
     "title": "totally",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=6ej9BbEnbp0"
    },
    "7pNTWunY8a0": {
@@ -1261,10 +1261,17 @@
    },
    "TqJCe-VHeEw": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-16T23:25:27+00:00",
+    "next": "2026-12-17T00:45:36+00:00",
     "title": "it\u2019s the thought that counts",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=TqJCe-VHeEw"
+   },
+   "WQT_jPvKiTk": {
+    "channel": "The Daily Wire",
+    "next": "2026-12-16T23:35:36+00:00",
+    "title": "Trans Woke Narnia Adaptation & 2026 The Year of Crazy Women",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=WQT_jPvKiTk"
    },
    "clCGRIznpQs": {
     "channel": "The New York Times",
@@ -25805,6 +25812,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "The Most Evil Person in the World"
+ },
+ "ytv:WQT_jPvKiTk": {
+  "first_seen": "2026-12-16T23:25:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Trans Woke Narnia Adaptation & 2026 The Year of Crazy Women"
  },
  "ytv:WRYlLFHKCCg": {
   "first_seen": "2026-11-25T18:45:24+00:00",
