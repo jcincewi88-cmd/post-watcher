@@ -1191,9 +1191,9 @@
    },
    "FGv3q8Vnrns": {
     "channel": "Timcast IRL",
-    "next": "2026-12-16T19:35:24+00:00",
+    "next": "2026-12-16T19:55:26+00:00",
     "title": "TONIGHT: John Koufos | Timcast IRL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=FGv3q8Vnrns"
    },
    "FWengR6SzRE": {
@@ -13455,6 +13455,11 @@
   "source": "yt-transcripts",
   "title": "Nvidia CEO's contentious Senate hearing in three minutes"
  },
+ "ytv:-hY_AIstsPc": {
+  "first_seen": "2026-12-16T19:35:26+00:00",
+  "source": "yt-transcripts",
+  "title": "The Ukraine war is in the hands of private tech"
+ },
  "ytv:-i1SjbSeE_k": {
   "first_seen": "2026-12-15T17:15:43+00:00",
   "source": "yt-transcripts",
@@ -15924,6 +15929,11 @@
   "first_seen": "2026-12-03T19:30:39+00:00",
   "source": "yt-transcripts",
   "title": "Bill Gates: massive AI cyber attacks are inevitable | The Economist"
+ },
+ "ytv:6RJWblI9bSg": {
+  "first_seen": "2026-12-16T19:35:26+00:00",
+  "source": "yt-transcripts",
+  "title": "The battle between cats and dogs"
  },
  "ytv:6S-1fjkuYlk": {
   "first_seen": "2026-11-28T01:50:34+00:00",
@@ -30769,6 +30779,11 @@
   "first_seen": "2026-11-30T19:15:26+00:00",
   "source": "yt-transcripts",
   "title": "Trump CRYPTO CRASHES As His Family Cashes In"
+ },
+ "ytv:jamHxePemYo": {
+  "first_seen": "2026-12-16T19:35:26+00:00",
+  "source": "yt-transcripts",
+  "title": "How to deescalate the Ukraine war"
  },
  "ytv:jb-qD5kAsQM": {
   "first_seen": "2026-12-09T20:50:28+00:00",
