@@ -1175,6 +1175,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=4aqtRwxRTCA"
    },
+   "Bwd3owCUnjI": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-16T19:40:40+00:00",
+    "title": "Carla Sands Explores the Future of Superintelligence & American Manufacturing - 12/16/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Bwd3owCUnjI"
+   },
    "EENtoGG5ktU": {
     "channel": "Yahoo Finance",
     "next": "2026-12-16T23:00:41+00:00",
@@ -1226,9 +1233,9 @@
    },
    "clCGRIznpQs": {
     "channel": "The New York Times",
-    "next": "2026-12-16T19:30:24+00:00",
+    "next": "2026-12-16T22:10:40+00:00",
     "title": "What Cuba\u2019s Hunger Crisis Looks Like Under Trump\u2019s Fuel Blockade",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=clCGRIznpQs"
    },
    "cqRapqMOXsI": {
@@ -13678,6 +13685,11 @@
   "source": "yt-transcripts",
   "title": "Volatility Week\ud83d\udd25Max Market Pain Nears End?"
  },
+ "ytv:0CLwjTYys7I": {
+  "first_seen": "2026-12-16T19:30:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Meryl thought she was auditioning for Gollum\ud83d\udc80"
+ },
  "ytv:0DVkbK4JvEk": {
   "first_seen": "2026-12-10T20:10:27+00:00",
   "source": "yt-transcripts",
@@ -17857,6 +17869,11 @@
   "first_seen": "2026-12-03T21:45:34+00:00",
   "source": "yt-transcripts",
   "title": "Episode 20: Blockchains Are Currently Worse for Privacy Than Your Bank | Privacy in Motion"
+ },
+ "ytv:Bwd3owCUnjI": {
+  "first_seen": "2026-12-16T19:30:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Carla Sands Explores the Future of Superintelligence & American Manufacturing - 12/16/26"
  },
  "ytv:Bx9iNKSgokk": {
   "first_seen": "2026-12-15T12:45:30+00:00",
@@ -27477,6 +27494,11 @@
   "first_seen": "2026-12-10T16:00:53+00:00",
   "source": "yt-transcripts",
   "title": "Director Ron Howard delivers opening statement before Congress"
+ },
+ "ytv:aIa_6nHSB4k": {
+  "first_seen": "2026-12-16T19:30:40+00:00",
+  "source": "yt-transcripts",
+  "title": "AFPI's Kayleigh Kozak Shares Her Personal Story & Fight to Pass \"Kayleigh's Law\" - 12/16/26"
  },
  "ytv:aKvSHLM0IYM": {
   "first_seen": "2026-12-06T06:50:54+00:00",
