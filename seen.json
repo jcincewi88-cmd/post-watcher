@@ -1224,6 +1224,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=IiqHYyw6K9U"
    },
+   "J0A5xOS19e8": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-16T23:20:28+00:00",
+    "title": "be free \ud83d\udc0e",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=J0A5xOS19e8"
+   },
    "K6msIxkwna4": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-17T02:05:40+00:00",
@@ -1275,9 +1282,9 @@
    },
    "nAEU4GuAhbw": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-16T23:06:23+00:00",
+    "next": "2026-12-17T04:30:28+00:00",
     "title": "Timoth\u00e9e Chalamet Gets a Dune-Inspired Gift from Jeremy Culhane - SNL",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=nAEU4GuAhbw"
    },
    "uo19NmHed0k": {
@@ -14714,6 +14721,11 @@
   "source": "yt-transcripts",
   "title": "House passes short-term funding bill to avoid government shutdown"
  },
+ "ytv:2sjFgWKBiC0": {
+  "first_seen": "2026-12-16T23:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Corporate America to boost prices sharply again in 2027 | FT #shorts"
+ },
  "ytv:2wQd3jBklPk": {
   "first_seen": "2026-12-05T01:40:25+00:00",
   "source": "yt-transcripts",
@@ -15588,6 +15600,11 @@
   "first_seen": "2026-12-12T18:00:46+00:00",
   "source": "yt-transcripts",
   "title": "How Netanyahu\u2019s Push for War With Iran Shaped U.S.-Israel Relations"
+ },
+ "ytv:5O-_P4og0Ao": {
+  "first_seen": "2026-12-16T23:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Inside the Biggest Russia-Ukraine Prisoner Swap"
  },
  "ytv:5QKiwABRRX8": {
   "first_seen": "2026-12-09T16:05:23+00:00",
@@ -20644,6 +20661,11 @@
   "source": "yt-transcripts",
   "title": "Ann Wilson | Club Random with Bill Maher"
  },
+ "ytv:J0A5xOS19e8": {
+  "first_seen": "2026-12-16T23:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "be free \ud83d\udc0e"
+ },
  "ytv:J0zSf9SG4xc": {
   "first_seen": "2026-12-03T21:05:35+00:00",
   "source": "yt-transcripts",
@@ -23558,6 +23580,11 @@
   "first_seen": "2026-12-16T08:40:27+00:00",
   "source": "yt-transcripts",
   "title": "DRAMATIC new signs show Obamacare is PERMANENTLY BROKEN, report shows"
+ },
+ "ytv:QZfWemZqg8c": {
+  "first_seen": "2026-12-16T23:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Is 5G A Weapon Delivery System?"
  },
  "ytv:QbxP0Uber00": {
   "first_seen": "2026-12-15T19:50:27+00:00",
@@ -36423,6 +36450,11 @@
   "first_seen": "2026-12-16T22:35:26+00:00",
   "source": "yt-transcripts",
   "title": "Rep. Thomas Massie (R-KY) Farewell Press Conference"
+ },
+ "ytv:yOpsAI-s5nc": {
+  "first_seen": "2026-12-16T23:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Not a single one"
  },
  "ytv:yOvsNcxJCxs": {
   "first_seen": "2026-12-12T03:25:23+00:00",
