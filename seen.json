@@ -1163,6 +1163,20 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "7cLzLqyKAUQ": {
+    "channel": "C-SPAN",
+    "next": "2026-12-16T16:30:49+00:00",
+    "title": "Steve Witkoff and Jared Kushner Hold News Conference in Ukraine",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=7cLzLqyKAUQ"
+   },
+   "AfLF-dmmgrQ": {
+    "channel": "C-SPAN",
+    "next": "2026-12-16T16:30:49+00:00",
+    "title": "Rep. Nancy Mace (R-SC) delivers farewell address",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=AfLF-dmmgrQ"
+   },
    "BPTM78NSNf0": {
     "channel": "C-SPAN",
     "next": "2026-12-16T16:35:30+00:00",
@@ -1179,9 +1193,9 @@
    },
    "FWengR6SzRE": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-16T16:15:37+00:00",
+    "next": "2026-12-16T19:00:49+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=FWengR6SzRE"
    },
    "IiqHYyw6K9U": {
@@ -1197,6 +1211,13 @@
     "title": "LIVE: House hearing on U.S. competition with China",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=K6msIxkwna4"
+   },
+   "Qz1aTFHNqNk": {
+    "channel": "C-SPAN",
+    "next": "2026-12-16T16:30:49+00:00",
+    "title": "Rep. Scalise delivers his final floor speech as House Majority Leader",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Qz1aTFHNqNk"
    },
    "SuY8VJNRNKY": {
     "channel": "Fox Business",
@@ -1218,13 +1239,6 @@
     "title": "British PM Andy Burnham takes questions in parliament - watch live",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=cqRapqMOXsI"
-   },
-   "dhzCBgy-lpM": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-16T16:20:26+00:00",
-    "title": "FULL EVENT: Governor DeSantis Holds Florida Education Event in Clearwater - 12/15/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=dhzCBgy-lpM"
    },
    "g53pNIVW-I4": {
     "channel": "Yahoo Finance",
@@ -1260,6 +1274,13 @@
     "title": "WATCH LIVE: House hearing on US competition with China",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=tYrSs4WtoFw"
+   },
+   "uAARLh7_Mhc": {
+    "channel": "C-SPAN",
+    "next": "2026-12-16T16:30:49+00:00",
+    "title": "Rep. Mark Pocan on Year-End Funding Priorities in Congress and the G20 Summit",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=uAARLh7_Mhc"
    }
   }
  },
@@ -13978,6 +13999,11 @@
   "source": "yt-transcripts",
   "title": "NBC pulled this ad off the air. Here's the story of the little girl shown at the end."
  },
+ "ytv:1DDpIXSxStI": {
+  "first_seen": "2026-12-16T16:20:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Harriett Hageman on Priorities for the 120th Congress and News of the Day"
+ },
  "ytv:1Edxsl2feDk": {
   "first_seen": "2026-12-08T19:35:21+00:00",
   "source": "yt-transcripts",
@@ -16208,6 +16234,11 @@
   "source": "yt-transcripts",
   "title": "Nvidia's top lawyer testifies on Capitol Hill, Huang to testify publicly Thursday"
  },
+ "ytv:7cLzLqyKAUQ": {
+  "first_seen": "2026-12-16T16:20:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Steve Witkoff and Jared Kushner Hold News Conference in Ukraine"
+ },
  "ytv:7chvzaW9psQ": {
   "first_seen": "2026-12-16T02:25:22+00:00",
   "source": "yt-transcripts",
@@ -17263,6 +17294,11 @@
   "source": "yt-transcripts",
   "title": "President Trump Gaggles with Press Upon Arrival at Palm Beach, FL, Dec. 12, 2026"
  },
+ "ytv:AfLF-dmmgrQ": {
+  "first_seen": "2026-12-16T16:20:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Nancy Mace (R-SC) delivers farewell address"
+ },
  "ytv:AgENioDOmrs": {
   "first_seen": "2026-12-01T18:10:30+00:00",
   "source": "yt-transcripts",
@@ -17702,6 +17738,11 @@
   "first_seen": "2026-11-24T22:50:25+00:00",
   "source": "yt-transcripts",
   "title": "NVIDIA Nukes A.I. Market \ud83d\udcc9 Crypto Crashes?"
+ },
+ "ytv:BtyGpk7Uo54": {
+  "first_seen": "2026-12-16T16:20:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Haley Stevens (D-MI) delivers farewell address"
  },
  "ytv:BtyMLReapL8": {
   "first_seen": "2026-12-10T06:15:23+00:00",
@@ -20953,6 +20994,11 @@
   "source": "yt-transcripts",
   "title": "LA police chase: 2 suspects in custody after stolen car pursuit"
  },
+ "ytv:Ka4bn9I10pw": {
+  "first_seen": "2026-12-16T16:20:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Former National Security Adviser Sullivan responds to Jensen Huang's critique of export controls"
+ },
  "ytv:KaIvdumBXqc": {
   "first_seen": "2026-12-09T17:15:38+00:00",
   "source": "yt-transcripts",
@@ -20977,6 +21023,11 @@
   "first_seen": "2026-12-02T18:25:21+00:00",
   "source": "yt-transcripts",
   "title": "What Bitcoin holders can learn from Warren Buffett"
+ },
+ "ytv:Kgeb26sZds0": {
+  "first_seen": "2026-12-16T16:20:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Rosie O'Donnell RETURNS to America After Fleeing Trump, 'I'm Back and I'm STAYING'"
  },
  "ytv:KhVaZsB5GqQ": {
   "first_seen": "2026-12-15T16:10:45+00:00",
@@ -23358,6 +23409,11 @@
   "source": "yt-transcripts",
   "title": "Regime Change Portfolio \u26a0\ufe0f Darius Dale Warns of Exit Risk"
  },
+ "ytv:Qz1aTFHNqNk": {
+  "first_seen": "2026-12-16T16:20:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Scalise delivers his final floor speech as House Majority Leader"
+ },
  "ytv:QzGJhVvCa5I": {
   "first_seen": "2026-12-03T16:25:35+00:00",
   "source": "yt-transcripts",
@@ -23877,6 +23933,11 @@
   "first_seen": "2026-12-15T01:10:40+00:00",
   "source": "yt-transcripts",
   "title": "Hawley moves to stop chips from being diverted to China"
+ },
+ "ytv:SIhVpvLzoCo": {
+  "first_seen": "2026-12-16T16:20:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump: \"I'm not a corrupt person\""
  },
  "ytv:SIwMtrkQEUU": {
   "first_seen": "2026-11-27T09:00:35+00:00",
@@ -28102,6 +28163,11 @@
   "first_seen": "2026-12-04T16:10:50+00:00",
   "source": "yt-transcripts",
   "title": "JD Vance FIRES First Shot in 2028 Race, GOP Battle Has BEGUN"
+ },
+ "ytv:cyuBU-BGzOQ": {
+  "first_seen": "2026-12-16T16:20:49+00:00",
+  "source": "yt-transcripts",
+  "title": "The One Thing Jews, Christians, and Muslims Can Agree On..."
  },
  "ytv:czO5N9y52pU": {
   "first_seen": "2026-12-10T00:55:23+00:00",
@@ -34283,6 +34349,11 @@
   "source": "yt-transcripts",
   "title": "What Warren Buffett's Rules Say About Nvidia Right Now"
  },
+ "ytv:uAARLh7_Mhc": {
+  "first_seen": "2026-12-16T16:20:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Mark Pocan on Year-End Funding Priorities in Congress and the G20 Summit"
+ },
  "ytv:uBV0TKQgKK8": {
   "first_seen": "2026-12-14T17:50:28+00:00",
   "source": "yt-transcripts",
@@ -35537,6 +35608,11 @@
   "first_seen": "2026-12-01T18:40:26+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Welcomes President Aliyev Before Colonnade Tour - 12/01/26"
+ },
+ "ytv:xuAGJX2FNyI": {
+  "first_seen": "2026-12-16T16:20:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Is Blockchain Forcing Wall Street Into 24/7 Markets?"
  },
  "ytv:xuZy6ebhHcQ": {
   "first_seen": "2026-12-10T13:10:31+00:00",
