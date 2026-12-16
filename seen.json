@@ -1182,6 +1182,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=4wutTZdXTaw"
    },
+   "5Cwh80TTpy8": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-16T22:25:24+00:00",
+    "title": "Musk says Munger spent an entire lunch telling him that Tesla would fail.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=5Cwh80TTpy8"
+   },
    "6ej9BbEnbp0": {
     "channel": "Saturday Night Live",
     "next": "2026-12-16T22:20:29+00:00",
@@ -1261,9 +1268,9 @@
    },
    "clCGRIznpQs": {
     "channel": "The New York Times",
-    "next": "2026-12-16T22:10:40+00:00",
+    "next": "2026-12-17T03:35:24+00:00",
     "title": "What Cuba\u2019s Hunger Crisis Looks Like Under Trump\u2019s Fuel Blockade",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=clCGRIznpQs"
    },
    "cqRapqMOXsI": {
@@ -15558,6 +15565,11 @@
   "first_seen": "2026-12-02T18:10:33+00:00",
   "source": "yt-transcripts",
   "title": "KRYSTAL: It\u2019s INSANE for Democrats to stick with Chuck Schumer"
+ },
+ "ytv:5Cwh80TTpy8": {
+  "first_seen": "2026-12-16T22:15:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Musk says Munger spent an entire lunch telling him that Tesla would fail."
  },
  "ytv:5DfFNCHr3hs": {
   "first_seen": "2026-12-14T21:50:41+00:00",
