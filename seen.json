@@ -1177,13 +1177,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=0Bcdka6VZ6Q"
    },
-   "5fLUauhqIhs": {
-    "channel": "Fox Business",
-    "next": "2026-12-16T00:20:42+00:00",
-    "title": "WATCH LIVE: Trump signs peace and trade pact with central Asian leaders",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=5fLUauhqIhs"
-   },
    "CZmmza-XcNo": {
     "channel": "Saturday Night Live",
     "next": "2026-12-16T03:25:34+00:00",
@@ -1284,9 +1277,9 @@
    },
    "jHkfOK9ods0": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-16T00:20:41+00:00",
+    "next": "2026-12-16T01:40:49+00:00",
     "title": "timoth\u00e9e chalamet\u2019s 2020 monologue!",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=jHkfOK9ods0"
    },
    "ji5gqic0SkA": {
@@ -24959,6 +24952,11 @@
   "source": "yt-transcripts",
   "title": "Trump touts U.S. economy, criticizes Fed at G20 summit"
  },
+ "ytv:VYvxaiTmEKs": {
+  "first_seen": "2026-12-16T00:20:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump\u2019s Cuba prediction"
+ },
  "ytv:VZzLqOx73Go": {
   "first_seen": "2026-11-25T04:45:27+00:00",
   "source": "yt-transcripts",
@@ -25378,6 +25376,11 @@
   "first_seen": "2026-11-29T20:05:22+00:00",
   "source": "yt-transcripts",
   "title": "Never let that flame die\u2019: Breanna Stewart\u2019s advices to women in male-dominated industries"
+ },
+ "ytv:Ws2W59cbbZ0": {
+  "first_seen": "2026-12-16T00:20:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Kudlow: Milton Friedman taught us this many years ago\u2026"
  },
  "ytv:Wtn-zijROGE": {
   "first_seen": "2026-12-09T07:05:35+00:00",
