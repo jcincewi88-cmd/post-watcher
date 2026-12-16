@@ -1193,17 +1193,24 @@
    },
    "SuY8VJNRNKY": {
     "channel": "Fox Business",
-    "next": "2026-12-16T15:40:55+00:00",
+    "next": "2026-12-16T16:05:26+00:00",
     "title": "WATCH LIVE: Pirro unveils findings of debanking probe involving Trump",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=SuY8VJNRNKY"
    },
    "VILi8VOmXbw": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-16T15:40:55+00:00",
+    "next": "2026-12-16T16:05:26+00:00",
     "title": "\"We Have Seen Increased Performance in Our Schools\" Gov. DeSantis on Education - 12/15/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=VILi8VOmXbw"
+   },
+   "aCk7uhZsgaY": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-16T15:55:26+00:00",
+    "title": "Gov. DeSantis Speaks on Financial Literacy in Students & Plans After Governorship - 12/15/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=aCk7uhZsgaY"
    },
    "cqRapqMOXsI": {
     "channel": "Guardian News",
@@ -22899,6 +22906,11 @@
   "source": "yt-transcripts",
   "title": "Vogue/Are You In Love? - Don Toliver"
  },
+ "ytv:PqIn6kPslu0": {
+  "first_seen": "2026-12-16T15:45:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Marco Rubio challenges reporter over Cuba\u2019s reported offer"
+ },
  "ytv:Pr8fe0fBR6k": {
   "first_seen": "2026-12-11T11:45:28+00:00",
   "source": "yt-transcripts",
@@ -27143,6 +27155,11 @@
   "first_seen": "2026-11-30T23:05:20+00:00",
   "source": "yt-transcripts",
   "title": "Here's Where All the Aztec Gold Ended Up \ud83d\ude33"
+ },
+ "ytv:aCk7uhZsgaY": {
+  "first_seen": "2026-12-16T15:45:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Gov. DeSantis Speaks on Financial Literacy in Students & Plans After Governorship - 12/15/26"
  },
  "ytv:aClVxFqU2SA": {
   "first_seen": "2026-12-01T16:05:26+00:00",
