@@ -1205,9 +1205,9 @@
    },
    "IiqHYyw6K9U": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-16T17:10:35+00:00",
+    "next": "2026-12-16T19:55:32+00:00",
     "title": "LIVE: President Trump Rejects Global AI Regulation, Nvidia Slumps & Markets Slide - 12/16/26",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=IiqHYyw6K9U"
    },
    "K6msIxkwna4": {
@@ -1226,9 +1226,9 @@
    },
    "TawvK3K5WpA": {
     "channel": "Guardian News",
-    "next": "2026-12-16T17:15:30+00:00",
+    "next": "2026-12-16T17:35:32+00:00",
     "title": "Mexico\u2019s Claudia Sheinbaum responds to Trump calling her a 'great ballet dancer'",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=TawvK3K5WpA"
    },
    "clCGRIznpQs": {
@@ -1265,6 +1265,13 @@
     "title": "Sen. Mitch McConnell (R-KY) Portrait Unveiling",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=mBjpyDnbM_g"
+   },
+   "o5dYQV_O6pE": {
+    "channel": "Fox Business",
+    "next": "2026-12-16T17:25:32+00:00",
+    "title": "WATCH LIVE: NYPD Detectives\u2019 Union holds press conference after killing of Jacky Liang",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=o5dYQV_O6pE"
    },
    "r1IG8c1CEzs": {
     "channel": "Yahoo Finance",
@@ -25047,6 +25054,11 @@
   "source": "yt-transcripts",
   "title": "Honoring Rudy Giuliani, America\u2019s Mayor, with the Presidential Medal of Freedom"
  },
+ "ytv:UzMuTxEO4hY": {
+  "first_seen": "2026-12-16T17:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump delivers emphatic message on wealth"
+ },
  "ytv:Uzg9IY0B_f8": {
   "first_seen": "2026-12-05T23:05:32+00:00",
   "source": "yt-transcripts",
@@ -25681,6 +25693,11 @@
   "first_seen": "2026-12-03T20:20:32+00:00",
   "source": "yt-transcripts",
   "title": "Washington has been talking about permitting reform for decades. POTUS got it done."
+ },
+ "ytv:X34PKq0ujew": {
+  "first_seen": "2026-12-16T17:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Largest U.S. Banks PLUMMET OVER 20% In MAJOR CRASH"
  },
  "ytv:X3i4R-mxOOs": {
   "first_seen": "2026-12-04T22:40:25+00:00",
@@ -32282,6 +32299,11 @@
   "source": "yt-transcripts",
   "title": "Will the cloud over Nvidia slow down its ability to make deals?"
  },
+ "ytv:o5dYQV_O6pE": {
+  "first_seen": "2026-12-16T17:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: NYPD Detectives\u2019 Union holds press conference after killing of Jacky Liang"
+ },
  "ytv:o6KIjtkRdOI": {
   "first_seen": "2026-11-24T12:30:41+00:00",
   "source": "yt-transcripts",
@@ -33186,6 +33208,11 @@
   "first_seen": "2026-11-30T22:20:26+00:00",
   "source": "yt-transcripts",
   "title": "Diddy\u2019s Suspicious Answer to A Question About Tupac"
+ },
+ "ytv:qSAOSsEc1qg": {
+  "first_seen": "2026-12-16T17:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018It takes two to tango\u2019: Trump says Putin wants to end Ukraine war and Zelensky doesn\u2019t"
  },
  "ytv:qU72u5ZSWAU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
