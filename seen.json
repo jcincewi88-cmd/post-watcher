@@ -1254,9 +1254,9 @@
    },
    "nAEU4GuAhbw": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-16T17:50:41+00:00",
+    "next": "2026-12-16T18:15:53+00:00",
     "title": "Timoth\u00e9e Chalamet Gets a Dune-Inspired Gift from Jeremy Culhane - SNL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=nAEU4GuAhbw"
    },
    "o5dYQV_O6pE": {
@@ -1279,6 +1279,13 @@
     "title": "WATCH LIVE: House hearing on US competition with China",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=tYrSs4WtoFw"
+   },
+   "uo19NmHed0k": {
+    "channel": "The White House",
+    "next": "2026-12-16T18:05:53+00:00",
+    "title": "Andrea Bocelli Performs Ode to Joy at the 2026 G20 Summit",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=uo19NmHed0k"
    }
   }
  },
@@ -34686,6 +34693,11 @@
   "first_seen": "2026-12-08T00:25:27+00:00",
   "source": "yt-transcripts",
   "title": "Why Cerebras Teamed Up With Nvidia After Years as a Rival"
+ },
+ "ytv:uo19NmHed0k": {
+  "first_seen": "2026-12-16T17:55:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Andrea Bocelli Performs Ode to Joy at the 2026 G20 Summit"
  },
  "ytv:uo3aXM7QIpg": {
   "first_seen": "2026-12-06T18:30:46+00:00",
