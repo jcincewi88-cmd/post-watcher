@@ -1175,6 +1175,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=4aqtRwxRTCA"
    },
+   "4wutTZdXTaw": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-16T22:05:33+00:00",
+    "title": "LIVE: Lutnick testifies amid NVIDIA scandal following Senate GOP's subpoena threat",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=4wutTZdXTaw"
+   },
    "7pNTWunY8a0": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-16T22:35:48+00:00",
@@ -15440,6 +15447,11 @@
   "first_seen": "2026-12-10T18:30:34+00:00",
   "source": "yt-transcripts",
   "title": "Dana White RETURNS To Piers Morgan Interview To Bash Eddie Hearn!"
+ },
+ "ytv:4wutTZdXTaw": {
+  "first_seen": "2026-12-16T21:55:33+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: Lutnick testifies amid NVIDIA scandal following Senate GOP's subpoena threat"
  },
  "ytv:4xnZS1FQfRY": {
   "first_seen": "2026-11-24T13:15:25+00:00",
