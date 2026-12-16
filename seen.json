@@ -1228,9 +1228,9 @@
    },
    "QbxP0Uber00": {
     "channel": "Timcast IRL",
-    "next": "2026-12-16T01:10:38+00:00",
+    "next": "2026-12-16T06:35:30+00:00",
     "title": "TONIGHT: Jack Gordon | Timcast IRL",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=QbxP0Uber00"
    },
    "Xd6HYucmWQ0": {
@@ -27542,6 +27542,11 @@
   "first_seen": "2026-12-11T23:20:30+00:00",
   "source": "yt-transcripts",
   "title": "WW2 Marine's Most Haunting Memory \ud83d\ude14"
+ },
+ "ytv:c1C80IpeMKQ": {
+  "first_seen": "2026-12-16T01:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Can Oracle Pay for Its AI Buildout?"
  },
  "ytv:c1UqGj_jtf4": {
   "first_seen": "2026-11-28T02:15:25+00:00",
