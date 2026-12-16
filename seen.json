@@ -1177,10 +1177,17 @@
    },
    "4wutTZdXTaw": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-16T22:05:33+00:00",
+    "next": "2026-12-16T22:30:29+00:00",
     "title": "LIVE: Lutnick testifies amid NVIDIA scandal following Senate GOP's subpoena threat",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=4wutTZdXTaw"
+   },
+   "6ej9BbEnbp0": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-16T22:20:29+00:00",
+    "title": "totally",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=6ej9BbEnbp0"
    },
    "7pNTWunY8a0": {
     "channel": "Right Side Broadcasting Network",
@@ -1244,6 +1251,13 @@
     "title": "Mexico\u2019s Claudia Sheinbaum responds to Trump calling her a 'great ballet dancer'",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=TawvK3K5WpA"
+   },
+   "TqJCe-VHeEw": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-16T22:20:29+00:00",
+    "title": "it\u2019s the thought that counts",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=TqJCe-VHeEw"
    },
    "clCGRIznpQs": {
     "channel": "The New York Times",
@@ -16065,6 +16079,11 @@
   "source": "yt-transcripts",
   "title": "House OVERWHELMINGLY Passes New Bill on Epstein Files, Victims Could SUE DOJ"
  },
+ "ytv:6ej9BbEnbp0": {
+  "first_seen": "2026-12-16T22:10:29+00:00",
+  "source": "yt-transcripts",
+  "title": "totally"
+ },
  "ytv:6f4oJ7q5wTs": {
   "first_seen": "2026-11-26T19:15:40+00:00",
   "source": "yt-transcripts",
@@ -24810,6 +24829,11 @@
   "source": "yt-transcripts",
   "title": "Princess Diana\u2019s \u2018revenge dress\u2019 sells for a record-breaking $7.2M at auction"
  },
+ "ytv:TqJCe-VHeEw": {
+  "first_seen": "2026-12-16T22:10:29+00:00",
+  "source": "yt-transcripts",
+  "title": "it\u2019s the thought that counts"
+ },
  "ytv:TrFxMi9bnxI": {
   "first_seen": "2026-12-01T02:15:23+00:00",
   "source": "yt-transcripts",
@@ -27505,6 +27529,11 @@
   "source": "yt-transcripts",
   "title": "Debunking the Zionist Myths That Hijacked Christianity: The Rapture, War and God\u2019s Chosen People"
  },
+ "ytv:_vl8mzouLOk": {
+  "first_seen": "2026-12-16T22:10:29+00:00",
+  "source": "yt-transcripts",
+  "title": "PBD REFUSES to Take Qatar's Money"
+ },
  "ytv:_wN_Cw2V8SU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -27529,6 +27558,11 @@
   "first_seen": "2026-12-09T02:10:32+00:00",
   "source": "yt-transcripts",
   "title": "NEW USAID files detail alleged Biden-era CENSORSHIP"
+ },
+ "ytv:a07Kw2PfPsU": {
+  "first_seen": "2026-12-16T22:10:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Ron Perlman Responds To Being Compared To A Cat"
  },
  "ytv:a0vd7Dtx4XU": {
   "first_seen": "2026-12-06T01:05:22+00:00",
@@ -34874,6 +34908,11 @@
   "first_seen": "2026-11-25T17:30:35+00:00",
   "source": "yt-transcripts",
   "title": "Anthropic IPO Day: The Best Beta Trades"
+ },
+ "ytv:uESjuJ_Y5mE": {
+  "first_seen": "2026-12-16T22:10:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin Is Going Below $10,000?! Peter Schiff Explains Why"
  },
  "ytv:uHr7c5r-U7U": {
   "first_seen": "2026-11-28T00:15:31+00:00",
