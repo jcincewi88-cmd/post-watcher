@@ -1226,9 +1226,9 @@
    },
    "clCGRIznpQs": {
     "channel": "The New York Times",
-    "next": "2026-12-16T17:00:32+00:00",
+    "next": "2026-12-16T17:20:37+00:00",
     "title": "What Cuba\u2019s Hunger Crisis Looks Like Under Trump\u2019s Fuel Blockade",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=clCGRIznpQs"
    },
    "cqRapqMOXsI": {
@@ -25949,6 +25949,11 @@
   "first_seen": "2026-12-07T21:05:27+00:00",
   "source": "yt-transcripts",
   "title": "Schumer retires: Could AOC take his Senate seat?"
+ },
+ "ytv:XkBq2jnknBo": {
+  "first_seen": "2026-12-16T17:00:37+00:00",
+  "source": "yt-transcripts",
+  "title": "U.S. Attorney Pirro on debanking practices investigation"
  },
  "ytv:XkZquffTuY4": {
   "first_seen": "2026-11-27T20:05:27+00:00",
