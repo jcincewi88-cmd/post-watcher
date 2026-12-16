@@ -1177,9 +1177,9 @@
    },
    "4wutTZdXTaw": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-16T22:30:29+00:00",
+    "next": "2026-12-16T23:15:26+00:00",
     "title": "LIVE: Lutnick testifies amid NVIDIA scandal following Senate GOP's subpoena threat",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=4wutTZdXTaw"
    },
    "5Cwh80TTpy8": {
@@ -1273,13 +1273,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=clCGRIznpQs"
    },
-   "cqRapqMOXsI": {
-    "channel": "Guardian News",
-    "next": "2026-12-16T22:30:30+00:00",
-    "title": "British PM Andy Burnham takes questions in parliament - watch live",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=cqRapqMOXsI"
-   },
    "g53pNIVW-I4": {
     "channel": "Yahoo Finance",
     "next": "2026-12-16T23:00:41+00:00",
@@ -1321,6 +1314,13 @@
     "title": "Andrea Bocelli Performs Ode to Joy at the 2026 G20 Summit",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=uo19NmHed0k"
+   },
+   "yNo5KldJRR4": {
+    "channel": "C-SPAN",
+    "next": "2026-12-16T22:45:26+00:00",
+    "title": "Rep. Thomas Massie (R-KY) Farewell Press Conference",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=yNo5KldJRR4"
    }
   }
  },
@@ -30284,6 +30284,11 @@
   "source": "yt-transcripts",
   "title": "the truth about \"dynamic\" pricing"
  },
+ "ytv:hfFN1Zbn244": {
+  "first_seen": "2026-12-16T22:35:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Kudlow: Santa is coming, and we want a Christmastime rally"
+ },
  "ytv:hgmI26irPJQ": {
   "first_seen": "2026-12-16T17:46:07+00:00",
   "source": "yt-transcripts",
@@ -36428,6 +36433,11 @@
   "first_seen": "2026-12-15T15:40:26+00:00",
   "source": "yt-transcripts",
   "title": "President Trump announces Trump Route Accords Declaration with West Asia countries"
+ },
+ "ytv:yNo5KldJRR4": {
+  "first_seen": "2026-12-16T22:35:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Thomas Massie (R-KY) Farewell Press Conference"
  },
  "ytv:yOvsNcxJCxs": {
   "first_seen": "2026-12-12T03:25:23+00:00",
