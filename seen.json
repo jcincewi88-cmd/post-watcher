@@ -1219,9 +1219,9 @@
    },
    "V6UgxlpHQh4": {
     "channel": "Fox Business",
-    "next": "2026-12-16T18:55:57+00:00",
+    "next": "2026-12-16T19:20:46+00:00",
     "title": "WATCH LIVE: NYPD, FBI make major NYC subway safety announcement",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=V6UgxlpHQh4"
    },
    "clCGRIznpQs": {
@@ -1261,9 +1261,9 @@
    },
    "nAEU4GuAhbw": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-16T19:00:36+00:00",
+    "next": "2026-12-16T20:20:46+00:00",
     "title": "Timoth\u00e9e Chalamet Gets a Dune-Inspired Gift from Jeremy Culhane - SNL",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=nAEU4GuAhbw"
    },
    "o5dYQV_O6pE": {
@@ -15611,6 +15611,11 @@
   "source": "yt-transcripts",
   "title": "Pentagon ready to pull troops, Ukraine aid if government shuts down, memo shows"
  },
+ "ytv:5cHz80dhZgQ": {
+  "first_seen": "2026-12-16T19:00:46+00:00",
+  "source": "yt-transcripts",
+  "title": "A matter of historical record"
+ },
  "ytv:5cXWws-ziWE": {
   "first_seen": "2026-12-12T18:45:24+00:00",
   "source": "yt-transcripts",
@@ -29830,6 +29835,11 @@
   "first_seen": "2026-12-04T17:15:30+00:00",
   "source": "yt-transcripts",
   "title": "Trump predicts America will capture ALMOST 50% of chip manufacturing"
+ },
+ "ytv:hAk_nj0EP0E": {
+  "first_seen": "2026-12-16T19:00:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Texas DA announces DOJ lawsuit against Houston restricting police notifications to ICE"
  },
  "ytv:hBDUMM5E1uI": {
   "first_seen": "2026-11-23T22:30:30+00:00",
