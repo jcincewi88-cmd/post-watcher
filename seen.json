@@ -1184,13 +1184,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=CZmmza-XcNo"
    },
-   "D5D5XQY4SjE": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-16T00:55:32+00:00",
-    "title": "FULL EVENT: President Trump Closes G20 Summit with Press Conference - 12/15/26",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=D5D5XQY4SjE"
-   },
    "FRymkp8bSUM": {
     "channel": "Guardian News",
     "next": "2026-12-16T01:40:37+00:00",
@@ -1260,13 +1253,6 @@
     "title": "LIVE: Hennepin County Attorney\u2019s Office to provide update on Metro Surge case",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=eMEqM49Y_5k"
-   },
-   "erhqQ_V8v60": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-16T00:55:29+00:00",
-    "title": "LIVE NEWS: Trump hosts G20 summit day 2, Tracking FL & Midwest storms, JFK jet collision & more",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=erhqQ_V8v60"
    },
    "jHkfOK9ods0": {
     "channel": "Saturday Night Live",
@@ -20429,6 +20415,11 @@
   "first_seen": "2026-12-01T16:30:50+00:00",
   "source": "yt-transcripts",
   "title": "Pres. Trump & Azerbaijan's President Speak on Historic New Trade Deal Between Countries - 12/01/26"
+ },
+ "ytv:JOacil78tgU": {
+  "first_seen": "2026-12-16T00:55:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Walking Dead Actor Made Breckie Hill SPEECHLESS \ud83e\udeea\ud83d\udcb8"
  },
  "ytv:JQVqrRwEUCA": {
   "first_seen": "2026-12-09T19:15:42+00:00",
