@@ -1203,13 +1203,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=7pNTWunY8a0"
    },
-   "EENtoGG5ktU": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-16T23:00:41+00:00",
-    "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=EENtoGG5ktU"
-   },
    "FGv3q8Vnrns": {
     "channel": "Timcast IRL",
     "next": "2026-12-17T00:41:17+00:00",
@@ -1273,20 +1266,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=clCGRIznpQs"
    },
-   "g53pNIVW-I4": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-16T23:00:41+00:00",
-    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=g53pNIVW-I4"
-   },
-   "l7HDRebjqLc": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-16T23:00:41+00:00",
-    "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=l7HDRebjqLc"
-   },
    "mBjpyDnbM_g": {
     "channel": "C-SPAN",
     "next": "2026-12-17T02:15:40+00:00",
@@ -1301,26 +1280,12 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=nAEU4GuAhbw"
    },
-   "r1IG8c1CEzs": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-16T23:00:41+00:00",
-    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=r1IG8c1CEzs"
-   },
    "uo19NmHed0k": {
     "channel": "The White House",
     "next": "2026-12-16T23:15:21+00:00",
     "title": "Andrea Bocelli Performs Ode to Joy at the 2026 G20 Summit",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=uo19NmHed0k"
-   },
-   "yNo5KldJRR4": {
-    "channel": "C-SPAN",
-    "next": "2026-12-16T23:05:27+00:00",
-    "title": "Rep. Thomas Massie (R-KY) Farewell Press Conference",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=yNo5KldJRR4"
    }
   }
  },
@@ -14424,6 +14389,11 @@
   "source": "yt-transcripts",
   "title": "Medieval cathedral floor discovered in Sudan"
  },
+ "ytv:25NdiPLfVNo": {
+  "first_seen": "2026-12-16T23:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "McConnell reflects on four decades in the Senate"
+ },
  "ytv:25_O_9LKlm8": {
   "first_seen": "2026-12-14T15:40:30+00:00",
   "source": "yt-transcripts",
@@ -15593,6 +15563,11 @@
   "first_seen": "2026-11-25T21:05:19+00:00",
   "source": "yt-transcripts",
   "title": "\u201cThis Could NUKE Trump\u201d Huang National Security Scandal AI Debate | With Daniel Kokotajlo"
+ },
+ "ytv:5IPauGMp_hw": {
+  "first_seen": "2026-12-16T23:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Massie holds farewell press conference"
  },
  "ytv:5J9HEzKJpxE": {
   "first_seen": "2026-11-23T22:30:30+00:00",
