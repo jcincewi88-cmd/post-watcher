@@ -1177,13 +1177,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=RLBPzmrXv-A"
    },
-   "Yb9OYc7eWts": {
-    "channel": "The White House",
-    "next": "2026-12-16T13:20:34+00:00",
-    "title": "President Trump Greets the President of the People's Republic of China",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=Yb9OYc7eWts"
-   },
    "cqRapqMOXsI": {
     "channel": "Guardian News",
     "next": "2026-12-16T14:25:27+00:00",
@@ -31228,6 +31221,11 @@
   "first_seen": "2026-12-07T17:05:31+00:00",
   "source": "yt-transcripts",
   "title": "Gingrich reacts to claims Schumer may be FORCED out #shorts"
+ },
+ "ytv:m14FCo4Ny3c": {
+  "first_seen": "2026-12-16T13:25:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Jensen Huang could take his AI skills to China, Trump warns"
  },
  "ytv:m3H6VUfvhRI": {
   "first_seen": "2026-12-14T18:25:30+00:00",
