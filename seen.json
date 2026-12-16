@@ -1163,13 +1163,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "8V3NV7Pi0dw": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-16T15:25:48+00:00",
-    "title": "FULL EVENT: Triple H & Governor DeSantis Speak at WWE Orlando Groundbreaking Event - 12/15/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=8V3NV7Pi0dw"
-   },
    "EENtoGG5ktU": {
     "channel": "Yahoo Finance",
     "next": "2026-12-16T17:35:37+00:00",
@@ -1197,6 +1190,20 @@
     "title": "LIVE: House hearing on U.S. competition with China",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=K6msIxkwna4"
+   },
+   "SuY8VJNRNKY": {
+    "channel": "Fox Business",
+    "next": "2026-12-16T15:40:55+00:00",
+    "title": "WATCH LIVE: Pirro unveils findings of debanking probe involving Trump",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=SuY8VJNRNKY"
+   },
+   "VILi8VOmXbw": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-16T15:40:55+00:00",
+    "title": "\"We Have Seen Increased Performance in Our Schools\" Gov. DeSantis on Education - 12/15/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=VILi8VOmXbw"
    },
    "cqRapqMOXsI": {
     "channel": "Guardian News",
@@ -15330,6 +15337,11 @@
   "source": "yt-transcripts",
   "title": "Three of the Best Audiobooks of the Year"
  },
+ "ytv:52WPhA1xBOs": {
+  "first_seen": "2026-12-16T15:30:55+00:00",
+  "source": "yt-transcripts",
+  "title": "Governor DeSantis Rattles Off Florida's Education Accomplishments Under His Leadership - 12/15/26"
+ },
  "ytv:52l9kFBlXQU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -24065,6 +24077,11 @@
   "source": "yt-transcripts",
   "title": "Leaked USAID Docs Expose the Blueprint to SILENCE Conservatives"
  },
+ "ytv:SuY8VJNRNKY": {
+  "first_seen": "2026-12-16T15:30:55+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: Pirro unveils findings of debanking probe involving Trump"
+ },
  "ytv:SvpFfP5AF8c": {
   "first_seen": "2026-12-01T16:55:35+00:00",
   "source": "yt-transcripts",
@@ -24964,6 +24981,11 @@
   "first_seen": "2026-12-15T02:05:37+00:00",
   "source": "yt-transcripts",
   "title": "President Xi Is Greeted by President Trump & First Lady Melania at G20 Banquet - 12/14/26"
+ },
+ "ytv:VILi8VOmXbw": {
+  "first_seen": "2026-12-16T15:30:55+00:00",
+  "source": "yt-transcripts",
+  "title": "\"We Have Seen Increased Performance in Our Schools\" Gov. DeSantis on Education - 12/15/26"
  },
  "ytv:VL7FjffcDC8": {
   "first_seen": "2026-12-10T12:35:22+00:00",
