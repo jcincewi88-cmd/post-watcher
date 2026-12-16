@@ -1254,9 +1254,9 @@
    },
    "o5dYQV_O6pE": {
     "channel": "Fox Business",
-    "next": "2026-12-16T18:26:07+00:00",
+    "next": "2026-12-16T19:50:31+00:00",
     "title": "WATCH LIVE: NYPD Detectives\u2019 Union holds press conference after killing of Jacky Liang",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=o5dYQV_O6pE"
    },
    "r1IG8c1CEzs": {
@@ -1275,9 +1275,9 @@
    },
    "uo19NmHed0k": {
     "channel": "The White House",
-    "next": "2026-12-16T18:30:24+00:00",
+    "next": "2026-12-16T19:10:31+00:00",
     "title": "Andrea Bocelli Performs Ode to Joy at the 2026 G20 Summit",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=uo19NmHed0k"
    }
   }
@@ -19942,6 +19942,11 @@
   "source": "yt-transcripts",
   "title": "Speaker Johnson on Sen. Thune and Possible Government Shutdown"
  },
+ "ytv:HZf1nDkWHtU": {
+  "first_seen": "2026-12-16T18:30:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Now: Fire at LyondellBasell facility in Channelview, TX"
+ },
  "ytv:HZgQr2UE4r4": {
   "first_seen": "2026-12-15T22:25:24+00:00",
   "source": "yt-transcripts",
@@ -35396,6 +35401,11 @@
   "first_seen": "2026-12-12T20:10:26+00:00",
   "source": "yt-transcripts",
   "title": "LIVE: President Trump walks onto the field for the 127th annual Army-Navy game. - 12/12/26"
+ },
+ "ytv:wrtgmcJxb-8": {
+  "first_seen": "2026-12-16T18:30:31+00:00",
+  "source": "yt-transcripts",
+  "title": "FOX partners with Toys for Tots"
  },
  "ytv:ws6DwkOR98I": {
   "first_seen": "2026-11-23T22:30:30+00:00",
