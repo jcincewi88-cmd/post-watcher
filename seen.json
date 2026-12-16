@@ -1163,6 +1163,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "4aqtRwxRTCA": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-16T16:45:28+00:00",
+    "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 9:00 AM ET",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=4aqtRwxRTCA"
+   },
    "7cLzLqyKAUQ": {
     "channel": "C-SPAN",
     "next": "2026-12-16T16:51:09+00:00",
@@ -13615,6 +13622,11 @@
   "source": "yt-transcripts",
   "title": "Police footage shows officer pepper-spraying and tasing 70-year-old woman"
  },
+ "ytv:0BY3nz-8lNk": {
+  "first_seen": "2026-12-16T16:35:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Mamdani apologizes for delayed response to Liang\u2019s killing"
+ },
  "ytv:0Bcdka6VZ6Q": {
   "first_seen": "2026-12-15T22:00:49+00:00",
   "source": "yt-transcripts",
@@ -15224,6 +15236,11 @@
   "first_seen": "2026-12-16T08:00:34+00:00",
   "source": "yt-transcripts",
   "title": "Rhea Seehorn on Filming Pluribus, Red Carpet Mix-Up with Julia Roberts & Working with Owen Wilson"
+ },
+ "ytv:4aqtRwxRTCA": {
+  "first_seen": "2026-12-16T16:35:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 9:00 AM ET"
  },
  "ytv:4arwI3vyjyM": {
   "first_seen": "2026-12-03T18:18:16+00:00",
@@ -16964,6 +16981,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Why Addiction is a Control Problem | Dr. Anna Lembke"
+ },
+ "ytv:9des1T3eR8w": {
+  "first_seen": "2026-12-16T16:35:28+00:00",
+  "source": "yt-transcripts",
+  "title": "It's a long and messy process"
  },
  "ytv:9gLM2AQTws4": {
   "first_seen": "2026-11-30T18:45:32+00:00",
