@@ -1177,9 +1177,9 @@
    },
    "4aqtRwxRTCA": {
     "channel": "VirtualBacon",
-    "next": "2026-12-16T19:06:07+00:00",
+    "next": "2026-12-16T21:50:32+00:00",
     "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=4aqtRwxRTCA"
    },
    "EENtoGG5ktU": {
@@ -1238,6 +1238,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=cqRapqMOXsI"
    },
+   "f4wAIMY8eDw": {
+    "channel": "Matt Walsh",
+    "next": "2026-12-16T19:20:32+00:00",
+    "title": "Nutcase Prosecutors Lynch ICE Agent In Minnesota | Ep. 1891",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=f4wAIMY8eDw"
+   },
    "g53pNIVW-I4": {
     "channel": "Yahoo Finance",
     "next": "2026-12-16T23:00:41+00:00",
@@ -1289,9 +1296,9 @@
    },
    "uo19NmHed0k": {
     "channel": "The White House",
-    "next": "2026-12-16T19:10:31+00:00",
+    "next": "2026-12-16T20:30:32+00:00",
     "title": "Andrea Bocelli Performs Ode to Joy at the 2026 G20 Summit",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=uo19NmHed0k"
    }
   }
@@ -29100,6 +29107,11 @@
   "first_seen": "2026-12-10T16:31:03+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Signs Executive Order to Squash Violent Crime Across the Country - 12/10/26"
+ },
+ "ytv:f4wAIMY8eDw": {
+  "first_seen": "2026-12-16T19:10:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Nutcase Prosecutors Lynch ICE Agent In Minnesota | Ep. 1891"
  },
  "ytv:f6NRZLjPVMs": {
   "first_seen": "2026-12-07T14:40:29+00:00",
