@@ -1175,18 +1175,11 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=4aqtRwxRTCA"
    },
-   "7cLzLqyKAUQ": {
-    "channel": "C-SPAN",
-    "next": "2026-12-16T17:35:33+00:00",
-    "title": "Steve Witkoff and Jared Kushner Hold News Conference in Ukraine",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=7cLzLqyKAUQ"
-   },
    "EENtoGG5ktU": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-16T17:35:37+00:00",
+    "next": "2026-12-16T23:00:41+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=EENtoGG5ktU"
    },
    "FWengR6SzRE": {
@@ -1219,9 +1212,9 @@
    },
    "TawvK3K5WpA": {
     "channel": "Guardian News",
-    "next": "2026-12-16T17:35:32+00:00",
+    "next": "2026-12-16T18:20:41+00:00",
     "title": "Mexico\u2019s Claudia Sheinbaum responds to Trump calling her a 'great ballet dancer'",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=TawvK3K5WpA"
    },
    "clCGRIznpQs": {
@@ -1240,16 +1233,16 @@
    },
    "g53pNIVW-I4": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-16T17:35:37+00:00",
+    "next": "2026-12-16T23:00:41+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=g53pNIVW-I4"
    },
    "l7HDRebjqLc": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-16T17:35:37+00:00",
+    "next": "2026-12-16T23:00:41+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=l7HDRebjqLc"
    },
    "mBjpyDnbM_g": {
@@ -1258,6 +1251,13 @@
     "title": "Sen. Mitch McConnell (R-KY) Portrait Unveiling",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=mBjpyDnbM_g"
+   },
+   "nAEU4GuAhbw": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-16T17:50:41+00:00",
+    "title": "Timoth\u00e9e Chalamet Gets a Dune-Inspired Gift from Jeremy Culhane - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=nAEU4GuAhbw"
    },
    "o5dYQV_O6pE": {
     "channel": "Fox Business",
@@ -1268,9 +1268,9 @@
    },
    "r1IG8c1CEzs": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-16T17:35:37+00:00",
+    "next": "2026-12-16T23:00:41+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=r1IG8c1CEzs"
    },
    "tYrSs4WtoFw": {
@@ -16902,6 +16902,11 @@
   "source": "yt-transcripts",
   "title": "Should Christians Stay Out of Politics?"
  },
+ "ytv:9GJZoFnfA4Q": {
+  "first_seen": "2026-12-16T17:40:41+00:00",
+  "source": "yt-transcripts",
+  "title": "TRUMP G20 HUMILIATION: Falling Asleep, Iran \"On The Balls Of Their A**\"?"
+ },
  "ytv:9H8grM4qiZU": {
   "first_seen": "2026-12-16T04:00:38+00:00",
   "source": "yt-transcripts",
@@ -31981,6 +31986,11 @@
   "first_seen": "2026-12-15T14:45:35+00:00",
   "source": "yt-transcripts",
   "title": "WATCH LIVE: NY Gov. Hochul announces new subway safety measures after Jacky Liang's death"
+ },
+ "ytv:nAEU4GuAhbw": {
+  "first_seen": "2026-12-16T17:40:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Timoth\u00e9e Chalamet Gets a Dune-Inspired Gift from Jeremy Culhane - SNL"
  },
  "ytv:nAQ0HIKqCvk": {
   "first_seen": "2026-12-08T00:00:49+00:00",
