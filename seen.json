@@ -1104,8 +1104,7 @@
    "yt-transcripts"
   ],
   "warned": [
-   "usmint",
-   "yt-transcripts"
+   "usmint"
   ],
   "yt_channels": [
    "UC0p5jTq6Xx_DosDFxVXnWaQ",
@@ -1180,9 +1179,9 @@
    },
    "Yb9OYc7eWts": {
     "channel": "The White House",
-    "next": "2026-12-16T07:55:22+00:00",
+    "next": "2026-12-16T13:20:34+00:00",
     "title": "President Trump Greets the President of the People's Republic of China",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=Yb9OYc7eWts"
    },
    "jHkfOK9ods0": {
@@ -13139,6 +13138,11 @@
   "source": "yt-transcripts",
   "title": "Why Big Pizza Chains Are Struggling"
  },
+ "ytv:-7qOHVEoKR0": {
+  "first_seen": "2026-12-16T08:00:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Guillermo is a World Staring Contest Champion - Sponsored by Tarsus Pharmaceuticals"
+ },
  "ytv:-AE7znNTPLA": {
   "first_seen": "2026-11-25T18:30:40+00:00",
   "source": "yt-transcripts",
@@ -15118,6 +15122,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "NEAR's Illia Polosukhin Makes the Case for Privacy as AI Agents Take Over Trading"
+ },
+ "ytv:4ZWU4xwzejY": {
+  "first_seen": "2026-12-16T08:00:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Rhea Seehorn on Filming Pluribus, Red Carpet Mix-Up with Julia Roberts & Working with Owen Wilson"
  },
  "ytv:4arwI3vyjyM": {
   "first_seen": "2026-12-03T18:18:16+00:00",
@@ -27758,6 +27767,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "a life changing experience"
+ },
+ "ytv:ckBP_Wx-R-4": {
+  "first_seen": "2026-12-16T08:00:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Robert Downey Jr. on Avengers: Doomsday Premiere, Dr. Doom\u2019s Accent & Message for Timoth\u00e9e Chalamet"
  },
  "ytv:cl-Y3yBVmUs": {
   "first_seen": "2026-12-01T19:30:28+00:00",
