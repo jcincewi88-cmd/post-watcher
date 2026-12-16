@@ -1182,13 +1182,6 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=7cLzLqyKAUQ"
    },
-   "BPTM78NSNf0": {
-    "channel": "C-SPAN",
-    "next": "2026-12-16T17:20:26+00:00",
-    "title": "Sen. Dan Sullivan (R-AK) delivers farewell address",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=BPTM78NSNf0"
-   },
    "EENtoGG5ktU": {
     "channel": "Yahoo Finance",
     "next": "2026-12-16T17:35:37+00:00",
@@ -16138,6 +16131,11 @@
   "first_seen": "2026-12-15T18:15:52+00:00",
   "source": "yt-transcripts",
   "title": "How viral videos helped turn a #soapmaking #hobby into a business. #sidehustle #smallbusiness"
+ },
+ "ytv:7H4zJIwVuQ0": {
+  "first_seen": "2026-12-16T17:20:26+00:00",
+  "source": "yt-transcripts",
+  "title": "What's the best kind of music to listen to when you need to focus?"
  },
  "ytv:7HN0go_CWQA": {
   "first_seen": "2026-12-06T18:10:44+00:00",
