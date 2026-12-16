@@ -1084,6 +1084,11 @@
   "source": "crec",
   "title": "Congressional Record for Dec 14, 2026"
  },
+ "CREC-2026-12-15": {
+  "first_seen": "2026-12-16T16:55:33+00:00",
+  "source": "crec",
+  "title": "Congressional Record for Dec 15, 2026"
+ },
  "__meta__": {
   "seeded": [
    "anthropic",
@@ -1172,9 +1177,9 @@
    },
    "7cLzLqyKAUQ": {
     "channel": "C-SPAN",
-    "next": "2026-12-16T16:51:09+00:00",
+    "next": "2026-12-16T17:35:33+00:00",
     "title": "Steve Witkoff and Jared Kushner Hold News Conference in Ukraine",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=7cLzLqyKAUQ"
    },
    "BPTM78NSNf0": {
@@ -1219,13 +1224,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=SuY8VJNRNKY"
    },
-   "aCk7uhZsgaY": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-16T16:55:30+00:00",
-    "title": "Gov. DeSantis Speaks on Financial Literacy in Students & Plans After Governorship - 12/15/26",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=aCk7uhZsgaY"
-   },
    "clCGRIznpQs": {
     "channel": "The New York Times",
     "next": "2026-12-16T17:00:32+00:00",
@@ -1256,9 +1254,9 @@
    },
    "mBjpyDnbM_g": {
     "channel": "C-SPAN",
-    "next": "2026-12-16T16:55:30+00:00",
+    "next": "2026-12-16T18:15:33+00:00",
     "title": "Sen. Mitch McConnell (R-KY) Portrait Unveiling",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=mBjpyDnbM_g"
    },
    "r1IG8c1CEzs": {
@@ -1274,13 +1272,6 @@
     "title": "WATCH LIVE: House hearing on US competition with China",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=tYrSs4WtoFw"
-   },
-   "uAARLh7_Mhc": {
-    "channel": "C-SPAN",
-    "next": "2026-12-16T16:51:09+00:00",
-    "title": "Rep. Mark Pocan on Year-End Funding Priorities in Congress and the G20 Summit",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=uAARLh7_Mhc"
    }
   }
  },
@@ -26813,6 +26804,11 @@
   "first_seen": "2026-12-09T02:15:30+00:00",
   "source": "yt-transcripts",
   "title": "The One Rule You Can't Break in a California Prison \ud83d\ude33"
+ },
+ "ytv:Zs9qvAN2BP8": {
+  "first_seen": "2026-12-16T16:55:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Are scientists close to slowing the biological clock? | The Economist"
  },
  "ytv:ZsML0cbkEAk": {
   "first_seen": "2026-12-08T09:20:36+00:00",
