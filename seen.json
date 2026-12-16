@@ -1193,9 +1193,9 @@
    },
    "D5D5XQY4SjE": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-16T00:15:27+00:00",
+    "next": "2026-12-16T00:55:32+00:00",
     "title": "FULL EVENT: President Trump Closes G20 Summit with Press Conference - 12/15/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=D5D5XQY4SjE"
    },
    "FRymkp8bSUM": {
@@ -20093,6 +20093,11 @@
   "first_seen": "2026-12-10T16:00:53+00:00",
   "source": "yt-transcripts",
   "title": "Trump says Warsh doesn\u2019t want to take on the Federal Reserve board."
+ },
+ "ytv:IMXgqErZtvs": {
+  "first_seen": "2026-12-16T00:15:32+00:00",
+  "source": "yt-transcripts",
+  "title": "A new 8.3 million-acre wildlife reserve hopes to protect Brazil\u2019s jaguars"
  },
  "ytv:IMcKdyaAW6E": {
   "first_seen": "2026-12-14T17:05:23+00:00",
