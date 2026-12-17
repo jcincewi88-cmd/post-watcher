@@ -1175,6 +1175,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=-CK2uckSnEM"
    },
+   "2p1MD3dfXls": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-17T21:00:29+00:00",
+    "title": "Anthropic co-founder Daniela Amodei is now the richest self-made woman in America.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=2p1MD3dfXls"
+   },
    "79qejl1jZrs": {
     "channel": "Timcast IRL",
     "next": "2026-12-17T21:45:41+00:00",
@@ -14774,6 +14781,11 @@
   "first_seen": "2026-12-04T23:45:41+00:00",
   "source": "yt-transcripts",
   "title": "El Salvador holds mass trial against over 500 alleged gang leaders"
+ },
+ "ytv:2p1MD3dfXls": {
+  "first_seen": "2026-12-17T20:50:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Anthropic co-founder Daniela Amodei is now the richest self-made woman in America."
  },
  "ytv:2pVxJIh9ReA": {
   "first_seen": "2026-12-10T17:50:42+00:00",
