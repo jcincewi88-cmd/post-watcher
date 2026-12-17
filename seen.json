@@ -1170,9 +1170,9 @@
   "yt_pending": {
    "09VCqB9xBtU": {
     "channel": "Tucker Carlson",
-    "next": "2026-12-17T02:05:27+00:00",
+    "next": "2026-12-17T02:50:50+00:00",
     "title": "UPDATE: Tucker on the New Israeli Government, the Genocide in Gaza, and America\u2019s Degradation",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=09VCqB9xBtU"
    },
    "4aqtRwxRTCA": {
@@ -1223,13 +1223,6 @@
     "title": "be free \ud83d\udc0e",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=J0A5xOS19e8"
-   },
-   "K6msIxkwna4": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-17T02:05:40+00:00",
-    "title": "LIVE: House hearing on U.S. competition with China",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=K6msIxkwna4"
    },
    "Ox_QDuJszrE": {
     "channel": "C-SPAN",
@@ -34483,6 +34476,11 @@
   "source": "yt-transcripts",
   "title": "How #brands are getting in on the #GTA6 hype. #marketing #advertising #cmoinsider"
  },
+ "ytv:sYcpIqgmGI4": {
+  "first_seen": "2026-12-17T02:10:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Boomers Don't Want Cheaper HOUSING"
+ },
  "ytv:sZHWjKvwsII": {
   "first_seen": "2026-12-03T16:20:42+00:00",
   "source": "yt-transcripts",
@@ -36857,6 +36855,11 @@
   "first_seen": "2026-12-10T16:00:53+00:00",
   "source": "yt-transcripts",
   "title": "Putin brags about Russia's military might as U.S.-Ukraine relations strain"
+ },
+ "ytv:z53j8J9kdL8": {
+  "first_seen": "2026-12-17T02:10:50+00:00",
+  "source": "yt-transcripts",
+  "title": "A SEAL Team 6 Operator's Final Request \ud83e\udd79"
  },
  "ytv:z5TI9SR2sqk": {
   "first_seen": "2026-12-02T20:30:45+00:00",
