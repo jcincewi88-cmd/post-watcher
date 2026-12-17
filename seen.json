@@ -1182,13 +1182,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=B0lJEqKS67g"
    },
-   "JfclcKtz11M": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-17T17:55:39+00:00",
-    "title": "Attorney Reitz Breaks Down Houston Lawsuit & What Happens Next - 12/16/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=JfclcKtz11M"
-   },
    "VhKcAI9_3go": {
     "channel": "Face the Nation",
     "next": "2026-12-17T19:20:30+00:00",
@@ -1198,9 +1191,9 @@
    },
    "WEK5NhhVRwg": {
     "channel": "VirtualBacon",
-    "next": "2026-12-17T17:51:00+00:00",
+    "next": "2026-12-17T19:15:41+00:00",
     "title": "Bitcoin Live: Friday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=WEK5NhhVRwg"
    },
    "XaCoXt1qrxU": {
@@ -24659,6 +24652,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Why This Tribe Fears the 'Gray Alien'."
+ },
+ "ytv:ShqtEMcI_nk": {
+  "first_seen": "2026-12-17T17:55:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Lutnick: Bessent was \"wrong\" on Nvidia probe"
  },
  "ytv:SjbEJIlv9j0": {
   "first_seen": "2026-11-24T01:35:19+00:00",
