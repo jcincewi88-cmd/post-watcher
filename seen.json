@@ -1252,13 +1252,6 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=u62Uk7cY1a4"
    },
-   "wkvvOQofdhk": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-17T17:30:30+00:00",
-    "title": "LIVE: House debates Trump's veto on Epstein files",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=wkvvOQofdhk"
-   },
    "xaeaiMPUwDY": {
     "channel": "Guardian News",
     "next": "2026-12-17T22:25:43+00:00",
@@ -26483,6 +26476,11 @@
   "source": "yt-transcripts",
   "title": "What You Didn't Know About Christmas"
  },
+ "ytv:X_EzX3wMSsI": {
+  "first_seen": "2026-12-17T17:30:39+00:00",
+  "source": "yt-transcripts",
+  "title": "BREAKING: House overrides Trump\u2019s veto of the Epstein files"
+ },
  "ytv:XaCoXt1qrxU": {
   "first_seen": "2026-12-17T15:05:39+00:00",
   "source": "yt-transcripts",
@@ -27707,6 +27705,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Somali Pirates Are Back. Are the Houthis Helping Them?"
+ },
+ "ytv:_Q8yDpINb48": {
+  "first_seen": "2026-12-17T17:30:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Lisa Blunt Rochester highlights Howard Lutnick\u2019s relationship with Jensen Huang. #news"
  },
  "ytv:_R41YwshfYI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
