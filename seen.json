@@ -1182,6 +1182,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=B0lJEqKS67g"
    },
+   "F4PqqGVruf8": {
+    "channel": "C-SPAN",
+    "next": "2026-12-17T15:30:31+00:00",
+    "title": "Rep. Mike Kennedy on AI Regulation and Political News of the Day",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=F4PqqGVruf8"
+   },
    "LIbENe6CSJw": {
     "channel": "C-SPAN",
     "next": "2026-12-17T16:36:04+00:00",
@@ -1203,19 +1210,19 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=XaCoXt1qrxU"
    },
-   "dfsSINtCX3g": {
-    "channel": "C-SPAN",
-    "next": "2026-12-17T15:20:26+00:00",
-    "title": "Rep. Jamie Raskin (D-MD) Delivers Remarks on Epstein Files Transparency Act II after Trump Veto",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=dfsSINtCX3g"
-   },
    "f4e2wuqiOU8": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-17T17:11:03+00:00",
     "title": "LIVE NEWS: Pres. Trump vetoes Epstein files bill, Lutnick testifies before Senate, EU fines TikTok",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=f4e2wuqiOU8"
+   },
+   "nDSwzIHJvzE": {
+    "channel": "C-SPAN",
+    "next": "2026-12-17T15:30:31+00:00",
+    "title": "Rep. Ro Khanna (D-CA): Trump veto of Epstein Files Transparency Act II \"just reeks of cynicism\"",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=nDSwzIHJvzE"
    },
    "nbbhCh8Rhck": {
     "channel": "Guardian News",
@@ -1240,9 +1247,9 @@
    },
    "tKzb2zeAFoU": {
     "channel": "Guardian News",
-    "next": "2026-12-17T15:20:24+00:00",
+    "next": "2026-12-17T16:40:31+00:00",
     "title": "US commerce secretary to face US senate over administration\u2019s approach to AI - watch live",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=tKzb2zeAFoU"
    },
    "wkvvOQofdhk": {
@@ -14956,6 +14963,11 @@
   "source": "yt-transcripts",
   "title": "Send one up for all the gfs this week \ud83d\ude4f"
  },
+ "ytv:3WpZOxxyNQg": {
+  "first_seen": "2026-12-17T15:20:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Nancy Mace (R-SC): \"We are here to burn this veto down.\""
+ },
  "ytv:3X4Z_xndWR8": {
   "first_seen": "2026-12-04T22:45:31+00:00",
   "source": "yt-transcripts",
@@ -19116,6 +19128,11 @@
   "source": "yt-transcripts",
   "title": "President Trump Signs Executive Orders, Nov. 26, 2026"
  },
+ "ytv:F4PqqGVruf8": {
+  "first_seen": "2026-12-17T15:20:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Mike Kennedy on AI Regulation and Political News of the Day"
+ },
  "ytv:F7LOVLgwsww": {
   "first_seen": "2026-12-12T18:10:38+00:00",
   "source": "yt-transcripts",
@@ -22105,6 +22122,11 @@
   "first_seen": "2026-11-29T03:30:32+00:00",
   "source": "yt-transcripts",
   "title": "CoinDesk Live at Binance Blockchain Week Day 2"
+ },
+ "ytv:MOBaks3cbdg": {
+  "first_seen": "2026-12-17T15:20:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Hakeem Jeffries (D-NY) to President Trump: \"We get the last word. Checkmate.\""
  },
  "ytv:MOZ32TzIGJc": {
   "first_seen": "2026-12-16T14:05:40+00:00",
@@ -32760,6 +32782,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Vehicles burn on Mexican highway after capture of 'El Chapo Isidro'"
+ },
+ "ytv:nDSwzIHJvzE": {
+  "first_seen": "2026-12-17T15:20:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Ro Khanna (D-CA): Trump veto of Epstein Files Transparency Act II \"just reeks of cynicism\""
  },
  "ytv:nDakjPdzkkM": {
   "first_seen": "2026-11-24T21:15:33+00:00",
