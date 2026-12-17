@@ -1226,9 +1226,9 @@
    },
    "Ox_QDuJszrE": {
     "channel": "C-SPAN",
-    "next": "2026-12-17T02:25:23+00:00",
+    "next": "2026-12-17T07:45:30+00:00",
     "title": "Sen. Mitch McConnell's portrait is unveiled",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=Ox_QDuJszrE"
    },
    "SL3PH6LTvdg": {
@@ -18723,6 +18723,11 @@
   "first_seen": "2026-12-11T03:10:32+00:00",
   "source": "yt-transcripts",
   "title": "Linda Perry: Karen Carpenter Was a Great Jazz Drummer"
+ },
+ "ytv:E12rjc8vVuE": {
+  "first_seen": "2026-12-17T02:25:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Nvidia has made THIS clear: Expert breaks down AI chip competition"
  },
  "ytv:E2TNgG0fQEU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
