@@ -1175,6 +1175,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=09VCqB9xBtU"
    },
+   "FY2QnXerpog": {
+    "channel": "Guardian News",
+    "next": "2026-12-17T10:00:23+00:00",
+    "title": "Donald Trump's statement on veto of Epstein files bill is read in Congress",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=FY2QnXerpog"
+   },
    "J0A5xOS19e8": {
     "channel": "Saturday Night Live",
     "next": "2026-12-17T09:50:27+00:00",
@@ -19212,6 +19219,11 @@
   "first_seen": "2026-12-03T17:25:30+00:00",
   "source": "yt-transcripts",
   "title": "Thomas Massie REVEALS Epstein Files Hidden By Trump"
+ },
+ "ytv:FY2QnXerpog": {
+  "first_seen": "2026-12-17T09:50:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Donald Trump's statement on veto of Epstein files bill is read in Congress"
  },
  "ytv:FYEvWXk7gMM": {
   "first_seen": "2026-12-04T00:50:40+00:00",
