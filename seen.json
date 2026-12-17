@@ -1254,9 +1254,9 @@
    },
    "wkvvOQofdhk": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-17T16:06:46+00:00",
+    "next": "2026-12-17T17:30:30+00:00",
     "title": "LIVE: House debates Trump's veto on Epstein files",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=wkvvOQofdhk"
    },
    "xaeaiMPUwDY": {
@@ -37008,6 +37008,11 @@
   "source": "yt-transcripts",
   "title": "Sen. Joni Ernst (R-IA) Farewell Address"
  },
+ "ytv:ySg9h2ajOak": {
+  "first_seen": "2026-12-17T16:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "The Real Reason IMAX Movies Are So Expensive | Well Spent"
+ },
  "ytv:yUdg7drjrZY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -37392,6 +37397,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "We Are In Uncharted Territory"
+ },
+ "ytv:zMAL1d8mF0k": {
+  "first_seen": "2026-12-17T16:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "'MORAL DISASTER': China expert warns Nvidia scandal could take Lutnick down"
  },
  "ytv:zN23FeOJQzI": {
   "first_seen": "2026-12-07T22:20:41+00:00",
