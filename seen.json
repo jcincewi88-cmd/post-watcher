@@ -1175,6 +1175,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=-CK2uckSnEM"
    },
+   "79qejl1jZrs": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-17T19:25:23+00:00",
+    "title": "TONIGHT: Robert Gouveia | Timcast IRL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=79qejl1jZrs"
+   },
    "B0lJEqKS67g": {
     "channel": "Yahoo Finance",
     "next": "2026-12-17T19:30:28+00:00",
@@ -1216,6 +1223,13 @@
     "title": "Lutnick enters congressional hearing room",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=XaCoXt1qrxU"
+   },
+   "ZpWFS9W0rmA": {
+    "channel": "Matt Walsh",
+    "next": "2026-12-17T19:25:23+00:00",
+    "title": "A Liberal Accidentally Made The Best Conservative Movie Of All Time | Ep. 1892",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ZpWFS9W0rmA"
    },
    "btNOhRAPKHk": {
     "channel": "C-SPAN",
@@ -16377,6 +16391,11 @@
   "source": "yt-transcripts",
   "title": "Rahm Emanuel on Huang's return to NVIDIA and crony capitalism"
  },
+ "ytv:79qejl1jZrs": {
+  "first_seen": "2026-12-17T19:15:23+00:00",
+  "source": "yt-transcripts",
+  "title": "TONIGHT: Robert Gouveia | Timcast IRL"
+ },
  "ytv:7Bg41w7_c5k": {
   "first_seen": "2026-12-17T13:10:26+00:00",
   "source": "yt-transcripts",
@@ -26802,6 +26821,11 @@
   "source": "yt-transcripts",
   "title": "let\u2019s ride"
  },
+ "ytv:Xv7uPZDnpZI": {
+  "first_seen": "2026-12-17T19:15:23+00:00",
+  "source": "yt-transcripts",
+  "title": "The One Thing Mel Chancey Won't RISK"
+ },
  "ytv:XvUC6G_AmUw": {
   "first_seen": "2026-12-02T21:25:31+00:00",
   "source": "yt-transcripts",
@@ -27542,6 +27566,11 @@
   "source": "yt-transcripts",
   "title": "REVEALED: Secret NSA Plan To PAUSE ALL AI Encryption Research"
  },
+ "ytv:ZgEYzdy0uqE": {
+  "first_seen": "2026-12-17T19:15:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Krystal & Emily STUNNED By Haley Stevens Departure Poem"
+ },
  "ytv:ZhauycRUMek": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -27606,6 +27635,11 @@
   "first_seen": "2026-11-26T17:05:36+00:00",
   "source": "yt-transcripts",
   "title": "Lo-Fi Winning Beats to Pass the Gravy to"
+ },
+ "ytv:ZpWFS9W0rmA": {
+  "first_seen": "2026-12-17T19:15:23+00:00",
+  "source": "yt-transcripts",
+  "title": "A Liberal Accidentally Made The Best Conservative Movie Of All Time | Ep. 1892"
  },
  "ytv:ZqrPE0IkQks": {
   "first_seen": "2026-12-09T02:15:30+00:00",
@@ -32511,6 +32545,11 @@
   "first_seen": "2026-12-15T13:15:36+00:00",
   "source": "yt-transcripts",
   "title": "Why we\u2019re so nostalgic for vintage Christmas lights"
+ },
+ "ytv:lfh42TNoT-0": {
+  "first_seen": "2026-12-17T19:15:23+00:00",
+  "source": "yt-transcripts",
+  "title": "DOJ Says Big Banks DEBANKED Trump, But It Was Totally LEGAL"
  },
  "ytv:lgWqntBm70M": {
   "first_seen": "2026-12-04T11:15:39+00:00",
