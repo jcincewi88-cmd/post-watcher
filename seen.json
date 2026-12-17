@@ -1203,6 +1203,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=XaCoXt1qrxU"
    },
+   "dfsSINtCX3g": {
+    "channel": "C-SPAN",
+    "next": "2026-12-17T15:20:26+00:00",
+    "title": "Rep. Jamie Raskin (D-MD) Delivers Remarks on Epstein Files Transparency Act II after Trump Veto",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=dfsSINtCX3g"
+   },
    "f4e2wuqiOU8": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-17T17:11:03+00:00",
@@ -17744,6 +17751,11 @@
   "source": "yt-transcripts",
   "title": "Senators Hern (R-OK) & Moody (R-FL) Sworn In"
  },
+ "ytv:BJMyNxOzKXE": {
+  "first_seen": "2026-12-17T15:10:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Warren Grills Secretary Lutnick on Nvidia Scandal"
+ },
  "ytv:BLkTe_GChkk": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -22503,6 +22515,11 @@
   "first_seen": "2026-12-02T23:10:30+00:00",
   "source": "yt-transcripts",
   "title": "Speaker Johnson hosts annual Christmas tree lighting at the U.S. Capitol."
+ },
+ "ytv:NZTMgXPMjr4": {
+  "first_seen": "2026-12-17T15:10:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Thomas Massie to Trump: \"Compliance is not optional after this\""
  },
  "ytv:N_rSiG70v5U": {
   "first_seen": "2026-11-26T01:15:29+00:00",
@@ -28988,6 +29005,11 @@
   "first_seen": "2026-11-30T22:20:26+00:00",
   "source": "yt-transcripts",
   "title": "What's one thing Hewlett Packard Enterprise's #CEO won't tolerate from employees? #workplace"
+ },
+ "ytv:dfsSINtCX3g": {
+  "first_seen": "2026-12-17T15:10:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Jamie Raskin (D-MD) Delivers Remarks on Epstein Files Transparency Act II after Trump Veto"
  },
  "ytv:dhPpzrDHP0g": {
   "first_seen": "2026-11-24T23:20:27+00:00",
