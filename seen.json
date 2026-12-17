@@ -1282,9 +1282,9 @@
    },
    "u62Uk7cY1a4": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-17T22:20:59+00:00",
+    "next": "2026-12-18T03:45:51+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=u62Uk7cY1a4"
    },
    "vpyVMsJHwec": {
@@ -1293,13 +1293,6 @@
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=vpyVMsJHwec"
-   },
-   "xaeaiMPUwDY": {
-    "channel": "Guardian News",
-    "next": "2026-12-17T22:25:43+00:00",
-    "title": "Andy Burnham sets out 'Hope for Britain' plan to parliament - watch live",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=xaeaiMPUwDY"
    }
   }
  },
