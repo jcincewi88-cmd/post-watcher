@@ -1182,6 +1182,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=B0lJEqKS67g"
    },
+   "JfclcKtz11M": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-17T17:55:39+00:00",
+    "title": "Attorney Reitz Breaks Down Houston Lawsuit & What Happens Next - 12/16/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=JfclcKtz11M"
+   },
    "VhKcAI9_3go": {
     "channel": "Face the Nation",
     "next": "2026-12-17T19:20:30+00:00",
@@ -19201,6 +19208,11 @@
   "source": "yt-transcripts",
   "title": "President Trump Signs Executive Orders, Nov. 26, 2026"
  },
+ "ytv:F3uO0H1jMag": {
+  "first_seen": "2026-12-17T17:45:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Warren Grills Secretary Lutnick in Heated Closing Questioning"
+ },
  "ytv:F4PqqGVruf8": {
   "first_seen": "2026-12-17T15:20:31+00:00",
   "source": "yt-transcripts",
@@ -21065,6 +21077,11 @@
   "first_seen": "2026-12-11T19:10:48+00:00",
   "source": "yt-transcripts",
   "title": "The First Warning Every New NSA Hire Gets \ud83d\ude02"
+ },
+ "ytv:JfclcKtz11M": {
+  "first_seen": "2026-12-17T17:45:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Attorney Reitz Breaks Down Houston Lawsuit & What Happens Next - 12/16/26"
  },
  "ytv:JgRhP4b20aY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
