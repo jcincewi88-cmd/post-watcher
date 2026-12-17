@@ -1170,9 +1170,9 @@
   "yt_pending": {
    "-CK2uckSnEM": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-17T14:55:39+00:00",
+    "next": "2026-12-17T16:15:40+00:00",
     "title": "SPECIAL COVERAGE: Commerce Secretary Lutnick testifies on Nvidia chip export controls | The 8:30",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=-CK2uckSnEM"
    },
    "B0lJEqKS67g": {
@@ -1212,16 +1212,16 @@
    },
    "pgIdegLhYxM": {
     "channel": "Face the Nation",
-    "next": "2026-12-17T14:51:03+00:00",
+    "next": "2026-12-17T15:35:40+00:00",
     "title": "Watch Live: Commerce Secretary Howard Lutnick testifies before Senate Banking Committee",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=pgIdegLhYxM"
    },
    "pyxTDH_S260": {
     "channel": "Fox Business",
-    "next": "2026-12-17T14:51:03+00:00",
+    "next": "2026-12-17T15:35:40+00:00",
     "title": "WATCH LIVE: Howard Lutnick testifies on alleged AI chip diversion to China",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=pyxTDH_S260"
    },
    "tKzb2zeAFoU": {
@@ -20716,6 +20716,11 @@
   "first_seen": "2026-11-24T11:10:28+00:00",
   "source": "yt-transcripts",
   "title": "We\u2019re pregnant. The day care bill with a second kid will be $4,500!"
+ },
+ "ytv:J2_sMXYYHoU": {
+  "first_seen": "2026-12-17T14:55:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Commerce Sec. Howard Lutnick says he expects Alice Huang to be indicted \u201cvery very soon.\u201d #news"
  },
  "ytv:J57wFwDDdq8": {
   "first_seen": "2026-12-03T16:10:23+00:00",
