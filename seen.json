@@ -1259,6 +1259,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=u62Uk7cY1a4"
    },
+   "vpyVMsJHwec": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-17T18:00:35+00:00",
+    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=vpyVMsJHwec"
+   },
    "xaeaiMPUwDY": {
     "channel": "Guardian News",
     "next": "2026-12-17T22:25:43+00:00",
@@ -36157,6 +36164,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "People are playing GTA VI for\u2026the animals?"
+ },
+ "ytv:vpyVMsJHwec": {
+  "first_seen": "2026-12-17T17:50:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Market Hang (12:30\u20131:30 p.m. ET)"
  },
  "ytv:vq2WDBe7FlM": {
   "first_seen": "2026-12-11T01:05:20+00:00",
