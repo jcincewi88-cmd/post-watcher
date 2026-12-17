@@ -1273,6 +1273,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=pyxTDH_S260"
    },
+   "qOed9Wu6lII": {
+    "channel": "C-SPAN",
+    "next": "2026-12-17T20:45:29+00:00",
+    "title": "Rep. Al Green (D-TX) delivers farewell address",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=qOed9Wu6lII"
+   },
    "tKzb2zeAFoU": {
     "channel": "Guardian News",
     "next": "2026-12-18T00:50:35+00:00",
@@ -1289,9 +1296,9 @@
    },
    "vpyVMsJHwec": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-17T20:30:56+00:00",
+    "next": "2026-12-17T23:15:29+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=vpyVMsJHwec"
    },
    "xaeaiMPUwDY": {
@@ -18773,6 +18780,11 @@
   "source": "yt-transcripts",
   "title": "Country Star Says the Diddy Parties Start With One Pitch \ud83d\ude33"
  },
+ "ytv:DX7mT6nkVQA": {
+  "first_seen": "2026-12-17T20:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "\ud83d\udd25Banks Officially Enter Bear Market\ud83d\udcc8Technical Analysis \u202a@TimWarrenTrades\u202c"
+ },
  "ytv:DXBkj3mj4QY": {
   "first_seen": "2026-12-02T11:15:30+00:00",
   "source": "yt-transcripts",
@@ -22122,6 +22134,11 @@
   "first_seen": "2026-12-15T06:25:23+00:00",
   "source": "yt-transcripts",
   "title": "THIS is the test the GOP must meet: Pollster"
+ },
+ "ytv:LlRlwNFr6lQ": {
+  "first_seen": "2026-12-17T20:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Tim Burchett SLAMMED Trump for his overnight veto of the Epstein Files Transparency Act 2"
  },
  "ytv:LlbfSziAhL4": {
   "first_seen": "2026-11-24T08:05:25+00:00",
@@ -34503,6 +34520,11 @@
   "source": "yt-transcripts",
   "title": "Why Whale Watching Can Fool You"
  },
+ "ytv:qOed9Wu6lII": {
+  "first_seen": "2026-12-17T20:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Al Green (D-TX) delivers farewell address"
+ },
  "ytv:qPeRujfxX3M": {
   "first_seen": "2026-12-17T16:20:29+00:00",
   "source": "yt-transcripts",
@@ -35092,6 +35114,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Not what you would think"
+ },
+ "ytv:s5luwoWMfF4": {
+  "first_seen": "2026-12-17T20:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Warner to Lutnick: \"I do not believe you at all, sir\""
  },
  "ytv:s6jkfduyaDo": {
   "first_seen": "2026-12-13T06:45:23+00:00",
