@@ -1182,6 +1182,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=J0A5xOS19e8"
    },
+   "rg0Ft1EKg1g": {
+    "channel": "Guardian News",
+    "next": "2026-12-17T09:20:26+00:00",
+    "title": "Andy Burnham pledges his 10-year plan - watch live",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=rg0Ft1EKg1g"
+   },
    "zHDOC4ad9VE": {
     "channel": "C-SPAN",
     "next": "2026-12-17T10:20:37+00:00",
@@ -34175,6 +34182,11 @@
   "first_seen": "2026-12-01T19:15:33+00:00",
   "source": "yt-transcripts",
   "title": "Tim Pool RELEASES FOOTAGE of Shooting At IRL Studio"
+ },
+ "ytv:rg0Ft1EKg1g": {
+  "first_seen": "2026-12-17T09:10:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Andy Burnham pledges his 10-year plan - watch live"
  },
  "ytv:rgtHTdYXYAI": {
   "first_seen": "2026-12-02T11:25:30+00:00",
