@@ -1196,6 +1196,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=VhKcAI9_3go"
    },
+   "XaCoXt1qrxU": {
+    "channel": "C-SPAN",
+    "next": "2026-12-17T15:15:39+00:00",
+    "title": "Lutnick enters congressional hearing room",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=XaCoXt1qrxU"
+   },
    "f4e2wuqiOU8": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-17T17:11:03+00:00",
@@ -1233,9 +1240,9 @@
    },
    "wkvvOQofdhk": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-17T15:00:44+00:00",
+    "next": "2026-12-17T15:25:39+00:00",
     "title": "LIVE: House debates Trump's veto on Epstein files",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=wkvvOQofdhk"
    },
    "xaeaiMPUwDY": {
@@ -13376,6 +13383,11 @@
   "first_seen": "2026-12-12T23:30:51+00:00",
   "source": "yt-transcripts",
   "title": "President Trump watches the military flyover at MetLife Stadium"
+ },
+ "ytv:-UhSYnGv0bM": {
+  "first_seen": "2026-12-17T15:05:39+00:00",
+  "source": "yt-transcripts",
+  "title": "China accused of using economics as a WEAPON"
  },
  "ytv:-UmvL-9nCtU": {
   "first_seen": "2026-11-25T01:50:23+00:00",
@@ -26312,6 +26324,11 @@
   "source": "yt-transcripts",
   "title": "What You Didn't Know About Christmas"
  },
+ "ytv:XaCoXt1qrxU": {
+  "first_seen": "2026-12-17T15:05:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Lutnick enters congressional hearing room"
+ },
  "ytv:XawUbldS8gk": {
   "first_seen": "2026-11-26T00:05:33+00:00",
   "source": "yt-transcripts",
@@ -30141,6 +30158,11 @@
   "first_seen": "2026-11-24T18:15:37+00:00",
   "source": "yt-transcripts",
   "title": "Eddie Bravo Questions AI, The Space Station, and The Moon Landing"
+ },
+ "ytv:glAF60UDVhc": {
+  "first_seen": "2026-12-17T15:05:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Behind the Sketch: I Won't Be a Bitch to My Mom This Christmas ft. Slayyyter - SNL"
  },
  "ytv:gmyUYnTMV1Q": {
   "first_seen": "2026-12-15T20:55:26+00:00",
