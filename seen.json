@@ -1191,9 +1191,9 @@
    },
    "6ej9BbEnbp0": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-17T00:45:36+00:00",
+    "next": "2026-12-17T03:30:30+00:00",
     "title": "totally",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=6ej9BbEnbp0"
    },
    "7pNTWunY8a0": {
@@ -1254,9 +1254,9 @@
    },
    "TqJCe-VHeEw": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-17T00:45:36+00:00",
+    "next": "2026-12-17T03:30:30+00:00",
     "title": "it\u2019s the thought that counts",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=TqJCe-VHeEw"
    },
    "WQT_jPvKiTk": {
@@ -31962,6 +31962,11 @@
   "first_seen": "2026-12-03T15:15:32+00:00",
   "source": "yt-transcripts",
   "title": "Gavin Newsom on Jensen Huang's return as Nvidia CEO: 'Doesn't look good'"
+ },
+ "ytv:ljwb9-DsvrM": {
+  "first_seen": "2026-12-17T00:50:30+00:00",
+  "source": "yt-transcripts",
+  "title": "What lawmakers might ask Howard Lutnick as he testifies about Nvidia chip scandal"
  },
  "ytv:lkc7Tk-7LH4": {
   "first_seen": "2026-12-11T17:00:52+00:00",
