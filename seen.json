@@ -1254,16 +1254,16 @@
    },
    "pgIdegLhYxM": {
     "channel": "Face the Nation",
-    "next": "2026-12-17T19:40:41+00:00",
+    "next": "2026-12-18T01:00:59+00:00",
     "title": "Watch Live: Commerce Secretary Howard Lutnick testifies before Senate Banking Committee",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=pgIdegLhYxM"
    },
    "pyxTDH_S260": {
     "channel": "Fox Business",
-    "next": "2026-12-17T19:40:41+00:00",
+    "next": "2026-12-18T01:00:59+00:00",
     "title": "WATCH LIVE: Howard Lutnick testifies on alleged AI chip diversion to China",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=pyxTDH_S260"
    },
    "tKzb2zeAFoU": {
@@ -1275,9 +1275,9 @@
    },
    "u62Uk7cY1a4": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-17T19:40:28+00:00",
+    "next": "2026-12-17T22:20:59+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=u62Uk7cY1a4"
    },
    "vpyVMsJHwec": {
@@ -28051,6 +28051,11 @@
   "source": "yt-transcripts",
   "title": "CCTV shows Russian drone strike on people next to Christmas tree in Ukraine"
  },
+ "ytv:_sRSveVyX6M": {
+  "first_seen": "2026-12-17T19:40:59+00:00",
+  "source": "yt-transcripts",
+  "title": "Amazon CEO: AWS will have over a TRILLION dollars in annual revenue in 10-20 years"
+ },
  "ytv:_sYBY9CIZb8": {
   "first_seen": "2026-12-06T15:10:43+00:00",
   "source": "yt-transcripts",
@@ -30640,6 +30645,11 @@
   "first_seen": "2026-12-01T18:40:26+00:00",
   "source": "yt-transcripts",
   "title": "Sen. Chuck Schumer (D-NY) makes his first statement after being elected Senate Majority Leader."
+ },
+ "ytv:h2VhmI9LBD4": {
+  "first_seen": "2026-12-17T19:40:59+00:00",
+  "source": "yt-transcripts",
+  "title": "Epstein records bill becomes law after Senate votes overwhelmingly to override Trump's veto"
  },
  "ytv:h2vJfPNK-_s": {
   "first_seen": "2026-11-24T01:35:19+00:00",
