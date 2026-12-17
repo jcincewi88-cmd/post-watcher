@@ -1177,16 +1177,16 @@
    },
    "LIbENe6CSJw": {
     "channel": "C-SPAN",
-    "next": "2026-12-17T14:05:27+00:00",
+    "next": "2026-12-17T14:25:34+00:00",
     "title": "U.S. House Vote to Override Trump Veto on Epstein Files Release",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=LIbENe6CSJw"
    },
    "VhKcAI9_3go": {
     "channel": "Face the Nation",
-    "next": "2026-12-17T14:05:27+00:00",
+    "next": "2026-12-17T14:25:34+00:00",
     "title": "Watch Live: Commerce Secretary Howard Lutnick testifies before Senate Banking Committee",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=VhKcAI9_3go"
    },
    "f4e2wuqiOU8": {
@@ -1209,6 +1209,13 @@
     "title": "Andy Burnham pledges his 10-year plan - watch live",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=rg0Ft1EKg1g"
+   },
+   "tKzb2zeAFoU": {
+    "channel": "Guardian News",
+    "next": "2026-12-17T14:15:34+00:00",
+    "title": "US commerce secretary to face US senate over administration\u2019s approach to AI - watch live",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=tKzb2zeAFoU"
    },
    "xaeaiMPUwDY": {
     "channel": "Guardian News",
@@ -29259,6 +29266,11 @@
   "source": "yt-transcripts",
   "title": "Enjoying the \"all natural\" turkey"
  },
+ "ytv:ebRB_D0EaMc": {
+  "first_seen": "2026-12-17T14:05:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Dashcam Reveals Olivia Quinn Yelled DEATH THREATS At CBP Agent"
+ },
  "ytv:ebVruzbEZW0": {
   "first_seen": "2026-12-06T06:05:34+00:00",
   "source": "yt-transcripts",
@@ -34873,6 +34885,11 @@
   "first_seen": "2026-12-15T23:25:22+00:00",
   "source": "yt-transcripts",
   "title": "President Trump: \"Greenland is now ours.\""
+ },
+ "ytv:tKzb2zeAFoU": {
+  "first_seen": "2026-12-17T14:05:34+00:00",
+  "source": "yt-transcripts",
+  "title": "US commerce secretary to face US senate over administration\u2019s approach to AI - watch live"
  },
  "ytv:tODJOKqUvsA": {
   "first_seen": "2026-12-15T21:40:54+00:00",
