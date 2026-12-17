@@ -1177,9 +1177,9 @@
    },
    "2p1MD3dfXls": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-17T23:20:46+00:00",
+    "next": "2026-12-18T02:05:30+00:00",
     "title": "Anthropic co-founder Daniela Amodei is now the richest self-made woman in America.",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=2p1MD3dfXls"
    },
    "79qejl1jZrs": {
@@ -1254,9 +1254,9 @@
    },
    "hTcqcnlawuU": {
     "channel": "PBD Podcast",
-    "next": "2026-12-17T23:25:28+00:00",
+    "next": "2026-12-17T23:45:30+00:00",
     "title": "Congress Defies Trump On Epstein, Lutnick Under Fire & OpenAI's AI Revolution | PBD Podcast #909",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=hTcqcnlawuU"
    },
    "pgIdegLhYxM": {
@@ -21659,6 +21659,11 @@
   "source": "yt-transcripts",
   "title": "What Bitcoin holders can learn from Warren Buffett"
  },
+ "ytv:KfCfBW5h01g": {
+  "first_seen": "2026-12-17T23:25:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Mayor Zohran Mamdani is celebrating a win over Amazon."
+ },
  "ytv:Kgeb26sZds0": {
   "first_seen": "2026-12-16T16:20:49+00:00",
   "source": "yt-transcripts",
@@ -32033,6 +32038,11 @@
   "first_seen": "2026-12-10T11:25:32+00:00",
   "source": "yt-transcripts",
   "title": "Defence boss is \u201cweirdly ok\u201d with assassination risk | The Economist"
+ },
+ "ytv:k3ogz8o5TVE": {
+  "first_seen": "2026-12-17T23:25:30+00:00",
+  "source": "yt-transcripts",
+  "title": "NYC approves amazon delivery safety bill"
  },
  "ytv:k4G-F-Dnt-Y": {
   "first_seen": "2026-11-29T20:00:48+00:00",
