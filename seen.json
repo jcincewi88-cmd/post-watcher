@@ -1182,6 +1182,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=B0lJEqKS67g"
    },
+   "Bc4w2peqOOk": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-17T19:05:39+00:00",
+    "title": "a different kind of meet cute",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Bc4w2peqOOk"
+   },
    "VXquBTy7aW4": {
     "channel": "Fox Business",
     "next": "2026-12-17T19:31:03+00:00",
@@ -17979,6 +17986,11 @@
   "first_seen": "2026-12-15T01:10:40+00:00",
   "source": "yt-transcripts",
   "title": "Joe Kent on Directed Energy Weapons"
+ },
+ "ytv:Bc4w2peqOOk": {
+  "first_seen": "2026-12-17T18:55:39+00:00",
+  "source": "yt-transcripts",
+  "title": "a different kind of meet cute"
  },
  "ytv:BeYGUrsGym4": {
   "first_seen": "2026-12-03T04:10:40+00:00",
