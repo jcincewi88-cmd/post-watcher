@@ -1212,9 +1212,9 @@
    },
    "f4e2wuqiOU8": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-17T17:11:03+00:00",
+    "next": "2026-12-17T22:35:24+00:00",
     "title": "LIVE NEWS: Pres. Trump vetoes Epstein files bill, Lutnick testifies before Senate, EU fines TikTok",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=f4e2wuqiOU8"
    },
    "nbbhCh8Rhck": {
@@ -9332,6 +9332,11 @@
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "anthropic-news",
   "title": "Claude Sonnet 5.5 is a clear upgrade over Claude Sonnet 5, runs 30%+ faster, and costs up to 30% less for most work."
+ },
+ "https://www.anthropic.com/conjectures": {
+  "first_seen": "2026-12-17T17:15:24+00:00",
+  "source": "anthropic-news",
+  "title": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we\u2019re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them."
  },
  "https://www.anthropic.com/news": {
   "first_seen": "2026-11-21T00:05:17+00:00",
@@ -19813,6 +19818,11 @@
   "source": "yt-transcripts",
   "title": "NVIDIA Under Fire, Trump Eyes Hegseth's Exit & Supreme Court AR-15 Showdown | PBD #901"
  },
+ "ytv:GbZopSQm8o4": {
+  "first_seen": "2026-12-17T17:15:24+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018GREEN NEW DEAL VERSION OF SOCIALISM\u2019: Democrats\u2019 AI Bill of Rights blasted by Brenberg"
+ },
  "ytv:GbwGP-HxibY": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -24338,6 +24348,11 @@
   "source": "yt-transcripts",
   "title": "PacSun's CEO says 2 million shoppers will walk into her stores on Black Friday | Sozzi Unleashed"
  },
+ "ytv:S6FEHq0L6a0": {
+  "first_seen": "2026-12-17T17:15:24+00:00",
+  "source": "yt-transcripts",
+  "title": "DON'T MAKE THE SAME MISTAKES NEXT YEAR!"
+ },
  "ytv:S8iZ05CwaeE": {
   "first_seen": "2026-12-15T15:25:31+00:00",
   "source": "yt-transcripts",
@@ -28678,6 +28693,11 @@
   "source": "yt-transcripts",
   "title": "How big is the AI cyber threat to banks? | FT #shorts"
  },
+ "ytv:cXO1SOZScME": {
+  "first_seen": "2026-12-17T17:15:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Gary Owen's do's and don'ts for dating Black women"
+ },
  "ytv:cXc57prqfgs": {
   "first_seen": "2026-12-01T15:00:43+00:00",
   "source": "yt-transcripts",
@@ -32392,6 +32412,11 @@
   "first_seen": "2026-12-15T17:25:43+00:00",
   "source": "yt-transcripts",
   "title": "Trump gets sleepy during G20 summit"
+ },
+ "ytv:ltxw8aDc8qA": {
+  "first_seen": "2026-12-17T17:15:24+00:00",
+  "source": "yt-transcripts",
+  "title": "How the FBI Tried to TRAP a Hells Angels Boss"
  },
  "ytv:luXX7Poynmo": {
   "first_seen": "2026-11-25T01:50:23+00:00",
