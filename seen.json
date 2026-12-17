@@ -1224,13 +1224,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=f4e2wuqiOU8"
    },
-   "mZEhr7rq_ec": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-17T18:35:25+00:00",
-    "title": "FULL EVENT: Secretary Hegseth Speaks at Project Agincourt Industry Day - 12/16/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=mZEhr7rq_ec"
-   },
    "nbbhCh8Rhck": {
     "channel": "Guardian News",
     "next": "2026-12-17T19:20:30+00:00",
@@ -35491,6 +35484,11 @@
   "first_seen": "2026-12-10T23:15:41+00:00",
   "source": "yt-transcripts",
   "title": "you know what they say"
+ },
+ "ytv:tgKWXBvvx3M": {
+  "first_seen": "2026-12-17T18:35:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Dr. Oz\u2019s PSA is what happens when you do a Jennifer Hudson spirit tunnel with only white people"
  },
  "ytv:th4wfMJ4YUo": {
   "first_seen": "2026-11-24T15:50:37+00:00",
