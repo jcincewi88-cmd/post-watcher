@@ -1226,16 +1226,16 @@
    },
    "pgIdegLhYxM": {
     "channel": "Face the Nation",
-    "next": "2026-12-17T17:00:29+00:00",
+    "next": "2026-12-17T19:40:41+00:00",
     "title": "Watch Live: Commerce Secretary Howard Lutnick testifies before Senate Banking Committee",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=pgIdegLhYxM"
    },
    "pyxTDH_S260": {
     "channel": "Fox Business",
-    "next": "2026-12-17T17:00:29+00:00",
+    "next": "2026-12-17T19:40:41+00:00",
     "title": "WATCH LIVE: Howard Lutnick testifies on alleged AI chip diversion to China",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=pyxTDH_S260"
    },
    "tKzb2zeAFoU": {
@@ -1244,6 +1244,13 @@
     "title": "US commerce secretary to face US senate over administration\u2019s approach to AI - watch live",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=tKzb2zeAFoU"
+   },
+   "u62Uk7cY1a4": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-17T17:10:41+00:00",
+    "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=u62Uk7cY1a4"
    },
    "wkvvOQofdhk": {
     "channel": "LiveNOW from FOX",
@@ -35395,6 +35402,11 @@
   "first_seen": "2026-11-30T17:10:32+00:00",
   "source": "yt-transcripts",
   "title": "Europe\u2019s RED WAVE: Why voters are REJECTING the left #shorts"
+ },
+ "ytv:u62Uk7cY1a4": {
+  "first_seen": "2026-12-17T17:00:41+00:00",
+  "source": "yt-transcripts",
+  "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
  },
  "ytv:u655zEB7zv4": {
   "first_seen": "2026-12-16T02:05:37+00:00",
