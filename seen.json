@@ -1191,9 +1191,9 @@
    },
    "WEK5NhhVRwg": {
     "channel": "VirtualBacon",
-    "next": "2026-12-17T17:05:50+00:00",
+    "next": "2026-12-17T17:51:00+00:00",
     "title": "Bitcoin Live: Friday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=WEK5NhhVRwg"
    },
    "XaCoXt1qrxU": {
@@ -1247,9 +1247,9 @@
    },
    "u62Uk7cY1a4": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-17T17:10:41+00:00",
+    "next": "2026-12-17T17:31:00+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=u62Uk7cY1a4"
    },
    "wkvvOQofdhk": {
@@ -35962,6 +35962,11 @@
   "first_seen": "2026-12-15T00:50:40+00:00",
   "source": "yt-transcripts",
   "title": "Judge dismisses criminal leak case against ex-FBI chief James Comey"
+ },
+ "ytv:vaA4p_fEUM4": {
+  "first_seen": "2026-12-17T17:11:00+00:00",
+  "source": "yt-transcripts",
+  "title": "Lutnick: Jensen Huang \"hated our licenses\""
  },
  "ytv:vb9UdanNr9M": {
   "first_seen": "2026-11-23T22:30:30+00:00",
