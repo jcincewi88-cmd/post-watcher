@@ -1266,6 +1266,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=f4e2wuqiOU8"
    },
+   "hRbYC7zDbgw": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-17T21:26:01+00:00",
+    "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=hRbYC7zDbgw"
+   },
    "pgIdegLhYxM": {
     "channel": "Face the Nation",
     "next": "2026-12-18T01:00:59+00:00",
@@ -27765,6 +27772,11 @@
   "source": "yt-transcripts",
   "title": "It's the most expensive time of the year \ud83c\udf84"
  },
+ "ytv:Zs0yGeui2XA": {
+  "first_seen": "2026-12-17T21:16:01+00:00",
+  "source": "yt-transcripts",
+  "title": "Kennedy to Lutnick: \"So President Biden ate your homework?\""
+ },
  "ytv:Zs9qvAN2BP8": {
   "first_seen": "2026-12-16T16:55:33+00:00",
   "source": "yt-transcripts",
@@ -30710,6 +30722,11 @@
   "source": "yt-transcripts",
   "title": "Funniest Senator and it's not close \ud83d\ude02"
  },
+ "ytv:gr8j6JNR5DM": {
+  "first_seen": "2026-12-17T21:16:01+00:00",
+  "source": "yt-transcripts",
+  "title": "Apollo's Reed Rayman: There isn't enough money for AI"
+ },
  "ytv:gruqlZ2BPBU": {
   "first_seen": "2026-12-09T18:35:28+00:00",
   "source": "yt-transcripts",
@@ -30964,6 +30981,11 @@
   "first_seen": "2026-12-14T14:15:32+00:00",
   "source": "yt-transcripts",
   "title": "Gun Owners FACE OFF With Gun Control Protesters at SCOTUS, AR-15 Bans Could FALL"
+ },
+ "ytv:hRbYC7zDbgw": {
+  "first_seen": "2026-12-17T21:16:01+00:00",
+  "source": "yt-transcripts",
+  "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)"
  },
  "ytv:hSliLM0wwZE": {
   "first_seen": "2026-12-07T21:05:27+00:00",
@@ -34504,6 +34526,11 @@
   "first_seen": "2026-12-03T15:10:37+00:00",
   "source": "yt-transcripts",
   "title": "Nvidia CEO Jensen Huang appears before US senate banking committee \u2013 watch live"
+ },
+ "ytv:qC1PY87TpJU": {
+  "first_seen": "2026-12-17T21:16:01+00:00",
+  "source": "yt-transcripts",
+  "title": "Someone Coughed This Up During an Exorcism?! \ud83d\ude33"
  },
  "ytv:qC91tQ9qV5M": {
   "first_seen": "2026-12-11T01:05:20+00:00",
