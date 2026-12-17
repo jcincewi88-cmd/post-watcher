@@ -1184,9 +1184,9 @@
    },
    "VXquBTy7aW4": {
     "channel": "Fox Business",
-    "next": "2026-12-17T18:50:42+00:00",
+    "next": "2026-12-17T19:31:03+00:00",
     "title": "WATCH LIVE: US Attorney Jeanine Pirro announces charges in sweeping pay-to-play scheme",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=VXquBTy7aW4"
    },
    "VhKcAI9_3go": {
@@ -32739,6 +32739,11 @@
   "first_seen": "2026-12-05T05:55:32+00:00",
   "source": "yt-transcripts",
   "title": "Michael Waltz tapped as White House press secretary"
+ },
+ "ytv:mRZtY3PonsQ": {
+  "first_seen": "2026-12-17T18:51:03+00:00",
+  "source": "yt-transcripts",
+  "title": "Rounds presses Lutnick on delay in blacklisting Megaspeed"
  },
  "ytv:mRco3j_4ipI": {
   "first_seen": "2026-11-28T22:30:28+00:00",
