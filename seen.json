@@ -1177,9 +1177,9 @@
    },
    "2p1MD3dfXls": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-17T21:20:39+00:00",
+    "next": "2026-12-17T22:00:45+00:00",
     "title": "Anthropic co-founder Daniela Amodei is now the richest self-made woman in America.",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=2p1MD3dfXls"
    },
    "79qejl1jZrs": {
@@ -20051,6 +20051,11 @@
   "first_seen": "2026-12-06T18:10:44+00:00",
   "source": "yt-transcripts",
   "title": "Market Talk - SNL"
+ },
+ "ytv:GfB3c7q0O2w": {
+  "first_seen": "2026-12-17T21:20:45+00:00",
+  "source": "yt-transcripts",
+  "title": "LUTNICK IN LIMBO: Congress slams the Commerce Sec, some question his competence"
  },
  "ytv:GfzOnhAAk48": {
   "first_seen": "2026-12-09T08:25:22+00:00",
