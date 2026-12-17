@@ -1191,9 +1191,9 @@
    },
    "8wLr1WufBXM": {
     "channel": "VICE News",
-    "next": "2026-12-17T22:05:50+00:00",
+    "next": "2026-12-18T00:51:03+00:00",
     "title": "Meet the Ukrainian dancers staging a show in the middle of a war.",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=8wLr1WufBXM"
    },
    "B0lJEqKS67g": {
@@ -36196,6 +36196,11 @@
   "source": "yt-transcripts",
   "title": "Sen. Mark Warner says there are \"ongoing FBI investigations\" involving Alice Huang"
  },
+ "ytv:uo9OLEgQf_k": {
+  "first_seen": "2026-12-17T22:11:03+00:00",
+  "source": "yt-transcripts",
+  "title": "Why crimes caught on video enter the court of public opinion"
+ },
  "ytv:uoaWZOC63Kw": {
   "first_seen": "2026-12-02T15:15:33+00:00",
   "source": "yt-transcripts",
@@ -37890,6 +37895,11 @@
   "first_seen": "2026-12-15T20:40:32+00:00",
   "source": "yt-transcripts",
   "title": "Will the Fed step in if stocks keep falling? | The 8:30"
+ },
+ "ytv:z622mDQCucE": {
+  "first_seen": "2026-12-17T22:11:03+00:00",
+  "source": "yt-transcripts",
+  "title": "AI Insider Reveals What The Future Really Looks Like"
  },
  "ytv:z69x4SVdjbw": {
   "first_seen": "2026-12-02T23:05:28+00:00",
