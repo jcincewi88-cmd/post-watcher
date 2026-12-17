@@ -1184,9 +1184,9 @@
    },
    "8wLr1WufBXM": {
     "channel": "VICE News",
-    "next": "2026-12-17T19:35:25+00:00",
+    "next": "2026-12-17T19:55:39+00:00",
     "title": "Meet the Ukrainian dancers staging a show in the middle of a war.",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=8wLr1WufBXM"
    },
    "B0lJEqKS67g": {
@@ -1198,16 +1198,16 @@
    },
    "Bc4w2peqOOk": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-17T19:30:56+00:00",
+    "next": "2026-12-17T20:15:39+00:00",
     "title": "a different kind of meet cute",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=Bc4w2peqOOk"
    },
    "VXquBTy7aW4": {
     "channel": "Fox Business",
-    "next": "2026-12-17T19:31:03+00:00",
+    "next": "2026-12-17T20:55:39+00:00",
     "title": "WATCH LIVE: US Attorney Jeanine Pirro announces charges in sweeping pay-to-play scheme",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=VXquBTy7aW4"
    },
    "VhKcAI9_3go": {
@@ -35270,6 +35270,11 @@
   "first_seen": "2026-12-02T19:40:31+00:00",
   "source": "yt-transcripts",
   "title": "Why Both Russia and Ukraine Keep Targeting Bridges | WSJ"
+ },
+ "ytv:sstwlJBpE2s": {
+  "first_seen": "2026-12-17T19:35:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Key moments from Howard Lutnick's defensive Senate hearing"
  },
  "ytv:st678s9DuLo": {
   "first_seen": "2026-12-11T17:15:33+00:00",
