@@ -1177,9 +1177,9 @@
    },
    "B0lJEqKS67g": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-17T15:25:42+00:00",
+    "next": "2026-12-17T16:46:46+00:00",
     "title": "LIVE: Commerce Secretary Howard Lutnick testifies at the Senate Banking Committee",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=B0lJEqKS67g"
    },
    "F4PqqGVruf8": {
@@ -1254,9 +1254,9 @@
    },
    "wkvvOQofdhk": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-17T15:25:39+00:00",
+    "next": "2026-12-17T16:06:46+00:00",
     "title": "LIVE: House debates Trump's veto on Epstein files",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=wkvvOQofdhk"
    },
    "xaeaiMPUwDY": {
@@ -14867,6 +14867,11 @@
   "first_seen": "2026-12-09T16:15:32+00:00",
   "source": "yt-transcripts",
   "title": "Daniel Penny Calls Out AOC Over SUBWAY Killing, This is BASED"
+ },
+ "ytv:3IU3uXk4k0k": {
+  "first_seen": "2026-12-17T15:26:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Scott to Lutnick: \"Who knew what and when?\""
  },
  "ytv:3JC3BuXSUng": {
   "first_seen": "2026-12-09T15:40:40+00:00",
@@ -34932,6 +34937,11 @@
   "first_seen": "2026-12-01T18:20:33+00:00",
   "source": "yt-transcripts",
   "title": "\u2018FIRST DOMINO TO FALL\u2019: Farage explains Spain ousting socialist in key election"
+ },
+ "ytv:szdVOB43MxQ": {
+  "first_seen": "2026-12-17T15:26:46+00:00",
+  "source": "yt-transcripts",
+  "title": "'BAD IDEAS': GOP Rep warns of DANGEROUS political compromise"
  },
  "ytv:szfCu5xoDQE": {
   "first_seen": "2026-11-24T01:35:19+00:00",
