@@ -1196,6 +1196,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=f4e2wuqiOU8"
    },
+   "nbbhCh8Rhck": {
+    "channel": "Guardian News",
+    "next": "2026-12-17T14:10:29+00:00",
+    "title": "Congress votes on overriding Trump\u2019s veto on Epstein bill \u2013 watch live",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=nbbhCh8Rhck"
+   },
    "rg0Ft1EKg1g": {
     "channel": "Guardian News",
     "next": "2026-12-17T14:25:28+00:00",
@@ -32776,6 +32783,11 @@
   "first_seen": "2026-12-08T03:25:26+00:00",
   "source": "yt-transcripts",
   "title": "This has OPENED the door to a NEW ERA in politics, panelist says"
+ },
+ "ytv:nbbhCh8Rhck": {
+  "first_seen": "2026-12-17T14:00:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Congress votes on overriding Trump\u2019s veto on Epstein bill \u2013 watch live"
  },
  "ytv:nd6kh5kfcsg": {
   "first_seen": "2026-12-12T23:10:48+00:00",
