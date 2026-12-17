@@ -1177,10 +1177,17 @@
    },
    "79qejl1jZrs": {
     "channel": "Timcast IRL",
-    "next": "2026-12-17T19:25:23+00:00",
+    "next": "2026-12-17T19:45:25+00:00",
     "title": "TONIGHT: Robert Gouveia | Timcast IRL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=79qejl1jZrs"
+   },
+   "8wLr1WufBXM": {
+    "channel": "VICE News",
+    "next": "2026-12-17T19:35:25+00:00",
+    "title": "Meet the Ukrainian dancers staging a show in the middle of a war.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=8wLr1WufBXM"
    },
    "B0lJEqKS67g": {
     "channel": "Yahoo Finance",
@@ -1226,9 +1233,9 @@
    },
    "ZpWFS9W0rmA": {
     "channel": "Matt Walsh",
-    "next": "2026-12-17T19:25:23+00:00",
+    "next": "2026-12-17T19:45:25+00:00",
     "title": "A Liberal Accidentally Made The Best Conservative Movie Of All Time | Ep. 1892",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=ZpWFS9W0rmA"
    },
    "btNOhRAPKHk": {
@@ -17073,6 +17080,11 @@
   "first_seen": "2026-12-16T10:05:20+00:00",
   "source": "yt-transcripts",
   "title": "Jonathan Turley issues SERIOUS warning amid NYC's subway crime wave"
+ },
+ "ytv:8wLr1WufBXM": {
+  "first_seen": "2026-12-17T19:25:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Meet the Ukrainian dancers staging a show in the middle of a war."
  },
  "ytv:8wU5_Ofk4_E": {
   "first_seen": "2026-12-04T19:10:31+00:00",
