@@ -1182,18 +1182,11 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=B0lJEqKS67g"
    },
-   "LIbENe6CSJw": {
-    "channel": "C-SPAN",
-    "next": "2026-12-17T16:36:04+00:00",
-    "title": "U.S. House Vote to Override Trump Veto on Epstein Files Release",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=LIbENe6CSJw"
-   },
    "VhKcAI9_3go": {
     "channel": "Face the Nation",
-    "next": "2026-12-17T16:36:04+00:00",
+    "next": "2026-12-17T19:20:30+00:00",
     "title": "Watch Live: Commerce Secretary Howard Lutnick testifies before Senate Banking Committee",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=VhKcAI9_3go"
    },
    "WEK5NhhVRwg": {
@@ -1226,9 +1219,9 @@
    },
    "nbbhCh8Rhck": {
     "channel": "Guardian News",
-    "next": "2026-12-17T16:36:04+00:00",
+    "next": "2026-12-17T19:20:30+00:00",
     "title": "Congress votes on overriding Trump\u2019s veto on Epstein bill \u2013 watch live",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=nbbhCh8Rhck"
    },
    "pgIdegLhYxM": {
@@ -16068,6 +16061,11 @@
   "source": "yt-transcripts",
   "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
  },
+ "ytv:6WnUS-RYPlQ": {
+  "first_seen": "2026-12-17T16:40:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Scott threatens subpoenas in Nvidia probe"
+ },
  "ytv:6WoVIE4o71I": {
   "first_seen": "2026-12-14T01:25:19+00:00",
   "source": "yt-transcripts",
@@ -18797,6 +18795,11 @@
   "first_seen": "2026-12-17T02:25:30+00:00",
   "source": "yt-transcripts",
   "title": "Nvidia has made THIS clear: Expert breaks down AI chip competition"
+ },
+ "ytv:E20RKeBB_M4": {
+  "first_seen": "2026-12-17T16:40:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Was Warren Buffett the GOAT of investing? | FT #shorts"
  },
  "ytv:E2TNgG0fQEU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -31562,6 +31565,11 @@
   "first_seen": "2026-12-07T20:00:47+00:00",
   "source": "yt-transcripts",
   "title": "French billionaire slapped as he arrives for corruption trial"
+ },
+ "ytv:k5QcQl4t908": {
+  "first_seen": "2026-12-17T16:40:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Lutnick: Alice Huang will be indicted \"very soon\""
  },
  "ytv:k5r3oX5Pagg": {
   "first_seen": "2026-12-13T00:20:23+00:00",
