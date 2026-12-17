@@ -1184,9 +1184,9 @@
    },
    "5Cwh80TTpy8": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-17T03:40:41+00:00",
+    "next": "2026-12-17T09:00:46+00:00",
     "title": "Musk says Munger spent an entire lunch telling him that Tesla would fail.",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=5Cwh80TTpy8"
    },
    "6ej9BbEnbp0": {
@@ -20874,6 +20874,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "\"Bitcoin is Over...\" Here\u2019s What Comes Next"
+ },
+ "ytv:Jd1RQ_Di5ng": {
+  "first_seen": "2026-12-17T03:40:46+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018WRONGHEADED\u2019: Trump RIPS Federal Reserve rate hikes"
  },
  "ytv:Jd27pUd6HGc": {
   "first_seen": "2026-11-23T22:30:30+00:00",
