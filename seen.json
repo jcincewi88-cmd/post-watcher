@@ -1184,9 +1184,9 @@
    },
    "8wLr1WufBXM": {
     "channel": "VICE News",
-    "next": "2026-12-17T20:40:43+00:00",
+    "next": "2026-12-17T22:05:50+00:00",
     "title": "Meet the Ukrainian dancers staging a show in the middle of a war.",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=8wLr1WufBXM"
    },
    "B0lJEqKS67g": {
@@ -1205,9 +1205,9 @@
    },
    "F9-L3Mxyvew": {
     "channel": "FULL SEND PODCAST",
-    "next": "2026-12-17T20:40:53+00:00",
+    "next": "2026-12-17T21:25:50+00:00",
     "title": "Nelk Boys React to LeBron\u2019s Hole in One and Dana White vs Eddie Hearn!",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=F9-L3Mxyvew"
    },
    "VXquBTy7aW4": {
@@ -1275,9 +1275,9 @@
    },
    "qOed9Wu6lII": {
     "channel": "C-SPAN",
-    "next": "2026-12-17T20:45:29+00:00",
+    "next": "2026-12-17T21:05:50+00:00",
     "title": "Rep. Al Green (D-TX) delivers farewell address",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=qOed9Wu6lII"
    },
    "tKzb2zeAFoU": {
@@ -18945,6 +18945,11 @@
   "source": "yt-transcripts",
   "title": "It's a fantasy"
  },
+ "ytv:Dy0ysJCk0MU": {
+  "first_seen": "2026-12-17T20:45:50+00:00",
+  "source": "yt-transcripts",
+  "title": "'POLITICAL SUICIDE': Dems WARNED about continuing down healthcare path"
+ },
  "ytv:DzeoGMcnsCg": {
   "first_seen": "2026-12-03T20:45:37+00:00",
   "source": "yt-transcripts",
@@ -24464,6 +24469,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Chris Christie says Trump has 'no character'"
+ },
+ "ytv:RkhFD_0zhf0": {
+  "first_seen": "2026-12-17T20:45:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Will AI Create a Permanent Underclass? #shorts"
  },
  "ytv:RlL2907AGDU": {
   "first_seen": "2026-12-15T16:05:27+00:00",
@@ -31699,6 +31709,11 @@
   "first_seen": "2026-12-11T22:50:36+00:00",
   "source": "yt-transcripts",
   "title": "BREAKING: Officials give update on Milwaukee Islamic center shooting"
+ },
+ "ytv:jTtjyDddv-Y": {
+  "first_seen": "2026-12-17T20:45:50+00:00",
+  "source": "yt-transcripts",
+  "title": "The lion, the gay, and the hair dye"
  },
  "ytv:jTz14wAuepY": {
   "first_seen": "2026-12-01T02:15:23+00:00",
