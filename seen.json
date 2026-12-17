@@ -1184,23 +1184,23 @@
    },
    "LIbENe6CSJw": {
     "channel": "C-SPAN",
-    "next": "2026-12-17T15:11:03+00:00",
+    "next": "2026-12-17T16:36:04+00:00",
     "title": "U.S. House Vote to Override Trump Veto on Epstein Files Release",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=LIbENe6CSJw"
    },
    "VhKcAI9_3go": {
     "channel": "Face the Nation",
-    "next": "2026-12-17T15:11:03+00:00",
+    "next": "2026-12-17T16:36:04+00:00",
     "title": "Watch Live: Commerce Secretary Howard Lutnick testifies before Senate Banking Committee",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=VhKcAI9_3go"
    },
    "XaCoXt1qrxU": {
     "channel": "C-SPAN",
-    "next": "2026-12-17T15:15:39+00:00",
+    "next": "2026-12-17T15:36:04+00:00",
     "title": "Lutnick enters congressional hearing room",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=XaCoXt1qrxU"
    },
    "dfsSINtCX3g": {
@@ -1219,9 +1219,9 @@
    },
    "nbbhCh8Rhck": {
     "channel": "Guardian News",
-    "next": "2026-12-17T15:11:03+00:00",
+    "next": "2026-12-17T16:36:04+00:00",
     "title": "Congress votes on overriding Trump\u2019s veto on Epstein bill \u2013 watch live",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=nbbhCh8Rhck"
    },
    "pgIdegLhYxM": {
@@ -20686,6 +20686,11 @@
   "source": "yt-transcripts",
   "title": "Duffy explains nationwide ground stop"
  },
+ "ytv:IqKc1V8JoIk": {
+  "first_seen": "2026-12-17T15:16:04+00:00",
+  "source": "yt-transcripts",
+  "title": "Philippine Vice President Sara Duterte Is Ousted in Impeachment Vote"
+ },
  "ytv:It4cUghzqAg": {
   "first_seen": "2026-12-10T23:50:44+00:00",
   "source": "yt-transcripts",
@@ -30826,6 +30831,11 @@
   "source": "yt-transcripts",
   "title": "Trump Gets Weird in Asia, Everything is Broken in America & Measles are Making a Comeback!"
  },
+ "ytv:iTfS3OTSRoQ": {
+  "first_seen": "2026-12-17T15:16:04+00:00",
+  "source": "yt-transcripts",
+  "title": "Commerce Secretary Howard Lutnick says US chip production is on track to rise from 2% to 40% to 50%."
+ },
  "ytv:iUZXLsSSpgc": {
   "first_seen": "2026-12-04T16:30:49+00:00",
   "source": "yt-transcripts",
@@ -33716,6 +33726,11 @@
   "source": "yt-transcripts",
   "title": "Garlinghouse's $1M Bitcoin call puts XRP at a HUGE $29-$37!"
  },
+ "ytv:pjELedz-iOg": {
+  "first_seen": "2026-12-17T15:16:04+00:00",
+  "source": "yt-transcripts",
+  "title": "Andy Burnham's plan to replace House of Lords is met with heckles from the opposition"
+ },
  "ytv:pjnj1pdftDU": {
   "first_seen": "2026-12-08T14:15:32+00:00",
   "source": "yt-transcripts",
@@ -34125,6 +34140,11 @@
   "first_seen": "2026-11-27T15:50:29+00:00",
   "source": "yt-transcripts",
   "title": "NATO\u2019s Uneasy Line Between War and Peace #shorts"
+ },
+ "ytv:qoStmKPR09s": {
+  "first_seen": "2026-12-17T15:16:04+00:00",
+  "source": "yt-transcripts",
+  "title": "OpenAI\u2019s IPO, Nvidia\u2019s Fall & the Future of AI"
  },
  "ytv:qp8tihU0oCg": {
   "first_seen": "2026-11-24T20:10:28+00:00",
@@ -35191,6 +35211,11 @@
   "source": "yt-transcripts",
   "title": "Tim Pool Says Never Give Kamala Harris the Power to KILL, Death Penalty Debate Gets HEATED"
  },
+ "ytv:twwbpWMRvv8": {
+  "first_seen": "2026-12-17T15:16:04+00:00",
+  "source": "yt-transcripts",
+  "title": "Meta Blocks Instinct: Who Wins the Agent Wars | Bitcoin Collapse & Cyber Stocks Surge"
+ },
  "ytv:txfgaEFbAHo": {
   "first_seen": "2026-12-02T18:20:33+00:00",
   "source": "yt-transcripts",
@@ -35665,6 +35690,11 @@
   "first_seen": "2026-12-13T19:25:31+00:00",
   "source": "yt-transcripts",
   "title": "Australian lifesavers commemorate victims of Hanukkah shooting - watch live"
+ },
+ "ytv:vAHkLHnxnc0": {
+  "first_seen": "2026-12-17T15:16:04+00:00",
+  "source": "yt-transcripts",
+  "title": "The Quantum Computer Everyone Fears Doesn't EXIST"
  },
  "ytv:vB0JHs5I0YM": {
   "first_seen": "2026-11-24T01:10:26+00:00",
