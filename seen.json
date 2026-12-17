@@ -1177,10 +1177,17 @@
    },
    "rg0Ft1EKg1g": {
     "channel": "Guardian News",
-    "next": "2026-12-17T11:45:28+00:00",
+    "next": "2026-12-17T14:25:28+00:00",
     "title": "Andy Burnham pledges his 10-year plan - watch live",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=rg0Ft1EKg1g"
+   },
+   "xaeaiMPUwDY": {
+    "channel": "Guardian News",
+    "next": "2026-12-17T11:55:28+00:00",
+    "title": "Andy Burnham sets out 'Hope for Britain' plan to parliament - watch live",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=xaeaiMPUwDY"
    }
   }
  },
@@ -36258,6 +36265,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Bitcoin\u2019s Bull Market Is On a One-Month Clock"
+ },
+ "ytv:xaeaiMPUwDY": {
+  "first_seen": "2026-12-17T11:45:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Andy Burnham sets out 'Hope for Britain' plan to parliament - watch live"
  },
  "ytv:xbGw3sl97Fc": {
   "first_seen": "2026-11-24T01:35:19+00:00",
