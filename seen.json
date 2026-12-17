@@ -1168,18 +1168,11 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "09VCqB9xBtU": {
-    "channel": "Tucker Carlson",
-    "next": "2026-12-17T12:20:35+00:00",
-    "title": "UPDATE: Tucker on the New Israeli Government, the Genocide in Gaza, and America\u2019s Degradation",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=09VCqB9xBtU"
-   },
    "f4e2wuqiOU8": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-17T12:20:32+00:00",
+    "next": "2026-12-17T13:00:45+00:00",
     "title": "LIVE NEWS: Pres. Trump vetoes Epstein files bill, Lutnick testifies before Senate, EU fines TikTok",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=f4e2wuqiOU8"
    },
    "rg0Ft1EKg1g": {
@@ -1188,6 +1181,13 @@
     "title": "Andy Burnham pledges his 10-year plan - watch live",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=rg0Ft1EKg1g"
+   },
+   "uz6G6hncV0I": {
+    "channel": "CNBC",
+    "next": "2026-12-17T12:30:45+00:00",
+    "title": "Why Amazon Is Threatening NYC Residents It Will Increase Delivery Costs",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=uz6G6hncV0I"
    },
    "xaeaiMPUwDY": {
     "channel": "Guardian News",
@@ -35382,6 +35382,11 @@
   "first_seen": "2026-11-24T15:15:42+00:00",
   "source": "yt-transcripts",
   "title": "Should we ban teenagers from Vinted and eBay? | FT #shorts"
+ },
+ "ytv:uz6G6hncV0I": {
+  "first_seen": "2026-12-17T12:20:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Amazon Is Threatening NYC Residents It Will Increase Delivery Costs"
  },
  "ytv:uzOUmq6AdyU": {
   "first_seen": "2026-12-11T19:55:30+00:00",
