@@ -1182,13 +1182,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=B0lJEqKS67g"
    },
-   "JL_nno0pP8s": {
-    "channel": "C-SPAN",
-    "next": "2026-12-17T16:20:47+00:00",
-    "title": "Extreme Mortman: What Members of Congress And Media Who Died in 2026 Said About Dying",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=JL_nno0pP8s"
-   },
    "LIbENe6CSJw": {
     "channel": "C-SPAN",
     "next": "2026-12-17T16:36:04+00:00",
@@ -17484,6 +17477,11 @@
   "first_seen": "2026-12-15T02:00:56+00:00",
   "source": "yt-transcripts",
   "title": "Jacky Liang: Teen to be tried as an adult in subway killing, judge rules"
+ },
+ "ytv:AYj4tmMHtXc": {
+  "first_seen": "2026-12-17T16:25:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Howard Lutnick blames the Biden Administration for \u201cthe core driver of the compute in China.\u201d"
  },
  "ytv:AYlFXirKfgE": {
   "first_seen": "2026-12-06T17:20:33+00:00",
