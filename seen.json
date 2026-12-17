@@ -1196,6 +1196,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=VhKcAI9_3go"
    },
+   "WEK5NhhVRwg": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-17T16:40:53+00:00",
+    "title": "Bitcoin Live: Friday's Plan | VirtualBacon 9:00 AM ET",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=WEK5NhhVRwg"
+   },
    "XaCoXt1qrxU": {
     "channel": "C-SPAN",
     "next": "2026-12-17T17:40:29+00:00",
@@ -1205,9 +1212,9 @@
    },
    "btNOhRAPKHk": {
     "channel": "C-SPAN",
-    "next": "2026-12-17T16:30:29+00:00",
+    "next": "2026-12-17T16:50:53+00:00",
     "title": "U.S. Senate Vote to Override Trump Veto on Epstein Files Release",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=btNOhRAPKHk"
    },
    "f4e2wuqiOU8": {
@@ -1216,13 +1223,6 @@
     "title": "LIVE NEWS: Pres. Trump vetoes Epstein files bill, Lutnick testifies before Senate, EU fines TikTok",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=f4e2wuqiOU8"
-   },
-   "nDSwzIHJvzE": {
-    "channel": "C-SPAN",
-    "next": "2026-12-17T16:30:49+00:00",
-    "title": "Rep. Ro Khanna (D-CA): Trump veto of Epstein Files Transparency Act II \"just reeks of cynicism\"",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=nDSwzIHJvzE"
    },
    "nbbhCh8Rhck": {
     "channel": "Guardian News",
@@ -15913,6 +15913,11 @@
   "source": "yt-transcripts",
   "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506"
  },
+ "ytv:6AtyWWewDSA": {
+  "first_seen": "2026-12-17T16:30:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Lummis grills Lutnick on Commerce's handling of U.S.-China affairs"
+ },
  "ytv:6DUUnjGAKr8": {
   "first_seen": "2026-12-14T00:25:40+00:00",
   "source": "yt-transcripts",
@@ -25753,6 +25758,11 @@
   "source": "yt-transcripts",
   "title": "Trump\u2019s Bimbos, Live-Streamed Executions, & Crumbl Cookies | The Tim Dillon Show #517"
  },
+ "ytv:Vm916eYNvRE": {
+  "first_seen": "2026-12-17T16:30:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Nearly 150-year-old shipwreck found upright in Lake Superior"
+ },
  "ytv:VmGL628AZVQ": {
   "first_seen": "2026-12-11T18:10:42+00:00",
   "source": "yt-transcripts",
@@ -25927,6 +25937,11 @@
   "first_seen": "2026-12-01T21:25:25+00:00",
   "source": "yt-transcripts",
   "title": "\"Is the Supreme Court going to choose to arm more killers?\""
+ },
+ "ytv:WEK5NhhVRwg": {
+  "first_seen": "2026-12-17T16:30:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin Live: Friday's Plan | VirtualBacon 9:00 AM ET"
  },
  "ytv:WFsfh1M02W8": {
   "first_seen": "2026-12-07T13:35:21+00:00",
