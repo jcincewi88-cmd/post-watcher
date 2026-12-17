@@ -1205,9 +1205,9 @@
    },
    "btNOhRAPKHk": {
     "channel": "C-SPAN",
-    "next": "2026-12-17T17:35:27+00:00",
+    "next": "2026-12-17T18:55:55+00:00",
     "title": "U.S. Senate Vote to Override Trump Veto on Epstein Files Release",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=btNOhRAPKHk"
    },
    "f4e2wuqiOU8": {
@@ -1247,9 +1247,9 @@
    },
    "u62Uk7cY1a4": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-17T17:31:00+00:00",
+    "next": "2026-12-17T18:15:55+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=u62Uk7cY1a4"
    },
    "xaeaiMPUwDY": {
@@ -18611,6 +18611,11 @@
   "source": "yt-transcripts",
   "title": "Mike Love on the Enviornment"
  },
+ "ytv:DREGmxEsLcM": {
+  "first_seen": "2026-12-17T17:35:55+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Kim Says Lutnick Should Resign"
+ },
  "ytv:DReQ9DJBKfo": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -25930,6 +25935,11 @@
   "first_seen": "2026-11-28T15:10:23+00:00",
   "source": "yt-transcripts",
   "title": "How AI Data Centers Are Causing A Shortage Of Construction Workers And Raising Prices"
+ },
+ "ytv:W3t4FKXXoRc": {
+  "first_seen": "2026-12-17T17:35:55+00:00",
+  "source": "yt-transcripts",
+  "title": "House overrides Trump\u2019s veto of Epstein bill"
  },
  "ytv:W4HdZZrqjPo": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -33281,6 +33291,11 @@
   "source": "yt-transcripts",
   "title": "WATCH: Trump talks Iran, Israel during meeting with Saudi officials in Florida"
  },
+ "ytv:o7lEs6zIvYY": {
+  "first_seen": "2026-12-17T17:35:55+00:00",
+  "source": "yt-transcripts",
+  "title": "\"PRIVACY DEATH!\" AI Lip Reading, Password Guessing Unlocks New Dystopia"
+ },
  "ytv:o7s776hceDw": {
   "first_seen": "2026-12-08T19:20:34+00:00",
   "source": "yt-transcripts",
@@ -34366,10 +34381,20 @@
   "source": "yt-transcripts",
   "title": "Jensen Huang testified about his \u201cchips for ass\u201d policy with a Chinese spy, and IT. WENT. GREAT."
  },
+ "ytv:qsCE4vPYBvo": {
+  "first_seen": "2026-12-17T17:35:55+00:00",
+  "source": "yt-transcripts",
+  "title": "Lutnick dismisses reporting on Nvidia scandal as \"fake news\""
+ },
  "ytv:qsgucxr4hyE": {
   "first_seen": "2026-11-27T16:10:25+00:00",
   "source": "yt-transcripts",
   "title": "U.S. Fertility Rate is CRASHING, Lowest in HISTORY"
+ },
+ "ytv:qtrfB5oduME": {
+  "first_seen": "2026-12-17T17:35:55+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Thomas Massie (R-KY) on Trump: \"He really is terrified of what's in the files\""
  },
  "ytv:qub8-exvfHE": {
   "first_seen": "2026-12-02T01:35:32+00:00",
