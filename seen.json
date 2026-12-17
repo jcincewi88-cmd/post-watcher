@@ -1198,9 +1198,9 @@
    },
    "AyC05lS1VPU": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-17T22:30:51+00:00",
+    "next": "2026-12-17T22:55:41+00:00",
     "title": "Musk says SpaceX shares will be distributed to Trump Accounts before Christmas.",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=AyC05lS1VPU"
    },
    "B0lJEqKS67g": {
@@ -1245,18 +1245,11 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=XaCoXt1qrxU"
    },
-   "f4e2wuqiOU8": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-17T22:35:24+00:00",
-    "title": "LIVE NEWS: Pres. Trump vetoes Epstein files bill, Lutnick testifies before Senate, EU fines TikTok",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=f4e2wuqiOU8"
-   },
    "hRbYC7zDbgw": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-17T22:30:39+00:00",
+    "next": "2026-12-17T23:55:41+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=hRbYC7zDbgw"
    },
    "pgIdegLhYxM": {
