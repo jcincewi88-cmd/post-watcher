@@ -1170,9 +1170,9 @@
   "yt_pending": {
    "-CK2uckSnEM": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-17T14:15:27+00:00",
+    "next": "2026-12-17T14:55:39+00:00",
     "title": "SPECIAL COVERAGE: Commerce Secretary Lutnick testifies on Nvidia chip export controls | The 8:30",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=-CK2uckSnEM"
    },
    "B0lJEqKS67g": {
@@ -1210,6 +1210,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=nbbhCh8Rhck"
    },
+   "pgIdegLhYxM": {
+    "channel": "Face the Nation",
+    "next": "2026-12-17T14:25:39+00:00",
+    "title": "Watch Live: Commerce Secretary Howard Lutnick testifies before Senate Banking Committee",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=pgIdegLhYxM"
+   },
    "rg0Ft1EKg1g": {
     "channel": "Guardian News",
     "next": "2026-12-17T14:25:28+00:00",
@@ -1219,9 +1226,9 @@
    },
    "tKzb2zeAFoU": {
     "channel": "Guardian News",
-    "next": "2026-12-17T14:15:34+00:00",
+    "next": "2026-12-17T14:35:39+00:00",
     "title": "US commerce secretary to face US senate over administration\u2019s approach to AI - watch live",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=tKzb2zeAFoU"
    },
    "xaeaiMPUwDY": {
@@ -33592,6 +33599,11 @@
   "first_seen": "2026-12-11T21:10:41+00:00",
   "source": "yt-transcripts",
   "title": "Former NSA Engineer Reveals What the Media Missed About Snowden\u2019s Leaks"
+ },
+ "ytv:pgIdegLhYxM": {
+  "first_seen": "2026-12-17T14:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Watch Live: Commerce Secretary Howard Lutnick testifies before Senate Banking Committee"
  },
  "ytv:phI2FkUC8Ag": {
   "first_seen": "2026-12-10T07:45:27+00:00",
