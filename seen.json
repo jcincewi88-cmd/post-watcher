@@ -1210,13 +1210,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=FGv3q8Vnrns"
    },
-   "FWengR6SzRE": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-17T00:25:37+00:00",
-    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=FWengR6SzRE"
-   },
    "IiqHYyw6K9U": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-17T01:15:46+00:00",
@@ -1300,6 +1293,13 @@
     "title": "Andrea Bocelli Performs Ode to Joy at the 2026 G20 Summit",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=uo19NmHed0k"
+   },
+   "wU-3wxa4yT8": {
+    "channel": "C-SPAN",
+    "next": "2026-12-17T00:40:44+00:00",
+    "title": "Washington Today (12-16-26): House tries again to pass NDAA | Rpt says Donald Trump was 'debanked'",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=wU-3wxa4yT8"
    },
    "zHDOC4ad9VE": {
     "channel": "C-SPAN",
@@ -26315,6 +26315,11 @@
   "source": "yt-transcripts",
   "title": "Indie Media Landscape is CHANGING, Award Given to \"Literal Fed\""
  },
+ "ytv:XlLVng62aE0": {
+  "first_seen": "2026-12-17T00:30:44+00:00",
+  "source": "yt-transcripts",
+  "title": "A new OpenAI feature just controlled a robot it had never seen."
+ },
  "ytv:XlVsAT8fhf8": {
   "first_seen": "2026-12-11T00:10:38+00:00",
   "source": "yt-transcripts",
@@ -28099,6 +28104,11 @@
   "first_seen": "2026-11-27T23:10:23+00:00",
   "source": "yt-transcripts",
   "title": "For these ICU patients, a visit to the beach is part of recovery"
+ },
+ "ytv:bYd-Bn2ZvK4": {
+  "first_seen": "2026-12-17T00:30:44+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH: Video shows Florida daycare owner learning baby died after raccoon attack"
  },
  "ytv:bYvHguWML_o": {
   "first_seen": "2026-12-11T22:20:40+00:00",
@@ -35744,6 +35754,11 @@
   "first_seen": "2026-12-08T16:45:30+00:00",
   "source": "yt-transcripts",
   "title": "Bob Woodard on President Trump: \"A one-man band in the U.S. government is a disaster.\""
+ },
+ "ytv:wU-3wxa4yT8": {
+  "first_seen": "2026-12-17T00:30:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Washington Today (12-16-26): House tries again to pass NDAA | Rpt says Donald Trump was 'debanked'"
  },
  "ytv:wVWel0yf_0k": {
   "first_seen": "2026-12-12T17:05:25+00:00",
