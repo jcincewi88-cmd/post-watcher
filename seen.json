@@ -1280,13 +1280,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=pyxTDH_S260"
    },
-   "qOed9Wu6lII": {
-    "channel": "C-SPAN",
-    "next": "2026-12-17T21:05:50+00:00",
-    "title": "Rep. Al Green (D-TX) delivers farewell address",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=qOed9Wu6lII"
-   },
    "tKzb2zeAFoU": {
     "channel": "Guardian News",
     "next": "2026-12-18T00:50:35+00:00",
@@ -7577,6 +7570,11 @@
   "source": "openai-all",
   "title": "Paul Christiano joins OpenAI Foundation Board"
  },
+ "https://openai.com/index/pbc-impact-report-2026": {
+  "first_seen": "2026-12-17T21:10:31+00:00",
+  "source": "openai-all",
+  "title": "OpenAI Public Benefit Impact Report 2026"
+ },
  "https://openai.com/index/people-first-ai-fund": {
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
@@ -12241,6 +12239,11 @@
   "first_seen": "2026-12-15T18:55:29+00:00",
   "source": "cftc-press",
   "title": "Joint Readout of CFTC-SEC Examinations Summit with FINRA and NFA"
+ },
+ "https://www.cftc.gov/PressRoom/PressReleases/9338-26": {
+  "first_seen": "2026-12-17T21:10:31+00:00",
+  "source": "cftc-press",
+  "title": "CFTC Staff Removes Annual Affirmation Requirement from No-Action Position for Certain Commodity Pool Operators"
  },
  "https://www.cftc.gov/PressRoom/SpeechesTestimony/opagunewardena1": {
   "first_seen": "2026-11-25T06:45:34+00:00",
@@ -24412,6 +24415,11 @@
   "source": "yt-transcripts",
   "title": "President Trump Speaks to the Importance of Police in Stopping Horrific Crimes - 12/10/26"
  },
+ "ytv:RcCkolTi-cE": {
+  "first_seen": "2026-12-17T21:10:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Andy Burnham announces his 10-year plan | FT #shorts"
+ },
  "ytv:RcXbzNombXg": {
   "first_seen": "2026-12-12T15:10:29+00:00",
   "source": "yt-transcripts",
@@ -28191,6 +28199,11 @@
   "first_seen": "2026-11-30T14:45:25+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Speaks With Press Following Busy Thanksgiving Trip - 11/29/26"
+ },
+ "ytv:_xk0rLnzAWM": {
+  "first_seen": "2026-12-17T21:10:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Can \"Avengers: Doomsday\" hurt Disney\u2019s stock? #marvel #disney #firsttrade #markets"
  },
  "ytv:_yNYFOxEsYs": {
   "first_seen": "2026-12-10T03:10:31+00:00",
@@ -34781,6 +34794,11 @@
   "first_seen": "2026-12-13T14:10:29+00:00",
   "source": "yt-transcripts",
   "title": "This Head Stomping Thing Is Out Of Control"
+ },
+ "ytv:r0whE54_2r8": {
+  "first_seen": "2026-12-17T21:10:31+00:00",
+  "source": "yt-transcripts",
+  "title": "GOP rep calls for accountability after SCOTUS 'failed this little girl'"
  },
  "ytv:r1HtP0i5QEw": {
   "first_seen": "2026-11-27T18:05:24+00:00",
