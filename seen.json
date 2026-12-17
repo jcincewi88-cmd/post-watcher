@@ -1189,6 +1189,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=F4PqqGVruf8"
    },
+   "JL_nno0pP8s": {
+    "channel": "C-SPAN",
+    "next": "2026-12-17T15:55:47+00:00",
+    "title": "Extreme Mortman: What Members of Congress And Media Who Died in 2026 Said About Dying",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=JL_nno0pP8s"
+   },
    "LIbENe6CSJw": {
     "channel": "C-SPAN",
     "next": "2026-12-17T16:36:04+00:00",
@@ -20853,6 +20860,11 @@
   "source": "yt-transcripts",
   "title": "Steelers Cut Aaron Rodgers, Iowa Munitions Blast & USAID Files Expose Meta Ties | PBD Podcast #896"
  },
+ "ytv:JL_nno0pP8s": {
+  "first_seen": "2026-12-17T15:45:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Extreme Mortman: What Members of Congress And Media Who Died in 2026 Said About Dying"
+ },
  "ytv:JLn4ZAGaQ_k": {
   "first_seen": "2026-12-01T16:30:50+00:00",
   "source": "yt-transcripts",
@@ -26362,6 +26374,11 @@
   "first_seen": "2026-12-10T13:15:40+00:00",
   "source": "yt-transcripts",
   "title": "Essentials: The Science of Meditation & Effective Meditation Practices"
+ },
+ "ytv:XVyNZOtDtEc": {
+  "first_seen": "2026-12-17T15:45:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Kennedy slams Commerce Secy. Lutnick for chip export control failures"
  },
  "ytv:XYDRMyo50eY": {
   "first_seen": "2026-12-16T23:15:48+00:00",
