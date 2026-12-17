@@ -4653,6 +4653,11 @@
   "source": "openai-all",
   "title": "Global news partnerships: Le Monde and Prisa Media"
  },
+ "https://openai.com/index/global-post-election-report": {
+  "first_seen": "2026-12-17T17:21:04+00:00",
+  "source": "openai-all",
+  "title": "Global post-election report"
+ },
  "https://openai.com/index/glow": {
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
@@ -13443,6 +13448,11 @@
   "source": "yt-transcripts",
   "title": "Face the Nation: Crenshaw, Kashkari"
  },
+ "ytv:-dDAd7_bgcs": {
+  "first_seen": "2026-12-17T17:21:04+00:00",
+  "source": "yt-transcripts",
+  "title": "\"The House of Representatives is back as a separate but co-equal branch of government\""
+ },
  "ytv:-dOWZ7OMrf4": {
   "first_seen": "2026-12-11T19:35:29+00:00",
   "source": "yt-transcripts",
@@ -14363,6 +14373,11 @@
   "source": "yt-transcripts",
   "title": "The U.S. lost measles-elimination status"
  },
+ "ytv:20Ur9qkXn60": {
+  "first_seen": "2026-12-17T17:21:04+00:00",
+  "source": "yt-transcripts",
+  "title": "Howard Lutnick expects Alice Huang to be indicted \u201cvery soon.\u201d"
+ },
  "ytv:20f5kpAxugU": {
   "first_seen": "2026-12-04T18:40:43+00:00",
   "source": "yt-transcripts",
@@ -14397,6 +14412,11 @@
   "first_seen": "2026-12-11T06:15:27+00:00",
   "source": "yt-transcripts",
   "title": "Can Too Much Human Feedback Make AI Worse at Reasoning?"
+ },
+ "ytv:24kuJKsjjj0": {
+  "first_seen": "2026-12-17T17:21:04+00:00",
+  "source": "yt-transcripts",
+  "title": "DOJ Files Lawsuit Against Houston for Sanctuary Policies & an Angel Mother Shores Story - 12/16/26"
  },
  "ytv:24qPxkNQLUs": {
   "first_seen": "2026-11-30T00:25:20+00:00",
@@ -30557,6 +30577,11 @@
   "first_seen": "2026-12-11T17:25:30+00:00",
   "source": "yt-transcripts",
   "title": "Commerce Secretary Howard Lutnick testifies before Senate"
+ },
+ "ytv:hKpE75paqkw": {
+  "first_seen": "2026-12-17T17:21:04+00:00",
+  "source": "yt-transcripts",
+  "title": "Howard Lutnick says Jensen Huang texted him about the H200 licenses."
  },
  "ytv:hLZHa8qk4bU": {
   "first_seen": "2026-12-10T10:20:29+00:00",
