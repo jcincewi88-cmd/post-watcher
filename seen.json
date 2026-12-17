@@ -1198,9 +1198,9 @@
    },
    "7pNTWunY8a0": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-17T01:20:26+00:00",
+    "next": "2026-12-17T06:40:41+00:00",
     "title": "LIVE: Day Three of TPUSA\u2019s AmericaFest Conference Ft. VP JD Vance & Tom Homan - 12/19/26",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=7pNTWunY8a0"
    },
    "FGv3q8Vnrns": {
@@ -20841,6 +20841,11 @@
   "source": "yt-transcripts",
   "title": "LIVE FROM RUSSIA | VICE News"
  },
+ "ytv:JWs7ErD_fM4": {
+  "first_seen": "2026-12-17T01:20:41+00:00",
+  "source": "yt-transcripts",
+  "title": "China is using economics as a WEAPON: Entrepreneur Palmer Luckey"
+ },
  "ytv:JXB7KdnBM3I": {
   "first_seen": "2026-12-04T04:55:28+00:00",
   "source": "yt-transcripts",
@@ -31050,6 +31055,11 @@
   "first_seen": "2026-12-02T20:30:45+00:00",
   "source": "yt-transcripts",
   "title": "Nvidia crowd ERUPTS as Jensen Huang makes unexpected return"
+ },
+ "ytv:jWSjilK0LXU": {
+  "first_seen": "2026-12-17T01:20:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Lutnick has some explaining to do: Ex-White House official"
  },
  "ytv:jXTY8WwohF0": {
   "first_seen": "2026-11-23T22:30:30+00:00",
