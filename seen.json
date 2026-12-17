@@ -1196,6 +1196,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=8wLr1WufBXM"
    },
+   "AyC05lS1VPU": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-17T22:30:51+00:00",
+    "title": "Musk says SpaceX shares will be distributed to Trump Accounts before Christmas.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=AyC05lS1VPU"
+   },
    "B0lJEqKS67g": {
     "channel": "Yahoo Finance",
     "next": "2026-12-18T00:50:35+00:00",
@@ -17820,6 +17827,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Roblox Brushed Off His Mom\u2019s Warning \ud83d\ude21"
+ },
+ "ytv:AyC05lS1VPU": {
+  "first_seen": "2026-12-17T22:20:51+00:00",
+  "source": "yt-transcripts",
+  "title": "Musk says SpaceX shares will be distributed to Trump Accounts before Christmas."
  },
  "ytv:AyNXZUJDifY": {
   "first_seen": "2026-12-05T20:05:37+00:00",
