@@ -1177,9 +1177,9 @@
    },
    "79qejl1jZrs": {
     "channel": "Timcast IRL",
-    "next": "2026-12-17T19:45:25+00:00",
+    "next": "2026-12-17T20:25:31+00:00",
     "title": "TONIGHT: Robert Gouveia | Timcast IRL",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=79qejl1jZrs"
    },
    "8wLr1WufBXM": {
@@ -1233,9 +1233,9 @@
    },
    "ZpWFS9W0rmA": {
     "channel": "Matt Walsh",
-    "next": "2026-12-17T19:45:25+00:00",
+    "next": "2026-12-17T20:25:31+00:00",
     "title": "A Liberal Accidentally Made The Best Conservative Movie Of All Time | Ep. 1892",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=ZpWFS9W0rmA"
    },
    "btNOhRAPKHk": {
@@ -17705,6 +17705,11 @@
   "first_seen": "2026-12-12T15:15:37+00:00",
   "source": "yt-transcripts",
   "title": "Why The Largest U.S. Car Auction Isn\u2019t Worried About Rivals Like Carvana"
+ },
+ "ytv:Ai5HF_111vM": {
+  "first_seen": "2026-12-17T19:45:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Who Really Moves the Bitcoin Price? #bitcoin #crypto #shorts"
  },
  "ytv:Ai6VRxIbZTg": {
   "first_seen": "2026-12-14T14:35:29+00:00",
