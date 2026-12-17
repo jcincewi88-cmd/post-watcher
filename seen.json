@@ -1175,13 +1175,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=09VCqB9xBtU"
    },
-   "4aqtRwxRTCA": {
-    "channel": "VirtualBacon",
-    "next": "2026-12-17T03:10:51+00:00",
-    "title": "Bitcoin Live: Thursday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=4aqtRwxRTCA"
-   },
    "4wutTZdXTaw": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-17T03:20:43+00:00",
@@ -30833,6 +30826,11 @@
   "first_seen": "2026-12-01T15:20:40+00:00",
   "source": "yt-transcripts",
   "title": "BREAKING: Jensen Says He BROKE NO LAWS, Had No Idea Lover Was 'Spy'"
+ },
+ "ytv:itk7iDFNTkw": {
+  "first_seen": "2026-12-17T03:15:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Kid Rock Reveals Why Eminem Made Him Emotional"
  },
  "ytv:iu_Nz0MceaA": {
   "first_seen": "2026-12-12T23:00:55+00:00",
