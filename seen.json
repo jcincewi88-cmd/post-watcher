@@ -1224,6 +1224,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=f4e2wuqiOU8"
    },
+   "mZEhr7rq_ec": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-17T18:35:25+00:00",
+    "title": "FULL EVENT: Secretary Hegseth Speaks at Project Agincourt Industry Day - 12/16/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=mZEhr7rq_ec"
+   },
    "nbbhCh8Rhck": {
     "channel": "Guardian News",
     "next": "2026-12-17T19:20:30+00:00",
@@ -15584,6 +15591,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "The man who sold a fake country | FT #shorts"
+ },
+ "ytv:551XVjSyBV8": {
+  "first_seen": "2026-12-17T18:25:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Lutnick on Nvidia chips reaching China: \"Smuggling happens\""
  },
  "ytv:56SlZS-tz3s": {
   "first_seen": "2026-12-04T19:01:03+00:00",
@@ -32290,6 +32302,11 @@
   "source": "yt-transcripts",
   "title": "President Trump & Sec. Lutnick on Massive Economic Boost of Chip Building in U.S. - 12/04/26"
  },
+ "ytv:lJWYWxZcSbk": {
+  "first_seen": "2026-12-17T18:25:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Secretary Hegseth Details How the U.S. Military Is Evolving to Modern Warfare - 12/16/26"
+ },
  "ytv:lJXlxn4A_xo": {
   "first_seen": "2026-12-03T21:10:28+00:00",
   "source": "yt-transcripts",
@@ -32774,6 +32791,11 @@
   "first_seen": "2026-11-30T17:45:39+00:00",
   "source": "yt-transcripts",
   "title": "Fort Hood shooter asks judge to halt execution"
+ },
+ "ytv:mZEhr7rq_ec": {
+  "first_seen": "2026-12-17T18:25:25+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: Secretary Hegseth Speaks at Project Agincourt Industry Day - 12/16/26"
  },
  "ytv:mZgzXcHN85Y": {
   "first_seen": "2026-12-07T23:35:27+00:00",
@@ -35449,6 +35471,11 @@
   "first_seen": "2026-12-03T20:00:46+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Tells Stories of America's Greatest Engineering Achievements - 12/03/26"
+ },
+ "ytv:tcy3QO_TTvY": {
+  "first_seen": "2026-12-17T18:25:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Crypto just got squeezed from both ends"
  },
  "ytv:tejmasZ0AzM": {
   "first_seen": "2026-12-15T05:05:24+00:00",
