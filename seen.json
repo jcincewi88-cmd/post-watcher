@@ -1175,6 +1175,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=09VCqB9xBtU"
    },
+   "f4e2wuqiOU8": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-17T12:00:31+00:00",
+    "title": "LIVE NEWS: Pres. Trump vetoes Epstein files bill, Lutnick testifies before Senate, EU fines TikTok",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=f4e2wuqiOU8"
+   },
    "rg0Ft1EKg1g": {
     "channel": "Guardian News",
     "next": "2026-12-17T14:25:28+00:00",
@@ -29390,6 +29397,11 @@
   "first_seen": "2026-12-10T16:31:03+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Signs Executive Order to Squash Violent Crime Across the Country - 12/10/26"
+ },
+ "ytv:f4e2wuqiOU8": {
+  "first_seen": "2026-12-17T11:50:31+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE NEWS: Pres. Trump vetoes Epstein files bill, Lutnick testifies before Senate, EU fines TikTok"
  },
  "ytv:f4wAIMY8eDw": {
   "first_seen": "2026-12-16T19:10:32+00:00",
