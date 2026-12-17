@@ -1170,9 +1170,9 @@
   "yt_pending": {
    "09VCqB9xBtU": {
     "channel": "Tucker Carlson",
-    "next": "2026-12-17T01:45:25+00:00",
+    "next": "2026-12-17T02:05:27+00:00",
     "title": "UPDATE: Tucker on the New Israeli Government, the Genocide in Gaza, and America\u2019s Degradation",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=09VCqB9xBtU"
    },
    "4aqtRwxRTCA": {
@@ -22162,6 +22162,11 @@
   "first_seen": "2026-12-04T17:05:29+00:00",
   "source": "yt-transcripts",
   "title": "The National Security RISK Facing Nvidia"
+ },
+ "ytv:MjXVaKuBuKk": {
+  "first_seen": "2026-12-17T01:45:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Can A.I. Revolutionize Public Health?"
  },
  "ytv:MjsCBM9PZ4s": {
   "first_seen": "2026-12-03T01:35:32+00:00",
