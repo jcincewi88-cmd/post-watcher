@@ -1175,6 +1175,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=-CK2uckSnEM"
    },
+   "B0lJEqKS67g": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-17T14:20:34+00:00",
+    "title": "LIVE: Commerce Secretary Howard Lutnick testifies at the Senate Banking Committee",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=B0lJEqKS67g"
+   },
    "LIbENe6CSJw": {
     "channel": "C-SPAN",
     "next": "2026-12-17T14:25:34+00:00",
@@ -1198,9 +1205,9 @@
    },
    "nbbhCh8Rhck": {
     "channel": "Guardian News",
-    "next": "2026-12-17T14:10:29+00:00",
+    "next": "2026-12-17T14:30:34+00:00",
     "title": "Congress votes on overriding Trump\u2019s veto on Epstein bill \u2013 watch live",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=nbbhCh8Rhck"
    },
    "rg0Ft1EKg1g": {
@@ -17606,6 +17613,11 @@
   "source": "yt-transcripts",
   "title": "Fed Rate Hike!\ud83d\udea8Kevin Warsh FOMC\ud83d\udd34LIVE!"
  },
+ "ytv:B0lJEqKS67g": {
+  "first_seen": "2026-12-17T14:10:34+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: Commerce Secretary Howard Lutnick testifies at the Senate Banking Committee"
+ },
  "ytv:B1Qt8gWPlQI": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -28195,6 +28207,11 @@
   "first_seen": "2026-12-15T00:40:26+00:00",
   "source": "yt-transcripts",
   "title": "AUTO PLUNGE: Why the electric vehicle market is powering DOWN"
+ },
+ "ytv:bgX9eHvtxLE": {
+  "first_seen": "2026-12-17T14:10:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Why old tuner cars are suddenly collectible"
  },
  "ytv:bgtArBJXPcQ": {
   "first_seen": "2026-12-07T18:45:31+00:00",
