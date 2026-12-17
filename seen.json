@@ -1177,9 +1177,9 @@
    },
    "79qejl1jZrs": {
     "channel": "Timcast IRL",
-    "next": "2026-12-17T20:25:31+00:00",
+    "next": "2026-12-17T21:45:41+00:00",
     "title": "TONIGHT: Robert Gouveia | Timcast IRL",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=79qejl1jZrs"
    },
    "8wLr1WufBXM": {
@@ -1209,13 +1209,6 @@
     "title": "Nelk Boys React to LeBron\u2019s Hole in One and Dana White vs Eddie Hearn!",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=F9-L3Mxyvew"
-   },
-   "SZE0jB1qeSg": {
-    "channel": "Face the Nation",
-    "next": "2026-12-17T20:25:36+00:00",
-    "title": "Israel's Eisenkot to meet with Trump over Iran",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=SZE0jB1qeSg"
    },
    "VXquBTy7aW4": {
     "channel": "Fox Business",
@@ -1247,9 +1240,9 @@
    },
    "ZpWFS9W0rmA": {
     "channel": "Matt Walsh",
-    "next": "2026-12-17T20:25:31+00:00",
+    "next": "2026-12-17T21:45:41+00:00",
     "title": "A Liberal Accidentally Made The Best Conservative Movie Of All Time | Ep. 1892",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=ZpWFS9W0rmA"
    },
    "btNOhRAPKHk": {
@@ -30534,6 +30527,11 @@
   "first_seen": "2026-11-25T17:30:35+00:00",
   "source": "yt-transcripts",
   "title": "What If 58K Isn't the Bitcoin Bottom?"
+ },
+ "ytv:gaHMN-g08PU": {
+  "first_seen": "2026-12-17T20:25:41+00:00",
+  "source": "yt-transcripts",
+  "title": "How Michigan ended gerrymandering"
  },
  "ytv:gasjMlnxriM": {
   "first_seen": "2026-12-16T10:50:45+00:00",
