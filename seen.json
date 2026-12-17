@@ -1184,9 +1184,9 @@
    },
    "79qejl1jZrs": {
     "channel": "Timcast IRL",
-    "next": "2026-12-17T21:45:41+00:00",
+    "next": "2026-12-18T00:30:39+00:00",
     "title": "TONIGHT: Robert Gouveia | Timcast IRL",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=79qejl1jZrs"
    },
    "8wLr1WufBXM": {
@@ -1238,13 +1238,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=XaCoXt1qrxU"
    },
-   "ZpWFS9W0rmA": {
-    "channel": "Matt Walsh",
-    "next": "2026-12-17T21:45:41+00:00",
-    "title": "A Liberal Accidentally Made The Best Conservative Movie Of All Time | Ep. 1892",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=ZpWFS9W0rmA"
-   },
    "f4e2wuqiOU8": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-17T22:35:24+00:00",
@@ -1254,9 +1247,9 @@
    },
    "hRbYC7zDbgw": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-17T21:50:38+00:00",
+    "next": "2026-12-17T22:30:39+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=hRbYC7zDbgw"
    },
    "pgIdegLhYxM": {
@@ -36732,6 +36725,11 @@
   "first_seen": "2026-12-03T19:45:34+00:00",
   "source": "yt-transcripts",
   "title": "Every Parent NEEDS to Hear This"
+ },
+ "ytv:wQPtHj10Xxw": {
+  "first_seen": "2026-12-17T21:50:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Howard Lutnik TORCHED During Senate Hearing\ud83d\udd25Market Reaction\ud83d\udc40"
  },
  "ytv:wQqiNPznis4": {
   "first_seen": "2026-12-03T19:55:34+00:00",
