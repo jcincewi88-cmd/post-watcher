@@ -1198,9 +1198,9 @@
    },
    "AyC05lS1VPU": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-17T23:40:43+00:00",
+    "next": "2026-12-18T01:05:28+00:00",
     "title": "Musk says SpaceX shares will be distributed to Trump Accounts before Christmas.",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=AyC05lS1VPU"
    },
    "B0lJEqKS67g": {
@@ -16826,6 +16826,11 @@
   "first_seen": "2026-12-03T18:05:24+00:00",
   "source": "yt-transcripts",
   "title": "Senator Warren presses Jensen Huang on chips."
+ },
+ "ytv:8G26BtCQ41w": {
+  "first_seen": "2026-12-17T23:45:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Ted Cruz\u2019s Staff Are Tucker Fans"
  },
  "ytv:8H1rJipdyFE": {
   "first_seen": "2026-11-25T01:50:23+00:00",
