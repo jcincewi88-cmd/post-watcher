@@ -1170,10 +1170,24 @@
   "yt_pending": {
    "-CK2uckSnEM": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-17T13:50:39+00:00",
+    "next": "2026-12-17T14:15:27+00:00",
     "title": "SPECIAL COVERAGE: Commerce Secretary Lutnick testifies on Nvidia chip export controls | The 8:30",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=-CK2uckSnEM"
+   },
+   "LIbENe6CSJw": {
+    "channel": "C-SPAN",
+    "next": "2026-12-17T14:05:27+00:00",
+    "title": "U.S. House Vote to Override Trump Veto on Epstein Files Release",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=LIbENe6CSJw"
+   },
+   "VhKcAI9_3go": {
+    "channel": "Face the Nation",
+    "next": "2026-12-17T14:05:27+00:00",
+    "title": "Watch Live: Commerce Secretary Howard Lutnick testifies before Senate Banking Committee",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=VhKcAI9_3go"
    },
    "f4e2wuqiOU8": {
     "channel": "LiveNOW from FOX",
@@ -21558,6 +21572,11 @@
   "source": "yt-transcripts",
   "title": "Michael Kuenzler Shows How Easy It Is to Use All Family Pharmacy - 12/08/26"
  },
+ "ytv:LIbENe6CSJw": {
+  "first_seen": "2026-12-17T13:55:27+00:00",
+  "source": "yt-transcripts",
+  "title": "U.S. House Vote to Override Trump Veto on Epstein Files Release"
+ },
  "ytv:LInx0M1PgBo": {
   "first_seen": "2026-12-01T01:20:31+00:00",
   "source": "yt-transcripts",
@@ -25547,6 +25566,11 @@
   "first_seen": "2026-12-13T03:35:26+00:00",
   "source": "yt-transcripts",
   "title": "\"Russia's a member of the G20, Zelensky's not. Okay?\""
+ },
+ "ytv:VhKcAI9_3go": {
+  "first_seen": "2026-12-17T13:55:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Watch Live: Commerce Secretary Howard Lutnick testifies before Senate Banking Committee"
  },
  "ytv:VhLRN_iWiUs": {
   "first_seen": "2026-12-07T16:10:32+00:00",
@@ -34527,6 +34551,11 @@
   "first_seen": "2026-12-11T01:00:50+00:00",
   "source": "yt-transcripts",
   "title": "LIVE: President Trump and First Lady Melania Trump Host the Congressional Ball - 12/10/26"
+ },
+ "ytv:sWemPDlFAVo": {
+  "first_seen": "2026-12-17T13:55:27+00:00",
+  "source": "yt-transcripts",
+  "title": "UK PM Burnham lays out plan to abolish House of Lords"
  },
  "ytv:sWy0icTINs8": {
   "first_seen": "2026-11-25T01:50:23+00:00",
