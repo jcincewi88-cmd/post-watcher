@@ -1170,9 +1170,9 @@
   "yt_pending": {
    "-CK2uckSnEM": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-17T19:00:29+00:00",
+    "next": "2026-12-18T00:20:38+00:00",
     "title": "SPECIAL COVERAGE: Commerce Secretary Lutnick testifies on Nvidia chip export controls | The 8:30",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=-CK2uckSnEM"
    },
    "B0lJEqKS67g": {
@@ -1219,9 +1219,9 @@
    },
    "btNOhRAPKHk": {
     "channel": "C-SPAN",
-    "next": "2026-12-17T18:55:55+00:00",
+    "next": "2026-12-17T21:40:38+00:00",
     "title": "U.S. Senate Vote to Override Trump Veto on Epstein Files Release",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=btNOhRAPKHk"
    },
    "f4e2wuqiOU8": {
@@ -23527,6 +23527,11 @@
   "source": "yt-transcripts",
   "title": "Democrats Have Power Again. How Far Will They Go?"
  },
+ "ytv:Pe168QfOlb4": {
+  "first_seen": "2026-12-17T19:00:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Massie: Trump terrified of what's in Epstein files"
+ },
  "ytv:PfnrRU_fg30": {
   "first_seen": "2026-12-14T19:01:01+00:00",
   "source": "yt-transcripts",
@@ -26026,6 +26031,11 @@
   "first_seen": "2026-12-13T17:05:21+00:00",
   "source": "yt-transcripts",
   "title": "it\u2019s just him and astro"
+ },
+ "ytv:W2EcfAlXqRw": {
+  "first_seen": "2026-12-17T19:00:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Speaker Johnson on Voting to Override Trump Veto: \"That's the will of the House.\""
  },
  "ytv:W2wkWbWvk1k": {
   "first_seen": "2026-12-14T15:15:26+00:00",
