@@ -1231,6 +1231,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=tKzb2zeAFoU"
    },
+   "wkvvOQofdhk": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-17T15:00:44+00:00",
+    "title": "LIVE: House debates Trump's veto on Epstein files",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=wkvvOQofdhk"
+   },
    "xaeaiMPUwDY": {
     "channel": "Guardian News",
     "next": "2026-12-17T17:00:45+00:00",
@@ -24705,6 +24712,11 @@
   "source": "yt-transcripts",
   "title": "\u2018It\u2019s my baby\u2019: Woman reunites with her beloved dog after suffering from a stroke"
  },
+ "ytv:TCsTBgvsDS4": {
+  "first_seen": "2026-12-17T14:50:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Commerce Sec. Howard Lutnick gives opening statement"
+ },
  "ytv:TD6-X-5UNlA": {
   "first_seen": "2026-11-30T16:05:25+00:00",
   "source": "yt-transcripts",
@@ -36099,6 +36111,11 @@
   "first_seen": "2026-11-30T21:15:39+00:00",
   "source": "yt-transcripts",
   "title": "Mossad, NSA\u2026 and Claude?"
+ },
+ "ytv:wkvvOQofdhk": {
+  "first_seen": "2026-12-17T14:50:44+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: House debates Trump's veto on Epstein files"
  },
  "ytv:wmDWrP9ptHQ": {
   "first_seen": "2026-12-02T20:05:22+00:00",
