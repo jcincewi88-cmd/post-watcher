@@ -1170,9 +1170,9 @@
   "yt_pending": {
    "-CK2uckSnEM": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-17T16:15:40+00:00",
+    "next": "2026-12-17T19:00:29+00:00",
     "title": "SPECIAL COVERAGE: Commerce Secretary Lutnick testifies on Nvidia chip export controls | The 8:30",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=-CK2uckSnEM"
    },
    "B0lJEqKS67g": {
@@ -1205,10 +1205,17 @@
    },
    "XaCoXt1qrxU": {
     "channel": "C-SPAN",
-    "next": "2026-12-17T16:20:29+00:00",
+    "next": "2026-12-17T17:40:29+00:00",
     "title": "Lutnick enters congressional hearing room",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=XaCoXt1qrxU"
+   },
+   "btNOhRAPKHk": {
+    "channel": "C-SPAN",
+    "next": "2026-12-17T16:30:29+00:00",
+    "title": "U.S. Senate Vote to Override Trump Veto on Epstein Files Release",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=btNOhRAPKHk"
    },
    "f4e2wuqiOU8": {
     "channel": "LiveNOW from FOX",
@@ -14462,6 +14469,11 @@
   "first_seen": "2026-11-24T06:10:32+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang has the MAGIC TOUCH: Former Reagan economist"
+ },
+ "ytv:2BTDiNfRtso": {
+  "first_seen": "2026-12-17T16:20:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Louisiana Sen. John Kennedy grills Sec. Howard Lutnick."
  },
  "ytv:2Be4F8AqnFU": {
   "first_seen": "2026-12-01T20:55:32+00:00",
@@ -28393,6 +28405,11 @@
   "source": "yt-transcripts",
   "title": "What Does Warren Buffett Owe His Kids?"
  },
+ "ytv:btNOhRAPKHk": {
+  "first_seen": "2026-12-17T16:20:29+00:00",
+  "source": "yt-transcripts",
+  "title": "U.S. Senate Vote to Override Trump Veto on Epstein Files Release"
+ },
  "ytv:btccAp5SeP8": {
   "first_seen": "2026-11-25T04:45:27+00:00",
   "source": "yt-transcripts",
@@ -34062,6 +34079,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Why Whale Watching Can Fool You"
+ },
+ "ytv:qPeRujfxX3M": {
+  "first_seen": "2026-12-17T16:20:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Lutnick defends national security record"
  },
  "ytv:qQxZ1WzP9F0": {
   "first_seen": "2026-11-30T22:20:26+00:00",
