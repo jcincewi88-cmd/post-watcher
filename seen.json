@@ -1198,9 +1198,9 @@
    },
    "XaCoXt1qrxU": {
     "channel": "C-SPAN",
-    "next": "2026-12-17T17:40:29+00:00",
+    "next": "2026-12-17T20:20:52+00:00",
     "title": "Lutnick enters congressional hearing room",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=XaCoXt1qrxU"
    },
    "btNOhRAPKHk": {
@@ -36585,6 +36585,11 @@
   "first_seen": "2026-12-12T15:10:29+00:00",
   "source": "yt-transcripts",
   "title": "How This Coat Transformed John Turturro into a Pickpocket"
+ },
+ "ytv:x9D_UUavpEs": {
+  "first_seen": "2026-12-17T17:40:52+00:00",
+  "source": "yt-transcripts",
+  "title": "'WE WANT A FALL GUY': Varney drops EXPLOSIVE theory as Lutnick comes under fire"
  },
  "ytv:x9RGaIJz5s4": {
   "first_seen": "2026-11-28T14:25:26+00:00",
