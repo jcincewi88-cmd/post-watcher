@@ -1252,13 +1252,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=WQT_jPvKiTk"
    },
-   "clCGRIznpQs": {
-    "channel": "The New York Times",
-    "next": "2026-12-17T03:35:24+00:00",
-    "title": "What Cuba\u2019s Hunger Crisis Looks Like Under Trump\u2019s Fuel Blockade",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=clCGRIznpQs"
-   },
    "nAEU4GuAhbw": {
     "channel": "Saturday Night Live",
     "next": "2026-12-17T04:30:28+00:00",
@@ -14141,6 +14134,11 @@
   "first_seen": "2026-12-01T18:05:30+00:00",
   "source": "yt-transcripts",
   "title": "Founder of AZ Women of Action Kim Miller Joins Matthew Alvarez Live on RSBN - 12/01/26"
+ },
+ "ytv:1VLPkSdJGh4": {
+  "first_seen": "2026-12-17T03:35:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Economic pressure mounts on Iran amid ongoing naval blockade"
  },
  "ytv:1VTr2BugUjM": {
   "first_seen": "2026-11-25T18:10:23+00:00",
