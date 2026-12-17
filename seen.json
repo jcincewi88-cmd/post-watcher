@@ -1196,13 +1196,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=6ej9BbEnbp0"
    },
-   "7pNTWunY8a0": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-17T06:40:41+00:00",
-    "title": "LIVE: Day Three of TPUSA\u2019s AmericaFest Conference Ft. VP JD Vance & Tom Homan - 12/19/26",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=7pNTWunY8a0"
-   },
    "J0A5xOS19e8": {
     "channel": "Saturday Night Live",
     "next": "2026-12-17T09:50:27+00:00",
@@ -17324,6 +17317,11 @@
   "first_seen": "2026-12-15T07:10:42+00:00",
   "source": "yt-transcripts",
   "title": "The Bank of Mum and Dad has a 'Neets' problem | FT #shorts"
+ },
+ "ytv:ALRuroOhIdY": {
+  "first_seen": "2026-12-17T06:45:27+00:00",
+  "source": "yt-transcripts",
+  "title": "'SHORT SQUEEZE SEASON': Expert breaks down market scenarios"
  },
  "ytv:AM24ySze8cE": {
   "first_seen": "2026-12-12T00:25:34+00:00",
