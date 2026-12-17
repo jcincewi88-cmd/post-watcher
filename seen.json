@@ -1170,9 +1170,9 @@
   "yt_pending": {
    "f4e2wuqiOU8": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-17T13:00:45+00:00",
+    "next": "2026-12-17T14:25:32+00:00",
     "title": "LIVE NEWS: Pres. Trump vetoes Epstein files bill, Lutnick testifies before Senate, EU fines TikTok",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=f4e2wuqiOU8"
    },
    "rg0Ft1EKg1g": {
@@ -31005,6 +31005,11 @@
   "first_seen": "2026-12-02T17:30:48+00:00",
   "source": "yt-transcripts",
   "title": "the more you know"
+ },
+ "ytv:jJp5Kb74T2c": {
+  "first_seen": "2026-12-17T13:05:32+00:00",
+  "source": "yt-transcripts",
+  "title": "How pensions ate everything | FT"
  },
  "ytv:jKbK1KGdS7E": {
   "first_seen": "2026-12-15T01:10:40+00:00",
