@@ -1229,6 +1229,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=hTcqcnlawuU"
    },
+   "twYNoNyg2Ug": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-18T03:10:37+00:00",
+    "title": "Dennis Prager Delivers Deep Dive into Truth vs. Lies We See in Life - 12/17/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=twYNoNyg2Ug"
+   },
    "u62Uk7cY1a4": {
     "channel": "Yahoo Finance",
     "next": "2026-12-18T03:45:51+00:00",
@@ -36021,6 +36028,11 @@
   "first_seen": "2026-12-03T17:35:21+00:00",
   "source": "yt-transcripts",
   "title": "\"We Will Fully Try to Prosecute on This\" Senator Gallego Reminds Huang He Is Under Oath - 12/03/26"
+ },
+ "ytv:twYNoNyg2Ug": {
+  "first_seen": "2026-12-18T03:00:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Dennis Prager Delivers Deep Dive into Truth vs. Lies We See in Life - 12/17/26"
  },
  "ytv:twdT8hx8yIM": {
   "first_seen": "2026-12-13T14:05:26+00:00",
