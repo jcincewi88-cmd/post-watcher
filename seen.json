@@ -1172,7 +1172,15 @@
    "UCyCAbtIdEpDEBVdoPqWYOlg",
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
-  "yt_pending": {}
+  "yt_pending": {
+   "tMriev0dD_A": {
+    "channel": "Guardian News",
+    "next": "2026-12-18T12:55:48+00:00",
+    "title": "Monarch butterflies blanket Mexican forest",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=tMriev0dD_A"
+   }
+  }
  },
  "http://karpathy.github.io/2015/11/14/ai/": {
   "first_seen": "2026-11-21T02:20:18+00:00",
@@ -35879,6 +35887,11 @@
   "source": "yt-transcripts",
   "title": "US commerce secretary to face US senate over administration\u2019s approach to AI - watch live"
  },
+ "ytv:tMriev0dD_A": {
+  "first_seen": "2026-12-18T12:45:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Monarch butterflies blanket Mexican forest"
+ },
  "ytv:tODJOKqUvsA": {
   "first_seen": "2026-12-15T21:40:54+00:00",
   "source": "yt-transcripts",
@@ -37443,6 +37456,11 @@
   "first_seen": "2026-11-27T20:20:32+00:00",
   "source": "yt-transcripts",
   "title": "How Is This Allowed?"
+ },
+ "ytv:xTjxlanzn5c": {
+  "first_seen": "2026-12-18T12:45:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Hugging Face CEO Explains Why NVIDIA Is Buying His Company"
  },
  "ytv:xTzMrgXUfJc": {
   "first_seen": "2026-11-24T00:05:28+00:00",
