@@ -1222,13 +1222,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=WEK5NhhVRwg"
    },
-   "XaCoXt1qrxU": {
-    "channel": "C-SPAN",
-    "next": "2026-12-18T01:40:53+00:00",
-    "title": "Lutnick enters congressional hearing room",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=XaCoXt1qrxU"
-   },
    "hTcqcnlawuU": {
     "channel": "PBD Podcast",
     "next": "2026-12-18T01:50:39+00:00",
@@ -36548,6 +36541,11 @@
   "first_seen": "2026-12-04T00:05:25+00:00",
   "source": "yt-transcripts",
   "title": "Trump lights National Christmas Tree"
+ },
+ "ytv:vS1Y_Mv-7IQ": {
+  "first_seen": "2026-12-18T01:45:45+00:00",
+  "source": "yt-transcripts",
+  "title": "The Duffys Give Advice on Fostering a Strong Relationship - 12/17/26"
  },
  "ytv:vSXTbtv2_cw": {
   "first_seen": "2026-11-24T01:35:19+00:00",
