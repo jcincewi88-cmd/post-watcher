@@ -12469,6 +12469,11 @@
   "source": "sec-press",
   "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings"
  },
+ "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e": {
+  "first_seen": "2026-12-18T23:05:25+00:00",
+  "source": "sec-press",
+  "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)"
+ },
  "https://www.sec.gov/newsroom/press-releases/2026-93-sec-publishes-updated-market-statistics-highlighting-increase-ipos-proceeds-raised": {
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "sec-press",
@@ -12599,6 +12604,11 @@
   "source": "sec-speech",
   "title": "Statement on Proposing Release for Executive Compensation Disclosure Reform"
  },
+ "https://www.sec.gov/newsroom/speeches-statements/atkins-statement-regulation-nms-121826": {
+  "first_seen": "2026-12-18T23:05:25+00:00",
+  "source": "sec-speech",
+  "title": "Statement on Rescinding Regulation NMS Rules 611 and 610(e)"
+ },
  "https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626": {
   "first_seen": "2026-12-16T21:01:09+00:00",
   "source": "sec-speech",
@@ -12723,6 +12733,11 @@
   "first_seen": "2026-12-10T15:20:28+00:00",
   "source": "sec-speech",
   "title": "Statement on the Off-Channel Communications Safe Harbor and Amendments to the Investment Advisers Recordkeeping Rule"
+ },
+ "https://www.sec.gov/newsroom/speeches-statements/uyeda-statement-regulation-nms-121826": {
+  "first_seen": "2026-12-18T23:05:25+00:00",
+  "source": "sec-speech",
+  "title": "Statement on the Amendments to Regulation NMS"
  },
  "https://www.sec.gov/newsroom/speeches-statements/uyeda-statement-small-entity-definitions-110426": {
   "first_seen": "2026-11-20T20:33:39+00:00",
