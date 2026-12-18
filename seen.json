@@ -1168,12 +1168,12 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "-CK2uckSnEM": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-18T00:20:38+00:00",
-    "title": "SPECIAL COVERAGE: Commerce Secretary Lutnick testifies on Nvidia chip export controls | The 8:30",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=-CK2uckSnEM"
+   "2gm8Rht5S4U": {
+    "channel": "C-SPAN",
+    "next": "2026-12-18T00:35:48+00:00",
+    "title": "Washington Today (12-17-26): Lutnick testifies on Nvidia chips, China | Epstein bill veto overridden",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=2gm8Rht5S4U"
    },
    "2p1MD3dfXls": {
     "channel": "Yahoo Finance",
@@ -1212,24 +1212,10 @@
    },
    "Bc4w2peqOOk": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-18T00:25:31+00:00",
+    "next": "2026-12-18T05:45:48+00:00",
     "title": "a different kind of meet cute",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=Bc4w2peqOOk"
-   },
-   "EgPF-_Tkj5I": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-18T00:25:40+00:00",
-    "title": "Birch Gold's Phillip Patrick Delivers Exclusive Economic Update - 12/17/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=EgPF-_Tkj5I"
-   },
-   "G4xNo4tKQmk": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-18T00:25:40+00:00",
-    "title": "Tim Golding Gives Preview for Democrat-Led Congress in Coming Years - 12/17/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=G4xNo4tKQmk"
    },
    "VhKcAI9_3go": {
     "channel": "Face the Nation",
@@ -14724,6 +14710,11 @@
   "source": "yt-transcripts",
   "title": "National Guard SURGES Into NYC Subway After Teens Charged in Chef's KILLING"
  },
+ "ytv:2gm8Rht5S4U": {
+  "first_seen": "2026-12-18T00:25:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Washington Today (12-17-26): Lutnick testifies on Nvidia chips, China | Epstein bill veto overridden"
+ },
  "ytv:2h6hZfh8hbs": {
   "first_seen": "2026-11-26T00:15:27+00:00",
   "source": "yt-transcripts",
@@ -27648,6 +27639,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "LIVE: First Lady Melania Trump Attends Marine Corps Toys for Tots Christmas Event - 12/02/26"
+ },
+ "ytv:ZXC_WGaSBjA": {
+  "first_seen": "2026-12-18T00:25:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Chris Hamilton Speaks on Importance of Coal Even During Christmas Season - 12/17/26"
  },
  "ytv:ZXTQ7vKpYnI": {
   "first_seen": "2026-11-23T22:30:30+00:00",
