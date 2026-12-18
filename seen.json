@@ -1180,6 +1180,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=W93Yf3bt00k"
    },
+   "_01NWbcOxhU": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-18T14:01:03+00:00",
+    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=_01NWbcOxhU"
+   },
    "tMriev0dD_A": {
     "channel": "Guardian News",
     "next": "2026-12-18T14:00:45+00:00",
@@ -27963,6 +27970,11 @@
   "first_seen": "2026-12-02T18:25:21+00:00",
   "source": "yt-transcripts",
   "title": "Big tech's Trump mistake | The Economist"
+ },
+ "ytv:_01NWbcOxhU": {
+  "first_seen": "2026-12-18T13:51:03+00:00",
+  "source": "yt-transcripts",
+  "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
  },
  "ytv:_0NZPjSxlis": {
   "first_seen": "2026-12-16T02:50:26+00:00",
