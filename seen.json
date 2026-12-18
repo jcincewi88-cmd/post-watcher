@@ -1199,13 +1199,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=ETO2nZ_1ceY"
    },
-   "EaUCA6ZRHGU": {
-    "channel": "C-SPAN",
-    "next": "2026-12-18T19:00:43+00:00",
-    "title": "Pottinger & Vinograd on Nvidia scandal",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=EaUCA6ZRHGU"
-   },
    "NCgkLZySIl8": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-18T20:20:57+00:00",
@@ -1215,16 +1208,16 @@
    },
    "Q8_Bq3cNTbk": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-18T18:55:32+00:00",
+    "next": "2026-12-18T19:40:48+00:00",
     "title": "\ud83d\udd25",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=Q8_Bq3cNTbk"
    },
    "QRH3o7llM94": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-18T19:00:43+00:00",
+    "next": "2026-12-18T19:20:48+00:00",
     "title": "FULL SPEECH: Secretary Hegseth Hypes Up the AmFest Crowd With Passionate Remarks - 12/18/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=QRH3o7llM94"
    },
    "Qj3TAPCA7OI": {
@@ -1261,13 +1254,6 @@
     "title": "FULL SPEECH: Nick Freitas Speaks to the Packed AmFest Crowd - 12/18/26",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=s5qcDUkMbrs"
-   },
-   "tCcYTbYTyg0": {
-    "channel": "C-SPAN",
-    "next": "2026-12-18T19:00:43+00:00",
-    "title": "Spicer & Turrentine on Waltz as press secretary",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=tCcYTbYTyg0"
    },
    "tMriev0dD_A": {
     "channel": "Guardian News",
@@ -26859,6 +26845,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Why Is Everything Crashing?"
+ },
+ "ytv:WkKXcBlglNM": {
+  "first_seen": "2026-12-18T19:00:48+00:00",
+  "source": "yt-transcripts",
+  "title": "The privacy toggle for onchain finance"
  },
  "ytv:WlrMiKaBwcs": {
   "first_seen": "2026-12-02T13:35:25+00:00",
