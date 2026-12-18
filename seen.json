@@ -1208,13 +1208,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=W93Yf3bt00k"
    },
-   "kdBvQm8qVPQ": {
-    "channel": "C-SPAN",
-    "next": "2026-12-18T16:35:41+00:00",
-    "title": "Senator-Elect El-Sayed on Milwaukee Islamic Center Attack",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=kdBvQm8qVPQ"
-   },
    "tMriev0dD_A": {
     "channel": "Guardian News",
     "next": "2026-12-18T18:02:30+00:00",
@@ -17333,6 +17326,11 @@
   "first_seen": "2026-12-07T08:15:31+00:00",
   "source": "yt-transcripts",
   "title": "Neuroscientist Who Studies Luck: Unlucky People Walk Right Past Free Money! | Dr Tina Seelig"
+ },
+ "ytv:9UvRA3dkA_g": {
+  "first_seen": "2026-12-18T16:35:49+00:00",
+  "source": "yt-transcripts",
+  "title": "EXPLOSIVE resignation demand ROCKS Lutnick hearing"
  },
  "ytv:9XTWqNsA3Tc": {
   "first_seen": "2026-12-13T01:10:38+00:00",
@@ -38678,6 +38676,11 @@
   "first_seen": "2026-12-16T21:15:48+00:00",
   "source": "yt-transcripts",
   "title": "Up to half of AI companies could fail, ex-Cisco CEO says"
+ },
+ "ytv:zhjPZ-PCiCQ": {
+  "first_seen": "2026-12-18T16:35:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Luigi Mangione set to be sentenced"
  },
  "ytv:zj-w3f0FHp0": {
   "first_seen": "2026-12-13T10:10:28+00:00",
