@@ -1229,13 +1229,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=hTcqcnlawuU"
    },
-   "twYNoNyg2Ug": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-18T03:10:37+00:00",
-    "title": "Dennis Prager Delivers Deep Dive into Truth vs. Lies We See in Life - 12/17/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=twYNoNyg2Ug"
-   },
    "u62Uk7cY1a4": {
     "channel": "Yahoo Finance",
     "next": "2026-12-18T03:45:51+00:00",
@@ -16209,6 +16202,11 @@
   "source": "yt-transcripts",
   "title": "President Trump Gaggles with Press Upon Arrival at Miami, FL, Dec. 13, 2026"
  },
+ "ytv:6XL2S5i9Bos": {
+  "first_seen": "2026-12-18T03:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Lutnick DEFLECTS blame for Nvidia chips in China"
+ },
  "ytv:6YzLXbkwP3o": {
   "first_seen": "2026-12-16T23:15:48+00:00",
   "source": "yt-transcripts",
@@ -16313,6 +16311,11 @@
   "first_seen": "2026-12-06T07:25:39+00:00",
   "source": "yt-transcripts",
   "title": "sit back and enjoy your flight"
+ },
+ "ytv:6t6ot8zwKSE": {
+  "first_seen": "2026-12-18T03:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Kid Rock\u2019s Idea of Living Large? Walmart."
  },
  "ytv:6tI8kFHOLfw": {
   "first_seen": "2026-12-05T21:40:21+00:00",
