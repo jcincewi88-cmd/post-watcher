@@ -1189,9 +1189,9 @@
    },
    "Qj3TAPCA7OI": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-18T16:02:30+00:00",
+    "next": "2026-12-18T17:25:32+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=Qj3TAPCA7OI"
    },
    "RfkMwXTVQAY": {
@@ -5663,6 +5663,11 @@
   "first_seen": "2026-11-20T20:33:39+00:00",
   "source": "openai",
   "title": "Introducing GPT-Live"
+ },
+ "https://openai.com/index/introducing-gpt-live-1-2": {
+  "first_seen": "2026-12-18T16:05:32+00:00",
+  "source": "openai-all",
+  "title": "Introducing GPT-Live-1.2 with full-duplex video Release Dec 18, 2026"
  },
  "https://openai.com/index/introducing-gpt-live-1-in-the-api": {
   "first_seen": "2026-11-20T20:33:39+00:00",
@@ -33268,6 +33273,11 @@
   "first_seen": "2026-12-09T18:15:29+00:00",
   "source": "yt-transcripts",
   "title": "Australia\u2019s Opposition Leader on the right-wing path back to power"
+ },
+ "ytv:mJ6DNy4V2wo": {
+  "first_seen": "2026-12-18T16:05:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Denis Villeneuve Returns to the Desert for \u2018Dune: Part Three\u2019 | Anatomy of a Scene"
  },
  "ytv:mJviDNOhIyw": {
   "first_seen": "2026-11-23T22:30:30+00:00",
