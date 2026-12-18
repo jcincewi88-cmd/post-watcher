@@ -1184,9 +1184,9 @@
    },
    "3eRgxZvrOI4": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-18T00:51:03+00:00",
+    "next": "2026-12-18T01:15:55+00:00",
     "title": "saturday!! \ud83c\udf84",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=3eRgxZvrOI4"
    },
    "79qejl1jZrs": {
@@ -1198,9 +1198,9 @@
    },
    "8wLr1WufBXM": {
     "channel": "VICE News",
-    "next": "2026-12-18T00:51:03+00:00",
+    "next": "2026-12-18T06:15:55+00:00",
     "title": "Meet the Ukrainian dancers staging a show in the middle of a war.",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=8wLr1WufBXM"
    },
    "AyC05lS1VPU": {
@@ -1209,13 +1209,6 @@
     "title": "Musk says SpaceX shares will be distributed to Trump Accounts before Christmas.",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=AyC05lS1VPU"
-   },
-   "B0lJEqKS67g": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-18T00:50:35+00:00",
-    "title": "LIVE: Commerce Secretary Howard Lutnick testifies at the Senate Banking Committee",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=B0lJEqKS67g"
    },
    "Bc4w2peqOOk": {
     "channel": "Saturday Night Live",
@@ -1259,13 +1252,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=pyxTDH_S260"
    },
-   "tKzb2zeAFoU": {
-    "channel": "Guardian News",
-    "next": "2026-12-18T00:50:35+00:00",
-    "title": "US commerce secretary to face US senate over administration\u2019s approach to AI - watch live",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=tKzb2zeAFoU"
-   },
    "u62Uk7cY1a4": {
     "channel": "Yahoo Finance",
     "next": "2026-12-18T03:45:51+00:00",
@@ -1275,9 +1261,9 @@
    },
    "ue067UYddAk": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-18T00:51:03+00:00",
+    "next": "2026-12-18T01:15:55+00:00",
     "title": "Timoth\u00e9e Chalamet Challenges Mikey Day to a Rap Battle - SNL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=ue067UYddAk"
    },
    "xvMT_LXnxOk": {
@@ -32279,6 +32265,11 @@
   "source": "yt-transcripts",
   "title": "Ben Ferguson: Sometimes you have to meet with people you don\u2019t like"
  },
+ "ytv:kLz2X6ZWbgA": {
+  "first_seen": "2026-12-18T00:55:55+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump pollster finds reinstating ACA subsidies could be a winning move for GOP, Axios reports"
+ },
  "ytv:kMRWFX-xZGg": {
   "first_seen": "2026-12-02T16:00:56+00:00",
   "source": "yt-transcripts",
@@ -36263,6 +36254,11 @@
   "first_seen": "2026-12-02T23:10:30+00:00",
   "source": "yt-transcripts",
   "title": "Scientists Say They\u2019ve Brought Dire Wolves Back From Extinction"
+ },
+ "ytv:ugIbr4WpYhY": {
+  "first_seen": "2026-12-18T00:55:55+00:00",
+  "source": "yt-transcripts",
+  "title": "\"We're Not Going Anywhere\" Erika Kirk on Record Success of TPUSA and a Historic AmFest - 12/17/26"
  },
  "ytv:uheLkPRtJRg": {
   "first_seen": "2026-12-09T13:50:25+00:00",
