@@ -1185,6 +1185,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=6DpWQ27qFZY"
    },
+   "6b2R4UMs-vM": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-18T21:35:25+00:00",
+    "title": "FULL: Andrew Sypher Presents Student Awards & Erika Kirk Delivers Surprise Scholarships - 12/18/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=6b2R4UMs-vM"
+   },
    "7vT3eNZ_H2Q": {
     "channel": "VirtualBacon",
     "next": "2026-12-18T22:05:33+00:00",
@@ -1233,6 +1240,13 @@
     "title": "What's threatening Japan's #konjac industry? #farmer #shirataki #Japan #agriculture #bigbusiness",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=W93Yf3bt00k"
+   },
+   "gsALHMPitOE": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-18T21:35:25+00:00",
+    "title": "LIVE: President Trump Meets with the President of Korea - 12/18/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=gsALHMPitOE"
    },
    "l6DSsvy-PRQ": {
     "channel": "Right Side Broadcasting Network",
@@ -16341,6 +16355,11 @@
   "source": "yt-transcripts",
   "title": "TOP STORIES: California earthquake aftermath, post-Thanksgiving travel, Mideast latest"
  },
+ "ytv:6b2R4UMs-vM": {
+  "first_seen": "2026-12-18T21:25:25+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL: Andrew Sypher Presents Student Awards & Erika Kirk Delivers Surprise Scholarships - 12/18/26"
+ },
  "ytv:6bJBdC9_iAU": {
   "first_seen": "2026-12-03T16:05:22+00:00",
   "source": "yt-transcripts",
@@ -31405,6 +31424,11 @@
   "first_seen": "2026-11-25T18:45:24+00:00",
   "source": "yt-transcripts",
   "title": "Garlinghouse\u2019s XRP rally call has a MONSTER precedent..."
+ },
+ "ytv:gsALHMPitOE": {
+  "first_seen": "2026-12-18T21:25:25+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: President Trump Meets with the President of Korea - 12/18/26"
  },
  "ytv:gsMS7AqXBMg": {
   "first_seen": "2026-12-02T16:35:29+00:00",
