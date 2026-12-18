@@ -1180,17 +1180,10 @@
   "yt_pending": {
    "6DpWQ27qFZY": {
     "channel": "Fox Business",
-    "next": "2026-12-18T21:35:25+00:00",
+    "next": "2026-12-18T22:55:31+00:00",
     "title": "WATCH LIVE: Presidents Trump, Lee Jae Myung of South Korea participate in a working visit",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=6DpWQ27qFZY"
-   },
-   "6b2R4UMs-vM": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-18T21:35:25+00:00",
-    "title": "FULL: Andrew Sypher Presents Student Awards & Erika Kirk Delivers Surprise Scholarships - 12/18/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=6b2R4UMs-vM"
    },
    "7vT3eNZ_H2Q": {
     "channel": "VirtualBacon",
@@ -1243,9 +1236,9 @@
    },
    "gsALHMPitOE": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-18T21:35:25+00:00",
+    "next": "2026-12-18T21:55:31+00:00",
     "title": "LIVE: President Trump Meets with the President of Korea - 12/18/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=gsALHMPitOE"
    },
    "l6DSsvy-PRQ": {
