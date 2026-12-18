@@ -1194,9 +1194,9 @@
    },
    "ETO2nZ_1ceY": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-18T18:25:33+00:00",
+    "next": "2026-12-18T19:45:53+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=ETO2nZ_1ceY"
    },
    "NCgkLZySIl8": {
@@ -1243,9 +1243,9 @@
    },
    "zBSRH-h4AQ8": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-18T18:25:29+00:00",
+    "next": "2026-12-18T19:05:53+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=zBSRH-h4AQ8"
    }
   }
@@ -24069,6 +24069,11 @@
   "first_seen": "2026-12-11T21:00:40+00:00",
   "source": "yt-transcripts",
   "title": "what up with that!"
+ },
+ "ytv:Q6CrPjmIirg": {
+  "first_seen": "2026-12-18T18:25:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Crowd Erupts into \"USA\" Chants as Secretary Hegseth Speaks at AmFest - 12/18/26"
  },
  "ytv:Q7mJw9ZUxfY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
