@@ -1182,9 +1182,9 @@
    },
    "NCgkLZySIl8": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-18T15:15:27+00:00",
+    "next": "2026-12-18T15:35:41+00:00",
     "title": "LIVE NEWS: Luigi Mangione sentencing, Jacky Liang funeral, Duffy on holiday traffic & more",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=NCgkLZySIl8"
    },
    "Qj3TAPCA7OI": {
@@ -18509,6 +18509,11 @@
   "source": "yt-transcripts",
   "title": "President Trump Speaks on Great Economic Success During His Second Term - 12/04/26"
  },
+ "ytv:CkLMxyJvD5Y": {
+  "first_seen": "2026-12-18T15:15:41+00:00",
+  "source": "yt-transcripts",
+  "title": "'DISASTER': Dem lawmaker tells Lutnick to resign"
+ },
  "ytv:Cl2zPJH4HNA": {
   "first_seen": "2026-11-25T13:35:24+00:00",
   "source": "yt-transcripts",
@@ -23988,6 +23993,11 @@
   "first_seen": "2026-12-09T23:05:25+00:00",
   "source": "yt-transcripts",
   "title": "Navy Veteran testifies on allegedly abusive health care billing"
+ },
+ "ytv:QDd23B85q2o": {
+  "first_seen": "2026-12-18T15:15:41+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018Tax the rich is code\u2019 for THIS, GOP rep reveals"
  },
  "ytv:QE8RUq-qiZI": {
   "first_seen": "2026-12-02T18:15:29+00:00",
@@ -33193,6 +33203,11 @@
   "first_seen": "2026-11-24T23:15:36+00:00",
   "source": "yt-transcripts",
   "title": "Firefighters demonstrate dangers of deep-frying a frozen turkey"
+ },
+ "ytv:mD4tj9H6oCA": {
+  "first_seen": "2026-12-18T15:15:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Big Tech Layoffs Are Only Going to Accelerate"
  },
  "ytv:mF2dHCkkGRs": {
   "first_seen": "2026-12-04T14:25:36+00:00",
