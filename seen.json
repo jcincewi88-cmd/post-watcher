@@ -1182,10 +1182,17 @@
    },
    "ASO56hZsVLo": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-18T17:05:36+00:00",
+    "next": "2026-12-18T19:45:44+00:00",
     "title": "LIVE: Funeral for Jacky Liang, NY chef killed in subway attack",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=ASO56hZsVLo"
+   },
+   "ETO2nZ_1ceY": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-18T17:15:44+00:00",
+    "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ETO2nZ_1ceY"
    },
    "NCgkLZySIl8": {
     "channel": "LiveNOW from FOX",
@@ -1203,9 +1210,9 @@
    },
    "RfkMwXTVQAY": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-18T17:05:36+00:00",
+    "next": "2026-12-18T19:45:44+00:00",
     "title": "Yahoo Finance at the Close (4:00\u20134:30 p.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=RfkMwXTVQAY"
    },
    "W93Yf3bt00k": {
@@ -5218,6 +5225,11 @@
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
   "title": "How enabling two settings tripled our scores on the ARC-AGI-3 benchmark"
+ },
+ "https://openai.com/index/how-we-built-intelligent-ui": {
+  "first_seen": "2026-12-18T17:05:44+00:00",
+  "source": "openai-all",
+  "title": "How we built Intelligent UI in ChatGPT Engineering Dec 18, 2026"
  },
  "https://openai.com/index/how-we-detect-frontier-model-misalignment": {
   "first_seen": "2026-11-23T21:45:23+00:00",
@@ -19229,6 +19241,11 @@
   "source": "yt-transcripts",
   "title": "Rep. Johnny Olszewski (D-MD) on Nvidia & National Security"
  },
+ "ytv:ETO2nZ_1ceY": {
+  "first_seen": "2026-12-18T17:05:44+00:00",
+  "source": "yt-transcripts",
+  "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
+ },
  "ytv:ETyrBOW9WMU": {
   "first_seen": "2026-11-24T05:15:23+00:00",
   "source": "yt-transcripts",
@@ -30753,6 +30770,11 @@
   "first_seen": "2026-11-26T10:15:31+00:00",
   "source": "yt-transcripts",
   "title": "Gordon Chang: This is just common sense"
+ },
+ "ytv:g10C8RUsayI": {
+  "first_seen": "2026-12-18T17:05:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Why I Short Zcash Instead of Bitcoin"
  },
  "ytv:g12maOivQEk": {
   "first_seen": "2026-12-08T19:45:35+00:00",
