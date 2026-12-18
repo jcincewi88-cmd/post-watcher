@@ -1279,6 +1279,13 @@
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=u62Uk7cY1a4"
+   },
+   "xvMT_LXnxOk": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-18T00:45:21+00:00",
+    "title": "shoutout baby faces",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=xvMT_LXnxOk"
    }
   }
  },
@@ -37461,6 +37468,11 @@
   "first_seen": "2026-12-08T23:00:31+00:00",
   "source": "yt-transcripts",
   "title": "DOJ & DHS give update update on cartel drug-trafficking crackdown"
+ },
+ "ytv:xvMT_LXnxOk": {
+  "first_seen": "2026-12-18T00:35:21+00:00",
+  "source": "yt-transcripts",
+  "title": "shoutout baby faces"
  },
  "ytv:xvN2xda1kDo": {
   "first_seen": "2026-12-03T16:20:42+00:00",
