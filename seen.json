@@ -1220,13 +1220,6 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=HNursz_E3_4"
    },
-   "ISLLK-KhqqA": {
-    "channel": "The White House",
-    "next": "2026-12-18T22:45:31+00:00",
-    "title": "Senate Democrats Blocked Dalilah's Law",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=ISLLK-KhqqA"
-   },
    "NCgkLZySIl8": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-19T01:45:24+00:00",
@@ -1248,26 +1241,12 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=RfkMwXTVQAY"
    },
-   "Vws_L-5p5Rs": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-18T22:45:27+00:00",
-    "title": "FULL SPEECH: President Trump Holds Meeting With the President of Korea - 12/18/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=Vws_L-5p5Rs"
-   },
    "W93Yf3bt00k": {
     "channel": "Business Insider",
     "next": "2026-12-19T00:00:46+00:00",
     "title": "What's threatening Japan's #konjac industry? #farmer #shirataki #Japan #agriculture #bigbusiness",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=W93Yf3bt00k"
-   },
-   "gsALHMPitOE": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-18T22:40:41+00:00",
-    "title": "LIVE: President Trump Meets with the President of Korea - 12/18/26",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=gsALHMPitOE"
    },
    "tMriev0dD_A": {
     "channel": "Guardian News",
@@ -4474,6 +4453,11 @@
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
   "title": "How Fanatics and OpenAI streamline the fan experience"
+ },
+ "https://openai.com/index/faster-inference-with-etched": {
+  "first_seen": "2026-12-18T22:45:33+00:00",
+  "source": "openai-all",
+  "title": "From better models to faster inference with Etched"
  },
  "https://openai.com/index/faster-physics-in-python": {
   "first_seen": "2026-11-23T21:45:23+00:00",
@@ -30394,6 +30378,11 @@
   "first_seen": "2026-12-03T14:35:40+00:00",
   "source": "yt-transcripts",
   "title": "Why Gadi Eisenkot has only days to form a new Israeli government"
+ },
+ "ytv:eHFoDTIDO-k": {
+  "first_seen": "2026-12-18T22:45:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Can OpenAI\u2019s new GPT-6.3 act as a lie detector?"
  },
  "ytv:eHIfmojzVfU": {
   "first_seen": "2026-12-01T22:35:25+00:00",
