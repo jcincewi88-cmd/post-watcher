@@ -1187,13 +1187,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=3eRgxZvrOI4"
    },
-   "79qejl1jZrs": {
-    "channel": "Timcast IRL",
-    "next": "2026-12-18T05:50:39+00:00",
-    "title": "TONIGHT: Robert Gouveia | Timcast IRL",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=79qejl1jZrs"
-   },
    "8wLr1WufBXM": {
     "channel": "VICE News",
     "next": "2026-12-18T06:15:55+00:00",
@@ -1224,9 +1217,9 @@
    },
    "xvMT_LXnxOk": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-18T05:50:29+00:00",
+    "next": "2026-12-18T11:15:40+00:00",
     "title": "shoutout baby faces",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=xvMT_LXnxOk"
    }
   }
