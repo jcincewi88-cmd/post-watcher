@@ -1203,9 +1203,9 @@
    },
    "AyC05lS1VPU": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-18T03:50:28+00:00",
+    "next": "2026-12-18T09:10:35+00:00",
     "title": "Musk says SpaceX shares will be distributed to Trump Accounts before Christmas.",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=AyC05lS1VPU"
    },
    "Bc4w2peqOOk": {
@@ -1221,13 +1221,6 @@
     "title": "Congress Defies Trump On Epstein, Lutnick Under Fire & OpenAI's AI Revolution | PBD Podcast #909",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=hTcqcnlawuU"
-   },
-   "u62Uk7cY1a4": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-18T03:45:51+00:00",
-    "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=u62Uk7cY1a4"
    },
    "ue067UYddAk": {
     "channel": "Saturday Night Live",
@@ -15899,6 +15892,11 @@
   "first_seen": "2026-12-15T06:35:21+00:00",
   "source": "yt-transcripts",
   "title": "How Factory Built a Clari Alternative With AI in 35 Minutes"
+ },
+ "ytv:5smlFqKJlsA": {
+  "first_seen": "2026-12-18T03:50:35+00:00",
+  "source": "yt-transcripts",
+  "title": "The Energy Trilogy | FT Rethink"
  },
  "ytv:5tyu56wKKkw": {
   "first_seen": "2026-12-09T16:35:24+00:00",
@@ -33569,6 +33567,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "LIVE: President Trump Hosts G20 Leaders Summit at Trump National in Doral, FL - 12/14/26"
+ },
+ "ytv:nPHpYz5sEvM": {
+  "first_seen": "2026-12-18T03:50:35+00:00",
+  "source": "yt-transcripts",
+  "title": "An early Santa sighting on Wall Street? Here's what's driving the rally"
  },
  "ytv:nQD2-_ohYBE": {
   "first_seen": "2026-11-27T18:15:35+00:00",
