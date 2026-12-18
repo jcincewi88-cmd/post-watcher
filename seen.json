@@ -1180,6 +1180,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=ASO56hZsVLo"
    },
+   "NCgkLZySIl8": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-18T15:15:27+00:00",
+    "title": "LIVE NEWS: Luigi Mangione sentencing, Jacky Liang funeral, Duffy on holiday traffic & more",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=NCgkLZySIl8"
+   },
    "Qj3TAPCA7OI": {
     "channel": "Yahoo Finance",
     "next": "2026-12-18T15:21:13+00:00",
@@ -22807,6 +22814,11 @@
   "source": "yt-transcripts",
   "title": "Chamath: Nvidia May Never Be the Same, Even With Jensen Back"
  },
+ "ytv:NCgkLZySIl8": {
+  "first_seen": "2026-12-18T15:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE NEWS: Luigi Mangione sentencing, Jacky Liang funeral, Duffy on holiday traffic & more"
+ },
  "ytv:NClMoErCvZQ": {
   "first_seen": "2026-12-11T05:55:35+00:00",
   "source": "yt-transcripts",
@@ -32027,6 +32039,11 @@
   "source": "yt-transcripts",
   "title": "Washington Post reporter on how Iran may have been able to access Starlink"
  },
+ "ytv:jUiR0yvQyjA": {
+  "first_seen": "2026-12-18T15:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Hungary is The Economist's country of the year 2026"
+ },
  "ytv:jVbROUOkU84": {
   "first_seen": "2026-12-02T20:30:45+00:00",
   "source": "yt-transcripts",
@@ -37126,6 +37143,11 @@
   "first_seen": "2026-12-03T17:10:33+00:00",
   "source": "yt-transcripts",
   "title": "\"I Have to Take It More Seriously\" Jensen Huang on Importance of His Company & Security - 12/03/26"
+ },
+ "ytv:wRze5sR7c3g": {
+  "first_seen": "2026-12-18T15:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Britain\u2019s Prime Minister Vows to Abolish House of Lords"
  },
  "ytv:wTrWqCiKRnU": {
   "first_seen": "2026-12-08T16:45:30+00:00",
