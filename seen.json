@@ -1215,13 +1215,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Bc4w2peqOOk"
    },
-   "TJmd89ORw_k": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-18T02:39:53+00:00",
-    "title": "FULL SPEECH: Donald Trump Jr. Delivers Remarks to TPUSA Patriots at AmFest 2026 - 12/17/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=TJmd89ORw_k"
-   },
    "WEK5NhhVRwg": {
     "channel": "VirtualBacon",
     "next": "2026-12-18T03:20:46+00:00",
@@ -35878,6 +35871,11 @@
   "first_seen": "2026-12-03T15:45:30+00:00",
   "source": "yt-transcripts",
   "title": "Nvidia CEO Jensen Huang Full Opening Statement"
+ },
+ "ytv:tWh82LfOOg8": {
+  "first_seen": "2026-12-18T02:40:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Dennis Prager Details His Emotional & Powerful Story of Perseverance - 12/17/26"
  },
  "ytv:tX5oNAxULSY": {
   "first_seen": "2026-11-24T01:35:19+00:00",
