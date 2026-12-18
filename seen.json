@@ -1242,6 +1242,13 @@
     "title": "Monarch butterflies blanket Mexican forest",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=tMriev0dD_A"
+   },
+   "zBSRH-h4AQ8": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-18T18:00:55+00:00",
+    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=zBSRH-h4AQ8"
    }
   }
  },
@@ -31120,6 +31127,11 @@
   "source": "yt-transcripts",
   "title": "Apollo's Reed Rayman: There isn't enough money for AI"
  },
+ "ytv:grq6gdQ8Pfg": {
+  "first_seen": "2026-12-18T17:50:55+00:00",
+  "source": "yt-transcripts",
+  "title": "What's Next for the AI Trade After a Rocky 2026"
+ },
  "ytv:gruqlZ2BPBU": {
   "first_seen": "2026-12-09T18:35:28+00:00",
   "source": "yt-transcripts",
@@ -38519,6 +38531,11 @@
   "first_seen": "2026-12-03T11:15:38+00:00",
   "source": "yt-transcripts",
   "title": "US MILITARY OFFICIALS GIVE UPDATE ON GAZA"
+ },
+ "ytv:zBSRH-h4AQ8": {
+  "first_seen": "2026-12-18T17:50:55+00:00",
+  "source": "yt-transcripts",
+  "title": "Market Hang (12:30\u20131:30 p.m. ET)"
  },
  "ytv:zBhEoGRhM0s": {
   "first_seen": "2026-12-11T18:10:42+00:00",
