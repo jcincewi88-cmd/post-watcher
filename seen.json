@@ -1180,6 +1180,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=ASO56hZsVLo"
    },
+   "Qj3TAPCA7OI": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-18T14:55:38+00:00",
+    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Qj3TAPCA7OI"
+   },
    "RfkMwXTVQAY": {
     "channel": "Yahoo Finance",
     "next": "2026-12-18T14:55:51+00:00",
@@ -24189,6 +24196,11 @@
   "first_seen": "2026-12-10T12:40:30+00:00",
   "source": "yt-transcripts",
   "title": "Luxury Advent Calendars & Illiterate AI Toys? Lewis Black on Crappy Holiday Gifts | The Daily Show"
+ },
+ "ytv:Qj3TAPCA7OI": {
+  "first_seen": "2026-12-18T14:45:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)"
  },
  "ytv:QjDMSL4PpPE": {
   "first_seen": "2026-11-23T22:30:30+00:00",
