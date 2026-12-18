@@ -1182,16 +1182,16 @@
    },
    "_01NWbcOxhU": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-18T14:01:03+00:00",
+    "next": "2026-12-18T14:21:05+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=_01NWbcOxhU"
    },
    "tMriev0dD_A": {
     "channel": "Guardian News",
-    "next": "2026-12-18T14:00:45+00:00",
+    "next": "2026-12-18T15:21:05+00:00",
     "title": "Monarch butterflies blanket Mexican forest",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=tMriev0dD_A"
    }
   }
@@ -22350,6 +22350,11 @@
   "first_seen": "2026-12-01T17:05:31+00:00",
   "source": "yt-transcripts",
   "title": "How to help children think critically in the age of AI | The Economist"
+ },
+ "ytv:M5OUtF3Ymek": {
+  "first_seen": "2026-12-18T14:01:05+00:00",
+  "source": "yt-transcripts",
+  "title": "Anthropic's Dario and Daniela Amodei are the FT's People of the Year | FT #shorts"
  },
  "ytv:M7riTxqPE6s": {
   "first_seen": "2026-12-02T18:15:29+00:00",
