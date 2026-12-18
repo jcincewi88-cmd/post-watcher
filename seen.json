@@ -1215,6 +1215,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=_01NWbcOxhU"
    },
+   "kdBvQm8qVPQ": {
+    "channel": "C-SPAN",
+    "next": "2026-12-18T16:35:41+00:00",
+    "title": "Senator-Elect El-Sayed on Milwaukee Islamic Center Attack",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=kdBvQm8qVPQ"
+   },
    "tMriev0dD_A": {
     "channel": "Guardian News",
     "next": "2026-12-18T18:02:30+00:00",
@@ -32623,6 +32630,11 @@
   "first_seen": "2026-12-02T10:20:38+00:00",
   "source": "yt-transcripts",
   "title": "Katie Britt knows what Republicans need to change for 2028"
+ },
+ "ytv:kdBvQm8qVPQ": {
+  "first_seen": "2026-12-18T16:25:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Senator-Elect El-Sayed on Milwaukee Islamic Center Attack"
  },
  "ytv:kdK-ueQhTCA": {
   "first_seen": "2026-11-27T14:45:32+00:00",
