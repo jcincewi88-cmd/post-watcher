@@ -1215,6 +1215,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=_01NWbcOxhU"
    },
+   "d5yxVbYSVGA": {
+    "channel": "CoinDesk",
+    "next": "2026-12-18T15:31:04+00:00",
+    "title": "Episode 21: Your Brokerage Keeps Your Trades Private. Will Blockchains? | Privacy in Motion",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=d5yxVbYSVGA"
+   },
    "tMriev0dD_A": {
     "channel": "Guardian News",
     "next": "2026-12-18T15:21:05+00:00",
@@ -18384,6 +18391,11 @@
   "source": "yt-transcripts",
   "title": "Watch Live: Pelosi's farewell address to Congress"
  },
+ "ytv:CTLEbb85Ing": {
+  "first_seen": "2026-12-18T15:21:04+00:00",
+  "source": "yt-transcripts",
+  "title": "Micron\u2019s $100 Billion Memory Fab Is Reinvigorating America\u2019s Rust Belt"
+ },
  "ytv:CUDhaW0cC0I": {
   "first_seen": "2026-12-08T21:45:25+00:00",
   "source": "yt-transcripts",
@@ -29568,6 +29580,11 @@
   "first_seen": "2026-11-25T22:40:29+00:00",
   "source": "yt-transcripts",
   "title": "Bill Maher Reacts To AI's Interpretation Of Him"
+ },
+ "ytv:d5yxVbYSVGA": {
+  "first_seen": "2026-12-18T15:21:04+00:00",
+  "source": "yt-transcripts",
+  "title": "Episode 21: Your Brokerage Keeps Your Trades Private. Will Blockchains? | Privacy in Motion"
  },
  "ytv:d71ClHpMMyo": {
   "first_seen": "2026-12-07T15:45:22+00:00",
