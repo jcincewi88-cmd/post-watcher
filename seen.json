@@ -1119,7 +1119,6 @@
    "yt-transcripts"
   ],
   "warned": [
-   "karpathy-gist",
    "usmint"
   ],
   "yt_channels": [
@@ -1221,13 +1220,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=Q8_Bq3cNTbk"
    },
-   "Qj3TAPCA7OI": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-18T20:10:31+00:00",
-    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=Qj3TAPCA7OI"
-   },
    "RfkMwXTVQAY": {
     "channel": "Yahoo Finance",
     "next": "2026-12-19T01:10:46+00:00",
@@ -1248,6 +1240,20 @@
     "title": "Monarch butterflies blanket Mexican forest",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=tMriev0dD_A"
+   },
+   "xaFOFENtAGQ": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-18T20:22:53+00:00",
+    "title": "FULL PANEL: Future of the Church in America Panel at AmFest 2026 - 12/18/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=xaFOFENtAGQ"
+   },
+   "xhdZZcfjP9w": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-18T20:22:53+00:00",
+    "title": "Trump asked about Vance-Rubio 2028: \u2018Who could beat that ticket?\u2019",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=xhdZZcfjP9w"
    },
    "zBSRH-h4AQ8": {
     "channel": "Yahoo Finance",
@@ -25983,6 +25989,11 @@
   "source": "yt-transcripts",
   "title": "'I regret nothing,' says man who slapped French billionaire Vincent Bollor\u00e9"
  },
+ "ytv:URLZiIyI-Nk": {
+  "first_seen": "2026-12-18T20:12:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Sean Spicer & Dan Turrentine on new White House Chief of Staff Stephen Miller"
+ },
  "ytv:USmqA9LVJaU": {
   "first_seen": "2026-11-25T02:40:29+00:00",
   "source": "yt-transcripts",
@@ -31943,6 +31954,11 @@
   "source": "yt-transcripts",
   "title": "Nah something's going on"
  },
+ "ytv:iM-47Q1ut6s": {
+  "first_seen": "2026-12-18T20:12:53+00:00",
+  "source": "yt-transcripts",
+  "title": "They Don't Want Doctors To Know This."
+ },
  "ytv:iPZqfvkiajw": {
   "first_seen": "2026-11-26T17:40:55+00:00",
   "source": "yt-transcripts",
@@ -33803,6 +33819,11 @@
   "source": "yt-transcripts",
   "title": "Martin Short & Selena Gomez on Wedding Cake Debacle, Only Murders & Working with Meryl Streep"
  },
+ "ytv:mhag_OqdG48": {
+  "first_seen": "2026-12-18T20:12:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Transportation secretary Duffy on nationwide ground stop"
+ },
  "ytv:mkOKfTcjoa8": {
   "first_seen": "2026-11-26T12:35:20+00:00",
   "source": "yt-transcripts",
@@ -34067,6 +34088,11 @@
   "first_seen": "2026-12-08T18:45:47+00:00",
   "source": "yt-transcripts",
   "title": "How Porsche's $2 Billion Factory Paints 600 Cars A Day | AI In Action"
+ },
+ "ytv:nJYtOjJSpgQ": {
+  "first_seen": "2026-12-18T20:12:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Panelists Share Their Weirdest Stories From \"Pick Up the Mic\" Events - 12/18/26"
  },
  "ytv:nJi4D35lAtM": {
   "first_seen": "2026-12-18T11:45:28+00:00",
@@ -37453,6 +37479,11 @@
   "source": "yt-transcripts",
   "title": "Neurophos on Building a Chip 50 Times Faster Than Nvidia\u2019s Blackwell"
  },
+ "ytv:w0KkfZwVItI": {
+  "first_seen": "2026-12-18T20:12:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Sean Spicer & Dan Turrentine on VP JD Vance"
+ },
  "ytv:w53eD2KC9wI": {
   "first_seen": "2026-12-12T16:05:26+00:00",
   "source": "yt-transcripts",
@@ -38068,6 +38099,11 @@
   "source": "yt-transcripts",
   "title": "Bitcoin\u2019s Bull Market Is On a One-Month Clock"
  },
+ "ytv:xaFOFENtAGQ": {
+  "first_seen": "2026-12-18T20:12:53+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL PANEL: Future of the Church in America Panel at AmFest 2026 - 12/18/26"
+ },
  "ytv:xaeaiMPUwDY": {
   "first_seen": "2026-12-17T11:45:28+00:00",
   "source": "yt-transcripts",
@@ -38102,6 +38138,11 @@
   "first_seen": "2026-12-01T17:25:29+00:00",
   "source": "yt-transcripts",
   "title": "Time will tell whether Nvidia's board made right decision or not on Huang, GOP lawmaker says"
+ },
+ "ytv:xhdZZcfjP9w": {
+  "first_seen": "2026-12-18T20:12:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump asked about Vance-Rubio 2028: \u2018Who could beat that ticket?\u2019"
  },
  "ytv:xhlMLBbG09c": {
   "first_seen": "2026-11-23T22:30:30+00:00",
