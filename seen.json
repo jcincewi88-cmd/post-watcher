@@ -1178,13 +1178,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "1dFGwYfUVpg": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-18T18:45:32+00:00",
-    "title": "Transportation secretary Duffy on holiday travel",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=1dFGwYfUVpg"
-   },
    "7vT3eNZ_H2Q": {
     "channel": "VirtualBacon",
     "next": "2026-12-18T19:25:29+00:00",
@@ -20441,6 +20434,11 @@
   "first_seen": "2026-12-02T19:30:32+00:00",
   "source": "yt-transcripts",
   "title": "President Trump in Awe of Replica Oval Office Built for History Museum - 12/02/26"
+ },
+ "ytv:H60LSbBH2hQ": {
+  "first_seen": "2026-12-18T18:45:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Grid Operator: Rolling Blackouts LOOM If Data Centers Aren't Cut Off"
  },
  "ytv:H7zG2oEHH0E": {
   "first_seen": "2026-12-02T17:10:38+00:00",
