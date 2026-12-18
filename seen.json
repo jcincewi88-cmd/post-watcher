@@ -1178,6 +1178,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "0icNpVuZ4M4": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-18T22:00:29+00:00",
+    "title": "Senate BETRAYS MAGA, KILLS BAN On China Buying US Farmland In New Farm Bill",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=0icNpVuZ4M4"
+   },
    "6DpWQ27qFZY": {
     "channel": "Fox Business",
     "next": "2026-12-18T22:55:31+00:00",
@@ -14016,6 +14023,11 @@
   "first_seen": "2026-12-04T03:15:22+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang Gets Roasted on Capitol Hill & Nvidia Needs an HR Department | The Daily Show"
+ },
+ "ytv:0icNpVuZ4M4": {
+  "first_seen": "2026-12-18T21:50:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Senate BETRAYS MAGA, KILLS BAN On China Buying US Farmland In New Farm Bill"
  },
  "ytv:0il61tfeeHo": {
   "first_seen": "2026-12-15T14:00:38+00:00",
