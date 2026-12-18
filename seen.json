@@ -1175,9 +1175,9 @@
   "yt_pending": {
    "7vT3eNZ_H2Q": {
     "channel": "VirtualBacon",
-    "next": "2026-12-18T17:15:48+00:00",
+    "next": "2026-12-18T18:00:59+00:00",
     "title": "Bitcoin Live: Monday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=7vT3eNZ_H2Q"
    },
    "ASO56hZsVLo": {
@@ -1189,9 +1189,9 @@
    },
    "ETO2nZ_1ceY": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-18T17:15:44+00:00",
+    "next": "2026-12-18T17:40:59+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=ETO2nZ_1ceY"
    },
    "NCgkLZySIl8": {
@@ -17961,6 +17961,11 @@
   "source": "yt-transcripts",
   "title": "Did she just say Koala Bear?! Bwahaha!"
  },
+ "ytv:BBp__jGOhMs": {
+  "first_seen": "2026-12-18T17:20:59+00:00",
+  "source": "yt-transcripts",
+  "title": "Economist issues MAJOR warning over $25 minimum wage"
+ },
  "ytv:BBqtdu4nmqI": {
   "first_seen": "2026-12-14T16:20:50+00:00",
   "source": "yt-transcripts",
@@ -32160,6 +32165,11 @@
   "first_seen": "2026-12-02T20:30:45+00:00",
   "source": "yt-transcripts",
   "title": "Nvidia crowd ERUPTS as Jensen Huang makes unexpected return"
+ },
+ "ytv:jWKPff_SvQg": {
+  "first_seen": "2026-12-18T17:20:59+00:00",
+  "source": "yt-transcripts",
+  "title": "Why I Shorted Micron After It Beat Earnings"
  },
  "ytv:jWSjilK0LXU": {
   "first_seen": "2026-12-17T01:20:41+00:00",
