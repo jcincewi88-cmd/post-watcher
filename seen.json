@@ -1206,18 +1206,11 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=ASO56hZsVLo"
    },
-   "DTW0U37-tDE": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-18T22:35:27+00:00",
-    "title": "FULL SPEECH: Riley Gaines Tells Her Story & Looks at the State of the World - 12/18/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=DTW0U37-tDE"
-   },
    "ETO2nZ_1ceY": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-18T22:30:46+00:00",
+    "next": "2026-12-19T03:55:31+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=ETO2nZ_1ceY"
    },
    "HNursz_E3_4": {
@@ -1226,6 +1219,13 @@
     "title": "\u2018Jacky deserved so much better\u2019: Mamdani, family mourn Liang after fatal subway assault",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=HNursz_E3_4"
+   },
+   "ISLLK-KhqqA": {
+    "channel": "The White House",
+    "next": "2026-12-18T22:45:31+00:00",
+    "title": "Senate Democrats Blocked Dalilah's Law",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ISLLK-KhqqA"
    },
    "NCgkLZySIl8": {
     "channel": "LiveNOW from FOX",
@@ -1275,13 +1275,6 @@
     "title": "Monarch butterflies blanket Mexican forest",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=tMriev0dD_A"
-   },
-   "v2iU51awX_c": {
-    "channel": "The White House",
-    "next": "2026-12-18T22:35:24+00:00",
-    "title": "President Trump Participates in a Working Visit with the President of the Republic of Korea",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=v2iU51awX_c"
    },
    "zBSRH-h4AQ8": {
     "channel": "Yahoo Finance",
@@ -19452,6 +19445,11 @@
   "source": "yt-transcripts",
   "title": "Trump reacts to Jensen Huang's testimony as lawmakers accuse AI giant of lying"
  },
+ "ytv:EZ6b04Wo_EI": {
+  "first_seen": "2026-12-18T22:35:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Piers Morgan Catches Up With Donald Trump (But It's Really Tony Lapidus)"
+ },
  "ytv:EZ9CZ0y6_KA": {
   "first_seen": "2026-11-26T17:50:36+00:00",
   "source": "yt-transcripts",
@@ -21111,6 +21109,11 @@
   "first_seen": "2026-12-12T16:05:26+00:00",
   "source": "yt-transcripts",
   "title": "No matter what you choose, you will lose"
+ },
+ "ytv:ISLLK-KhqqA": {
+  "first_seen": "2026-12-18T22:35:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Senate Democrats Blocked Dalilah's Law"
  },
  "ytv:ISgHbUhqlPo": {
   "first_seen": "2026-12-15T03:15:28+00:00",
@@ -25391,6 +25394,11 @@
   "first_seen": "2026-12-17T17:55:41+00:00",
   "source": "yt-transcripts",
   "title": "Lutnick: Bessent was \"wrong\" on Nvidia probe"
+ },
+ "ytv:SiSlJwiftzk": {
+  "first_seen": "2026-12-18T22:35:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Tucker on Gaza: \u201cThis Was on Purpose\u201d"
  },
  "ytv:SjbEJIlv9j0": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -33741,6 +33749,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "FEMA: No lead detected following Iowa detonation"
+ },
+ "ytv:mA04tFrN1zg": {
+  "first_seen": "2026-12-18T22:35:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Hegseth: \"When you are weak, people challenge you\""
  },
  "ytv:mBLUmwj3jlk": {
   "first_seen": "2026-12-07T16:50:39+00:00",
