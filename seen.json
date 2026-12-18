@@ -1196,10 +1196,17 @@
    },
    "NCgkLZySIl8": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-18T17:35:46+00:00",
+    "next": "2026-12-18T20:20:57+00:00",
     "title": "LIVE NEWS: Luigi Mangione sentencing, Jacky Liang funeral, Duffy on holiday traffic & more",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=NCgkLZySIl8"
+   },
+   "Oy9OftgkG9E": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-18T17:50:57+00:00",
+    "title": "The Two AI Stocks I Want to Short Next",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Oy9OftgkG9E"
    },
    "Qj3TAPCA7OI": {
     "channel": "Yahoo Finance",
@@ -23545,6 +23552,11 @@
   "first_seen": "2026-12-16T21:15:48+00:00",
   "source": "yt-transcripts",
   "title": "Massive rockslide hits vehicles on Virginia interstate"
+ },
+ "ytv:Oy9OftgkG9E": {
+  "first_seen": "2026-12-18T17:40:57+00:00",
+  "source": "yt-transcripts",
+  "title": "The Two AI Stocks I Want to Short Next"
  },
  "ytv:OyXIjPjipKs": {
   "first_seen": "2026-12-15T19:35:29+00:00",
