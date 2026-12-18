@@ -1094,6 +1094,11 @@
   "source": "crec",
   "title": "Congressional Record for Dec 16, 2026"
  },
+ "CREC-2026-12-17": {
+  "first_seen": "2026-12-18T18:05:29+00:00",
+  "source": "crec",
+  "title": "Congressional Record for Dec 17, 2026"
+ },
  "__meta__": {
   "seeded": [
    "anthropic",
@@ -1175,9 +1180,9 @@
   "yt_pending": {
    "7vT3eNZ_H2Q": {
     "channel": "VirtualBacon",
-    "next": "2026-12-18T18:00:59+00:00",
+    "next": "2026-12-18T19:25:29+00:00",
     "title": "Bitcoin Live: Monday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=7vT3eNZ_H2Q"
    },
    "ASO56hZsVLo": {
@@ -1224,16 +1229,16 @@
    },
    "tMriev0dD_A": {
     "channel": "Guardian News",
-    "next": "2026-12-18T18:02:30+00:00",
+    "next": "2026-12-18T23:25:29+00:00",
     "title": "Monarch butterflies blanket Mexican forest",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=tMriev0dD_A"
    },
    "zBSRH-h4AQ8": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-18T18:00:55+00:00",
+    "next": "2026-12-18T18:25:29+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=zBSRH-h4AQ8"
    }
   }
@@ -30612,6 +30617,11 @@
   "first_seen": "2026-12-14T16:55:28+00:00",
   "source": "yt-transcripts",
   "title": "President Trump welcomes world leaders to G20 Summit"
+ },
+ "ytv:fVMvzW2X-KU": {
+  "first_seen": "2026-12-18T18:05:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Congress Votes to BAN Chinese Cars Until 2042"
  },
  "ytv:fW9EL9Al_k0": {
   "first_seen": "2026-11-24T21:35:19+00:00",
