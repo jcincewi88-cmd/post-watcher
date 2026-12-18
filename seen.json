@@ -1282,9 +1282,9 @@
    },
    "xvMT_LXnxOk": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-18T00:45:21+00:00",
+    "next": "2026-12-18T01:05:31+00:00",
     "title": "shoutout baby faces",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=xvMT_LXnxOk"
    }
   }
@@ -19893,6 +19893,11 @@
   "first_seen": "2026-12-10T16:00:53+00:00",
   "source": "yt-transcripts",
   "title": "Actor Jeremy Renner delivers opening statement before Congress"
+ },
+ "ytv:GHVZIl8ADdw": {
+  "first_seen": "2026-12-18T00:45:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Dolly Parton named 2027 Rose Parade grand marshal"
  },
  "ytv:GHaLd-d-ge8": {
   "first_seen": "2026-12-14T19:10:44+00:00",
