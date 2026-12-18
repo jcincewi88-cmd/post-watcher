@@ -1206,6 +1206,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=ETO2nZ_1ceY"
    },
+   "MOhcdMqeE40": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-18T21:51:06+00:00",
+    "title": "\"I Probably Love All of Korea\": President Trump on Relations With South & North Korea - 12/18/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=MOhcdMqeE40"
+   },
    "NCgkLZySIl8": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-19T01:45:24+00:00",
@@ -1243,9 +1250,9 @@
    },
    "l6DSsvy-PRQ": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-18T21:40:42+00:00",
+    "next": "2026-12-18T22:21:06+00:00",
     "title": "FULL PANEL: The American Health Awakening: Food, Freedom & the Future of Health - 12/18/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=l6DSsvy-PRQ"
    },
    "tMriev0dD_A": {
@@ -22766,6 +22773,11 @@
   "source": "yt-transcripts",
   "title": "Chinese nationals charged in alleged CHIP SCHEME"
  },
+ "ytv:MOhcdMqeE40": {
+  "first_seen": "2026-12-18T21:41:06+00:00",
+  "source": "yt-transcripts",
+  "title": "\"I Probably Love All of Korea\": President Trump on Relations With South & North Korea - 12/18/26"
+ },
  "ytv:MPssXpdc8P4": {
   "first_seen": "2026-12-02T17:50:31+00:00",
   "source": "yt-transcripts",
@@ -30891,6 +30903,11 @@
   "source": "yt-transcripts",
   "title": "no one uses tools like the Amish"
  },
+ "ytv:fXU2LT8KIBQ": {
+  "first_seen": "2026-12-18T21:41:06+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Details Adding AI Guardrails Potentially With China - 12/18/26"
+ },
  "ytv:fY34rwJ7qwU": {
   "first_seen": "2026-12-01T18:15:33+00:00",
   "source": "yt-transcripts",
@@ -37220,6 +37237,11 @@
   "first_seen": "2026-12-05T01:10:28+00:00",
   "source": "yt-transcripts",
   "title": "Charlie Hurt: You can\u2019t get down the street in NYC due to shoppers"
+ },
+ "ytv:v09jYIKaHvQ": {
+  "first_seen": "2026-12-18T21:41:06+00:00",
+  "source": "yt-transcripts",
+  "title": "The thing people often get wrong about colonoscopies"
  },
  "ytv:v0B8-cmAA-8": {
   "first_seen": "2026-11-24T01:35:19+00:00",
