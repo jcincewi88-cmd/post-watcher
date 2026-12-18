@@ -1206,6 +1206,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=NCgkLZySIl8"
    },
+   "Q8_Bq3cNTbk": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-18T18:30:38+00:00",
+    "title": "\ud83d\udd25",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Q8_Bq3cNTbk"
+   },
    "Qj3TAPCA7OI": {
     "channel": "Yahoo Finance",
     "next": "2026-12-18T20:10:31+00:00",
@@ -14548,6 +14555,11 @@
   "source": "yt-transcripts",
   "title": "Chris Rock on Inducting Wu-Tang Clan in Rock Hall of Fame, Working as a DJ & New Movie Misty Green"
  },
+ "ytv:2J7cRGzm48g": {
+  "first_seen": "2026-12-18T18:20:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Here's how the director of \"Dune: Part Three\" approached shooting with #IMAX. #villeneuve"
+ },
  "ytv:2KMWoCwAnxM": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -16007,6 +16019,11 @@
   "first_seen": "2026-12-09T16:55:27+00:00",
   "source": "yt-transcripts",
   "title": "AOC on Senate bid: \"I'm not quite ready to leave New York\""
+ },
+ "ytv:658zjdcPblM": {
+  "first_seen": "2026-12-18T18:20:38+00:00",
+  "source": "yt-transcripts",
+  "title": "We finally know why Bitcoin kept falling"
  },
  "ytv:65HU_TZ0hd4": {
   "first_seen": "2026-12-17T17:05:43+00:00",
@@ -24057,6 +24074,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Homo floresiensis: The Hobbit People of Flores and Reports of Modern Sightings"
+ },
+ "ytv:Q8_Bq3cNTbk": {
+  "first_seen": "2026-12-18T18:20:38+00:00",
+  "source": "yt-transcripts",
+  "title": "\ud83d\udd25"
  },
  "ytv:Q8jMI01Xd84": {
   "first_seen": "2026-11-23T22:30:30+00:00",
