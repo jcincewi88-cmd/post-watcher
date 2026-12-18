@@ -1180,6 +1180,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=ASO56hZsVLo"
    },
+   "RfkMwXTVQAY": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-18T14:35:31+00:00",
+    "title": "Yahoo Finance at the Close (4:00\u20134:30 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=RfkMwXTVQAY"
+   },
    "W93Yf3bt00k": {
     "channel": "Business Insider",
     "next": "2026-12-18T14:35:37+00:00",
@@ -1189,9 +1196,9 @@
    },
    "_01NWbcOxhU": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-18T14:21:05+00:00",
+    "next": "2026-12-18T15:05:31+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=_01NWbcOxhU"
    },
    "tMriev0dD_A": {
@@ -24538,6 +24545,11 @@
   "source": "yt-transcripts",
   "title": "\"These are the big countries. This is the G20.... and they know that we're the boss.\" - POTUS \ud83c\uddfa\ud83c\uddf8"
  },
+ "ytv:RfkMwXTVQAY": {
+  "first_seen": "2026-12-18T14:25:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Yahoo Finance at the Close (4:00\u20134:30 p.m. ET)"
+ },
  "ytv:Rg8fiEo2ul8": {
   "first_seen": "2026-12-11T07:15:31+00:00",
   "source": "yt-transcripts",
@@ -34997,6 +35009,11 @@
   "first_seen": "2026-12-09T14:05:21+00:00",
   "source": "yt-transcripts",
   "title": "What If Being Single Is the Happy Ending?"
+ },
+ "ytv:qkhuW9Xx9fc": {
+  "first_seen": "2026-12-18T14:25:31+00:00",
+  "source": "yt-transcripts",
+  "title": "The Best of Desi Lydic at the Desk in 2026 | The Daily Show"
  },
  "ytv:qld9l1hr_nQ": {
   "first_seen": "2026-11-27T15:50:29+00:00",
