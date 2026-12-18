@@ -1187,9 +1187,9 @@
    },
    "7vT3eNZ_H2Q": {
     "channel": "VirtualBacon",
-    "next": "2026-12-18T19:25:29+00:00",
+    "next": "2026-12-18T22:05:33+00:00",
     "title": "Bitcoin Live: Monday's Plan | VirtualBacon 9:00 AM ET",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=7vT3eNZ_H2Q"
    },
    "ASO56hZsVLo": {
@@ -1219,13 +1219,6 @@
     "title": "\ud83d\udd25",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=Q8_Bq3cNTbk"
-   },
-   "QRH3o7llM94": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-18T19:20:48+00:00",
-    "title": "FULL SPEECH: Secretary Hegseth Hypes Up the AmFest Crowd With Passionate Remarks - 12/18/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=QRH3o7llM94"
    },
    "Qj3TAPCA7OI": {
     "channel": "Yahoo Finance",
@@ -15484,6 +15477,11 @@
   "source": "yt-transcripts",
   "title": "Meet Marco Glennwald III, the naming expert who the president hired but never f**king listens to"
  },
+ "ytv:4XcrQAfaeno": {
+  "first_seen": "2026-12-18T19:25:33+00:00",
+  "source": "yt-transcripts",
+  "title": "More People LEFT America Than Came In, First Time in 72 YEARS"
+ },
  "ytv:4XjqOxsqjLk": {
   "first_seen": "2026-11-25T18:25:27+00:00",
   "source": "yt-transcripts",
@@ -18953,6 +18951,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Did Polymarket Predict Jensen Huang's Return As CEO Of NVIDIA?"
+ },
+ "ytv:DVorb32MvK4": {
+  "first_seen": "2026-12-18T19:25:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Walz farewell: Minnesotans \"refuse to be broken\""
  },
  "ytv:DWc6ouIdGFI": {
   "first_seen": "2026-11-25T18:45:24+00:00",
@@ -28109,6 +28112,11 @@
   "source": "yt-transcripts",
   "title": "\u2018ENERGY REALITY\u2019: Climate talks COLLAPSE as fossil fuel fight turns bitter"
  },
+ "ytv:ZdJzm8jkWAY": {
+  "first_seen": "2026-12-18T19:25:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Schumer outlines plan for first 100 days of 120th Congress"
+ },
  "ytv:ZdNEHv5yFbU": {
   "first_seen": "2026-12-06T20:05:38+00:00",
   "source": "yt-transcripts",
@@ -30909,6 +30917,11 @@
   "source": "yt-transcripts",
   "title": "Mark Carney talks his Spotify Wrapped"
  },
+ "ytv:frd6XCy0Tso": {
+  "first_seen": "2026-12-18T19:25:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Erika Kirk: \u2018Have more kids than you can afford\u2019"
+ },
  "ytv:freJXNJAhZ4": {
   "first_seen": "2026-11-26T09:20:29+00:00",
   "source": "yt-transcripts",
@@ -32743,6 +32756,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Will Elon Run For President in 2028?"
+ },
+ "ytv:kJiuyUuZqGQ": {
+  "first_seen": "2026-12-18T19:25:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Americans are fed a steady diet of propaganda about Black people, and Leslie Jones isn\u2019t having it"
  },
  "ytv:kK1fSIBcCRY": {
   "first_seen": "2026-12-09T21:00:37+00:00",
