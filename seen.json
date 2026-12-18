@@ -1180,9 +1180,9 @@
   "yt_pending": {
    "6DpWQ27qFZY": {
     "channel": "Fox Business",
-    "next": "2026-12-18T20:51:05+00:00",
+    "next": "2026-12-18T21:35:25+00:00",
     "title": "WATCH LIVE: Presidents Trump, Lee Jae Myung of South Korea participate in a working visit",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=6DpWQ27qFZY"
    },
    "7vT3eNZ_H2Q": {
@@ -1233,6 +1233,13 @@
     "title": "What's threatening Japan's #konjac industry? #farmer #shirataki #Japan #agriculture #bigbusiness",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=W93Yf3bt00k"
+   },
+   "fV1VozNIOmA": {
+    "channel": "Business Insider",
+    "next": "2026-12-18T21:05:25+00:00",
+    "title": "Inside The US Army Special Ops Unit Preparing For The Drone Age | Dispatch",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=fV1VozNIOmA"
    },
    "tMriev0dD_A": {
     "channel": "Guardian News",
@@ -30821,6 +30828,11 @@
   "first_seen": "2026-12-14T16:55:28+00:00",
   "source": "yt-transcripts",
   "title": "President Trump welcomes world leaders to G20 Summit"
+ },
+ "ytv:fV1VozNIOmA": {
+  "first_seen": "2026-12-18T20:55:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Inside The US Army Special Ops Unit Preparing For The Drone Age | Dispatch"
  },
  "ytv:fVMvzW2X-KU": {
   "first_seen": "2026-12-18T18:05:29+00:00",
