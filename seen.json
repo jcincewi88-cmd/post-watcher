@@ -1178,6 +1178,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "1dFGwYfUVpg": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-18T18:45:32+00:00",
+    "title": "Transportation secretary Duffy on holiday travel",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=1dFGwYfUVpg"
+   },
    "7vT3eNZ_H2Q": {
     "channel": "VirtualBacon",
     "next": "2026-12-18T19:25:29+00:00",
@@ -1208,9 +1215,9 @@
    },
    "Q8_Bq3cNTbk": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-18T18:30:38+00:00",
+    "next": "2026-12-18T18:55:32+00:00",
     "title": "\ud83d\udd25",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Q8_Bq3cNTbk"
    },
    "Qj3TAPCA7OI": {
@@ -14275,6 +14282,11 @@
   "source": "yt-transcripts",
   "title": "Databricks CEO: AGI Is Already Here, Why Companies Are Behind, and the Superintelligence Debate"
  },
+ "ytv:1dFGwYfUVpg": {
+  "first_seen": "2026-12-18T18:35:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Transportation secretary Duffy on holiday travel"
+ },
  "ytv:1dNtfsN8yp4": {
   "first_seen": "2026-12-10T17:45:39+00:00",
   "source": "yt-transcripts",
@@ -22409,6 +22421,11 @@
   "first_seen": "2026-12-09T13:00:35+00:00",
   "source": "yt-transcripts",
   "title": "'TIPPING POINT': Mamdani's tax crusade gets BRUTAL economic wake-up call"
+ },
+ "ytv:LovaFJXLaGY": {
+  "first_seen": "2026-12-18T18:35:32+00:00",
+  "source": "yt-transcripts",
+  "title": "The Biotech Company Bringing Magic Mushrooms to Big Pharma"
  },
  "ytv:LpVIQKIjOBk": {
   "first_seen": "2026-12-15T23:05:22+00:00",
