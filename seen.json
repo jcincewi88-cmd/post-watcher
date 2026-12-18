@@ -1199,6 +1199,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=ETO2nZ_1ceY"
    },
+   "EaUCA6ZRHGU": {
+    "channel": "C-SPAN",
+    "next": "2026-12-18T19:00:43+00:00",
+    "title": "Pottinger & Vinograd on Nvidia scandal",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=EaUCA6ZRHGU"
+   },
    "NCgkLZySIl8": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-18T20:20:57+00:00",
@@ -1212,6 +1219,13 @@
     "title": "\ud83d\udd25",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=Q8_Bq3cNTbk"
+   },
+   "QRH3o7llM94": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-18T19:00:43+00:00",
+    "title": "FULL SPEECH: Secretary Hegseth Hypes Up the AmFest Crowd With Passionate Remarks - 12/18/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=QRH3o7llM94"
    },
    "Qj3TAPCA7OI": {
     "channel": "Yahoo Finance",
@@ -1233,6 +1247,13 @@
     "title": "What's threatening Japan's #konjac industry? #farmer #shirataki #Japan #agriculture #bigbusiness",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=W93Yf3bt00k"
+   },
+   "tCcYTbYTyg0": {
+    "channel": "C-SPAN",
+    "next": "2026-12-18T19:00:43+00:00",
+    "title": "Spicer & Turrentine on Waltz as press secretary",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=tCcYTbYTyg0"
    },
    "tMriev0dD_A": {
     "channel": "Guardian News",
@@ -19350,6 +19371,11 @@
   "source": "yt-transcripts",
   "title": "Sec. Mullin & AG Blanche on Illegal Immigrants, Cartel Operations, & Drug Trafficking - 12/08/26"
  },
+ "ytv:EaUCA6ZRHGU": {
+  "first_seen": "2026-12-18T18:50:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Pottinger & Vinograd on Nvidia scandal"
+ },
  "ytv:Ebi4kSzitKA": {
   "first_seen": "2026-12-14T06:40:28+00:00",
   "source": "yt-transcripts",
@@ -22695,6 +22721,11 @@
   "source": "yt-transcripts",
   "title": "\"Cops need body cams to DEFEND themselves!\""
  },
+ "ytv:MYUckVRLzhA": {
+  "first_seen": "2026-12-18T18:50:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Manhunt for Georgia murder suspect who escaped from Grady hospital"
+ },
  "ytv:MYiGOzBCiuc": {
   "first_seen": "2026-12-05T00:20:43+00:00",
   "source": "yt-transcripts",
@@ -24234,6 +24265,11 @@
   "first_seen": "2026-12-01T14:45:31+00:00",
   "source": "yt-transcripts",
   "title": "The great British sell-off | FT #shorts"
+ },
+ "ytv:QRH3o7llM94": {
+  "first_seen": "2026-12-18T18:50:43+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL SPEECH: Secretary Hegseth Hypes Up the AmFest Crowd With Passionate Remarks - 12/18/26"
  },
  "ytv:QRb2RKiSq7o": {
   "first_seen": "2026-12-06T16:20:40+00:00",
@@ -28739,6 +28775,11 @@
   "first_seen": "2026-12-16T19:30:40+00:00",
   "source": "yt-transcripts",
   "title": "AFPI's Kayleigh Kozak Shares Her Personal Story & Fight to Pass \"Kayleigh's Law\" - 12/16/26"
+ },
+ "ytv:aIygXFjlHXk": {
+  "first_seen": "2026-12-18T18:50:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Teen suspect in Jacky Liang case released from custody"
  },
  "ytv:aKvSHLM0IYM": {
   "first_seen": "2026-12-06T06:50:54+00:00",
@@ -36210,6 +36251,11 @@
   "source": "yt-transcripts",
   "title": "The biohacking trend is ruining @OfficialLewisBlack\u2019s favorite part of getting older: dying!"
  },
+ "ytv:tCcYTbYTyg0": {
+  "first_seen": "2026-12-18T18:50:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Spicer & Turrentine on Waltz as press secretary"
+ },
  "ytv:tCd8O27iRdI": {
   "first_seen": "2026-12-06T19:55:33+00:00",
   "source": "yt-transcripts",
@@ -36409,6 +36455,11 @@
   "first_seen": "2026-12-01T04:15:29+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang Returns to Nvidia & Jon Stewart Asks Why Our Future Rests on AI CEOs | The Daily Show"
+ },
+ "ytv:tnAqL1CNcXY": {
+  "first_seen": "2026-12-18T18:50:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Bipartisan lawmakers take aim at Lutnick in combative hearing on Nvidia and China chip smuggling"
  },
  "ytv:trFZxu9bzac": {
   "first_seen": "2026-12-15T21:15:33+00:00",
@@ -38894,6 +38945,11 @@
   "first_seen": "2026-11-25T18:45:24+00:00",
   "source": "yt-transcripts",
   "title": "341,000 XRP millionaires? Only at one price"
+ },
+ "ytv:zlamkIOEPBQ": {
+  "first_seen": "2026-12-18T18:50:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Barstool Turns EVERYTHING Into Content"
  },
  "ytv:zlfcCJ1GIzU": {
   "first_seen": "2026-11-23T22:30:30+00:00",
