@@ -1168,13 +1168,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "2gm8Rht5S4U": {
-    "channel": "C-SPAN",
-    "next": "2026-12-18T01:01:03+00:00",
-    "title": "Washington Today (12-17-26): Lutnick testifies on Nvidia chips, China | Epstein bill veto overridden",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=2gm8Rht5S4U"
-   },
    "2p1MD3dfXls": {
     "channel": "Yahoo Finance",
     "next": "2026-12-18T02:05:30+00:00",
@@ -32955,6 +32948,11 @@
   "first_seen": "2026-12-16T13:25:22+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang could take his AI skills to China, Trump warns"
+ },
+ "ytv:m1SI2fQeDlY": {
+  "first_seen": "2026-12-18T01:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "The Biker Boss Who SURVIVED a Car Bomb"
  },
  "ytv:m3H6VUfvhRI": {
   "first_seen": "2026-12-14T18:25:30+00:00",
