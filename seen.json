@@ -1173,11 +1173,18 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "W93Yf3bt00k": {
+    "channel": "Business Insider",
+    "next": "2026-12-18T13:30:45+00:00",
+    "title": "What's threatening Japan's #konjac industry? #farmer #shirataki #Japan #agriculture #bigbusiness",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=W93Yf3bt00k"
+   },
    "tMriev0dD_A": {
     "channel": "Guardian News",
-    "next": "2026-12-18T13:20:41+00:00",
+    "next": "2026-12-18T14:00:45+00:00",
     "title": "Monarch butterflies blanket Mexican forest",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=tMriev0dD_A"
    }
   }
@@ -26317,6 +26324,11 @@
   "source": "yt-transcripts",
   "title": "Bitwise CIO Matt Hougan on Why Solana ETF Could Hit $10B"
  },
+ "ytv:W93Yf3bt00k": {
+  "first_seen": "2026-12-18T13:20:45+00:00",
+  "source": "yt-transcripts",
+  "title": "What's threatening Japan's #konjac industry? #farmer #shirataki #Japan #agriculture #bigbusiness"
+ },
  "ytv:W9CGOwWZ3bE": {
   "first_seen": "2026-12-04T20:20:23+00:00",
   "source": "yt-transcripts",
@@ -35466,6 +35478,11 @@
   "first_seen": "2026-12-14T14:15:32+00:00",
   "source": "yt-transcripts",
   "title": "POLITICAL SHOWDOWN: Trump's tariffs may be IMPOSSIBLE to reverse"
+ },
+ "ytv:sEaF2a8Xu8A": {
+  "first_seen": "2026-12-18T13:20:45+00:00",
+  "source": "yt-transcripts",
+  "title": "it's called the Jo Koy effect"
  },
  "ytv:sEh0QORVK2Y": {
   "first_seen": "2026-12-17T11:10:23+00:00",
