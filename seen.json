@@ -1173,6 +1173,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "7vT3eNZ_H2Q": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-18T16:50:54+00:00",
+    "title": "Bitcoin Live: Monday's Plan | VirtualBacon 9:00 AM ET",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=7vT3eNZ_H2Q"
+   },
    "ASO56hZsVLo": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-18T17:05:36+00:00",
@@ -16741,6 +16748,11 @@
   "first_seen": "2026-12-13T06:50:26+00:00",
   "source": "yt-transcripts",
   "title": "robert de niro\u2019s monologue!"
+ },
+ "ytv:7vT3eNZ_H2Q": {
+  "first_seen": "2026-12-18T16:40:54+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin Live: Monday's Plan | VirtualBacon 9:00 AM ET"
  },
  "ytv:7z4b5DOKof4": {
   "first_seen": "2026-12-07T10:45:29+00:00",
