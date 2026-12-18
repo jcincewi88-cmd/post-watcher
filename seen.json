@@ -1264,17 +1264,10 @@
    },
    "v2iU51awX_c": {
     "channel": "The White House",
-    "next": "2026-12-18T21:30:42+00:00",
+    "next": "2026-12-18T21:50:57+00:00",
     "title": "President Trump Participates in a Working Visit with the President of the Republic of Korea",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=v2iU51awX_c"
-   },
-   "xaFOFENtAGQ": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-18T21:25:43+00:00",
-    "title": "FULL PANEL: Future of the Church in America Panel at AmFest 2026 - 12/18/26",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=xaFOFENtAGQ"
    },
    "zBSRH-h4AQ8": {
     "channel": "Yahoo Finance",
@@ -13974,6 +13967,11 @@
   "first_seen": "2026-12-07T14:05:29+00:00",
   "source": "yt-transcripts",
   "title": "First AI MOVIE Is Headed for Theaters, Hollywood is in TROUBLE"
+ },
+ "ytv:0dXre8NvyzY": {
+  "first_seen": "2026-12-18T21:30:57+00:00",
+  "source": "yt-transcripts",
+  "title": "Are AI voice assistant subscriptions worth it?"
  },
  "ytv:0dyNRJyco1s": {
   "first_seen": "2026-11-23T22:30:30+00:00",
