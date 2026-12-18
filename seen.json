@@ -1180,9 +1180,9 @@
   "yt_pending": {
    "0icNpVuZ4M4": {
     "channel": "Timcast IRL",
-    "next": "2026-12-18T22:20:41+00:00",
+    "next": "2026-12-18T23:05:27+00:00",
     "title": "Senate BETRAYS MAGA, KILLS BAN On China Buying US Farmland In New Farm Bill",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=0icNpVuZ4M4"
    },
    "6DpWQ27qFZY": {
@@ -1206,6 +1206,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=ASO56hZsVLo"
    },
+   "DTW0U37-tDE": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-18T22:35:27+00:00",
+    "title": "FULL SPEECH: Riley Gaines Tells Her Story & Looks at the State of the World - 12/18/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=DTW0U37-tDE"
+   },
    "ETO2nZ_1ceY": {
     "channel": "Yahoo Finance",
     "next": "2026-12-18T22:30:46+00:00",
@@ -1215,9 +1222,9 @@
    },
    "HNursz_E3_4": {
     "channel": "Washington Post",
-    "next": "2026-12-18T22:20:41+00:00",
+    "next": "2026-12-18T23:05:27+00:00",
     "title": "\u2018Jacky deserved so much better\u2019: Mamdani, family mourn Liang after fatal subway assault",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=HNursz_E3_4"
    },
    "NCgkLZySIl8": {
@@ -1243,9 +1250,9 @@
    },
    "Vws_L-5p5Rs": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-18T22:20:41+00:00",
+    "next": "2026-12-18T22:45:27+00:00",
     "title": "FULL SPEECH: President Trump Holds Meeting With the President of Korea - 12/18/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Vws_L-5p5Rs"
    },
    "W93Yf3bt00k": {
@@ -1261,13 +1268,6 @@
     "title": "LIVE: President Trump Meets with the President of Korea - 12/18/26",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=gsALHMPitOE"
-   },
-   "l6DSsvy-PRQ": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-18T22:21:06+00:00",
-    "title": "FULL PANEL: The American Health Awakening: Food, Freedom & the Future of Health - 12/18/26",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=l6DSsvy-PRQ"
    },
    "tMriev0dD_A": {
     "channel": "Guardian News",
@@ -19016,6 +19016,11 @@
   "first_seen": "2026-12-14T16:05:24+00:00",
   "source": "yt-transcripts",
   "title": "President Xi & Other Final Leaders Arrive at the G20 Summit - 12/14/26"
+ },
+ "ytv:DTW0U37-tDE": {
+  "first_seen": "2026-12-18T22:25:27+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL SPEECH: Riley Gaines Tells Her Story & Looks at the State of the World - 12/18/26"
  },
  "ytv:DV5CIQH9zQo": {
   "first_seen": "2026-12-18T01:01:01+00:00",
