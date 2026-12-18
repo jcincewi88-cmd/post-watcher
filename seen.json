@@ -1189,9 +1189,9 @@
    },
    "Qj3TAPCA7OI": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-18T15:21:13+00:00",
+    "next": "2026-12-18T16:02:30+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=Qj3TAPCA7OI"
    },
    "RfkMwXTVQAY": {
@@ -1224,9 +1224,9 @@
    },
    "tMriev0dD_A": {
     "channel": "Guardian News",
-    "next": "2026-12-18T15:21:05+00:00",
+    "next": "2026-12-18T18:02:30+00:00",
     "title": "Monarch butterflies blanket Mexican forest",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=tMriev0dD_A"
    }
   }
