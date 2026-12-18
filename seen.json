@@ -1180,9 +1180,9 @@
   "yt_pending": {
    "0icNpVuZ4M4": {
     "channel": "Timcast IRL",
-    "next": "2026-12-18T23:05:27+00:00",
+    "next": "2026-12-19T00:30:45+00:00",
     "title": "Senate BETRAYS MAGA, KILLS BAN On China Buying US Farmland In New Farm Bill",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=0icNpVuZ4M4"
    },
    "6DpWQ27qFZY": {
@@ -1215,9 +1215,9 @@
    },
    "HNursz_E3_4": {
     "channel": "Washington Post",
-    "next": "2026-12-18T23:05:27+00:00",
+    "next": "2026-12-19T00:30:45+00:00",
     "title": "\u2018Jacky deserved so much better\u2019: Mamdani, family mourn Liang after fatal subway assault",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=HNursz_E3_4"
    },
    "NCgkLZySIl8": {
@@ -13918,6 +13918,11 @@
   "first_seen": "2026-12-14T17:00:34+00:00",
   "source": "yt-transcripts",
   "title": "China earthquake kills scores as rescuers race to find survivors in sub-zero temperatures"
+ },
+ "ytv:0VVVjNkGqrQ": {
+  "first_seen": "2026-12-18T23:10:45+00:00",
+  "source": "yt-transcripts",
+  "title": "We All Need a Buddy Like Jason \ud83d\ude02"
  },
  "ytv:0VwjZ-uTRQQ": {
   "first_seen": "2026-11-28T22:30:28+00:00",
