@@ -1257,9 +1257,9 @@
    },
    "zBSRH-h4AQ8": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-18T19:05:53+00:00",
+    "next": "2026-12-18T20:30:32+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=zBSRH-h4AQ8"
    }
   }
@@ -30468,6 +30468,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Senator Bernie Sanders: Iran Wasn't Trump's Idea. Someone Else Pushed Him Into It!"
+ },
+ "ytv:eofpU2bUOco": {
+  "first_seen": "2026-12-18T19:10:32+00:00",
+  "source": "yt-transcripts",
+  "title": "New York officials pay tribute at funeral held for Jacky Liang"
  },
  "ytv:ep9FQySjibQ": {
   "first_seen": "2026-12-04T18:40:43+00:00",
