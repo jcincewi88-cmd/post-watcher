@@ -1180,9 +1180,9 @@
   "yt_pending": {
    "6DpWQ27qFZY": {
     "channel": "Fox Business",
-    "next": "2026-12-18T20:30:29+00:00",
+    "next": "2026-12-18T20:51:05+00:00",
     "title": "WATCH LIVE: Presidents Trump, Lee Jae Myung of South Korea participate in a working visit",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=6DpWQ27qFZY"
    },
    "7vT3eNZ_H2Q": {
@@ -1257,9 +1257,9 @@
    },
    "zBSRH-h4AQ8": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-18T20:30:32+00:00",
+    "next": "2026-12-18T23:11:05+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=zBSRH-h4AQ8"
    }
   }
@@ -16843,6 +16843,11 @@
   "first_seen": "2026-12-13T06:50:26+00:00",
   "source": "yt-transcripts",
   "title": "robert de niro\u2019s monologue!"
+ },
+ "ytv:7vILQA6lKy0": {
+  "first_seen": "2026-12-18T20:31:05+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Marshall Toasts with Glass of Milk"
  },
  "ytv:7vT3eNZ_H2Q": {
   "first_seen": "2026-12-18T16:40:54+00:00",
