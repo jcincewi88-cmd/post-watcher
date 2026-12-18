@@ -1238,20 +1238,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=hTcqcnlawuU"
    },
-   "pgIdegLhYxM": {
-    "channel": "Face the Nation",
-    "next": "2026-12-18T01:00:59+00:00",
-    "title": "Watch Live: Commerce Secretary Howard Lutnick testifies before Senate Banking Committee",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=pgIdegLhYxM"
-   },
-   "pyxTDH_S260": {
-    "channel": "Fox Business",
-    "next": "2026-12-18T01:00:59+00:00",
-    "title": "WATCH LIVE: Howard Lutnick testifies on alleged AI chip diversion to China",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=pyxTDH_S260"
-   },
    "u62Uk7cY1a4": {
     "channel": "Yahoo Finance",
     "next": "2026-12-18T03:45:51+00:00",
@@ -18794,6 +18780,11 @@
   "first_seen": "2026-12-14T16:05:24+00:00",
   "source": "yt-transcripts",
   "title": "President Xi & Other Final Leaders Arrive at the G20 Summit - 12/14/26"
+ },
+ "ytv:DV5CIQH9zQo": {
+  "first_seen": "2026-12-18T01:01:01+00:00",
+  "source": "yt-transcripts",
+  "title": "Congress bucks Trump on Epstein"
  },
  "ytv:DVeP6_4a0TA": {
   "first_seen": "2026-12-02T21:15:32+00:00",
