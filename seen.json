@@ -1217,6 +1217,20 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=Bc4w2peqOOk"
    },
+   "EgPF-_Tkj5I": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-18T00:25:40+00:00",
+    "title": "Birch Gold's Phillip Patrick Delivers Exclusive Economic Update - 12/17/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=EgPF-_Tkj5I"
+   },
+   "G4xNo4tKQmk": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-18T00:25:40+00:00",
+    "title": "Tim Golding Gives Preview for Democrat-Led Congress in Coming Years - 12/17/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=G4xNo4tKQmk"
+   },
    "VhKcAI9_3go": {
     "channel": "Face the Nation",
     "next": "2026-12-18T00:40:31+00:00",
@@ -1237,13 +1251,6 @@
     "title": "Lutnick enters congressional hearing room",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=XaCoXt1qrxU"
-   },
-   "aq_9lb-3QwQ": {
-    "channel": "Face the Nation",
-    "next": "2026-12-18T00:11:13+00:00",
-    "title": "Takeaways from Howard Lutnick's Senate testimony over the Nvidia chip schedule",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=aq_9lb-3QwQ"
    },
    "hTcqcnlawuU": {
     "channel": "PBD Podcast",
@@ -19242,6 +19249,11 @@
   "source": "yt-transcripts",
   "title": "Hope that history degree wasn't expensive"
  },
+ "ytv:EgPF-_Tkj5I": {
+  "first_seen": "2026-12-18T00:15:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Birch Gold's Phillip Patrick Delivers Exclusive Economic Update - 12/17/26"
+ },
  "ytv:EgiGXj1U3no": {
   "first_seen": "2026-12-15T21:40:54+00:00",
   "source": "yt-transcripts",
@@ -19766,6 +19778,11 @@
   "first_seen": "2026-12-12T22:10:27+00:00",
   "source": "yt-transcripts",
   "title": "POTUS walks field during halftime at MetLife Stadium in East Rutherford, NJ for the Army-Navy game"
+ },
+ "ytv:G4xNo4tKQmk": {
+  "first_seen": "2026-12-18T00:15:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Tim Golding Gives Preview for Democrat-Led Congress in Coming Years - 12/17/26"
  },
  "ytv:G5jj7IO8ULw": {
   "first_seen": "2026-12-09T15:50:33+00:00",
