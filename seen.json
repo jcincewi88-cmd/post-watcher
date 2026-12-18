@@ -1170,9 +1170,9 @@
   "yt_pending": {
    "2gm8Rht5S4U": {
     "channel": "C-SPAN",
-    "next": "2026-12-18T00:35:48+00:00",
+    "next": "2026-12-18T01:01:03+00:00",
     "title": "Washington Today (12-17-26): Lutnick testifies on Nvidia chips, China | Epstein bill veto overridden",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=2gm8Rht5S4U"
    },
    "2p1MD3dfXls": {
@@ -1182,12 +1182,12 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=2p1MD3dfXls"
    },
-   "4E6ddwNT_IA": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-18T00:40:39+00:00",
-    "title": "PreBorn President Daniel Steiner Joins RSBN for Exclusive Interview - 12/17/26",
+   "3eRgxZvrOI4": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-18T00:51:03+00:00",
+    "title": "saturday!! \ud83c\udf84",
     "tries": 1,
-    "url": "https://www.youtube.com/watch?v=4E6ddwNT_IA"
+    "url": "https://www.youtube.com/watch?v=3eRgxZvrOI4"
    },
    "79qejl1jZrs": {
     "channel": "Timcast IRL",
@@ -1223,13 +1223,6 @@
     "title": "a different kind of meet cute",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Bc4w2peqOOk"
-   },
-   "VhKcAI9_3go": {
-    "channel": "Face the Nation",
-    "next": "2026-12-18T00:40:31+00:00",
-    "title": "Watch Live: Commerce Secretary Howard Lutnick testifies before Senate Banking Committee",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=VhKcAI9_3go"
    },
    "WEK5NhhVRwg": {
     "channel": "VirtualBacon",
@@ -1279,6 +1272,13 @@
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=u62Uk7cY1a4"
+   },
+   "ue067UYddAk": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-18T00:51:03+00:00",
+    "title": "Timoth\u00e9e Chalamet Challenges Mikey Day to a Rap Battle - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ue067UYddAk"
    },
    "xvMT_LXnxOk": {
     "channel": "Saturday Night Live",
@@ -15139,6 +15139,11 @@
   "source": "yt-transcripts",
   "title": "AG Uthmeier & Sheriff Blackmon Announce 35 Arrests in Fentanyl Takedown - 12/09/26"
  },
+ "ytv:3eRgxZvrOI4": {
+  "first_seen": "2026-12-18T00:41:03+00:00",
+  "source": "yt-transcripts",
+  "title": "saturday!! \ud83c\udf84"
+ },
  "ytv:3fDG0__ekg0": {
   "first_seen": "2026-12-09T16:30:29+00:00",
   "source": "yt-transcripts",
@@ -26254,6 +26259,11 @@
   "source": "yt-transcripts",
   "title": "How AI Data Centers Are Causing A Shortage Of Construction Workers And Raising Prices"
  },
+ "ytv:W3dmP7ExH0M": {
+  "first_seen": "2026-12-18T00:41:03+00:00",
+  "source": "yt-transcripts",
+  "title": "\"We Are the Freest Country\" Conservative Author Aditya Beevanapalli on RSBN - 12/17/26"
+ },
  "ytv:W3t4FKXXoRc": {
   "first_seen": "2026-12-17T17:35:55+00:00",
   "source": "yt-transcripts",
@@ -28683,6 +28693,11 @@
   "first_seen": "2026-11-25T01:40:37+00:00",
   "source": "yt-transcripts",
   "title": "Director of Iowa environmental group says plan to detonate explosives is safest path forward"
+ },
+ "ytv:bCKLFoewZ-8": {
+  "first_seen": "2026-12-18T00:41:03+00:00",
+  "source": "yt-transcripts",
+  "title": "Florida Rep. Kat Cammack Reveals Shocking Story About Capitol Hill Background Checks - 12/17/26"
  },
  "ytv:bCLiwgf_zgc": {
   "first_seen": "2026-12-01T18:25:26+00:00",
@@ -36223,6 +36238,11 @@
   "first_seen": "2026-12-17T21:05:39+00:00",
   "source": "yt-transcripts",
   "title": "School Teacher Arrested for Possession of Child Sexual Abuse Material in Florida"
+ },
+ "ytv:ue067UYddAk": {
+  "first_seen": "2026-12-18T00:41:03+00:00",
+  "source": "yt-transcripts",
+  "title": "Timoth\u00e9e Chalamet Challenges Mikey Day to a Rap Battle - SNL"
  },
  "ytv:ufw4Vjqt5zY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
