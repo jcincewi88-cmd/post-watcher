@@ -1182,9 +1182,9 @@
    },
    "NCgkLZySIl8": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-18T16:15:41+00:00",
+    "next": "2026-12-18T17:35:46+00:00",
     "title": "LIVE NEWS: Luigi Mangione sentencing, Jacky Liang funeral, Duffy on holiday traffic & more",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=NCgkLZySIl8"
    },
    "Qj3TAPCA7OI": {
@@ -11634,6 +11634,11 @@
   "source": "anthropic",
   "title": "Probes catch sleeper agents"
  },
+ "https://www.anthropic.com/research/progress-on-flashprove": {
+  "first_seen": "2026-12-18T16:15:46+00:00",
+  "source": "anthropic",
+  "title": "Progress on FlashProve: New features and improved efficiency"
+ },
  "https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs": {
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "anthropic",
@@ -18874,6 +18879,11 @@
   "source": "yt-transcripts",
   "title": "Do Pop Stars Even Need to Write Their Own Songs?"
  },
+ "ytv:D_K7kvwrGpo": {
+  "first_seen": "2026-12-18T16:15:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Teen Accused of Escalating the Jacky Liang Attack is RELEASED"
+ },
  "ytv:DbSUDAKR-l4": {
   "first_seen": "2026-12-06T06:45:37+00:00",
   "source": "yt-transcripts",
@@ -24288,6 +24298,11 @@
   "first_seen": "2026-11-24T20:40:30+00:00",
   "source": "yt-transcripts",
   "title": "Elizabeth Warren tells us Nvidia and Jensen Huang need to be 'held accountable'"
+ },
+ "ytv:QtRRMpYs2WM": {
+  "first_seen": "2026-12-18T16:15:46+00:00",
+  "source": "yt-transcripts",
+  "title": "The perfect pre-dinner cocktail | FT #shorts"
  },
  "ytv:Qv4sLqbtpsM": {
   "first_seen": "2026-12-18T15:35:41+00:00",
@@ -36268,6 +36283,11 @@
   "first_seen": "2026-12-17T15:16:04+00:00",
   "source": "yt-transcripts",
   "title": "Meta Blocks Instinct: Who Wins the Agent Wars | Bitcoin Collapse & Cyber Stocks Surge"
+ },
+ "ytv:txaTLLWIZLg": {
+  "first_seen": "2026-12-18T16:15:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Comedian Chloe Radcliffe on why she chooses to embrace her birthmark rather than shrink behind it"
  },
  "ytv:txfgaEFbAHo": {
   "first_seen": "2026-12-02T18:20:33+00:00",
