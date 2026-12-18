@@ -1180,9 +1180,9 @@
   "yt_pending": {
    "0icNpVuZ4M4": {
     "channel": "Timcast IRL",
-    "next": "2026-12-18T22:00:29+00:00",
+    "next": "2026-12-18T22:20:41+00:00",
     "title": "Senate BETRAYS MAGA, KILLS BAN On China Buying US Farmland In New Farm Bill",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=0icNpVuZ4M4"
    },
    "6DpWQ27qFZY": {
@@ -1215,9 +1215,9 @@
    },
    "HNursz_E3_4": {
     "channel": "Washington Post",
-    "next": "2026-12-18T21:56:00+00:00",
+    "next": "2026-12-18T22:20:41+00:00",
     "title": "\u2018Jacky deserved so much better\u2019: Mamdani, family mourn Liang after fatal subway assault",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=HNursz_E3_4"
    },
    "NCgkLZySIl8": {
@@ -1250,9 +1250,9 @@
    },
    "gsALHMPitOE": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-18T21:55:31+00:00",
+    "next": "2026-12-18T22:40:41+00:00",
     "title": "LIVE: President Trump Meets with the President of Korea - 12/18/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=gsALHMPitOE"
    },
    "l6DSsvy-PRQ": {
@@ -1261,13 +1261,6 @@
     "title": "FULL PANEL: The American Health Awakening: Food, Freedom & the Future of Health - 12/18/26",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=l6DSsvy-PRQ"
-   },
-   "nRUHq7BTpU4": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-18T21:56:00+00:00",
-    "title": "FULL SPEECH: \"Election Integrity Is Not Optional\" Matt Gaetz Speaks at TPUSA's AmFest - 12/18/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=nRUHq7BTpU4"
    },
    "tMriev0dD_A": {
     "channel": "Guardian News",
@@ -27881,6 +27874,11 @@
   "first_seen": "2026-12-07T13:40:31+00:00",
   "source": "yt-transcripts",
   "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
+ },
+ "ytv:YqlvkvSKl_E": {
+  "first_seen": "2026-12-18T22:00:41+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Fields Questions on Chip Manufacturing, Farm Bill, & Epstein Override - 12/18/26"
  },
  "ytv:YtHawqI57_w": {
   "first_seen": "2026-12-02T21:05:29+00:00",
