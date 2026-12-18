@@ -1238,12 +1238,12 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=XaCoXt1qrxU"
    },
-   "hRbYC7zDbgw": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-17T23:55:41+00:00",
-    "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=hRbYC7zDbgw"
+   "aq_9lb-3QwQ": {
+    "channel": "Face the Nation",
+    "next": "2026-12-18T00:11:13+00:00",
+    "title": "Takeaways from Howard Lutnick's Senate testimony over the Nvidia chip schedule",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=aq_9lb-3QwQ"
    },
    "hTcqcnlawuU": {
     "channel": "PBD Podcast",
@@ -28497,6 +28497,11 @@
   "source": "yt-transcripts",
   "title": "Larry Kudlow: This is BEYOND ME"
  },
+ "ytv:aq_9lb-3QwQ": {
+  "first_seen": "2026-12-18T00:01:13+00:00",
+  "source": "yt-transcripts",
+  "title": "Takeaways from Howard Lutnick's Senate testimony over the Nvidia chip schedule"
+ },
  "ytv:arMMF0ISRRM": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -29496,6 +29501,11 @@
   "first_seen": "2026-11-25T17:15:23+00:00",
   "source": "yt-transcripts",
   "title": "'TERRIBLE PROBLEM': Expert sounds alarm over Houthi attacks #shorts"
+ },
+ "ytv:d_0_xlsmbKE": {
+  "first_seen": "2026-12-18T00:01:13+00:00",
+  "source": "yt-transcripts",
+  "title": "'HOLD TIGHT': Investors wait for Micron's earnings release"
  },
  "ytv:d_L3geCWojI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -36476,6 +36486,11 @@
   "first_seen": "2026-12-03T17:10:33+00:00",
   "source": "yt-transcripts",
   "title": "Rep. Tom McClintock on NVIDIA CEO Jensen Huang's Testimony and Government Funding"
+ },
+ "ytv:vUmvn2_WZw8": {
+  "first_seen": "2026-12-18T00:01:13+00:00",
+  "source": "yt-transcripts",
+  "title": "Is Skydive OpenAI's iPhone moment?"
  },
  "ytv:vV46tv8jk3k": {
   "first_seen": "2026-12-03T18:35:21+00:00",
