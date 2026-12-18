@@ -1210,13 +1210,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Bc4w2peqOOk"
    },
-   "M0KkcONUhiM": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-18T01:25:28+00:00",
-    "title": "FULL SPEECH: Erika Kirk Hypes Up AmFest Crowd Before Action-Packed Weekend - 12/17/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=M0KkcONUhiM"
-   },
    "WEK5NhhVRwg": {
     "channel": "VirtualBacon",
     "next": "2026-12-18T03:20:46+00:00",
@@ -15376,6 +15369,11 @@
   "source": "yt-transcripts",
   "title": "First Images from NASA's Nancy Grace Roman Space Telescope"
  },
+ "ytv:4RhY46ZVnlU": {
+  "first_seen": "2026-12-18T01:25:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Larry Kudlow: THIS is the result of the \u2018NVIDIA FIASCO\u2019"
+ },
  "ytv:4S-xd5E6_hY": {
   "first_seen": "2026-12-12T15:15:37+00:00",
   "source": "yt-transcripts",
@@ -27025,6 +27023,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Gary Gallagher: American Civil War, Slavery, Lincoln, Grant & Lee | Lex Fridman Podcast #499"
+ },
+ "ytv:XyoPMIXdwCg": {
+  "first_seen": "2026-12-18T01:25:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Former commerce secretary breaks down Howard Lutnick's testimony"
  },
  "ytv:Y-isLcSS0JM": {
   "first_seen": "2026-11-28T22:30:28+00:00",
