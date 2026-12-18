@@ -1182,11 +1182,18 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=2p1MD3dfXls"
    },
+   "4E6ddwNT_IA": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-18T00:40:39+00:00",
+    "title": "PreBorn President Daniel Steiner Joins RSBN for Exclusive Interview - 12/17/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=4E6ddwNT_IA"
+   },
    "79qejl1jZrs": {
     "channel": "Timcast IRL",
-    "next": "2026-12-18T00:30:39+00:00",
+    "next": "2026-12-18T05:50:39+00:00",
     "title": "TONIGHT: Robert Gouveia | Timcast IRL",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=79qejl1jZrs"
    },
    "8wLr1WufBXM": {
@@ -1240,9 +1247,9 @@
    },
    "hTcqcnlawuU": {
     "channel": "PBD Podcast",
-    "next": "2026-12-18T00:30:28+00:00",
+    "next": "2026-12-18T01:50:39+00:00",
     "title": "Congress Defies Trump On Epstein, Lutnick Under Fire & OpenAI's AI Revolution | PBD Podcast #909",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=hTcqcnlawuU"
    },
    "pgIdegLhYxM": {
@@ -15319,6 +15326,11 @@
   "first_seen": "2026-12-01T15:20:40+00:00",
   "source": "yt-transcripts",
   "title": "WE HAVE 18 MONTHS LEFT..."
+ },
+ "ytv:4E6ddwNT_IA": {
+  "first_seen": "2026-12-18T00:30:39+00:00",
+  "source": "yt-transcripts",
+  "title": "PreBorn President Daniel Steiner Joins RSBN for Exclusive Interview - 12/17/26"
  },
  "ytv:4FmqOi3VPwc": {
   "first_seen": "2026-12-02T15:40:42+00:00",
