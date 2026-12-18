@@ -1206,6 +1206,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=ETO2nZ_1ceY"
    },
+   "HNursz_E3_4": {
+    "channel": "Washington Post",
+    "next": "2026-12-18T21:56:00+00:00",
+    "title": "\u2018Jacky deserved so much better\u2019: Mamdani, family mourn Liang after fatal subway assault",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=HNursz_E3_4"
+   },
    "MOhcdMqeE40": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-18T21:51:06+00:00",
@@ -1254,6 +1261,13 @@
     "title": "FULL PANEL: The American Health Awakening: Food, Freedom & the Future of Health - 12/18/26",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=l6DSsvy-PRQ"
+   },
+   "nRUHq7BTpU4": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-18T21:56:00+00:00",
+    "title": "FULL SPEECH: \"Election Integrity Is Not Optional\" Matt Gaetz Speaks at TPUSA's AmFest - 12/18/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=nRUHq7BTpU4"
    },
    "tMriev0dD_A": {
     "channel": "Guardian News",
@@ -20643,6 +20657,11 @@
   "source": "yt-transcripts",
   "title": "Will robotaxis actually work? | FT #shorts"
  },
+ "ytv:HNursz_E3_4": {
+  "first_seen": "2026-12-18T21:46:00+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018Jacky deserved so much better\u2019: Mamdani, family mourn Liang after fatal subway assault"
+ },
  "ytv:HO_MX9kxFL4": {
   "first_seen": "2026-12-01T00:15:32+00:00",
   "source": "yt-transcripts",
@@ -34257,6 +34276,11 @@
   "first_seen": "2026-12-13T17:20:27+00:00",
   "source": "yt-transcripts",
   "title": "Robot Mimicks iShowSpeed's Actions"
+ },
+ "ytv:nRUHq7BTpU4": {
+  "first_seen": "2026-12-18T21:46:00+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL SPEECH: \"Election Integrity Is Not Optional\" Matt Gaetz Speaks at TPUSA's AmFest - 12/18/26"
  },
  "ytv:nRx_7k0tmjs": {
   "first_seen": "2026-12-04T02:20:33+00:00",
