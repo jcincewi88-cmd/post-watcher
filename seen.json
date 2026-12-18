@@ -5297,6 +5297,11 @@
   "source": "openai-all",
   "title": "OpenAI and Hugging Face partner to address security incident during model evaluation"
  },
+ "https://openai.com/index/human-oversight-of-ai-research": {
+  "first_seen": "2026-12-18T19:54:42+00:00",
+  "source": "openai-all",
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+ },
  "https://openai.com/index/hyatt-advances-ai-with-chatgpt-enterprise": {
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
