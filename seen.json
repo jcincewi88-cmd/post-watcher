@@ -1198,9 +1198,9 @@
    },
    "AyC05lS1VPU": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-18T01:05:28+00:00",
+    "next": "2026-12-18T03:50:28+00:00",
     "title": "Musk says SpaceX shares will be distributed to Trump Accounts before Christmas.",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=AyC05lS1VPU"
    },
    "Bc4w2peqOOk": {
@@ -1247,9 +1247,9 @@
    },
    "xvMT_LXnxOk": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-18T01:05:31+00:00",
+    "next": "2026-12-18T01:50:28+00:00",
     "title": "shoutout baby faces",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=xvMT_LXnxOk"
    }
   }
