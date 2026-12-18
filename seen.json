@@ -1172,22 +1172,7 @@
    "UCyCAbtIdEpDEBVdoPqWYOlg",
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
-  "yt_pending": {
-   "3eRgxZvrOI4": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-18T11:25:28+00:00",
-    "title": "saturday!! \ud83c\udf84",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=3eRgxZvrOI4"
-   },
-   "ue067UYddAk": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-18T11:25:28+00:00",
-    "title": "Timoth\u00e9e Chalamet Challenges Mikey Day to a Rap Battle - SNL",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=ue067UYddAk"
-   }
-  }
+  "yt_pending": {}
  },
  "http://karpathy.github.io/2015/11/14/ai/": {
   "first_seen": "2026-11-21T02:20:18+00:00",
