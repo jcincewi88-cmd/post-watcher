@@ -1248,12 +1248,12 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=W93Yf3bt00k"
    },
-   "tMriev0dD_A": {
-    "channel": "Guardian News",
-    "next": "2026-12-18T23:25:29+00:00",
-    "title": "Monarch butterflies blanket Mexican forest",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=tMriev0dD_A"
+   "d077UDizdEc": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-18T23:35:36+00:00",
+    "title": "The Israel Debate Gets Heated as They Begin Taking Questions From the AmFest Crowd - 12/18/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=d077UDizdEc"
    }
   }
  },
@@ -30001,6 +30001,11 @@
   "first_seen": "2026-12-07T23:35:27+00:00",
   "source": "yt-transcripts",
   "title": "Man arrested for assault after video released of him hitting 1-year-old girl at a mall"
+ },
+ "ytv:d077UDizdEc": {
+  "first_seen": "2026-12-18T23:25:36+00:00",
+  "source": "yt-transcripts",
+  "title": "The Israel Debate Gets Heated as They Begin Taking Questions From the AmFest Crowd - 12/18/26"
  },
  "ytv:d0ndFlZOKU4": {
   "first_seen": "2026-12-03T16:55:29+00:00",
