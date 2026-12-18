@@ -1236,17 +1236,10 @@
    },
    "l6DSsvy-PRQ": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-18T21:20:34+00:00",
+    "next": "2026-12-18T21:40:42+00:00",
     "title": "FULL PANEL: The American Health Awakening: Food, Freedom & the Future of Health - 12/18/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=l6DSsvy-PRQ"
-   },
-   "rIoWyyiiMcE": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-18T21:20:34+00:00",
-    "title": "Andrew Sypher Presents Awards to Students Who Have Served Their Communities - 12/18/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=rIoWyyiiMcE"
    },
    "tMriev0dD_A": {
     "channel": "Guardian News",
@@ -1254,6 +1247,13 @@
     "title": "Monarch butterflies blanket Mexican forest",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=tMriev0dD_A"
+   },
+   "v2iU51awX_c": {
+    "channel": "The White House",
+    "next": "2026-12-18T21:30:42+00:00",
+    "title": "President Trump Participates in a Working Visit with the President of the Republic of Korea",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=v2iU51awX_c"
    },
    "xaFOFENtAGQ": {
     "channel": "Right Side Broadcasting Network",
@@ -24721,6 +24721,11 @@
   "source": "yt-transcripts",
   "title": "President Trump Says \"Not my name, it's the administration\" being added to Kennedy Center"
  },
+ "ytv:RJJLcEmOKbA": {
+  "first_seen": "2026-12-18T21:20:42+00:00",
+  "source": "yt-transcripts",
+  "title": "This \u201cGoyish\u201d Idea Built The West"
+ },
  "ytv:RKUXCd_rdsk": {
   "first_seen": "2026-12-16T07:05:20+00:00",
   "source": "yt-transcripts",
@@ -25025,6 +25030,11 @@
   "first_seen": "2026-11-27T20:10:30+00:00",
   "source": "yt-transcripts",
   "title": "PacSun's CEO says 2 million shoppers will walk into her stores on Black Friday | Sozzi Unleashed"
+ },
+ "ytv:S5fllCkwR9k": {
+  "first_seen": "2026-12-18T21:20:42+00:00",
+  "source": "yt-transcripts",
+  "title": "The Real Reason God Turned the Nile to Blood \ud83d\ude33"
  },
  "ytv:S6FEHq0L6a0": {
   "first_seen": "2026-12-17T17:15:24+00:00",
@@ -37220,6 +37230,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "VP Vance on Jensen Huang: \"He was under no investigation...I don't think he needs a pardon at all.\""
+ },
+ "ytv:v2iU51awX_c": {
+  "first_seen": "2026-12-18T21:20:42+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Participates in a Working Visit with the President of the Republic of Korea"
  },
  "ytv:v39VudMvIYc": {
   "first_seen": "2026-12-01T20:40:35+00:00",
