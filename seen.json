@@ -1206,6 +1206,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=ETO2nZ_1ceY"
    },
+   "JARuZNhJ9XA": {
+    "channel": "C-SPAN",
+    "next": "2026-12-18T19:41:10+00:00",
+    "title": "Sean Spicer on New White House Press Secretary",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=JARuZNhJ9XA"
+   },
    "NCgkLZySIl8": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-18T20:20:57+00:00",
@@ -19387,6 +19394,11 @@
   "source": "yt-transcripts",
   "title": "Sec. Mullin & AG Blanche on Illegal Immigrants, Cartel Operations, & Drug Trafficking - 12/08/26"
  },
+ "ytv:Ea6cQEWQS2I": {
+  "first_seen": "2026-12-18T19:31:10+00:00",
+  "source": "yt-transcripts",
+  "title": "Nobody Knows the Bottom, So I Keep Buying Bitcoin"
+ },
  "ytv:EaUCA6ZRHGU": {
   "first_seen": "2026-12-18T18:50:43+00:00",
   "source": "yt-transcripts",
@@ -21286,6 +21298,11 @@
   "first_seen": "2026-12-03T17:35:21+00:00",
   "source": "yt-transcripts",
   "title": "A real wordsmith if you ask me"
+ },
+ "ytv:JARuZNhJ9XA": {
+  "first_seen": "2026-12-18T19:31:10+00:00",
+  "source": "yt-transcripts",
+  "title": "Sean Spicer on New White House Press Secretary"
  },
  "ytv:JCHs71gkaVw": {
   "first_seen": "2026-12-07T20:25:28+00:00",
@@ -26177,6 +26194,11 @@
   "source": "yt-transcripts",
   "title": "WATCH LIVE: 85th Pearl Harbor remembrance ceremony from Washington, DC"
  },
+ "ytv:UwDk1L3vbtA": {
+  "first_seen": "2026-12-18T19:31:10+00:00",
+  "source": "yt-transcripts",
+  "title": "Tucker\u2019s Insane Story About Hell"
+ },
  "ytv:UwUBFcsXFEc": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -28136,6 +28158,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Bitcoin to $1 MILLION by 2036"
+ },
+ "ytv:ZeJLydfjWGE": {
+  "first_seen": "2026-12-18T19:31:10+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Simple Truth Is 25% of Americans Go to Church\": Jeremy Boreing at AmFest - 12/18/26"
  },
  "ytv:ZePfANV39h4": {
   "first_seen": "2026-12-07T18:45:31+00:00",
