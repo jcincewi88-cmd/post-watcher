@@ -1185,16 +1185,16 @@
   "yt_pending": {
    "NXzkC3jQjeE": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-19T23:20:55+00:00",
+    "next": "2026-12-19T23:45:38+00:00",
     "title": "FULL DEBATE: AI and America: Who Rules the Machines? - 12/19/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=NXzkC3jQjeE"
    },
    "_mHHMsFMd0o": {
     "channel": "Washington Post",
-    "next": "2026-12-19T23:25:26+00:00",
+    "next": "2026-12-19T23:45:38+00:00",
     "title": "Deaf cat sets Guinness World Record for loudest meow",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=_mHHMsFMd0o"
    },
    "_pggpbFGutc": {
@@ -32129,6 +32129,11 @@
   "first_seen": "2026-12-14T14:15:32+00:00",
   "source": "yt-transcripts",
   "title": "Gun Owners FACE OFF With Gun Control Protesters at SCOTUS, AR-15 Bans Could FALL"
+ },
+ "ytv:hQxLvBMIyL4": {
+  "first_seen": "2026-12-19T23:25:38+00:00",
+  "source": "yt-transcripts",
+  "title": "They're Going Down With The Ship - Tim Dillon"
  },
  "ytv:hRbYC7zDbgw": {
   "first_seen": "2026-12-17T21:16:01+00:00",
