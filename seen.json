@@ -1199,6 +1199,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=7vT3eNZ_H2Q"
    },
+   "9t3HW2HmTdQ": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-19T00:20:39+00:00",
+    "title": "FULL PANEL: \"Young & Online\" Discussion With Young Americans About Young Americans - 12/18/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=9t3HW2HmTdQ"
+   },
    "ASO56hZsVLo": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-19T01:10:46+00:00",
@@ -1247,6 +1254,13 @@
     "title": "FULL DEBATE: Curt Mills vs. Will Chamberlain: \"Conservatives + Israel: What Comes Next\" - 12/18/26",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=aZh82PP19VI"
+   },
+   "ckistrgw_ck": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-19T00:20:39+00:00",
+    "title": "The Policies & Ideals That Gen Z Is Most Looking for Going Forward - 12/18/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ckistrgw_ck"
    }
   }
  },
@@ -17640,6 +17654,11 @@
   "source": "yt-transcripts",
   "title": "President Trump: \"America is respected again.\""
  },
+ "ytv:9t3HW2HmTdQ": {
+  "first_seen": "2026-12-19T00:10:39+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL PANEL: \"Young & Online\" Discussion With Young Americans About Young Americans - 12/18/26"
+ },
  "ytv:9wI9jWn4-Vw": {
   "first_seen": "2026-11-26T15:20:39+00:00",
   "source": "yt-transcripts",
@@ -29885,6 +29904,11 @@
   "source": "yt-transcripts",
   "title": "Robert Downey Jr. on Avengers: Doomsday Premiere, Dr. Doom\u2019s Accent & Message for Timoth\u00e9e Chalamet"
  },
+ "ytv:ckistrgw_ck": {
+  "first_seen": "2026-12-19T00:10:39+00:00",
+  "source": "yt-transcripts",
+  "title": "The Policies & Ideals That Gen Z Is Most Looking for Going Forward - 12/18/26"
+ },
  "ytv:cl-Y3yBVmUs": {
   "first_seen": "2026-12-01T19:30:28+00:00",
   "source": "yt-transcripts",
@@ -34164,6 +34188,11 @@
   "first_seen": "2026-12-15T18:20:40+00:00",
   "source": "yt-transcripts",
   "title": "Christian Collins Calls for Fresh Faces in Republican Party to Help Propel It Forward - 12/15/26"
+ },
+ "ytv:n1hY7AC6lnI": {
+  "first_seen": "2026-12-19T00:10:39+00:00",
+  "source": "yt-transcripts",
+  "title": "How the American Youth Feel About the U.S. Relationship With Israel - 12/18/26"
  },
  "ytv:n2v0EvPGHTE": {
   "first_seen": "2026-12-13T19:25:31+00:00",
