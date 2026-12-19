@@ -1178,13 +1178,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "qZKp6GNlpNY": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-19T11:20:35+00:00",
-    "title": "Trump floats potential meeting with North Korean leader",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=qZKp6GNlpNY"
-   },
    "vK9FcxdtpZE": {
     "channel": "Washington Post",
     "next": "2026-12-19T11:45:27+00:00",
@@ -14898,6 +14891,11 @@
   "first_seen": "2026-12-15T19:30:38+00:00",
   "source": "yt-transcripts",
   "title": "WHAT ACTUALLY DETERMINES IF YOUR BRAIN CAN REWIRE?"
+ },
+ "ytv:3003zX-vlic": {
+  "first_seen": "2026-12-19T11:20:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Country of the year 2026: why we chose Hungary | The Economist"
  },
  "ytv:30IXYPmz-M8": {
   "first_seen": "2026-12-01T21:10:24+00:00",
