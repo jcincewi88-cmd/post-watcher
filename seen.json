@@ -1262,6 +1262,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=aZh82PP19VI"
    },
+   "dLxGsTWt81U": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-19T00:35:40+00:00",
+    "title": "\"Even if We Disagree With Our Aunt, She's Still Family\": Auron MacIntyre on Being American- 12/18/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=dLxGsTWt81U"
+   },
    "sRqkUKovHFA": {
     "channel": "Theo Von",
     "next": "2026-12-19T00:25:42+00:00",
@@ -30175,6 +30182,11 @@
   "first_seen": "2026-12-08T17:15:37+00:00",
   "source": "yt-transcripts",
   "title": "AOC Says She Will Run for Senate in 2028"
+ },
+ "ytv:dLxGsTWt81U": {
+  "first_seen": "2026-12-19T00:25:40+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Even if We Disagree With Our Aunt, She's Still Family\": Auron MacIntyre on Being American- 12/18/26"
  },
  "ytv:dM--ynsYIYg": {
   "first_seen": "2026-11-23T22:30:30+00:00",
