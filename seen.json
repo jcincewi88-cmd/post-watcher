@@ -1213,6 +1213,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Q8_Bq3cNTbk"
    },
+   "ftLUhgceaJ4": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-19T02:10:53+00:00",
+    "title": "Left vs. Right Debate Heats Up as Each Speaker Trades Blows on Policies - 12/18/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ftLUhgceaJ4"
+   },
    "qZKp6GNlpNY": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-19T03:15:49+00:00",
@@ -31223,6 +31230,11 @@
   "first_seen": "2026-11-26T09:20:29+00:00",
   "source": "yt-transcripts",
   "title": "The Russia \"ban\" is FAKE. XRP could SURGE 28% from here!"
+ },
+ "ytv:ftLUhgceaJ4": {
+  "first_seen": "2026-12-19T02:00:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Left vs. Right Debate Heats Up as Each Speaker Trades Blows on Policies - 12/18/26"
  },
  "ytv:fvSLTBLXs5o": {
   "first_seen": "2026-11-23T22:30:30+00:00",
