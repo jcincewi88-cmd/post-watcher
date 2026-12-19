@@ -1185,6 +1185,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=0icNpVuZ4M4"
    },
+   "2Yo9hlK4x5g": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-19T01:30:34+00:00",
+    "title": "FULL DEBATE: Who Is an American? A Debate Between Dinesh D'Souza & Auron MacIntyre - 12/18/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=2Yo9hlK4x5g"
+   },
    "5MY_uE3aTmk": {
     "channel": "All-In Podcast",
     "next": "2026-12-19T01:35:43+00:00",
@@ -13360,6 +13367,11 @@
   "source": "yt-transcripts",
   "title": "Ms. Rachel Calls Americans RACIST for Mocking Arabic, Says It's 'BEAUTIFUL'"
  },
+ "ytv:-GvtugqBya4": {
+  "first_seen": "2026-12-19T01:20:34+00:00",
+  "source": "yt-transcripts",
+  "title": "\"The Iran War Was a Big Fat Mistake\": John McEntee Shares Controversial Take at AmFest - 12/18/26"
+ },
  "ytv:-HURpVxlbPQ": {
   "first_seen": "2026-12-13T23:20:41+00:00",
   "source": "yt-transcripts",
@@ -14754,6 +14766,11 @@
   "first_seen": "2026-12-03T23:20:24+00:00",
   "source": "yt-transcripts",
   "title": "WATCH: The Alec Lace Show | Guests: Sen. Eric Schmitt, Jack Brewer & Kimberly Fletcher - 12/3/26"
+ },
+ "ytv:2Yo9hlK4x5g": {
+  "first_seen": "2026-12-19T01:20:34+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL DEBATE: Who Is an American? A Debate Between Dinesh D'Souza & Auron MacIntyre - 12/18/26"
  },
  "ytv:2Zq2VZlu9hk": {
   "first_seen": "2026-12-11T19:55:30+00:00",
