@@ -1213,13 +1213,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Q8_Bq3cNTbk"
    },
-   "ftLUhgceaJ4": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-19T02:10:53+00:00",
-    "title": "Left vs. Right Debate Heats Up as Each Speaker Trades Blows on Policies - 12/18/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=ftLUhgceaJ4"
-   },
    "qZKp6GNlpNY": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-19T03:15:49+00:00",
@@ -1229,9 +1222,9 @@
    },
    "vK9FcxdtpZE": {
     "channel": "Washington Post",
-    "next": "2026-12-19T02:10:49+00:00",
+    "next": "2026-12-19T03:35:30+00:00",
     "title": "Hawaii's Kilauea volcano erupts, sending lava fountains 500 feet into the air",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=vK9FcxdtpZE"
    }
   }
