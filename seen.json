@@ -1187,9 +1187,9 @@
    },
    "2Yo9hlK4x5g": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-19T01:30:34+00:00",
+    "next": "2026-12-19T01:50:49+00:00",
     "title": "FULL DEBATE: Who Is an American? A Debate Between Dinesh D'Souza & Auron MacIntyre - 12/18/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=2Yo9hlK4x5g"
    },
    "5MY_uE3aTmk": {
@@ -1241,18 +1241,11 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=qZKp6GNlpNY"
    },
-   "sRqkUKovHFA": {
-    "channel": "Theo Von",
-    "next": "2026-12-19T01:30:32+00:00",
-    "title": "Thomas Massie | This Past Weekend w/ Theo Von #702",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=sRqkUKovHFA"
-   },
    "vK9FcxdtpZE": {
     "channel": "Washington Post",
-    "next": "2026-12-19T01:30:46+00:00",
+    "next": "2026-12-19T02:10:49+00:00",
     "title": "Hawaii's Kilauea volcano erupts, sending lava fountains 500 feet into the air",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=vK9FcxdtpZE"
    }
   }
@@ -22656,6 +22649,11 @@
   "first_seen": "2026-12-18T18:35:32+00:00",
   "source": "yt-transcripts",
   "title": "The Biotech Company Bringing Magic Mushrooms to Big Pharma"
+ },
+ "ytv:LpHh4O03VoE": {
+  "first_seen": "2026-12-19T01:30:49+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL SPEECH: John McEntee Delivers Controversial Speech at the 2026 TPUSA AmFest - 12/18/26"
  },
  "ytv:LpVIQKIjOBk": {
   "first_seen": "2026-12-15T23:05:22+00:00",
