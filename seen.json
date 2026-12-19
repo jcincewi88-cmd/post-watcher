@@ -1192,6 +1192,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=7vT3eNZ_H2Q"
    },
+   "Dd9Rujjxaqg": {
+    "channel": "Fox Business",
+    "next": "2026-12-19T03:15:26+00:00",
+    "title": "'I am horrified': GOP lawmaker on latest US security scandal",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Dd9Rujjxaqg"
+   },
    "ETO2nZ_1ceY": {
     "channel": "Yahoo Finance",
     "next": "2026-12-19T03:55:31+00:00",
@@ -19124,6 +19131,11 @@
   "source": "yt-transcripts",
   "title": "Ghost Stories - SNL"
  },
+ "ytv:Dd9Rujjxaqg": {
+  "first_seen": "2026-12-19T03:05:26+00:00",
+  "source": "yt-transcripts",
+  "title": "'I am horrified': GOP lawmaker on latest US security scandal"
+ },
  "ytv:Ddt4UBDLqmk": {
   "first_seen": "2026-12-05T19:05:30+00:00",
   "source": "yt-transcripts",
@@ -35574,6 +35586,11 @@
   "source": "yt-transcripts",
   "title": "Bob Dylan & The Pope - SNL"
  },
+ "ytv:q67ymFShfuw": {
+  "first_seen": "2026-12-19T03:05:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Could Jesus Have Gotten Bill Maher\u2019s Ex Back?"
+ },
  "ytv:q6K6e7OeWkc": {
   "first_seen": "2026-12-03T15:30:48+00:00",
   "source": "yt-transcripts",
@@ -37118,6 +37135,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "WORLD WAR 3, NATO Calls EMERGENCY Meeting, Germany Says PEACE IS OVER"
+ },
+ "ytv:u7Yc9UTs9N4": {
+  "first_seen": "2026-12-19T03:05:26+00:00",
+  "source": "yt-transcripts",
+  "title": "DUNESDAY: How two movie blockbuster releases could boost the economy"
  },
  "ytv:u8gYpdTxBQo": {
   "first_seen": "2026-12-15T11:25:32+00:00",
