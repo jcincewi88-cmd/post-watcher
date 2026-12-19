@@ -1201,9 +1201,9 @@
    },
    "9t3HW2HmTdQ": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-19T00:20:39+00:00",
+    "next": "2026-12-19T00:40:43+00:00",
     "title": "FULL PANEL: \"Young & Online\" Discussion With Young Americans About Young Americans - 12/18/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=9t3HW2HmTdQ"
    },
    "ASO56hZsVLo": {
@@ -1226,6 +1226,13 @@
     "title": "\u2018Jacky deserved so much better\u2019: Mamdani, family mourn Liang after fatal subway assault",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=HNursz_E3_4"
+   },
+   "LH8DZzBRedg": {
+    "channel": "Fox Business",
+    "next": "2026-12-19T00:30:43+00:00",
+    "title": "RACE AGAINST TIME: Microsoft speeds up security upgrade as AI advances faster than expected",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=LH8DZzBRedg"
    },
    "NCgkLZySIl8": {
     "channel": "LiveNOW from FOX",
@@ -1254,13 +1261,6 @@
     "title": "FULL DEBATE: Curt Mills vs. Will Chamberlain: \"Conservatives + Israel: What Comes Next\" - 12/18/26",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=aZh82PP19VI"
-   },
-   "ckistrgw_ck": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-19T00:20:39+00:00",
-    "title": "The Policies & Ideals That Gen Z Is Most Looking for Going Forward - 12/18/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=ckistrgw_ck"
    },
    "sRqkUKovHFA": {
     "channel": "Theo Von",
@@ -15791,6 +15791,11 @@
   "source": "yt-transcripts",
   "title": "ICE Doesn\u2019t Authorize Officers to Chase Cars. They Do It Anyway."
  },
+ "ytv:5B728wvlAxk": {
+  "first_seen": "2026-12-19T00:20:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Dinesh D'Souza vs. Auron MacIntyre: Opening Statements on Who Qualifies as an American - 12/18/26"
+ },
  "ytv:5CtOyTF1Qjk": {
   "first_seen": "2026-12-02T18:10:33+00:00",
   "source": "yt-transcripts",
@@ -22330,6 +22335,11 @@
   "first_seen": "2026-11-25T14:20:30+00:00",
   "source": "yt-transcripts",
   "title": "Bill Maher Tells Piers Morgan Obama Has Been The Best President Of His Lifetime"
+ },
+ "ytv:LH8DZzBRedg": {
+  "first_seen": "2026-12-19T00:20:43+00:00",
+  "source": "yt-transcripts",
+  "title": "RACE AGAINST TIME: Microsoft speeds up security upgrade as AI advances faster than expected"
  },
  "ytv:LHBFvr_MMvU": {
   "first_seen": "2026-12-08T17:20:31+00:00",
