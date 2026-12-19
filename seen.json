@@ -1210,6 +1210,13 @@
     "title": "a december to remember",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=mWgnpdW8Lmk"
+   },
+   "whvnr96stzY": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-19T22:40:31+00:00",
+    "title": "all ideas are welcome",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=whvnr96stzY"
    }
   }
  },
@@ -38432,6 +38439,11 @@
   "first_seen": "2026-12-07T23:05:28+00:00",
   "source": "yt-transcripts",
   "title": "The One Rule Every Kid Learns in Juvenile Prison \ud83d\ude33"
+ },
+ "ytv:whvnr96stzY": {
+  "first_seen": "2026-12-19T22:30:31+00:00",
+  "source": "yt-transcripts",
+  "title": "all ideas are welcome"
  },
  "ytv:wipQWIdkwEg": {
   "first_seen": "2026-12-02T20:55:27+00:00",
