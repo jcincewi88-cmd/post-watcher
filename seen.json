@@ -1184,6 +1184,13 @@
     "title": "Fire engulfs historic Ukraine church after reported Russian strike",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=hUTnOrz1mMU"
+   },
+   "zTdOdEw8fss": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-19T14:25:31+00:00",
+    "title": "Luigi Mangione BROKE DOWN in Court Before Sentencing",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=zTdOdEw8fss"
    }
   }
  },
@@ -36377,6 +36384,11 @@
   "source": "yt-transcripts",
   "title": "FULL SPEECH: Nick Freitas Speaks to the Packed AmFest Crowd - 12/18/26"
  },
+ "ytv:s6bx0hQoE10": {
+  "first_seen": "2026-12-19T14:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "NVIDIA Defense: The Truth Behind Jensen Huang's Controversial Comeback"
+ },
  "ytv:s6jkfduyaDo": {
   "first_seen": "2026-12-13T06:45:23+00:00",
   "source": "yt-transcripts",
@@ -39466,6 +39478,11 @@
   "first_seen": "2026-12-04T14:10:42+00:00",
   "source": "yt-transcripts",
   "title": "Bitcoin PLUNGES After NSA's AI Warning, Lowest Price Since 2024"
+ },
+ "ytv:zTdOdEw8fss": {
+  "first_seen": "2026-12-19T14:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Luigi Mangione BROKE DOWN in Court Before Sentencing"
  },
  "ytv:zUEIwMBmdJM": {
   "first_seen": "2026-12-14T15:30:34+00:00",
