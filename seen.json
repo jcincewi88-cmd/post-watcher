@@ -1183,6 +1183,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "MV8s1ZrLxQQ": {
+    "channel": "The White House",
+    "next": "2026-12-19T23:40:40+00:00",
+    "title": "Vice President JD Vance Delivers Remarks in Phoenix, AZ",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=MV8s1ZrLxQQ"
+   },
    "NXzkC3jQjeE": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-19T23:45:38+00:00",
@@ -23074,6 +23081,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "\"Cops need body cams to DEFEND themselves!\""
+ },
+ "ytv:MV8s1ZrLxQQ": {
+  "first_seen": "2026-12-19T23:30:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Vice President JD Vance Delivers Remarks in Phoenix, AZ"
  },
  "ytv:MWZiVKE_AZA": {
   "first_seen": "2026-12-19T22:50:27+00:00",
