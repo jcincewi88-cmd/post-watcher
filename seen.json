@@ -1243,9 +1243,9 @@
    },
    "qZKp6GNlpNY": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-19T00:50:50+00:00",
+    "next": "2026-12-19T01:15:25+00:00",
     "title": "Trump floats potential meeting with North Korean leader",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=qZKp6GNlpNY"
    },
    "sRqkUKovHFA": {
@@ -1254,6 +1254,13 @@
     "title": "Thomas Massie | This Past Weekend w/ Theo Von #702",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=sRqkUKovHFA"
+   },
+   "vK9FcxdtpZE": {
+    "channel": "Washington Post",
+    "next": "2026-12-19T01:05:25+00:00",
+    "title": "Hawaii's Kilauea volcano erupts, sending lava fountains 500 feet into the air",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=vK9FcxdtpZE"
    }
   }
  },
@@ -37531,6 +37538,11 @@
   "first_seen": "2026-12-08T21:15:38+00:00",
   "source": "yt-transcripts",
   "title": "Scientists map world\u2019s largest tropical marine forest off Brazil\u2019s coast"
+ },
+ "ytv:vK9FcxdtpZE": {
+  "first_seen": "2026-12-19T00:55:25+00:00",
+  "source": "yt-transcripts",
+  "title": "Hawaii's Kilauea volcano erupts, sending lava fountains 500 feet into the air"
  },
  "ytv:vLb-zqTxSiI": {
   "first_seen": "2026-11-26T21:10:45+00:00",
