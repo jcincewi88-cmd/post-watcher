@@ -1192,30 +1192,23 @@
    },
    "MV8s1ZrLxQQ": {
     "channel": "The White House",
-    "next": "2026-12-19T23:40:40+00:00",
+    "next": "2026-12-20T00:05:52+00:00",
     "title": "Vice President JD Vance Delivers Remarks in Phoenix, AZ",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=MV8s1ZrLxQQ"
-   },
-   "NXzkC3jQjeE": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-19T23:45:38+00:00",
-    "title": "FULL DEBATE: AI and America: Who Rules the Machines? - 12/19/26",
     "tries": 2,
-    "url": "https://www.youtube.com/watch?v=NXzkC3jQjeE"
+    "url": "https://www.youtube.com/watch?v=MV8s1ZrLxQQ"
    },
    "_mHHMsFMd0o": {
     "channel": "Washington Post",
-    "next": "2026-12-19T23:45:38+00:00",
+    "next": "2026-12-20T00:25:52+00:00",
     "title": "Deaf cat sets Guinness World Record for loudest meow",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=_mHHMsFMd0o"
    },
    "_pggpbFGutc": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-19T23:40:39+00:00",
+    "next": "2026-12-20T02:25:52+00:00",
     "title": "shrek\u2019s getting busy",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=_pggpbFGutc"
    },
    "mWgnpdW8Lmk": {
@@ -1227,9 +1220,9 @@
    },
    "whvnr96stzY": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-19T23:45:50+00:00",
+    "next": "2026-12-20T01:05:52+00:00",
     "title": "all ideas are welcome",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=whvnr96stzY"
    }
   }
