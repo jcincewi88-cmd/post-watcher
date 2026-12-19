@@ -1185,9 +1185,9 @@
   "yt_pending": {
    "_pggpbFGutc": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-19T21:35:56+00:00",
+    "next": "2026-12-19T22:20:26+00:00",
     "title": "shrek\u2019s getting busy",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=_pggpbFGutc"
    },
    "hUTnOrz1mMU": {
@@ -19580,6 +19580,11 @@
   "first_seen": "2026-12-15T16:10:45+00:00",
   "source": "yt-transcripts",
   "title": "Trump-Appointed Judge TOSSES James Comey Leak Case, Trump Says They'll REFILE"
+ },
+ "ytv:EZAuSlA7bTo": {
+  "first_seen": "2026-12-19T21:40:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Who Should Have Stopped Nvidia Chips From Reaching China?"
  },
  "ytv:EZP1OperVmI": {
   "first_seen": "2026-12-11T19:10:48+00:00",
