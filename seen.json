@@ -1180,9 +1180,9 @@
   "yt_pending": {
    "0icNpVuZ4M4": {
     "channel": "Timcast IRL",
-    "next": "2026-12-19T00:30:45+00:00",
+    "next": "2026-12-19T03:15:49+00:00",
     "title": "Senate BETRAYS MAGA, KILLS BAN On China Buying US Farmland In New Farm Bill",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=0icNpVuZ4M4"
    },
    "6DpWQ27qFZY": {
@@ -1220,20 +1220,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=ETO2nZ_1ceY"
    },
-   "HNursz_E3_4": {
-    "channel": "Washington Post",
-    "next": "2026-12-19T00:30:45+00:00",
-    "title": "\u2018Jacky deserved so much better\u2019: Mamdani, family mourn Liang after fatal subway assault",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=HNursz_E3_4"
-   },
-   "LH8DZzBRedg": {
-    "channel": "Fox Business",
-    "next": "2026-12-19T00:30:43+00:00",
-    "title": "RACE AGAINST TIME: Microsoft speeds up security upgrade as AI advances faster than expected",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=LH8DZzBRedg"
-   },
    "NCgkLZySIl8": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-19T01:45:24+00:00",
@@ -1264,9 +1250,9 @@
    },
    "dLxGsTWt81U": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-19T00:35:40+00:00",
+    "next": "2026-12-19T00:55:49+00:00",
     "title": "\"Even if We Disagree With Our Aunt, She's Still Family\": Auron MacIntyre on Being American- 12/18/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=dLxGsTWt81U"
    },
    "sRqkUKovHFA": {
@@ -1947,6 +1933,11 @@
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
   "title": "How VistaPrint helps small businesses get the word out"
+ },
+ "https://openai.com/business/customer-stories/abundance-wealth-counselors": {
+  "first_seen": "2026-12-19T00:35:49+00:00",
+  "source": "openai-all",
+  "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work"
  },
  "https://openai.com/business/customer-stories/ada": {
   "first_seen": "2026-11-23T21:45:23+00:00",
