@@ -1185,9 +1185,9 @@
   "yt_pending": {
    "_pggpbFGutc": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-19T21:15:24+00:00",
+    "next": "2026-12-19T21:35:56+00:00",
     "title": "shrek\u2019s getting busy",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=_pggpbFGutc"
    },
    "hUTnOrz1mMU": {
@@ -14836,6 +14836,11 @@
   "source": "yt-transcripts",
   "title": "Are Silicon Valley\u2019s 2021 Valuations Still Real?"
  },
+ "ytv:2nyUzls71Eo": {
+  "first_seen": "2026-12-19T21:15:56+00:00",
+  "source": "yt-transcripts",
+  "title": "HOUSING NIGHTMARE: Why 2027 may bring DOUBLE WHAMMY to homebuyers"
+ },
  "ytv:2oAqcmsNAN8": {
   "first_seen": "2026-12-04T23:45:41+00:00",
   "source": "yt-transcripts",
@@ -19210,6 +19215,11 @@
   "first_seen": "2026-12-05T17:10:26+00:00",
   "source": "yt-transcripts",
   "title": "'MASSIVE COLLAPSE': Major bank failure could be HUGE warning of what's to come"
+ },
+ "ytv:DgwWRLLnxzM": {
+  "first_seen": "2026-12-19T21:15:56+00:00",
+  "source": "yt-transcripts",
+  "title": "Exorcist Assistant: \"You Can Die Possessed and Go to Heaven\""
  },
  "ytv:DiIYy6mqX5k": {
   "first_seen": "2026-12-02T21:15:32+00:00",
@@ -24605,6 +24615,11 @@
   "first_seen": "2026-12-12T01:25:24+00:00",
   "source": "yt-transcripts",
   "title": "'MISSTATEMENT': Litigator details his firm's plans to sue Jensen Huang and Nvidia"
+ },
+ "ytv:QPk9k1xeJcs": {
+  "first_seen": "2026-12-19T21:15:56+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cIt\u2019s Too Late\u201d: Chamath Explains Why Nobody Can Stop AI"
  },
  "ytv:QQBbmNDEuJc": {
   "first_seen": "2026-12-14T17:15:31+00:00",
@@ -39105,6 +39120,11 @@
   "first_seen": "2026-12-14T18:15:26+00:00",
   "source": "yt-transcripts",
   "title": "Can this machine help you live longer?"
+ },
+ "ytv:yM6Ct9j2cCQ": {
+  "first_seen": "2026-12-19T21:15:56+00:00",
+  "source": "yt-transcripts",
+  "title": "Hostage Rescue Team Told to Expect 50% Casualties \ud83d\ude33"
  },
  "ytv:yMIX0uebB0o": {
   "first_seen": "2026-12-05T02:35:24+00:00",
