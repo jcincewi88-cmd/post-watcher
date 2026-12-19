@@ -1194,9 +1194,9 @@
    },
    "5MY_uE3aTmk": {
     "channel": "All-In Podcast",
-    "next": "2026-12-19T01:35:43+00:00",
+    "next": "2026-12-19T02:20:28+00:00",
     "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett\u2019s Leaked Will",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=5MY_uE3aTmk"
    },
    "6DpWQ27qFZY": {
@@ -1240,6 +1240,13 @@
     "title": "Trump floats potential meeting with North Korean leader",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=qZKp6GNlpNY"
+   },
+   "qzpgLsEXK1k": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-19T01:50:28+00:00",
+    "title": "Adam Mockler & Andrew Wilson Deliver Strong Opening Statements in Left vs. Right Debate - 12/18/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=qzpgLsEXK1k"
    },
    "vK9FcxdtpZE": {
     "channel": "Washington Post",
@@ -10149,6 +10156,11 @@
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "anthropic-news",
   "title": "Expanding project glasswing"
+ },
+ "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
+  "first_seen": "2026-12-19T01:40:28+00:00",
+  "source": "anthropic-news",
+  "title": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
  },
  "https://www.anthropic.com/news/expanding-support-for-scientists": {
   "first_seen": "2026-11-21T00:05:17+00:00",
@@ -35899,6 +35911,11 @@
   "first_seen": "2026-11-30T20:35:29+00:00",
   "source": "yt-transcripts",
   "title": "\u201cIt\u2019s BLOOD LIBEL!\u201d Anti-Israel Ad CENSORED + Spain Far-Right Victory"
+ },
+ "ytv:qzpgLsEXK1k": {
+  "first_seen": "2026-12-19T01:40:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Adam Mockler & Andrew Wilson Deliver Strong Opening Statements in Left vs. Right Debate - 12/18/26"
  },
  "ytv:r025nB05xNk": {
   "first_seen": "2026-12-13T14:10:29+00:00",
