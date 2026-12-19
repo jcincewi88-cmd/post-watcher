@@ -1185,6 +1185,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=0icNpVuZ4M4"
    },
+   "5MY_uE3aTmk": {
+    "channel": "All-In Podcast",
+    "next": "2026-12-19T01:15:24+00:00",
+    "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett\u2019s Leaked Will",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=5MY_uE3aTmk"
+   },
    "6DpWQ27qFZY": {
     "channel": "Fox Business",
     "next": "2026-12-19T01:40:43+00:00",
@@ -15851,6 +15858,11 @@
   "first_seen": "2026-12-11T20:10:22+00:00",
   "source": "yt-transcripts",
   "title": "Why The FBI Takes Orders From Mossad."
+ },
+ "ytv:5MY_uE3aTmk": {
+  "first_seen": "2026-12-19T01:05:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett\u2019s Leaked Will"
  },
  "ytv:5NYKYZGCg9w": {
   "first_seen": "2026-12-12T18:00:46+00:00",
