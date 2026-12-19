@@ -1177,7 +1177,15 @@
    "UCyCAbtIdEpDEBVdoPqWYOlg",
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
-  "yt_pending": {}
+  "yt_pending": {
+   "hUTnOrz1mMU": {
+    "channel": "Guardian News",
+    "next": "2026-12-19T12:40:35+00:00",
+    "title": "Fire engulfs historic Ukraine church after reported Russian strike",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=hUTnOrz1mMU"
+   }
+  }
  },
  "http://karpathy.github.io/2015/11/14/ai/": {
   "first_seen": "2026-11-21T02:20:18+00:00",
@@ -31923,6 +31931,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang is back at Nvidia HQ as CEO."
+ },
+ "ytv:hUTnOrz1mMU": {
+  "first_seen": "2026-12-19T12:30:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Fire engulfs historic Ukraine church after reported Russian strike"
  },
  "ytv:hUiPURpXYjs": {
   "first_seen": "2026-11-24T01:35:19+00:00",
