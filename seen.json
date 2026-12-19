@@ -1183,6 +1183,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "QFMpVHSB3G8": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-19T20:35:30+00:00",
+    "title": "Why Quantum Coins Won't Replace Bitcoin",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=QFMpVHSB3G8"
+   },
    "bdLEd1SactE": {
     "channel": "The White House",
     "next": "2026-12-19T20:50:38+00:00",
@@ -24535,6 +24542,11 @@
   "first_seen": "2026-12-02T18:15:29+00:00",
   "source": "yt-transcripts",
   "title": "Joe Rogan Experience #2590 - Helen Andrews"
+ },
+ "ytv:QFMpVHSB3G8": {
+  "first_seen": "2026-12-19T20:25:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Quantum Coins Won't Replace Bitcoin"
  },
  "ytv:QHArIaIw_lc": {
   "first_seen": "2026-12-04T18:35:26+00:00",
