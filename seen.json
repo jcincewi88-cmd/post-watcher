@@ -1192,13 +1192,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=7vT3eNZ_H2Q"
    },
-   "Dd9Rujjxaqg": {
-    "channel": "Fox Business",
-    "next": "2026-12-19T03:15:26+00:00",
-    "title": "'I am horrified': GOP lawmaker on latest US security scandal",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=Dd9Rujjxaqg"
-   },
    "ETO2nZ_1ceY": {
     "channel": "Yahoo Finance",
     "next": "2026-12-19T03:55:31+00:00",
@@ -1229,9 +1222,9 @@
    },
    "vM94-ho6gjs": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-19T03:11:04+00:00",
+    "next": "2026-12-19T03:35:27+00:00",
     "title": "FULL DEBATE: AmFest Holds Left vs. Right Debate Between Adam Mockler & Andrew Wilson - 12/18/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=vM94-ho6gjs"
    }
   }
