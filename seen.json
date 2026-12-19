@@ -1177,15 +1177,7 @@
    "UCyCAbtIdEpDEBVdoPqWYOlg",
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
-  "yt_pending": {
-   "vK9FcxdtpZE": {
-    "channel": "Washington Post",
-    "next": "2026-12-19T11:45:27+00:00",
-    "title": "Hawaii's Kilauea volcano erupts, sending lava fountains 500 feet into the air",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=vK9FcxdtpZE"
-   }
-  }
+  "yt_pending": {}
  },
  "http://karpathy.github.io/2015/11/14/ai/": {
   "first_seen": "2026-11-21T02:20:18+00:00",
