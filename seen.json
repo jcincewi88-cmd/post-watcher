@@ -1183,6 +1183,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "bdLEd1SactE": {
+    "channel": "The White House",
+    "next": "2026-12-19T19:45:31+00:00",
+    "title": "Vice President JD Vance Delivers Remarks in Phoenix, AZ",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=bdLEd1SactE"
+   },
    "hUTnOrz1mMU": {
     "channel": "Guardian News",
     "next": "2026-12-19T23:10:33+00:00",
@@ -23114,6 +23121,11 @@
   "source": "yt-transcripts",
   "title": "BREAKING: Eisenkot wins vote to REPLACE Netanyahu as Israel's prime minister"
  },
+ "ytv:Mmfw83Ow_ZQ": {
+  "first_seen": "2026-12-19T19:35:31+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL SPEECH: Congressman Brandon Gill Speaks at TPUSA's AmFest - 12/19/26"
+ },
  "ytv:MmroOzBvgmo": {
   "first_seen": "2026-11-29T19:10:23+00:00",
   "source": "yt-transcripts",
@@ -29664,6 +29676,11 @@
   "source": "yt-transcripts",
   "title": "Sam and The Pink Notes \u2013 Yellow Rambler"
  },
+ "ytv:bdLEd1SactE": {
+  "first_seen": "2026-12-19T19:35:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Vice President JD Vance Delivers Remarks in Phoenix, AZ"
+ },
  "ytv:beUfXOI3-vA": {
   "first_seen": "2026-12-15T00:40:26+00:00",
   "source": "yt-transcripts",
@@ -32193,6 +32210,11 @@
   "first_seen": "2026-12-12T20:15:24+00:00",
   "source": "yt-transcripts",
   "title": "Family of victim in Milwaukee Islamic center shooting speaks out"
+ },
+ "ytv:hroXJ17-Kbo": {
+  "first_seen": "2026-12-19T19:35:31+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL SPEECH: Tulsi Gabbard Speaks at TPUSA's AmFest - 12/19/26"
  },
  "ytv:hs3oXlovEDM": {
   "first_seen": "2026-12-10T15:10:33+00:00",
