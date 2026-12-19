@@ -1192,9 +1192,9 @@
    },
    "mWgnpdW8Lmk": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-19T19:25:32+00:00",
+    "next": "2026-12-19T19:50:38+00:00",
     "title": "a december to remember",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=mWgnpdW8Lmk"
    }
   }
@@ -22163,6 +22163,11 @@
   "first_seen": "2026-12-17T23:25:30+00:00",
   "source": "yt-transcripts",
   "title": "Mayor Zohran Mamdani is celebrating a win over Amazon."
+ },
+ "ytv:KgOAlObcbYM": {
+  "first_seen": "2026-12-19T19:30:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Why I Hold Bitcoin No Matter What (It's Not Misguided)"
  },
  "ytv:Kgeb26sZds0": {
   "first_seen": "2026-12-16T16:20:49+00:00",
