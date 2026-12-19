@@ -1190,6 +1190,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=JG-4T4-iYlM"
    },
+   "bVtgH5djfV0": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-19T18:25:30+00:00",
+    "title": "FULL PANEL: \"A New Hope for Texas\" With Rep. Steve Toth, Jace Yarbrough, T.W. Shannon - 12/19/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=bVtgH5djfV0"
+   },
    "hUTnOrz1mMU": {
     "channel": "Guardian News",
     "next": "2026-12-19T23:10:33+00:00",
@@ -23989,6 +23996,11 @@
   "source": "yt-transcripts",
   "title": "WATCH LIVE: Trump and first lady host annual Thanksgiving turkey pardoning"
  },
+ "ytv:P-Wp_yYQGDI": {
+  "first_seen": "2026-12-19T18:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL SPEECH: Congressman Eli Crane Speaks at TPUSA's AmFest - 12/19/26"
+ },
  "ytv:P-qzbrnRF-Y": {
   "first_seen": "2026-11-29T18:25:37+00:00",
   "source": "yt-transcripts",
@@ -29573,6 +29585,11 @@
   "first_seen": "2026-11-26T20:15:24+00:00",
   "source": "yt-transcripts",
   "title": "How Iran Really Beat Trump."
+ },
+ "ytv:bVtgH5djfV0": {
+  "first_seen": "2026-12-19T18:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL PANEL: \"A New Hope for Texas\" With Rep. Steve Toth, Jace Yarbrough, T.W. Shannon - 12/19/26"
  },
  "ytv:bVuQfDjC9Q0": {
   "first_seen": "2026-12-07T19:34:58+00:00",
