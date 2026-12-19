@@ -1185,9 +1185,9 @@
   "yt_pending": {
    "_pggpbFGutc": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-19T22:20:26+00:00",
+    "next": "2026-12-19T23:40:39+00:00",
     "title": "shrek\u2019s getting busy",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=_pggpbFGutc"
    },
    "hUTnOrz1mMU": {
@@ -1196,6 +1196,13 @@
     "title": "Fire engulfs historic Ukraine church after reported Russian strike",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=hUTnOrz1mMU"
+   },
+   "kjfutc9tlXs": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-19T22:30:39+00:00",
+    "title": "FULL PANEL: Truth Without Permission: The Rise of Independent Journalism - 12/19/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=kjfutc9tlXs"
    },
    "mWgnpdW8Lmk": {
     "channel": "Saturday Night Live",
@@ -33565,6 +33572,11 @@
   "first_seen": "2026-12-05T00:00:34+00:00",
   "source": "yt-transcripts",
   "title": "Bill Maher: I Don't Just Want to Observe, I Want to Be Part of the Story"
+ },
+ "ytv:kjfutc9tlXs": {
+  "first_seen": "2026-12-19T22:20:39+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL PANEL: Truth Without Permission: The Rise of Independent Journalism - 12/19/26"
  },
  "ytv:kkmyYP1WPz0": {
   "first_seen": "2026-12-18T22:50:57+00:00",
