@@ -1227,9 +1227,9 @@
    },
    "Gvn5ndYnjMk": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T17:11:06+00:00",
+    "next": "2026-12-20T17:40:58+00:00",
     "title": "colman domingo x $mokechedda",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Gvn5ndYnjMk"
    },
    "L3yA1U1bEuY": {
@@ -1241,9 +1241,9 @@
    },
    "M12m819zZMk": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T17:11:06+00:00",
+    "next": "2026-12-20T17:40:58+00:00",
     "title": "this week on update",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=M12m819zZMk"
    },
    "NHDrwOsZsMY": {
@@ -1259,6 +1259,13 @@
     "title": "\ud83d\udcf8 photoshoot bts with Charli xcx!",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=NUi_1mFz2no"
+   },
+   "QAIEENPG4aU": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-20T17:30:58+00:00",
+    "title": "FULL SPEECH: Pastor Greg Laurie Delivers Remarks at TPUSA's AmFest - 12/20/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=QAIEENPG4aU"
    },
    "QQ1tTHM772I": {
     "channel": "Saturday Night Live",
@@ -1309,6 +1316,20 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=g7rNASlBqGU"
    },
+   "i-zwhED4yX8": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-20T17:30:58+00:00",
+    "title": "santa\u2019s making things right",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=i-zwhED4yX8"
+   },
+   "rHlQUbnU6EA": {
+    "channel": "Face the Nation",
+    "next": "2026-12-20T17:30:58+00:00",
+    "title": "Sen. Kennedy says Lutnick is \"good at dodging\" on Nvidia, but he needs to \"tell us what's going on\"",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=rHlQUbnU6EA"
+   },
    "w5WFb7osRN4": {
     "channel": "Saturday Night Live",
     "next": "2026-12-20T18:25:28+00:00",
@@ -1325,9 +1346,9 @@
    },
    "zAyxa3g5JH0": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-20T17:11:06+00:00",
+    "next": "2026-12-20T17:40:58+00:00",
     "title": "LIVE Providence Baptist Church on RSBN- Sunday Morning Worship 12/20/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=zAyxa3g5JH0"
    }
   }
@@ -19192,6 +19213,11 @@
   "source": "yt-transcripts",
   "title": "What if being young and inexperienced is an advantage in the #AI era? #futureofwork #tech"
  },
+ "ytv:D1sW88AeQl4": {
+  "first_seen": "2026-12-20T17:20:58+00:00",
+  "source": "yt-transcripts",
+  "title": "STOP calling Florida a \u2018boom and bust\u2019 market \u2014 this wealth shift is permanent"
+ },
  "ytv:D471ig0Nv8o": {
   "first_seen": "2026-12-13T17:25:41+00:00",
   "source": "yt-transcripts",
@@ -22102,6 +22128,11 @@
   "source": "yt-transcripts",
   "title": "Putin shows 'complete disregard' for international law, says Australian PM Albanese"
  },
+ "ytv:JnQ_x_wFa00": {
+  "first_seen": "2026-12-20T17:20:58+00:00",
+  "source": "yt-transcripts",
+  "title": "'JUST FLEE': This is the 'SILENT KILLER' of economic prosperity, Lou Basenese warns"
+ },
  "ytv:JnS2u0XFsgw": {
   "first_seen": "2026-12-05T03:10:29+00:00",
   "source": "yt-transcripts",
@@ -24886,6 +24917,11 @@
   "first_seen": "2026-12-07T16:01:00+00:00",
   "source": "yt-transcripts",
   "title": "JD Vance's Economic Speech DIVIDES Conservatives"
+ },
+ "ytv:QAIEENPG4aU": {
+  "first_seen": "2026-12-20T17:20:58+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL SPEECH: Pastor Greg Laurie Delivers Remarks at TPUSA's AmFest - 12/20/26"
  },
  "ytv:QAQ5qQKkcso": {
   "first_seen": "2026-11-25T18:45:24+00:00",
@@ -32827,6 +32863,11 @@
   "source": "yt-transcripts",
   "title": "STRATEGIC SIGNAL: Putin reinforces nuclear ambitions as war RAGES on"
  },
+ "ytv:i-zwhED4yX8": {
+  "first_seen": "2026-12-20T17:20:58+00:00",
+  "source": "yt-transcripts",
+  "title": "santa\u2019s making things right"
+ },
  "ytv:i0GOA2cVaB8": {
   "first_seen": "2026-12-04T15:10:26+00:00",
   "source": "yt-transcripts",
@@ -36896,6 +36937,11 @@
   "first_seen": "2026-12-14T16:45:42+00:00",
   "source": "yt-transcripts",
   "title": "Trump host global leaders at G20 summit - watch live"
+ },
+ "ytv:rHlQUbnU6EA": {
+  "first_seen": "2026-12-20T17:20:58+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Kennedy says Lutnick is \"good at dodging\" on Nvidia, but he needs to \"tell us what's going on\""
  },
  "ytv:rIZZE6rSqVU": {
   "first_seen": "2026-12-04T20:05:23+00:00",
