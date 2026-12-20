@@ -1185,9 +1185,9 @@
   "yt_pending": {
    "JEwUGbqgIOg": {
     "channel": "Washington Post",
-    "next": "2026-12-20T03:05:40+00:00",
+    "next": "2026-12-20T05:50:36+00:00",
     "title": "Israeli police deploy tear gas and water cannons against right wing protesters",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=JEwUGbqgIOg"
    },
    "_mHHMsFMd0o": {
@@ -17013,6 +17013,11 @@
   "first_seen": "2026-11-24T14:10:29+00:00",
   "source": "yt-transcripts",
   "title": "Stephen Timms makes statement in Commons on his report on Pip \u2013 watch live"
+ },
+ "ytv:81fv5OQ18ik": {
+  "first_seen": "2026-12-20T03:10:36+00:00",
+  "source": "yt-transcripts",
+  "title": "IonQ's CEO: Quantum isn\u2019t any more dangerous than Agentic AI"
  },
  "ytv:822WP6fVDBY": {
   "first_seen": "2026-12-09T20:25:33+00:00",
