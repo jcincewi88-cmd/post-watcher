@@ -1192,9 +1192,9 @@
    },
    "1hUKCXyYZyE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T20:35:55+00:00",
+    "next": "2026-12-20T22:05:47+00:00",
     "title": "he\u2019s just looking out for his seat buddy",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=1hUKCXyYZyE"
    },
    "2mHsF4Yp3iM": {
@@ -1231,6 +1231,13 @@
     "title": "this week on update",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=M12m819zZMk"
+   },
+   "NjYfgMOIdGw": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-20T20:55:47+00:00",
+    "title": "Weekend Update: Pensive Boy",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=NjYfgMOIdGw"
    },
    "i-zwhED4yX8": {
     "channel": "Saturday Night Live",
@@ -23852,6 +23859,11 @@
   "first_seen": "2026-12-18T20:50:47+00:00",
   "source": "yt-transcripts",
   "title": "Calley Means & Michael Boes Do a Deep Dive on the Biggest MAHA Topics - 12/18/26"
+ },
+ "ytv:NjYfgMOIdGw": {
+  "first_seen": "2026-12-20T20:45:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Weekend Update: Pensive Boy"
  },
  "ytv:NjbpQD-qT-A": {
   "first_seen": "2026-12-10T02:10:31+00:00",
