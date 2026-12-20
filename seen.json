@@ -1183,12 +1183,26 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "Ghc3S7crL7M": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-20T06:00:50+00:00",
+    "title": "Lutnick NVIDIA Cold Open - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Ghc3S7crL7M"
+   },
    "JEwUGbqgIOg": {
     "channel": "Washington Post",
-    "next": "2026-12-20T05:50:36+00:00",
+    "next": "2026-12-20T11:10:50+00:00",
     "title": "Israeli police deploy tear gas and water cannons against right wing protesters",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=JEwUGbqgIOg"
+   },
+   "PNzVw4tnfeM": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-20T06:00:50+00:00",
+    "title": "Timoth\u00e9e Chalamet Monologue - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=PNzVw4tnfeM"
    },
    "Pm3yVkm2h1Q": {
     "channel": "Saturday Night Live",
@@ -1224,6 +1238,13 @@
     "title": "Deaf cat sets Guinness World Record for loudest meow",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=nyaxSftOmZ4"
+   },
+   "o4Gwix0Owgc": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-20T06:00:50+00:00",
+    "title": "howard lutnick testifies before the senate banking committee",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=o4Gwix0Owgc"
    },
    "pxbqwFjjH1M": {
     "channel": "The New York Times",
@@ -20581,6 +20602,11 @@
   "source": "yt-transcripts",
   "title": "What Does an NSA Engineer Carry Every Day?"
  },
+ "ytv:Ghc3S7crL7M": {
+  "first_seen": "2026-12-20T05:50:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Lutnick NVIDIA Cold Open - SNL"
+ },
  "ytv:GhhXjEXTD88": {
   "first_seen": "2026-12-01T23:30:40+00:00",
   "source": "yt-transcripts",
@@ -24335,6 +24361,11 @@
   "first_seen": "2026-12-01T18:50:31+00:00",
   "source": "yt-transcripts",
   "title": "Families fear separation after Estonia border crossing closures"
+ },
+ "ytv:PNzVw4tnfeM": {
+  "first_seen": "2026-12-20T05:50:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Timoth\u00e9e Chalamet Monologue - SNL"
  },
  "ytv:POILmca0psY": {
   "first_seen": "2026-12-13T23:05:26+00:00",
@@ -35175,6 +35206,11 @@
   "first_seen": "2026-12-05T19:45:41+00:00",
   "source": "yt-transcripts",
   "title": "Iran retracts claim it shot down US F-16 fighter jet"
+ },
+ "ytv:o4Gwix0Owgc": {
+  "first_seen": "2026-12-20T05:50:50+00:00",
+  "source": "yt-transcripts",
+  "title": "howard lutnick testifies before the senate banking committee"
  },
  "ytv:o5VJo-XzzGo": {
   "first_seen": "2026-11-25T08:15:25+00:00",
