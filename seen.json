@@ -1213,9 +1213,9 @@
    },
    "nyaxSftOmZ4": {
     "channel": "Washington Post",
-    "next": "2026-12-20T03:50:42+00:00",
+    "next": "2026-12-20T06:35:37+00:00",
     "title": "Deaf cat sets Guinness World Record for loudest meow",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=nyaxSftOmZ4"
    },
    "pxbqwFjjH1M": {
@@ -21138,6 +21138,11 @@
   "first_seen": "2026-11-25T18:40:25+00:00",
   "source": "yt-transcripts",
   "title": "Cloud of smoke seen after US army detonates bomb-making chemicals in Iowa"
+ },
+ "ytv:Hv0wvXsm1Mg": {
+  "first_seen": "2026-12-20T03:55:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Will Bitcoin Hit 42K Before I Go Long?"
  },
  "ytv:HvPkgMmJrrU": {
   "first_seen": "2026-12-03T17:10:33+00:00",
