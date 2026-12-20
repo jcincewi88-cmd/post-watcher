@@ -1241,10 +1241,17 @@
    },
    "Pl-VYYCVsgQ": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-20T23:05:34+00:00",
+    "next": "2026-12-21T00:30:28+00:00",
     "title": "Providence Baptist Church LIVE Candlelight, Carols and Communion 12/20/26",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=Pl-VYYCVsgQ"
+   },
+   "fdGcgFySJpc": {
+    "channel": "Washington Post",
+    "next": "2026-12-20T23:20:28+00:00",
+    "title": "Monarch butterflies blanket Mexican forest as winter migration peaks",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=fdGcgFySJpc"
    },
    "i-zwhED4yX8": {
     "channel": "Saturday Night Live",
@@ -31906,6 +31913,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Who is actually buying your crypto right now?"
+ },
+ "ytv:fdGcgFySJpc": {
+  "first_seen": "2026-12-20T23:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Monarch butterflies blanket Mexican forest as winter migration peaks"
  },
  "ytv:fdZvOaV0eio": {
   "first_seen": "2026-12-15T23:30:42+00:00",
