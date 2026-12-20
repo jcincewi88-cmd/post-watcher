@@ -1239,6 +1239,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Ghc3S7crL7M"
    },
+   "L3yA1U1bEuY": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-20T12:35:26+00:00",
+    "title": "TOP STORIES: \u201cProtect College Sports Act\u201d passed, Epstein Files latest, holiday travel weather",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=L3yA1U1bEuY"
+   },
    "NHDrwOsZsMY": {
     "channel": "Saturday Night Live",
     "next": "2026-12-20T13:03:40+00:00",
@@ -22666,6 +22673,11 @@
   "source": "yt-transcripts",
   "title": "NRA's John Commerford Stresses the Importance of Protecting Americans 2nd Amendment Rights - 12/2/26"
  },
+ "ytv:L3yA1U1bEuY": {
+  "first_seen": "2026-12-20T12:25:26+00:00",
+  "source": "yt-transcripts",
+  "title": "TOP STORIES: \u201cProtect College Sports Act\u201d passed, Epstein Files latest, holiday travel weather"
+ },
  "ytv:L4HXhlVf3-4": {
   "first_seen": "2026-12-03T12:15:25+00:00",
   "source": "yt-transcripts",
@@ -32875,6 +32887,11 @@
   "first_seen": "2026-12-18T11:15:28+00:00",
   "source": "yt-transcripts",
   "title": "Can Barbie\u2019s maker survive? | The Economist"
+ },
+ "ytv:iG6QWcnO3NE": {
+  "first_seen": "2026-12-20T12:25:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Congress approves sweeping overhaul of college sports"
  },
  "ytv:iGQloVNqN5c": {
   "first_seen": "2026-12-15T09:15:43+00:00",
