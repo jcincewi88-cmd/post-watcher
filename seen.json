@@ -1183,6 +1183,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "-5e2jPoh4Io": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-20T17:35:50+00:00",
+    "title": "guaranteed to melt in your mouth",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=-5e2jPoh4Io"
+   },
    "0SULU747O0M": {
     "channel": "Saturday Night Live",
     "next": "2026-12-20T17:30:33+00:00",
@@ -1231,6 +1238,13 @@
     "title": "colman domingo x $mokechedda",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=Gvn5ndYnjMk"
+   },
+   "KGPKogIIndE": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-20T17:35:50+00:00",
+    "title": "tucker carlson is back with his takes on christmas",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=KGPKogIIndE"
    },
    "L3yA1U1bEuY": {
     "channel": "LiveNOW from FOX",
@@ -1322,6 +1336,13 @@
     "title": "santa\u2019s making things right",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=i-zwhED4yX8"
+   },
+   "p-WRJ38VKMc": {
+    "channel": "Face the Nation",
+    "next": "2026-12-20T17:35:50+00:00",
+    "title": "Sen. Bernie Sanders says voters said they \"don't want to give Trump more money\" for Iran war",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=p-WRJ38VKMc"
    },
    "rHlQUbnU6EA": {
     "channel": "Face the Nation",
@@ -13398,6 +13419,11 @@
   "source": "yt-transcripts",
   "title": "Rick Ross Is WILD"
  },
+ "ytv:-5e2jPoh4Io": {
+  "first_seen": "2026-12-20T17:25:50+00:00",
+  "source": "yt-transcripts",
+  "title": "guaranteed to melt in your mouth"
+ },
  "ytv:-63o0g7JNkE": {
   "first_seen": "2026-12-10T15:10:33+00:00",
   "source": "yt-transcripts",
@@ -22317,6 +22343,11 @@
   "first_seen": "2026-12-01T20:50:32+00:00",
   "source": "yt-transcripts",
   "title": "\u2018Unity is key\u2019: Schumer, Van Hollen pledge to work together during \u2018dark cloud of Trump\u2019"
+ },
+ "ytv:KGPKogIIndE": {
+  "first_seen": "2026-12-20T17:25:50+00:00",
+  "source": "yt-transcripts",
+  "title": "tucker carlson is back with his takes on christmas"
  },
  "ytv:KGmoyzvUs_g": {
   "first_seen": "2026-12-15T02:10:40+00:00",
@@ -35957,6 +35988,11 @@
   "first_seen": "2026-12-01T23:10:26+00:00",
   "source": "yt-transcripts",
   "title": "Joey Diaz Ice Cream Moment - JRE Toons"
+ },
+ "ytv:p-WRJ38VKMc": {
+  "first_seen": "2026-12-20T17:25:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Bernie Sanders says voters said they \"don't want to give Trump more money\" for Iran war"
  },
  "ytv:p2fXI0uP10A": {
   "first_seen": "2026-12-09T20:25:33+00:00",
