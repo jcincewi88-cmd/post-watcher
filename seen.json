@@ -1185,9 +1185,9 @@
   "yt_pending": {
    "JEwUGbqgIOg": {
     "channel": "Washington Post",
-    "next": "2026-12-20T00:55:31+00:00",
+    "next": "2026-12-20T01:40:37+00:00",
     "title": "Israeli police deploy tear gas and water cannons against right wing protesters",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=JEwUGbqgIOg"
    },
    "_mHHMsFMd0o": {
@@ -14261,6 +14261,11 @@
   "first_seen": "2026-11-24T20:10:28+00:00",
   "source": "yt-transcripts",
   "title": "Thomas Healy had $300 million in the bank and still walked away from his industry"
+ },
+ "ytv:1Roexyaf9sw": {
+  "first_seen": "2026-12-20T01:00:37+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL SPEECH: Brandon Tatum Delivers Remarks at TPUSA's AmFest - 12/19/26"
  },
  "ytv:1TvHeC-JNf0": {
   "first_seen": "2026-12-01T18:05:30+00:00",
