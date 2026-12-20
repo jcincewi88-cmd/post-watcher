@@ -1197,13 +1197,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=2jYCwF_WaYc"
    },
-   "8cQMK3AH6xg": {
-    "channel": "Face the Nation",
-    "next": "2026-12-20T17:46:48+00:00",
-    "title": "Gottlieb says there hasn't been a \"robust effort to try to get vaccination\" against measles",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=8cQMK3AH6xg"
-   },
    "8hRJ4niq4lQ": {
     "channel": "Saturday Night Live",
     "next": "2026-12-20T18:25:28+00:00",
@@ -1248,9 +1241,9 @@
    },
    "L3yA1U1bEuY": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-20T17:45:35+00:00",
+    "next": "2026-12-20T23:10:31+00:00",
     "title": "TOP STORIES: \u201cProtect College Sports Act\u201d passed, Epstein Files latest, holiday travel weather",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=L3yA1U1bEuY"
    },
    "M12m819zZMk": {
@@ -1322,6 +1315,13 @@
     "title": "Weekend Update: Tucker Carlson Shares His Thoughts on the Holiday Season - SNL",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=g7rNASlBqGU"
+   },
+   "gGIWsr7GbuE": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-20T18:00:31+00:00",
+    "title": "FULL PANEL: Generational Change for GOP: Republicans Who Are Going Shake the Status Quo - 12/20/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=gGIWsr7GbuE"
    },
    "i-zwhED4yX8": {
     "channel": "Saturday Night Live",
@@ -32142,6 +32142,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Pre-Crime Surveillance Is Already Here."
+ },
+ "ytv:gGIWsr7GbuE": {
+  "first_seen": "2026-12-20T17:50:31+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL PANEL: Generational Change for GOP: Republicans Who Are Going Shake the Status Quo - 12/20/26"
  },
  "ytv:gISD1K_qPFs": {
   "first_seen": "2026-11-23T22:30:30+00:00",
