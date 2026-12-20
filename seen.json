@@ -1190,6 +1190,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=MV8s1ZrLxQQ"
    },
+   "TLC9wvcOdPM": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-20T00:10:45+00:00",
+    "title": "FULL PANEL: Islam in America with Ray Ibrahim, Apostate Prophet - 12/19/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=TLC9wvcOdPM"
+   },
    "_mHHMsFMd0o": {
     "channel": "Washington Post",
     "next": "2026-12-20T00:25:52+00:00",
@@ -14975,6 +14982,11 @@
   "source": "yt-transcripts",
   "title": "JD Vance Has a Plan. Knowles Loves It. Shapiro Despises It."
  },
+ "ytv:34hmpjPQpWE": {
+  "first_seen": "2026-12-20T00:00:45+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL SPEECH: Matt Shaw Delivers Remarks at TPUSA's AmFest - 12/19/26"
+ },
  "ytv:35v1jO_qSXA": {
   "first_seen": "2026-12-14T19:10:44+00:00",
   "source": "yt-transcripts",
@@ -19519,6 +19531,11 @@
   "first_seen": "2026-12-07T02:35:27+00:00",
   "source": "yt-transcripts",
   "title": "LIVE: Vice President Vance Holds Anti-Fraud Press Conference - 12/07/26"
+ },
+ "ytv:ENivv57PWIw": {
+  "first_seen": "2026-12-20T00:00:45+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL SPEECH: Jack Posobiec Delivers Remarks at TPUSA's AmFest - 12/19/26"
  },
  "ytv:EOw_S4lGkbk": {
   "first_seen": "2026-12-10T03:15:38+00:00",
@@ -25979,6 +25996,11 @@
   "first_seen": "2026-12-13T17:35:32+00:00",
   "source": "yt-transcripts",
   "title": "What's next for Luigi Mangione after judge's ruling"
+ },
+ "ytv:TLC9wvcOdPM": {
+  "first_seen": "2026-12-20T00:00:45+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL PANEL: Islam in America with Ray Ibrahim, Apostate Prophet - 12/19/26"
  },
  "ytv:TMMjwIDxabk": {
   "first_seen": "2026-12-14T20:30:32+00:00",
