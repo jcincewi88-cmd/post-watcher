@@ -1183,6 +1183,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "7JxF235L5iE": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-20T06:05:23+00:00",
+    "title": "Reindeer - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=7JxF235L5iE"
+   },
    "Ghc3S7crL7M": {
     "channel": "Saturday Night Live",
     "next": "2026-12-20T06:00:50+00:00",
@@ -1210,6 +1217,13 @@
     "title": "Saturday Night Live Monologue Live Stream",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=Pm3yVkm2h1Q"
+   },
+   "VVD-A83AMmE": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-20T06:05:23+00:00",
+    "title": "Shop TV: Pear Tree - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=VVD-A83AMmE"
    },
    "_mHHMsFMd0o": {
     "channel": "Washington Post",
@@ -1246,12 +1260,26 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=o4Gwix0Owgc"
    },
+   "oaeipQHabBQ": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-20T06:05:23+00:00",
+    "title": "nut-free pears for just $25.99",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=oaeipQHabBQ"
+   },
    "pxbqwFjjH1M": {
     "channel": "The New York Times",
     "next": "2026-12-20T05:55:32+00:00",
     "title": "Russian Spies Caused Deadly Explosions in Serbian Factory, U.S. Assesses",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=pxbqwFjjH1M"
+   },
+   "tAPk1Oi7k8k": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-20T06:05:23+00:00",
+    "title": "there\u2019s been some bright spots this year",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=tAPk1Oi7k8k"
    },
    "whvnr96stzY": {
     "channel": "Saturday Night Live",
@@ -16727,6 +16755,11 @@
   "source": "yt-transcripts",
   "title": "Miniature Horses & Dude Wipes"
  },
+ "ytv:7JxF235L5iE": {
+  "first_seen": "2026-12-20T05:55:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Reindeer - SNL"
+ },
  "ytv:7K-FJPkhyN4": {
   "first_seen": "2026-12-14T11:15:30+00:00",
   "source": "yt-transcripts",
@@ -26937,6 +26970,11 @@
   "source": "yt-transcripts",
   "title": "Kourtney Kardashian Barker's Lemme signs $1 billion acquisition deal."
  },
+ "ytv:VVD-A83AMmE": {
+  "first_seen": "2026-12-20T05:55:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Shop TV: Pear Tree - SNL"
+ },
  "ytv:VVhxEdYJyyg": {
   "first_seen": "2026-12-18T15:40:57+00:00",
   "source": "yt-transcripts",
@@ -35417,6 +35455,11 @@
   "source": "yt-transcripts",
   "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)"
  },
+ "ytv:oaeipQHabBQ": {
+  "first_seen": "2026-12-20T05:55:23+00:00",
+  "source": "yt-transcripts",
+  "title": "nut-free pears for just $25.99"
+ },
  "ytv:oaowPZFUICI": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -37271,6 +37314,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Happiness Expert Dr. Arthur Brooks | This Past Weekend w/ Theo Von #695"
+ },
+ "ytv:tAPk1Oi7k8k": {
+  "first_seen": "2026-12-20T05:55:23+00:00",
+  "source": "yt-transcripts",
+  "title": "there\u2019s been some bright spots this year"
  },
  "ytv:tAbE97YfOjE": {
   "first_seen": "2026-12-03T22:00:32+00:00",
