@@ -1192,9 +1192,9 @@
    },
    "1hUKCXyYZyE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T22:05:47+00:00",
+    "next": "2026-12-21T00:50:24+00:00",
     "title": "he\u2019s just looking out for his seat buddy",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=1hUKCXyYZyE"
    },
    "2mHsF4Yp3iM": {
@@ -37101,6 +37101,11 @@
   "first_seen": "2026-11-29T17:20:39+00:00",
   "source": "yt-transcripts",
   "title": "Britain's welfare system under FIRE as 1 MILLION remain outside work, education"
+ },
+ "ytv:raLQxLE-SE4": {
+  "first_seen": "2026-12-20T22:10:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Blame whoever asked the question"
  },
  "ytv:ratZZsAO700": {
   "first_seen": "2026-12-06T15:10:43+00:00",
