@@ -1190,11 +1190,18 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=-5e2jPoh4Io"
    },
+   "1hUKCXyYZyE": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-20T19:35:46+00:00",
+    "title": "he\u2019s just looking out for his seat buddy",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=1hUKCXyYZyE"
+   },
    "2mHsF4Yp3iM": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T19:25:45+00:00",
+    "next": "2026-12-20T20:05:46+00:00",
     "title": "there\u2019s a new lead reindeer",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=2mHsF4Yp3iM"
    },
    "Gvn5ndYnjMk": {
@@ -14457,6 +14464,11 @@
   "first_seen": "2026-12-03T18:10:34+00:00",
   "source": "yt-transcripts",
   "title": "Here\u2019s Why Cremation Is Wrong"
+ },
+ "ytv:1hUKCXyYZyE": {
+  "first_seen": "2026-12-20T19:25:46+00:00",
+  "source": "yt-transcripts",
+  "title": "he\u2019s just looking out for his seat buddy"
  },
  "ytv:1i9vLXa3cok": {
   "first_seen": "2026-12-06T06:35:40+00:00",
