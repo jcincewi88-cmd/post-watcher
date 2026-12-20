@@ -1185,9 +1185,9 @@
   "yt_pending": {
    "-5e2jPoh4Io": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T17:35:50+00:00",
+    "next": "2026-12-20T17:56:48+00:00",
     "title": "guaranteed to melt in your mouth",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=-5e2jPoh4Io"
    },
    "2jYCwF_WaYc": {
@@ -1196,6 +1196,13 @@
     "title": "A Country Christmas Wish",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=2jYCwF_WaYc"
+   },
+   "8cQMK3AH6xg": {
+    "channel": "Face the Nation",
+    "next": "2026-12-20T17:46:48+00:00",
+    "title": "Gottlieb says there hasn't been a \"robust effort to try to get vaccination\" against measles",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=8cQMK3AH6xg"
    },
    "8hRJ4niq4lQ": {
     "channel": "Saturday Night Live",
@@ -1234,9 +1241,9 @@
    },
    "KGPKogIIndE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T17:35:50+00:00",
+    "next": "2026-12-20T17:56:48+00:00",
     "title": "tucker carlson is back with his takes on christmas",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=KGPKogIIndE"
    },
    "L3yA1U1bEuY": {
@@ -1276,9 +1283,9 @@
    },
    "QAIEENPG4aU": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-20T17:30:58+00:00",
+    "next": "2026-12-20T17:56:48+00:00",
     "title": "FULL SPEECH: Pastor Greg Laurie Delivers Remarks at TPUSA's AmFest - 12/20/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=QAIEENPG4aU"
    },
    "QQ1tTHM772I": {
@@ -1325,24 +1332,10 @@
    },
    "i-zwhED4yX8": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T17:30:58+00:00",
+    "next": "2026-12-20T17:56:48+00:00",
     "title": "santa\u2019s making things right",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=i-zwhED4yX8"
-   },
-   "p-WRJ38VKMc": {
-    "channel": "Face the Nation",
-    "next": "2026-12-20T17:35:50+00:00",
-    "title": "Sen. Bernie Sanders says voters said they \"don't want to give Trump more money\" for Iran war",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=p-WRJ38VKMc"
-   },
-   "rHlQUbnU6EA": {
-    "channel": "Face the Nation",
-    "next": "2026-12-20T17:30:58+00:00",
-    "title": "Sen. Kennedy says Lutnick is \"good at dodging\" on Nvidia, but he needs to \"tell us what's going on\"",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=rHlQUbnU6EA"
    },
    "w5WFb7osRN4": {
     "channel": "Saturday Night Live",
@@ -17437,6 +17430,11 @@
   "source": "yt-transcripts",
   "title": "They're disgusted that anyone cares"
  },
+ "ytv:8cQMK3AH6xg": {
+  "first_seen": "2026-12-20T17:36:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Gottlieb says there hasn't been a \"robust effort to try to get vaccination\" against measles"
+ },
  "ytv:8cajzBwI69c": {
   "first_seen": "2026-11-27T18:20:27+00:00",
   "source": "yt-transcripts",
@@ -27961,6 +27959,11 @@
   "first_seen": "2026-12-08T19:10:34+00:00",
   "source": "yt-transcripts",
   "title": "Fed Rate Hike Countdown \ud83d\udc40 What It Means for Bitcoin"
+ },
+ "ytv:XFwOP5bacMc": {
+  "first_seen": "2026-12-20T17:36:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Was COVID a Test Run for an AI-Driven Future? #shorts"
  },
  "ytv:XFwd9jKLKWk": {
   "first_seen": "2026-12-10T20:40:43+00:00",
