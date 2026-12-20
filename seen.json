@@ -1211,18 +1211,25 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=mWgnpdW8Lmk"
    },
+   "nyaxSftOmZ4": {
+    "channel": "Washington Post",
+    "next": "2026-12-20T01:15:55+00:00",
+    "title": "Deaf cat sets Guinness World Record for loudest meow",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=nyaxSftOmZ4"
+   },
    "pxbqwFjjH1M": {
     "channel": "The New York Times",
-    "next": "2026-12-20T01:05:45+00:00",
+    "next": "2026-12-20T01:45:55+00:00",
     "title": "Russian Spies Caused Deadly Explosions in Serbian Factory, U.S. Assesses",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=pxbqwFjjH1M"
    },
    "whvnr96stzY": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T01:05:52+00:00",
+    "next": "2026-12-20T03:45:55+00:00",
     "title": "all ideas are welcome",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=whvnr96stzY"
    }
   }
@@ -29252,6 +29259,11 @@
   "source": "yt-transcripts",
   "title": "BOMBSHELL ALLEGATIONS: Documents claim Biden used unsecured email to send US secrets"
  },
+ "ytv:a5cAPwBCF6s": {
+  "first_seen": "2026-12-20T01:05:55+00:00",
+  "source": "yt-transcripts",
+  "title": "FINANCIAL DESTRUCTION: Finance expert sounds off on what is DESTROYING Gen Z men"
+ },
  "ytv:a5eLJH9xyNU": {
   "first_seen": "2026-12-09T16:35:24+00:00",
   "source": "yt-transcripts",
@@ -30391,6 +30403,11 @@
   "first_seen": "2026-12-03T16:55:29+00:00",
   "source": "yt-transcripts",
   "title": "NVIDIA CEO Huang & Senator Hagerty Have a Heated Back-and-Forth at Hearing - 12/03/26"
+ },
+ "ytv:d1P9LwdAPzA": {
+  "first_seen": "2026-12-20T01:05:55+00:00",
+  "source": "yt-transcripts",
+  "title": "Movie theater stocks OUTPERFORM as theatrical industry SOARS"
  },
  "ytv:d1Uiypa2Zz8": {
   "first_seen": "2026-12-16T23:15:48+00:00",
@@ -35061,6 +35078,11 @@
   "first_seen": "2026-12-18T20:50:47+00:00",
   "source": "yt-transcripts",
   "title": "\"It Does Help if We Have Labels\": Dr. Huizenga Details Improving Food Across the Country - 12/18/26"
+ },
+ "ytv:nyaxSftOmZ4": {
+  "first_seen": "2026-12-20T01:05:55+00:00",
+  "source": "yt-transcripts",
+  "title": "Deaf cat sets Guinness World Record for loudest meow"
  },
  "ytv:nzRvjzsckLM": {
   "first_seen": "2026-12-13T16:10:28+00:00",
