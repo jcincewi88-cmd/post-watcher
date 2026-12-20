@@ -1190,6 +1190,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=JEwUGbqgIOg"
    },
+   "Pm3yVkm2h1Q": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-20T04:40:33+00:00",
+    "title": "Saturday Night Live Monologue Live Stream",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Pm3yVkm2h1Q"
+   },
    "_mHHMsFMd0o": {
     "channel": "Washington Post",
     "next": "2026-12-20T04:30:45+00:00",
@@ -24433,6 +24440,11 @@
   "first_seen": "2026-12-02T11:00:52+00:00",
   "source": "yt-transcripts",
   "title": "Huang\u2019s Maybach misstep"
+ },
+ "ytv:Pm3yVkm2h1Q": {
+  "first_seen": "2026-12-20T04:30:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Saturday Night Live Monologue Live Stream"
  },
  "ytv:PmE_T-ge7EI": {
   "first_seen": "2026-12-04T07:20:39+00:00",
