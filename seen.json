@@ -1267,13 +1267,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=PNzVw4tnfeM"
    },
-   "Pm3yVkm2h1Q": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-20T15:10:44+00:00",
-    "title": "Saturday Night Live Monologue Live Stream",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=Pm3yVkm2h1Q"
-   },
    "QQ1tTHM772I": {
     "channel": "Saturday Night Live",
     "next": "2026-12-20T18:25:28+00:00",
@@ -26412,6 +26405,11 @@
   "first_seen": "2026-12-10T15:50:42+00:00",
   "source": "yt-transcripts",
   "title": "President Trump reacts to AOC\u2019s plan to run for Senate instead of the Presidency. #news #trump"
+ },
+ "ytv:TYLjMRDXn3A": {
+  "first_seen": "2026-12-20T15:15:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Why consumers suddenly care about clothing quality"
  },
  "ytv:TYqBYWN5H2E": {
   "first_seen": "2026-11-23T22:30:30+00:00",
