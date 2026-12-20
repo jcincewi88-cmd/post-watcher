@@ -1185,9 +1185,9 @@
   "yt_pending": {
    "JEwUGbqgIOg": {
     "channel": "Washington Post",
-    "next": "2026-12-20T00:35:29+00:00",
+    "next": "2026-12-20T00:55:31+00:00",
     "title": "Israeli police deploy tear gas and water cannons against right wing protesters",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=JEwUGbqgIOg"
    },
    "_mHHMsFMd0o": {
@@ -1210,6 +1210,13 @@
     "title": "a december to remember",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=mWgnpdW8Lmk"
+   },
+   "pxbqwFjjH1M": {
+    "channel": "The New York Times",
+    "next": "2026-12-20T00:45:31+00:00",
+    "title": "Russian Spies Caused Deadly Explosions in Serbian Factory, U.S. Assesses",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=pxbqwFjjH1M"
    },
    "whvnr96stzY": {
     "channel": "Saturday Night Live",
@@ -35869,6 +35876,11 @@
   "first_seen": "2026-12-05T16:05:24+00:00",
   "source": "yt-transcripts",
   "title": "Trump SHUTS DOWN Kaitlin Collins Over Jensen Huang Question"
+ },
+ "ytv:pxbqwFjjH1M": {
+  "first_seen": "2026-12-20T00:35:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Russian Spies Caused Deadly Explosions in Serbian Factory, U.S. Assesses"
  },
  "ytv:pxsDDWHnKis": {
   "first_seen": "2026-11-30T15:20:36+00:00",
