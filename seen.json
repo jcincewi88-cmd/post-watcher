@@ -1190,6 +1190,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=JEwUGbqgIOg"
    },
+   "Ra1L4HxCJYA": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-20T02:10:52+00:00",
+    "title": "FULL SPEECH: Spencer Pratt Delivers Remarks at TPUSA's AmFest - 12/19/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Ra1L4HxCJYA"
+   },
    "_mHHMsFMd0o": {
     "channel": "Washington Post",
     "next": "2026-12-20T04:30:45+00:00",
@@ -25223,6 +25230,11 @@
   "first_seen": "2026-12-04T11:10:39+00:00",
   "source": "yt-transcripts",
   "title": "I dread children\u2019s parties. Is it bad if I skip the birthdays of my friends\u2019 kids?"
+ },
+ "ytv:Ra1L4HxCJYA": {
+  "first_seen": "2026-12-20T02:00:52+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL SPEECH: Spencer Pratt Delivers Remarks at TPUSA's AmFest - 12/19/26"
  },
  "ytv:RbM6e_7YJl4": {
   "first_seen": "2026-12-14T23:10:28+00:00",
