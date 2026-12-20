@@ -1199,9 +1199,9 @@
    },
    "7JxF235L5iE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T11:10:33+00:00",
+    "next": "2026-12-20T16:35:40+00:00",
     "title": "Reindeer - SNL",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=7JxF235L5iE"
    },
    "8hRJ4niq4lQ": {
@@ -1234,17 +1234,10 @@
    },
    "Ghc3S7crL7M": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T11:10:33+00:00",
+    "next": "2026-12-20T16:35:40+00:00",
     "title": "Lutnick NVIDIA Cold Open - SNL",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=Ghc3S7crL7M"
-   },
-   "JEwUGbqgIOg": {
-    "channel": "Washington Post",
-    "next": "2026-12-20T11:10:50+00:00",
-    "title": "Israeli police deploy tear gas and water cannons against right wing protesters",
     "tries": 6,
-    "url": "https://www.youtube.com/watch?v=JEwUGbqgIOg"
+    "url": "https://www.youtube.com/watch?v=Ghc3S7crL7M"
    },
    "NHDrwOsZsMY": {
     "channel": "Saturday Night Live",
@@ -1262,9 +1255,9 @@
    },
    "PNzVw4tnfeM": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T11:10:33+00:00",
+    "next": "2026-12-20T16:35:40+00:00",
     "title": "Timoth\u00e9e Chalamet Monologue - SNL",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=PNzVw4tnfeM"
    },
    "Pm3yVkm2h1Q": {
@@ -1304,9 +1297,9 @@
    },
    "VVD-A83AMmE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T11:10:33+00:00",
+    "next": "2026-12-20T16:35:40+00:00",
     "title": "Shop TV: Pear Tree - SNL",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=VVD-A83AMmE"
    },
    "Whx3Dow4bOM": {
@@ -1353,16 +1346,16 @@
    },
    "o4Gwix0Owgc": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T11:10:33+00:00",
+    "next": "2026-12-20T16:35:40+00:00",
     "title": "howard lutnick testifies before the senate banking committee",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=o4Gwix0Owgc"
    },
    "oaeipQHabBQ": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T11:10:33+00:00",
+    "next": "2026-12-20T16:35:40+00:00",
     "title": "nut-free pears for just $25.99",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=oaeipQHabBQ"
    },
    "pxbqwFjjH1M": {
@@ -1374,9 +1367,9 @@
    },
    "tAPk1Oi7k8k": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T11:10:33+00:00",
+    "next": "2026-12-20T16:35:40+00:00",
     "title": "there\u2019s been some bright spots this year",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=tAPk1Oi7k8k"
    },
    "w5WFb7osRN4": {
@@ -23232,6 +23225,11 @@
   "source": "yt-transcripts",
   "title": "Congress Just Got AI And Still Can\u2019t Keep Up"
  },
+ "ytv:MBe0Mr1ZRQM": {
+  "first_seen": "2026-12-20T11:15:40+00:00",
+  "source": "yt-transcripts",
+  "title": "HIDDEN DIVIDE: America's housing market is telling two VERY different stories"
+ },
  "ytv:MD0UBp6iKbE": {
   "first_seen": "2026-12-10T08:40:24+00:00",
   "source": "yt-transcripts",
@@ -40341,6 +40339,11 @@
   "first_seen": "2026-12-10T17:05:33+00:00",
   "source": "yt-transcripts",
   "title": "Carla Sands Recounts Recent Meeting With VP Vance & Safety Across the Country - 12/10/26"
+ },
+ "ytv:za2AmWKubvY": {
+  "first_seen": "2026-12-20T11:15:40+00:00",
+  "source": "yt-transcripts",
+  "title": "What could derail the global economy in 2027? | The Economist"
  },
  "ytv:zb8ChS8bwBg": {
   "first_seen": "2026-11-23T22:30:30+00:00",
