@@ -1183,6 +1183,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "0SULU747O0M": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-20T06:45:44+00:00",
+    "title": "step aside, comet",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=0SULU747O0M"
+   },
    "7JxF235L5iE": {
     "channel": "Saturday Night Live",
     "next": "2026-12-20T07:05:35+00:00",
@@ -1218,11 +1225,18 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=Pm3yVkm2h1Q"
    },
+   "TF_V6N4nwbA": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-20T06:45:44+00:00",
+    "title": "Charli xcx: Camera (Live) - SNL",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=TF_V6N4nwbA"
+   },
    "UqkOp3yZ0mU": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T06:35:35+00:00",
+    "next": "2026-12-20T06:55:44+00:00",
     "title": "weekend update!",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=UqkOp3yZ0mU"
    },
    "VVD-A83AMmE": {
@@ -1248,16 +1262,16 @@
    },
    "hcp6dUsaJoM": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T06:35:35+00:00",
+    "next": "2026-12-20T06:55:44+00:00",
     "title": "Variety's Actors on Actors - SNL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=hcp6dUsaJoM"
    },
    "nyaxSftOmZ4": {
     "channel": "Washington Post",
-    "next": "2026-12-20T06:35:37+00:00",
+    "next": "2026-12-20T11:55:44+00:00",
     "title": "Deaf cat sets Guinness World Record for loudest meow",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=nyaxSftOmZ4"
    },
    "o4Gwix0Owgc": {
@@ -1297,9 +1311,9 @@
    },
    "zwqX-JMcWpQ": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T06:35:35+00:00",
+    "next": "2026-12-20T06:55:44+00:00",
     "title": "merry christmas from tucker carlson",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=zwqX-JMcWpQ"
    }
   }
@@ -13949,6 +13963,11 @@
   "source": "yt-transcripts",
   "title": "Andy Burnham to address parliament after EU summit agreements \u2013 watch live"
  },
+ "ytv:0SULU747O0M": {
+  "first_seen": "2026-12-20T06:35:44+00:00",
+  "source": "yt-transcripts",
+  "title": "step aside, comet"
+ },
  "ytv:0SfTpEyISZM": {
   "first_seen": "2026-11-29T01:10:28+00:00",
   "source": "yt-transcripts",
@@ -26108,6 +26127,11 @@
   "first_seen": "2026-12-03T22:50:32+00:00",
   "source": "yt-transcripts",
   "title": "I want Asian massage"
+ },
+ "ytv:TF_V6N4nwbA": {
+  "first_seen": "2026-12-20T06:35:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Charli xcx: Camera (Live) - SNL"
  },
  "ytv:TGFUb6w1hCo": {
   "first_seen": "2026-12-05T15:15:22+00:00",
