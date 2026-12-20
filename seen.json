@@ -1185,9 +1185,9 @@
   "yt_pending": {
    "0SULU747O0M": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T07:55:35+00:00",
+    "next": "2026-12-20T09:20:41+00:00",
     "title": "step aside, comet",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=0SULU747O0M"
    },
    "2jYCwF_WaYc": {
@@ -1288,11 +1288,18 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=QQ1tTHM772I"
    },
+   "R9K--f9tQsk": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-20T08:10:41+00:00",
+    "title": "but first, bells",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=R9K--f9tQsk"
+   },
    "TF_V6N4nwbA": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T07:55:35+00:00",
+    "next": "2026-12-20T09:20:41+00:00",
     "title": "Charli xcx: Camera (Live) - SNL",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=TF_V6N4nwbA"
    },
    "UqkOp3yZ0mU": {
@@ -25295,6 +25302,11 @@
   "first_seen": "2026-12-01T23:40:33+00:00",
   "source": "yt-transcripts",
   "title": "Legendary investor Warren Buffett dies at age 96"
+ },
+ "ytv:R9K--f9tQsk": {
+  "first_seen": "2026-12-20T08:00:41+00:00",
+  "source": "yt-transcripts",
+  "title": "but first, bells"
  },
  "ytv:RA9dxwta-7E": {
   "first_seen": "2026-12-06T16:15:39+00:00",
