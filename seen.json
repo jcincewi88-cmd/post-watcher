@@ -1239,6 +1239,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=NjYfgMOIdGw"
    },
+   "Pl-VYYCVsgQ": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-20T22:00:29+00:00",
+    "title": "Providence Baptist Church LIVE Candlelight, Carols and Communion 12/20/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Pl-VYYCVsgQ"
+   },
    "i-zwhED4yX8": {
     "channel": "Saturday Night Live",
     "next": "2026-12-20T22:50:27+00:00",
@@ -24694,6 +24701,11 @@
   "first_seen": "2026-12-02T11:00:52+00:00",
   "source": "yt-transcripts",
   "title": "Huang\u2019s Maybach misstep"
+ },
+ "ytv:Pl-VYYCVsgQ": {
+  "first_seen": "2026-12-20T21:50:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Providence Baptist Church LIVE Candlelight, Carols and Communion 12/20/26"
  },
  "ytv:Pm3yVkm2h1Q": {
   "first_seen": "2026-12-20T04:30:33+00:00",
