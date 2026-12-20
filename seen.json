@@ -1183,6 +1183,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "JEwUGbqgIOg": {
+    "channel": "Washington Post",
+    "next": "2026-12-20T00:35:29+00:00",
+    "title": "Israeli police deploy tear gas and water cannons against right wing protesters",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=JEwUGbqgIOg"
+   },
    "_mHHMsFMd0o": {
     "channel": "Washington Post",
     "next": "2026-12-20T00:25:52+00:00",
@@ -21627,6 +21634,11 @@
   "first_seen": "2026-12-19T15:05:39+00:00",
   "source": "yt-transcripts",
   "title": "Why Pre-Seed Funds Don't Make Sense and Are BS | Missing Etched and Hugging Face | Ed Lando"
+ },
+ "ytv:JEwUGbqgIOg": {
+  "first_seen": "2026-12-20T00:25:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Israeli police deploy tear gas and water cannons against right wing protesters"
  },
  "ytv:JF5W20NVLL4": {
   "first_seen": "2026-11-23T22:30:30+00:00",
