@@ -1190,13 +1190,6 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=-5e2jPoh4Io"
    },
-   "0SULU747O0M": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-20T17:30:33+00:00",
-    "title": "step aside, comet",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=0SULU747O0M"
-   },
    "2jYCwF_WaYc": {
     "channel": "Saturday Night Live",
     "next": "2026-12-20T18:25:28+00:00",
@@ -1274,6 +1267,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=NUi_1mFz2no"
    },
+   "OKj6K60wlsc": {
+    "channel": "Face the Nation",
+    "next": "2026-12-20T17:40:34+00:00",
+    "title": "Virginia Gov. Spanberger says there's a \"complete disinvestment\" in federal cyber preparedness",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=OKj6K60wlsc"
+   },
    "QAIEENPG4aU": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-20T17:30:58+00:00",
@@ -1294,13 +1294,6 @@
     "title": "but first, bells",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=R9K--f9tQsk"
-   },
-   "TF_V6N4nwbA": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-20T17:30:33+00:00",
-    "title": "Charli xcx: Camera (Live) - SNL",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=TF_V6N4nwbA"
    },
    "Whx3Dow4bOM": {
     "channel": "Saturday Night Live",
@@ -24128,6 +24121,11 @@
   "first_seen": "2026-12-08T06:05:27+00:00",
   "source": "yt-transcripts",
   "title": "WALL STREET ON EDGE: AI concerns rattle investors ahead of Fed rate decision"
+ },
+ "ytv:OKj6K60wlsc": {
+  "first_seen": "2026-12-20T17:30:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Virginia Gov. Spanberger says there's a \"complete disinvestment\" in federal cyber preparedness"
  },
  "ytv:OKvrpk0Zqkc": {
   "first_seen": "2026-11-23T22:30:30+00:00",
