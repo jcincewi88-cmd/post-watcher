@@ -1281,13 +1281,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=TF_V6N4nwbA"
    },
-   "UqkOp3yZ0mU": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-20T17:05:29+00:00",
-    "title": "weekend update!",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=UqkOp3yZ0mU"
-   },
    "Whx3Dow4bOM": {
     "channel": "Saturday Night Live",
     "next": "2026-12-20T18:25:28+00:00",
@@ -1316,13 +1309,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=g7rNASlBqGU"
    },
-   "hcp6dUsaJoM": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-20T17:05:29+00:00",
-    "title": "Variety's Actors on Actors - SNL",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=hcp6dUsaJoM"
-   },
    "w5WFb7osRN4": {
     "channel": "Saturday Night Live",
     "next": "2026-12-20T18:25:28+00:00",
@@ -1343,13 +1329,6 @@
     "title": "LIVE Providence Baptist Church on RSBN- Sunday Morning Worship 12/20/26",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=zAyxa3g5JH0"
-   },
-   "zwqX-JMcWpQ": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-20T17:05:29+00:00",
-    "title": "merry christmas from tucker carlson",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=zwqX-JMcWpQ"
    }
   }
  },
@@ -28912,6 +28891,11 @@
   "first_seen": "2026-12-01T23:50:23+00:00",
   "source": "yt-transcripts",
   "title": "BREAKING: 'Oracle of Omaha' Warren Buffett dead at 96"
+ },
+ "ytv:ZSN0AEncgUA": {
+  "first_seen": "2026-12-20T17:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "BP's DEFINITIVE Xmas Movie Rankings"
  },
  "ytv:ZScQlarvYs0": {
   "first_seen": "2026-12-18T16:10:31+00:00",
