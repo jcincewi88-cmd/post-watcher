@@ -1192,9 +1192,9 @@
    },
    "1hUKCXyYZyE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T19:35:46+00:00",
+    "next": "2026-12-20T19:55:52+00:00",
     "title": "he\u2019s just looking out for his seat buddy",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=1hUKCXyYZyE"
    },
    "2mHsF4Yp3iM": {
@@ -1238,13 +1238,6 @@
     "title": "santa\u2019s making things right",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=i-zwhED4yX8"
-   },
-   "kYAig3w0f3g": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-20T19:35:30+00:00",
-    "title": "FULL DEBATE: The American Dream: Broken or Booming? - 12/20/26",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=kYAig3w0f3g"
    },
    "zAyxa3g5JH0": {
     "channel": "Right Side Broadcasting Network",
@@ -33219,6 +33212,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Matt McCusker's new job"
+ },
+ "ytv:iqUYFeToCyg": {
+  "first_seen": "2026-12-20T19:35:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Kid Rock on Charlie Kirk: The Truth About His Spiritual Journey"
  },
  "ytv:iqhoUm_DZDM": {
   "first_seen": "2026-12-10T18:10:36+00:00",
