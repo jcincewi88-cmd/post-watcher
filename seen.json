@@ -1192,9 +1192,9 @@
    },
    "1hUKCXyYZyE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T19:55:52+00:00",
+    "next": "2026-12-20T20:35:55+00:00",
     "title": "he\u2019s just looking out for his seat buddy",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=1hUKCXyYZyE"
    },
    "2mHsF4Yp3iM": {
@@ -1238,6 +1238,13 @@
     "title": "santa\u2019s making things right",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=i-zwhED4yX8"
+   },
+   "nC-_ghDoDwM": {
+    "channel": "Face the Nation",
+    "next": "2026-12-20T20:05:55+00:00",
+    "title": "Face the Nation: Spanberger, Gottlieb, Johnson",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=nC-_ghDoDwM"
    },
    "zAyxa3g5JH0": {
     "channel": "Right Side Broadcasting Network",
@@ -35197,6 +35204,11 @@
   "first_seen": "2026-11-25T13:05:27+00:00",
   "source": "yt-transcripts",
   "title": "Barbecue, Anthony Bourdain and the American dream"
+ },
+ "ytv:nC-_ghDoDwM": {
+  "first_seen": "2026-12-20T19:55:55+00:00",
+  "source": "yt-transcripts",
+  "title": "Face the Nation: Spanberger, Gottlieb, Johnson"
  },
  "ytv:nCB_ANxynBo": {
   "first_seen": "2026-12-14T14:35:29+00:00",
