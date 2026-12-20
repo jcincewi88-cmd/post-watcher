@@ -1241,9 +1241,9 @@
    },
    "L3yA1U1bEuY": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-20T15:00:40+00:00",
+    "next": "2026-12-20T17:45:35+00:00",
     "title": "TOP STORIES: \u201cProtect College Sports Act\u201d passed, Epstein Files latest, holiday travel weather",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=L3yA1U1bEuY"
    },
    "NHDrwOsZsMY": {
@@ -30287,6 +30287,11 @@
   "first_seen": "2026-11-24T19:10:29+00:00",
   "source": "yt-transcripts",
   "title": "This Trumper is all about treating women with respect & he has the T-shirt to prove it #TDS30 #2016"
+ },
+ "ytv:bx56omPA86k": {
+  "first_seen": "2026-12-20T15:05:35+00:00",
+  "source": "yt-transcripts",
+  "title": "How do you make an #IMAX #camera quiet enough to record dialogue? #keighley #blimp #christophernolan"
  },
  "ytv:bxlEEFmz6Ps": {
   "first_seen": "2026-12-19T23:50:26+00:00",
