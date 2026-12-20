@@ -1197,6 +1197,20 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=2jYCwF_WaYc"
    },
+   "423Hje7I65g": {
+    "channel": "20VC with Harry Stebbings",
+    "next": "2026-12-20T13:25:27+00:00",
+    "title": "Microsoft Should Buy OpenAI",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=423Hje7I65g"
+   },
+   "6YfYNd3qCEU": {
+    "channel": "Fox Business",
+    "next": "2026-12-20T13:25:27+00:00",
+    "title": "Theologian calls out Talarico over 'AGGRESSIVE' Holy Family comparison",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=6YfYNd3qCEU"
+   },
    "7JxF235L5iE": {
     "channel": "Saturday Night Live",
     "next": "2026-12-20T16:35:40+00:00",
@@ -15608,6 +15622,11 @@
   "source": "yt-transcripts",
   "title": "\"You are under oath!\""
  },
+ "ytv:423Hje7I65g": {
+  "first_seen": "2026-12-20T13:15:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Microsoft Should Buy OpenAI"
+ },
  "ytv:46VGX12J99U": {
   "first_seen": "2026-12-11T17:55:40+00:00",
   "source": "yt-transcripts",
@@ -16587,6 +16606,11 @@
   "first_seen": "2026-12-18T03:15:31+00:00",
   "source": "yt-transcripts",
   "title": "Lutnick DEFLECTS blame for Nvidia chips in China"
+ },
+ "ytv:6YfYNd3qCEU": {
+  "first_seen": "2026-12-20T13:15:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Theologian calls out Talarico over 'AGGRESSIVE' Holy Family comparison"
  },
  "ytv:6YzLXbkwP3o": {
   "first_seen": "2026-12-16T23:15:48+00:00",
