@@ -1185,16 +1185,16 @@
   "yt_pending": {
    "7JxF235L5iE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T06:05:23+00:00",
+    "next": "2026-12-20T06:25:27+00:00",
     "title": "Reindeer - SNL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=7JxF235L5iE"
    },
    "Ghc3S7crL7M": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T06:00:50+00:00",
+    "next": "2026-12-20T06:25:27+00:00",
     "title": "Lutnick NVIDIA Cold Open - SNL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Ghc3S7crL7M"
    },
    "JEwUGbqgIOg": {
@@ -1206,9 +1206,9 @@
    },
    "PNzVw4tnfeM": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T06:00:50+00:00",
+    "next": "2026-12-20T06:25:27+00:00",
     "title": "Timoth\u00e9e Chalamet Monologue - SNL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=PNzVw4tnfeM"
    },
    "Pm3yVkm2h1Q": {
@@ -1220,9 +1220,9 @@
    },
    "VVD-A83AMmE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T06:05:23+00:00",
+    "next": "2026-12-20T06:25:27+00:00",
     "title": "Shop TV: Pear Tree - SNL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=VVD-A83AMmE"
    },
    "_mHHMsFMd0o": {
@@ -1239,13 +1239,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=_pggpbFGutc"
    },
-   "mWgnpdW8Lmk": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-20T06:00:58+00:00",
-    "title": "a december to remember",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=mWgnpdW8Lmk"
-   },
    "nyaxSftOmZ4": {
     "channel": "Washington Post",
     "next": "2026-12-20T06:35:37+00:00",
@@ -1255,16 +1248,16 @@
    },
    "o4Gwix0Owgc": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T06:00:50+00:00",
+    "next": "2026-12-20T06:25:27+00:00",
     "title": "howard lutnick testifies before the senate banking committee",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=o4Gwix0Owgc"
    },
    "oaeipQHabBQ": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T06:05:23+00:00",
+    "next": "2026-12-20T06:25:27+00:00",
     "title": "nut-free pears for just $25.99",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=oaeipQHabBQ"
    },
    "pxbqwFjjH1M": {
@@ -1276,9 +1269,9 @@
    },
    "tAPk1Oi7k8k": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T06:05:23+00:00",
+    "next": "2026-12-20T06:25:27+00:00",
     "title": "there\u2019s been some bright spots this year",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=tAPk1Oi7k8k"
    },
    "whvnr96stzY": {
@@ -29019,6 +29012,11 @@
   "first_seen": "2026-12-09T19:30:41+00:00",
   "source": "yt-transcripts",
   "title": "The Fed raises interest rates"
+ },
+ "ytv:_6yV4N0vsNk": {
+  "first_seen": "2026-12-20T06:05:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Thousands of Netanyahu Supporters Protest Israel\u2019s New Government"
  },
  "ytv:_7D2xRTjLbg": {
   "first_seen": "2026-12-12T16:45:23+00:00",
