@@ -1185,9 +1185,9 @@
   "yt_pending": {
    "-5e2jPoh4Io": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T20:05:27+00:00",
+    "next": "2026-12-20T22:50:27+00:00",
     "title": "guaranteed to melt in your mouth",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=-5e2jPoh4Io"
    },
    "1hUKCXyYZyE": {
@@ -1199,9 +1199,9 @@
    },
    "2mHsF4Yp3iM": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T20:05:46+00:00",
+    "next": "2026-12-20T21:30:27+00:00",
     "title": "there\u2019s a new lead reindeer",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=2mHsF4Yp3iM"
    },
    "Gvn5ndYnjMk": {
@@ -1213,9 +1213,9 @@
    },
    "KGPKogIIndE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T20:05:27+00:00",
+    "next": "2026-12-20T22:50:27+00:00",
     "title": "tucker carlson is back with his takes on christmas",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=KGPKogIIndE"
    },
    "L3yA1U1bEuY": {
@@ -1234,17 +1234,10 @@
    },
    "i-zwhED4yX8": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-20T20:05:27+00:00",
+    "next": "2026-12-20T22:50:27+00:00",
     "title": "santa\u2019s making things right",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=i-zwhED4yX8"
-   },
-   "nC-_ghDoDwM": {
-    "channel": "Face the Nation",
-    "next": "2026-12-20T20:05:55+00:00",
-    "title": "Face the Nation: Spanberger, Gottlieb, Johnson",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=nC-_ghDoDwM"
    },
    "zAyxa3g5JH0": {
     "channel": "Right Side Broadcasting Network",
@@ -32154,6 +32147,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "\"I'M NOT MAGA\" Elon FREAKS, Abandons Trump"
+ },
+ "ytv:gNyagdZvSP4": {
+  "first_seen": "2026-12-20T20:10:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Is This The Biggest Scam In History?"
  },
  "ytv:gOYZ5j9NbGo": {
   "first_seen": "2026-12-19T00:50:32+00:00",
