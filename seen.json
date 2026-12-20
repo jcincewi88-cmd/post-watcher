@@ -1225,12 +1225,26 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=G1XscggWHaA"
    },
+   "Gvn5ndYnjMk": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-20T17:11:06+00:00",
+    "title": "colman domingo x $mokechedda",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Gvn5ndYnjMk"
+   },
    "L3yA1U1bEuY": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-20T17:45:35+00:00",
     "title": "TOP STORIES: \u201cProtect College Sports Act\u201d passed, Epstein Files latest, holiday travel weather",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=L3yA1U1bEuY"
+   },
+   "M12m819zZMk": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-20T17:11:06+00:00",
+    "title": "this week on update",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=M12m819zZMk"
    },
    "NHDrwOsZsMY": {
     "channel": "Saturday Night Live",
@@ -1322,6 +1336,13 @@
     "title": "Weekend Update: Lutnick Testifies on NVIDIA Scandal, Senate Overrides Trump\u2019s Epstein Veto - SNL",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=yYrZolhLYEg"
+   },
+   "zAyxa3g5JH0": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-20T17:11:06+00:00",
+    "title": "LIVE Providence Baptist Church on RSBN- Sunday Morning Worship 12/20/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=zAyxa3g5JH0"
    },
    "zwqX-JMcWpQ": {
     "channel": "Saturday Night Live",
@@ -20852,6 +20873,11 @@
   "source": "yt-transcripts",
   "title": "Iran's economy is reaching an 'UNPRECEDENTED' breaking point: Victoria Coates"
  },
+ "ytv:Gvn5ndYnjMk": {
+  "first_seen": "2026-12-20T17:01:06+00:00",
+  "source": "yt-transcripts",
+  "title": "colman domingo x $mokechedda"
+ },
  "ytv:Gwxgblw23O0": {
   "first_seen": "2026-12-01T18:15:33+00:00",
   "source": "yt-transcripts",
@@ -23156,6 +23182,11 @@
   "first_seen": "2026-12-15T04:00:29+00:00",
   "source": "yt-transcripts",
   "title": "FULL SPEECH: President Trump Delivers Remarks at G20 Leaders' Banquet Dinner - 12/14/26"
+ },
+ "ytv:M12m819zZMk": {
+  "first_seen": "2026-12-20T17:01:06+00:00",
+  "source": "yt-transcripts",
+  "title": "this week on update"
  },
  "ytv:M15R9GwbiE4": {
   "first_seen": "2026-11-25T15:05:33+00:00",
@@ -34327,6 +34358,11 @@
   "source": "yt-transcripts",
   "title": "President Trump & Sec. Lutnick on Massive Economic Boost of Chip Building in U.S. - 12/04/26"
  },
+ "ytv:lIru_oV1GvQ": {
+  "first_seen": "2026-12-20T17:01:06+00:00",
+  "source": "yt-transcripts",
+  "title": "Epstein Transparency Act: What's next?"
+ },
  "ytv:lJWYWxZcSbk": {
   "first_seen": "2026-12-17T18:25:25+00:00",
   "source": "yt-transcripts",
@@ -40151,6 +40187,11 @@
   "first_seen": "2026-12-03T11:15:38+00:00",
   "source": "yt-transcripts",
   "title": "US MILITARY OFFICIALS GIVE UPDATE ON GAZA"
+ },
+ "ytv:zAyxa3g5JH0": {
+  "first_seen": "2026-12-20T17:01:06+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE Providence Baptist Church on RSBN- Sunday Morning Worship 12/20/26"
  },
  "ytv:zBSRH-h4AQ8": {
   "first_seen": "2026-12-18T17:50:55+00:00",
