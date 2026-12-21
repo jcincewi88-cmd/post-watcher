@@ -1130,6 +1130,7 @@
   ],
   "warned": [
    "apify",
+   "nvidia",
    "usmint"
   ],
   "yt_channels": [
@@ -1370,6 +1371,13 @@
     "title": "Why is China winning the car wars? | FT #shorts",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=SvUU6gGgqWc"
+   },
+   "TaFt2wWcTpA": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-21T18:25:54+00:00",
+    "title": "Bitcoin is about to do something it has never done",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=TaFt2wWcTpA"
    },
    "UEGBGogwj74": {
     "channel": "Financial Times",
@@ -27077,6 +27085,11 @@
   "first_seen": "2026-11-29T23:10:31+00:00",
   "source": "yt-transcripts",
   "title": "Police discover cannabis farm hidden beneath children\u2019s playground"
+ },
+ "ytv:TaFt2wWcTpA": {
+  "first_seen": "2026-12-21T18:25:54+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin is about to do something it has never done"
  },
  "ytv:TaSNiW3VPug": {
   "first_seen": "2026-12-02T15:15:33+00:00",
