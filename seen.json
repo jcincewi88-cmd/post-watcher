@@ -1315,6 +1315,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=7u7ss7xeBmo"
    },
+   "8alhXyPfxiA": {
+    "channel": "C-SPAN",
+    "next": "2026-12-21T21:25:28+00:00",
+    "title": "Bessent: Trump accounts most important benefit since G.I. Bill",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=8alhXyPfxiA"
+   },
    "AY9MI1E0Ekc": {
     "channel": "C-SPAN",
     "next": "2026-12-21T18:01:05+00:00",
@@ -1468,6 +1475,13 @@
     "title": "What Not to Wear's Stacy London sees a deep dive in luxury fashion.",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=NLiMuO4xBq8"
+   },
+   "OJp_h6ceZEQ": {
+    "channel": "C-SPAN",
+    "next": "2026-12-21T21:25:28+00:00",
+    "title": "Trump: \"I have enemies\"",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=OJp_h6ceZEQ"
    },
    "Og7J0bH8Qzg": {
     "channel": "Fox Business",
@@ -18276,6 +18290,11 @@
   "source": "yt-transcripts",
   "title": "Black Friday Sales Bring Out the Worst in Humanity | The Daily Show"
  },
+ "ytv:8alhXyPfxiA": {
+  "first_seen": "2026-12-21T21:25:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Bessent: Trump accounts most important benefit since G.I. Bill"
+ },
  "ytv:8bR6zuWaoz8": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -25130,6 +25149,11 @@
   "first_seen": "2026-12-08T06:05:27+00:00",
   "source": "yt-transcripts",
   "title": "WALL STREET ON EDGE: AI concerns rattle investors ahead of Fed rate decision"
+ },
+ "ytv:OJp_h6ceZEQ": {
+  "first_seen": "2026-12-21T21:25:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump: \"I have enemies\""
  },
  "ytv:OKj6K60wlsc": {
   "first_seen": "2026-12-20T17:30:34+00:00",
