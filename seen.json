@@ -1231,6 +1231,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=3fpd_EmFM9k"
    },
+   "3nQcEku40X0": {
+    "channel": "The Daily Wire",
+    "next": "2026-12-21T18:05:34+00:00",
+    "title": "This aged like milk \ud83e\udd0c",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=3nQcEku40X0"
+   },
    "3zIo1PIwGHw": {
     "channel": "The Daily Wire",
     "next": "2026-12-21T16:15:33+00:00",
@@ -1342,6 +1349,13 @@
     "title": "DEADLY EXPLOSION: US suspects Russia's GRU behind MAJOR BLAST",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=QBZr443ttJs"
+   },
+   "Rmk_7_0jx3Y": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-21T18:05:34+00:00",
+    "title": "What Will Bitcoin Be Worth at the End of This Bull Run?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Rmk_7_0jx3Y"
    },
    "SvUU6gGgqWc": {
     "channel": "Financial Times",
@@ -15857,6 +15871,11 @@
   "source": "yt-transcripts",
   "title": "Crypto Doomsday\ud83d\udea8@TimWarrenTrades Technical Analysis\ud83d\udd25"
  },
+ "ytv:3nQcEku40X0": {
+  "first_seen": "2026-12-21T18:05:34+00:00",
+  "source": "yt-transcripts",
+  "title": "This aged like milk \ud83e\udd0c"
+ },
  "ytv:3o_duOZCHsY": {
   "first_seen": "2026-12-02T12:40:29+00:00",
   "source": "yt-transcripts",
@@ -26206,6 +26225,11 @@
   "first_seen": "2026-12-11T01:25:21+00:00",
   "source": "yt-transcripts",
   "title": "Christmas carolers take over New York"
+ },
+ "ytv:Rmk_7_0jx3Y": {
+  "first_seen": "2026-12-21T18:05:34+00:00",
+  "source": "yt-transcripts",
+  "title": "What Will Bitcoin Be Worth at the End of This Bull Run?"
  },
  "ytv:RnAFb0eDm-A": {
   "first_seen": "2026-12-17T10:50:25+00:00",
