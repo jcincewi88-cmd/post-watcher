@@ -1188,13 +1188,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "-5e2jPoh4Io": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-21T04:10:33+00:00",
-    "title": "guaranteed to melt in your mouth",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=-5e2jPoh4Io"
-   },
    "1hUKCXyYZyE": {
     "channel": "Saturday Night Live",
     "next": "2026-12-21T06:10:41+00:00",
@@ -1211,17 +1204,10 @@
    },
    "7kyzbsFj06E": {
     "channel": "Guardian News",
-    "next": "2026-12-21T04:05:29+00:00",
+    "next": "2026-12-21T05:30:42+00:00",
     "title": "Huge Hezbollah protest against Lebanon government",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=7kyzbsFj06E"
-   },
-   "KGPKogIIndE": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-21T04:10:33+00:00",
-    "title": "tucker carlson is back with his takes on christmas",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=KGPKogIIndE"
    },
    "NjYfgMOIdGw": {
     "channel": "Saturday Night Live",
@@ -1229,13 +1215,6 @@
     "title": "Weekend Update: Pensive Boy",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=NjYfgMOIdGw"
-   },
-   "i-zwhED4yX8": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-21T04:10:33+00:00",
-    "title": "santa\u2019s making things right",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=i-zwhED4yX8"
    }
   }
  },
