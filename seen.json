@@ -1287,6 +1287,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=6rlnX31PqCg"
    },
+   "78j4PpeqAQc": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-21T20:55:50+00:00",
+    "title": "Epstein Files Law Could Open the Floodgates to DOJ Lawsuits #shorts",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=78j4PpeqAQc"
+   },
    "7_o75_XbWGc": {
     "channel": "Yahoo Finance",
     "next": "2026-12-21T14:25:44+00:00",
@@ -17588,6 +17595,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Crypto Crashes as Anthropic Pulls Off the Biggest IPO Ever"
+ },
+ "ytv:78j4PpeqAQc": {
+  "first_seen": "2026-12-21T20:55:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Epstein Files Law Could Open the Floodgates to DOJ Lawsuits #shorts"
  },
  "ytv:78t7VrFCBIM": {
   "first_seen": "2026-11-30T14:05:29+00:00",
