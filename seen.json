@@ -1350,6 +1350,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Id87wHRcdGQ"
    },
+   "IhkHV0OdVz8": {
+    "channel": "C-SPAN",
+    "next": "2026-12-21T19:25:28+00:00",
+    "title": "Mast on AI chips: We're not talking about Xbox or PlayStation",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=IhkHV0OdVz8"
+   },
    "JVJHJLS4ljo": {
     "channel": "Face the Nation",
     "next": "2026-12-21T15:55:43+00:00",
@@ -22391,6 +22398,11 @@
   "first_seen": "2026-12-10T17:15:30+00:00",
   "source": "yt-transcripts",
   "title": "Trump gives AOC 'a lot of credit' for running for Senate"
+ },
+ "ytv:IhkHV0OdVz8": {
+  "first_seen": "2026-12-21T19:25:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Mast on AI chips: We're not talking about Xbox or PlayStation"
  },
  "ytv:Ii_z53qQSJw": {
   "first_seen": "2026-11-25T15:05:33+00:00",
