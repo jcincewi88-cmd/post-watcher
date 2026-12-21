@@ -1532,6 +1532,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=QBZr443ttJs"
    },
+   "QMuLPXRDOdg": {
+    "channel": "Fox Business",
+    "next": "2026-12-21T21:40:26+00:00",
+    "title": "GOP RECKONING: Senator says Republicans got it wrong",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=QMuLPXRDOdg"
+   },
    "Rmk_7_0jx3Y": {
     "channel": "VirtualBacon",
     "next": "2026-12-21T18:05:34+00:00",
@@ -26101,6 +26108,11 @@
   "first_seen": "2026-12-08T22:10:31+00:00",
   "source": "yt-transcripts",
   "title": "LESS THAN 1% OF POLYMARKET ACCOUNTS MADE 70% OF THE MONEY"
+ },
+ "ytv:QMuLPXRDOdg": {
+  "first_seen": "2026-12-21T21:40:26+00:00",
+  "source": "yt-transcripts",
+  "title": "GOP RECKONING: Senator says Republicans got it wrong"
  },
  "ytv:QNCd8UHCpFQ": {
   "first_seen": "2026-11-23T22:30:30+00:00",
