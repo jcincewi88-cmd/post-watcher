@@ -1455,6 +1455,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=K4yr2-TA87s"
    },
+   "LdMlcaSVZ5g": {
+    "channel": "Piers Morgan Uncensored",
+    "next": "2026-12-21T22:05:56+00:00",
+    "title": "Piers Morgan Meets Tucker Carlson... Sort Of? (Tony Lapidus Impression)",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=LdMlcaSVZ5g"
+   },
    "LrxEPDxpCNo": {
     "channel": "Fox Business",
     "next": "2026-12-21T18:45:49+00:00",
@@ -24064,6 +24071,11 @@
   "first_seen": "2026-12-11T20:10:22+00:00",
   "source": "yt-transcripts",
   "title": "Punch\u2019s beloved stuffed orangutan was placed next to him after he passed, mayor shares"
+ },
+ "ytv:LdMlcaSVZ5g": {
+  "first_seen": "2026-12-21T22:05:56+00:00",
+  "source": "yt-transcripts",
+  "title": "Piers Morgan Meets Tucker Carlson... Sort Of? (Tony Lapidus Impression)"
  },
  "ytv:LdS82Hc11Fc": {
   "first_seen": "2026-12-02T08:45:23+00:00",
