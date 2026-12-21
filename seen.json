@@ -1455,6 +1455,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=iIIOqlb297E"
    },
+   "iZV7j489-Mc": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-21T17:50:31+00:00",
+    "title": "LIVE: President Trump makes an announcement on Trump Accounts",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=iZV7j489-Mc"
+   },
    "jVQKE1aloXE": {
     "channel": "Club Random Podcast",
     "next": "2026-12-21T13:25:44+00:00",
@@ -33757,6 +33764,11 @@
   "first_seen": "2026-12-11T12:05:28+00:00",
   "source": "yt-transcripts",
   "title": "Punch the monkey, known for cuddling stuffed orangutan, dies at Japan zoo"
+ },
+ "ytv:iZV7j489-Mc": {
+  "first_seen": "2026-12-21T17:50:31+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: President Trump makes an announcement on Trump Accounts"
  },
  "ytv:ia4bZCcDxUc": {
   "first_seen": "2026-12-04T00:10:47+00:00",
