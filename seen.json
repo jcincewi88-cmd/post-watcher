@@ -1672,6 +1672,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=eWlOC7QSd8o"
    },
+   "fH2-4NHEiKM": {
+    "channel": "Fox Business",
+    "next": "2026-12-21T21:15:30+00:00",
+    "title": "Expert says Hakeem Jeffries puts Republicans in a TOUGH spot",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=fH2-4NHEiKM"
+   },
    "fZEyKMS24vE": {
     "channel": "C-SPAN",
     "next": "2026-12-21T21:05:28+00:00",
@@ -32918,6 +32925,11 @@
   "first_seen": "2026-12-14T15:25:34+00:00",
   "source": "yt-transcripts",
   "title": "What Could the Midterm Results Mean for Abortion Rights?"
+ },
+ "ytv:fH2-4NHEiKM": {
+  "first_seen": "2026-12-21T21:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Expert says Hakeem Jeffries puts Republicans in a TOUGH spot"
  },
  "ytv:fIAJauzFP5M": {
   "first_seen": "2026-11-25T01:50:23+00:00",
