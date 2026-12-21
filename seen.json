@@ -1301,6 +1301,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=QBZr443ttJs"
    },
+   "SvUU6gGgqWc": {
+    "channel": "Financial Times",
+    "next": "2026-12-21T16:05:41+00:00",
+    "title": "Why is China winning the car wars? | FT #shorts",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=SvUU6gGgqWc"
+   },
    "VxChy0D1swg": {
     "channel": "Fox Business",
     "next": "2026-12-21T13:25:44+00:00",
@@ -26461,6 +26468,11 @@
   "first_seen": "2026-12-16T15:30:55+00:00",
   "source": "yt-transcripts",
   "title": "WATCH LIVE: Pirro unveils findings of debanking probe involving Trump"
+ },
+ "ytv:SvUU6gGgqWc": {
+  "first_seen": "2026-12-21T16:05:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Why is China winning the car wars? | FT #shorts"
  },
  "ytv:SvpFfP5AF8c": {
   "first_seen": "2026-12-01T16:55:35+00:00",
