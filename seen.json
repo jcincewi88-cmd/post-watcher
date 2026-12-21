@@ -1252,6 +1252,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Dlu_n350wA8"
    },
+   "GXpQRSOiDP0": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-21T16:10:56+00:00",
+    "title": "AI EXPOSES Scientific Papers That May Have Used FAKE Data, This Is CRAZY",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=GXpQRSOiDP0"
+   },
    "Id87wHRcdGQ": {
     "channel": "Fox Business",
     "next": "2026-12-21T13:55:49+00:00",
@@ -20938,6 +20945,11 @@
   "first_seen": "2026-11-25T17:30:35+00:00",
   "source": "yt-transcripts",
   "title": "Why I DCA Bitcoin Instead of Waiting for 40K #bitcoin #crypto #shorts"
+ },
+ "ytv:GXpQRSOiDP0": {
+  "first_seen": "2026-12-21T16:10:56+00:00",
+  "source": "yt-transcripts",
+  "title": "AI EXPOSES Scientific Papers That May Have Used FAKE Data, This Is CRAZY"
  },
  "ytv:GYn3WM4i2Cc": {
   "first_seen": "2026-12-05T02:05:28+00:00",
