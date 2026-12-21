@@ -1210,6 +1210,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=DDJQvNyyqb4"
    },
+   "VxChy0D1swg": {
+    "channel": "Fox Business",
+    "next": "2026-12-21T11:25:28+00:00",
+    "title": "America is BOOMING: Larry Kudlow",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=VxChy0D1swg"
+   },
    "gyI076ZOtsM": {
     "channel": "POLITICO",
     "next": "2026-12-21T10:05:29+00:00",
@@ -27472,6 +27479,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "What Jurassic Park Got Wrong About Dinosaurs"
+ },
+ "ytv:VxChy0D1swg": {
+  "first_seen": "2026-12-21T11:25:28+00:00",
+  "source": "yt-transcripts",
+  "title": "America is BOOMING: Larry Kudlow"
  },
  "ytv:W0OJ66bj9gY": {
   "first_seen": "2026-12-08T22:35:21+00:00",
