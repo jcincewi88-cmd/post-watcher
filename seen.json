@@ -1203,6 +1203,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=NjYfgMOIdGw"
    },
+   "qUZwriRnobM": {
+    "channel": "Financial Times",
+    "next": "2026-12-21T08:15:49+00:00",
+    "title": "Quickfire questions with Reckitt CEO Kris Licht FT #shorts",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=qUZwriRnobM"
+   },
    "xxu6uc6Xxdc": {
     "channel": "The Diary Of A CEO",
     "next": "2026-12-21T08:10:29+00:00",
@@ -36720,6 +36727,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "They Want To Livestream An Execution??? \u2620\ufe0f - Tim Dillon"
+ },
+ "ytv:qUZwriRnobM": {
+  "first_seen": "2026-12-21T08:15:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Quickfire questions with Reckitt CEO Kris Licht FT #shorts"
  },
  "ytv:qUgf0NSuYXQ": {
   "first_seen": "2026-11-30T19:40:37+00:00",
