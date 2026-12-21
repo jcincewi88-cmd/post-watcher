@@ -1209,6 +1209,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=2mHsF4Yp3iM"
    },
+   "7kyzbsFj06E": {
+    "channel": "Guardian News",
+    "next": "2026-12-21T02:55:43+00:00",
+    "title": "Huge Hezbollah protest against Lebanon government",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=7kyzbsFj06E"
+   },
    "Gvn5ndYnjMk": {
     "channel": "Saturday Night Live",
     "next": "2026-12-21T03:55:28+00:00",
@@ -16984,6 +16991,11 @@
   "first_seen": "2026-12-09T03:10:28+00:00",
   "source": "yt-transcripts",
   "title": "AOC responds to reporters after announcing 2028 Senate bid"
+ },
+ "ytv:7kyzbsFj06E": {
+  "first_seen": "2026-12-21T02:45:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Huge Hezbollah protest against Lebanon government"
  },
  "ytv:7l7DJe6CCp0": {
   "first_seen": "2026-12-10T23:10:26+00:00",
