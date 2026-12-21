@@ -1245,6 +1245,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=3zIo1PIwGHw"
    },
+   "6rlnX31PqCg": {
+    "channel": "Tucker Carlson",
+    "next": "2026-12-21T18:11:00+00:00",
+    "title": "Meeting Demons and Hearing God\u2019s Voice: The Global Persecution of Christians and Revival Among Gen Z",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=6rlnX31PqCg"
+   },
    "7_o75_XbWGc": {
     "channel": "Yahoo Finance",
     "next": "2026-12-21T14:25:44+00:00",
@@ -1406,12 +1413,26 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=YVdK_x2NNJs"
    },
+   "YZmnnUPWKp4": {
+    "channel": "The Diary Of A CEO",
+    "next": "2026-12-21T18:11:00+00:00",
+    "title": "HOW TO MAKE $10,000 A MONTH",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=YZmnnUPWKp4"
+   },
    "_9dnErqifl4": {
     "channel": "The Wall Street Journal",
     "next": "2026-12-21T14:20:33+00:00",
     "title": "What El Ni\u00f1o Actually Is\u2014and Why It Matters",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=_9dnErqifl4"
+   },
+   "c-x5mBuXK3s": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-21T18:11:00+00:00",
+    "title": "The Moment Yellowstone Got a Little Too Real \ud83d\ude02",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=c-x5mBuXK3s"
    },
    "e9p3iyw3tH0": {
     "channel": "Fox Business",
@@ -1496,6 +1517,13 @@
     "title": "Memphis judge gives emotional speech to wrongfully convicted man",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=md0NO3iyU8A"
+   },
+   "n-d1itEdKio": {
+    "channel": "Danny Jones",
+    "next": "2026-12-21T18:11:00+00:00",
+    "title": "\"I Went to the Deepest Place On Earth & What I Found Should Not Exist.\" | Victor Vescovo",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=n-d1itEdKio"
    },
    "nM8nt1oy-_k": {
     "channel": "Washington Post",
@@ -17091,6 +17119,11 @@
   "source": "yt-transcripts",
   "title": "Young French Protesters Have a Message for Macron"
  },
+ "ytv:6rlnX31PqCg": {
+  "first_seen": "2026-12-21T18:11:00+00:00",
+  "source": "yt-transcripts",
+  "title": "Meeting Demons and Hearing God\u2019s Voice: The Global Persecution of Christians and Revival Among Gen Z"
+ },
  "ytv:6s5VrXc-HWs": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -29121,6 +29154,11 @@
   "source": "yt-transcripts",
   "title": "Amanda Seyfried Is Bringing Her Talents to SNL"
  },
+ "ytv:YZmnnUPWKp4": {
+  "first_seen": "2026-12-21T18:11:00+00:00",
+  "source": "yt-transcripts",
+  "title": "HOW TO MAKE $10,000 A MONTH"
+ },
  "ytv:Y_W4AyHnJNw": {
   "first_seen": "2026-12-08T14:20:40+00:00",
   "source": "yt-transcripts",
@@ -31000,6 +31038,11 @@
   "first_seen": "2026-12-11T23:20:30+00:00",
   "source": "yt-transcripts",
   "title": "WW2 Marine's Most Haunting Memory \ud83d\ude14"
+ },
+ "ytv:c-x5mBuXK3s": {
+  "first_seen": "2026-12-21T18:11:00+00:00",
+  "source": "yt-transcripts",
+  "title": "The Moment Yellowstone Got a Little Too Real \ud83d\ude02"
  },
  "ytv:c1C80IpeMKQ": {
   "first_seen": "2026-12-16T01:15:30+00:00",
@@ -35850,6 +35893,11 @@
   "first_seen": "2026-12-15T18:20:40+00:00",
   "source": "yt-transcripts",
   "title": "Christian Collins Calls for Fresh Faces in Republican Party to Help Propel It Forward - 12/15/26"
+ },
+ "ytv:n-d1itEdKio": {
+  "first_seen": "2026-12-21T18:11:00+00:00",
+  "source": "yt-transcripts",
+  "title": "\"I Went to the Deepest Place On Earth & What I Found Should Not Exist.\" | Victor Vescovo"
  },
  "ytv:n1hY7AC6lnI": {
   "first_seen": "2026-12-19T00:10:39+00:00",
