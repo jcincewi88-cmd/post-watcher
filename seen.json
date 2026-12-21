@@ -1315,6 +1315,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=7u7ss7xeBmo"
    },
+   "8YoOi5qYqGk": {
+    "channel": "Jimmy Kimmel Live",
+    "next": "2026-12-21T22:10:35+00:00",
+    "title": "Our Favorite Holiday Bits - Jimmy Kimmel LiveSTREAM!",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=8YoOi5qYqGk"
+   },
    "8alhXyPfxiA": {
     "channel": "C-SPAN",
     "next": "2026-12-21T21:25:28+00:00",
@@ -1552,6 +1559,13 @@
     "title": "GOP RECKONING: Senator says Republicans got it wrong",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=QMuLPXRDOdg"
+   },
+   "RaVBwRr_y84": {
+    "channel": "Anthony Pompliano",
+    "next": "2026-12-21T22:10:35+00:00",
+    "title": "Dan Ives Reveals His Top AI Stocks For 2027",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=RaVBwRr_y84"
    },
    "Rmk_7_0jx3Y": {
     "channel": "VirtualBacon",
@@ -1903,6 +1917,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=nrEEN_9itKU"
    },
+   "o3uwi5EFA-o": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-21T22:10:35+00:00",
+    "title": "SpaceX catches Super Heavy booster with launch tower\u2019s giant arms",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=o3uwi5EFA-o"
+   },
    "o57igPyA2I8": {
     "channel": "VirtualBacon",
     "next": "2026-12-21T20:30:37+00:00",
@@ -2063,6 +2084,13 @@
     "title": "Passive Income Experts: They're Making $1M With Zero Employees! | Daniel Priestley & Chris Koerner",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=xxu6uc6Xxdc"
+   },
+   "ykoTdoFVT9Q": {
+    "channel": "Business Insider",
+    "next": "2026-12-21T22:10:35+00:00",
+    "title": "#WarrenBuffett on how to be known as someone who delivers results at work. #careeradvice",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=ykoTdoFVT9Q"
    },
    "z6os7G7KbLY": {
     "channel": "The Daily Show",
@@ -18312,6 +18340,11 @@
   "source": "yt-transcripts",
   "title": "Why Aid Isn\u2019t Reaching Ebola\u2019s New Epicenter"
  },
+ "ytv:8YoOi5qYqGk": {
+  "first_seen": "2026-12-21T22:10:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Our Favorite Holiday Bits - Jimmy Kimmel LiveSTREAM!"
+ },
  "ytv:8ZY4ZUS0Z6Q": {
   "first_seen": "2026-12-10T19:00:36+00:00",
   "source": "yt-transcripts",
@@ -26711,6 +26744,11 @@
   "first_seen": "2026-12-20T02:00:52+00:00",
   "source": "yt-transcripts",
   "title": "FULL SPEECH: Spencer Pratt Delivers Remarks at TPUSA's AmFest - 12/19/26"
+ },
+ "ytv:RaVBwRr_y84": {
+  "first_seen": "2026-12-21T22:10:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Dan Ives Reveals His Top AI Stocks For 2027"
  },
  "ytv:RbM6e_7YJl4": {
   "first_seen": "2026-12-14T23:10:28+00:00",
@@ -37082,6 +37120,11 @@
   "source": "yt-transcripts",
   "title": "Secy. Rubio Criticizes Ukraine President Zelensky's Comments on the United States' Resolve"
  },
+ "ytv:o3uwi5EFA-o": {
+  "first_seen": "2026-12-21T22:10:35+00:00",
+  "source": "yt-transcripts",
+  "title": "SpaceX catches Super Heavy booster with launch tower\u2019s giant arms"
+ },
  "ytv:o4FfVgZGl2o": {
   "first_seen": "2026-12-05T19:45:41+00:00",
   "source": "yt-transcripts",
@@ -41661,6 +41704,11 @@
   "first_seen": "2026-12-01T04:50:33+00:00",
   "source": "yt-transcripts",
   "title": "Jimmy Kimmel Wins Bigly in ABC Lawsuit Against FCC, Trump\u2019s Wild Thanksgiving Post & LA Earthquakes"
+ },
+ "ytv:ykoTdoFVT9Q": {
+  "first_seen": "2026-12-21T22:10:35+00:00",
+  "source": "yt-transcripts",
+  "title": "#WarrenBuffett on how to be known as someone who delivers results at work. #careeradvice"
  },
  "ytv:ylQxAFj78PU": {
   "first_seen": "2026-12-15T02:35:30+00:00",
