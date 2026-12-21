@@ -1273,6 +1273,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Dlu_n350wA8"
    },
+   "Eb-Pz4bpP0U": {
+    "channel": "Fox Business",
+    "next": "2026-12-21T17:45:45+00:00",
+    "title": "HOLIDAY TRAVEL CHAOS? Millions of travelers threatened by weather",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Eb-Pz4bpP0U"
+   },
    "GXpQRSOiDP0": {
     "channel": "Timcast IRL",
     "next": "2026-12-21T16:10:56+00:00",
@@ -1489,6 +1496,13 @@
     "title": "get your silk on",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=plUxLhy1h4M"
+   },
+   "pwTFYHhKMSc": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-21T17:45:45+00:00",
+    "title": "Why Silicon Valley is misreading AI fears | The 8:30",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=pwTFYHhKMSc"
    },
    "q1x2G3Tocp4": {
     "channel": "Saturday Night Live",
@@ -20279,6 +20293,11 @@
   "source": "yt-transcripts",
   "title": "Pottinger & Vinograd on Nvidia scandal"
  },
+ "ytv:Eb-Pz4bpP0U": {
+  "first_seen": "2026-12-21T17:45:45+00:00",
+  "source": "yt-transcripts",
+  "title": "HOLIDAY TRAVEL CHAOS? Millions of travelers threatened by weather"
+ },
  "ytv:Ebi4kSzitKA": {
   "first_seen": "2026-12-14T06:40:28+00:00",
   "source": "yt-transcripts",
@@ -37098,6 +37117,11 @@
   "first_seen": "2026-11-29T22:25:25+00:00",
   "source": "yt-transcripts",
   "title": "President Trump answers question on Jensen Huang"
+ },
+ "ytv:pwTFYHhKMSc": {
+  "first_seen": "2026-12-21T17:45:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Silicon Valley is misreading AI fears | The 8:30"
  },
  "ytv:pxU7GmfKlvc": {
   "first_seen": "2026-12-16T21:50:51+00:00",
