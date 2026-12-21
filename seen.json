@@ -1205,9 +1205,9 @@
    },
    "7_o75_XbWGc": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-21T13:05:24+00:00",
+    "next": "2026-12-21T14:25:44+00:00",
     "title": "Yahoo Finance at the Close (4:00\u20134:30 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=7_o75_XbWGc"
    },
    "7kyzbsFj06E": {
@@ -1226,10 +1226,17 @@
    },
    "OhJoqJVFB-o": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-21T13:05:24+00:00",
+    "next": "2026-12-21T14:25:44+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=OhJoqJVFB-o"
+   },
+   "QBZr443ttJs": {
+    "channel": "Fox Business",
+    "next": "2026-12-21T13:05:44+00:00",
+    "title": "DEADLY EXPLOSION: US suspects Russia's GRU behind MAJOR BLAST",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=QBZr443ttJs"
    },
    "VxChy0D1swg": {
     "channel": "Fox Business",
@@ -25022,6 +25029,11 @@
   "first_seen": "2026-12-11T17:05:38+00:00",
   "source": "yt-transcripts",
   "title": "Rep. Massie on the Republican Pick for the 2028 Presidential Election"
+ },
+ "ytv:QBZr443ttJs": {
+  "first_seen": "2026-12-21T13:05:44+00:00",
+  "source": "yt-transcripts",
+  "title": "DEADLY EXPLOSION: US suspects Russia's GRU behind MAJOR BLAST"
  },
  "ytv:QCvXY5L2ZhY": {
   "first_seen": "2026-12-09T23:05:25+00:00",
