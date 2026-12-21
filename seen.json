@@ -1322,6 +1322,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Eb-Pz4bpP0U"
    },
+   "GKFh46cZFV4": {
+    "channel": "The Daily Show",
+    "next": "2026-12-21T19:10:36+00:00",
+    "title": "Looking for the perfect holiday gift? Get the Trump supporter in your life a Presidential Neck Vag!",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=GKFh46cZFV4"
+   },
    "GXpQRSOiDP0": {
     "channel": "Timcast IRL",
     "next": "2026-12-21T16:10:56+00:00",
@@ -21211,6 +21218,11 @@
   "first_seen": "2026-12-06T16:05:41+00:00",
   "source": "yt-transcripts",
   "title": "AI Will TRANSFORM Human DNA, We're Entering a NEW ERA"
+ },
+ "ytv:GKFh46cZFV4": {
+  "first_seen": "2026-12-21T19:10:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Looking for the perfect holiday gift? Get the Trump supporter in your life a Presidential Neck Vag!"
  },
  "ytv:GLZ5cV1h3H8": {
   "first_seen": "2026-11-23T22:30:30+00:00",
