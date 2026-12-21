@@ -1130,7 +1130,8 @@
   ],
   "warned": [
    "apify",
-   "usmint"
+   "usmint",
+   "yt-transcripts"
   ],
   "yt_channels": [
    "UC0p5jTq6Xx_DosDFxVXnWaQ",
