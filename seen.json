@@ -1210,6 +1210,10 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=NjYfgMOIdGw"
    }
+  },
+  "yt_stats": {
+   "apify": 0,
+   "direct": 0
   }
  },
  "http://karpathy.github.io/2015/11/14/ai/": {
