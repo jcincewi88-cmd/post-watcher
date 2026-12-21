@@ -1308,6 +1308,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=hbAc_i_KZU8"
    },
+   "iIIOqlb297E": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-21T14:45:33+00:00",
+    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=iIIOqlb297E"
+   },
    "jVQKE1aloXE": {
     "channel": "Club Random Podcast",
     "next": "2026-12-21T13:25:44+00:00",
@@ -1335,6 +1342,13 @@
     "title": "Quickfire questions with Reckitt CEO Kris Licht FT #shorts",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=qUZwriRnobM"
+   },
+   "rJHDU-1IxCc": {
+    "channel": "20VC with Harry Stebbings",
+    "next": "2026-12-21T14:45:33+00:00",
+    "title": "Smart Founders Need to Start Retardmaxxing",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=rJHDU-1IxCc"
    },
    "rUc_e0wXJPA": {
     "channel": "Vox",
@@ -33302,6 +33316,11 @@
   "source": "yt-transcripts",
   "title": "Latest on Jensen Huang's affairs, OpenAI meeting with lawmakers"
  },
+ "ytv:iIIOqlb297E": {
+  "first_seen": "2026-12-21T14:45:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)"
+ },
  "ytv:iIKPd-YSBD8": {
   "first_seen": "2026-12-02T02:30:35+00:00",
   "source": "yt-transcripts",
@@ -37336,6 +37355,11 @@
   "first_seen": "2026-12-18T21:10:34+00:00",
   "source": "yt-transcripts",
   "title": "Andrew Sypher Presents Awards to Students Who Have Served Their Communities - 12/18/26"
+ },
+ "ytv:rJHDU-1IxCc": {
+  "first_seen": "2026-12-21T14:45:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Smart Founders Need to Start Retardmaxxing"
  },
  "ytv:rJMv_Ryo9no": {
   "first_seen": "2026-11-26T00:10:26+00:00",
