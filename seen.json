@@ -1574,6 +1574,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=n-d1itEdKio"
    },
+   "n0XI7_TPD5A": {
+    "channel": "Guardian News",
+    "next": "2026-12-21T19:01:11+00:00",
+    "title": "'Jo Young is a hero of our times,' says judge in rape case",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=n0XI7_TPD5A"
+   },
    "nM8nt1oy-_k": {
     "channel": "Washington Post",
     "next": "2026-12-21T16:45:48+00:00",
@@ -35989,6 +35996,11 @@
   "first_seen": "2026-12-21T18:11:00+00:00",
   "source": "yt-transcripts",
   "title": "\"I Went to the Deepest Place On Earth & What I Found Should Not Exist.\" | Victor Vescovo"
+ },
+ "ytv:n0XI7_TPD5A": {
+  "first_seen": "2026-12-21T19:01:11+00:00",
+  "source": "yt-transcripts",
+  "title": "'Jo Young is a hero of our times,' says judge in rape case"
  },
  "ytv:n1hY7AC6lnI": {
   "first_seen": "2026-12-19T00:10:39+00:00",
