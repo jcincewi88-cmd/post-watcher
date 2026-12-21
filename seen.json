@@ -1392,6 +1392,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=EdMnyjcjS7Y"
    },
+   "F8IIF7P2nXs": {
+    "channel": "Fox Business",
+    "next": "2026-12-21T22:45:28+00:00",
+    "title": "House voting on AI chip export controls",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=F8IIF7P2nXs"
+   },
    "Fa4MUOtStjM": {
     "channel": "Saturday Night Live",
     "next": "2026-12-21T19:45:35+00:00",
@@ -21112,6 +21119,11 @@
   "first_seen": "2026-12-12T18:10:38+00:00",
   "source": "yt-transcripts",
   "title": "The FBI Stopped Him\u2026"
+ },
+ "ytv:F8IIF7P2nXs": {
+  "first_seen": "2026-12-21T22:45:28+00:00",
+  "source": "yt-transcripts",
+  "title": "House voting on AI chip export controls"
  },
  "ytv:F9-L3Mxyvew": {
   "first_seen": "2026-12-17T20:10:40+00:00",
