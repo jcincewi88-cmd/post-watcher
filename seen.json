@@ -1357,6 +1357,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=JVJHJLS4ljo"
    },
+   "J_sF9fCSQxc": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-21T19:15:48+00:00",
+    "title": "OpenAI cuts off AI model that prioritized \"self-selected\" goals",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=J_sF9fCSQxc"
+   },
    "LrxEPDxpCNo": {
     "channel": "Fox Business",
     "next": "2026-12-21T18:45:49+00:00",
@@ -1454,6 +1461,13 @@
     "title": "America is BOOMING: Larry Kudlow",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=VxChy0D1swg"
+   },
+   "VyNynQYeRVI": {
+    "channel": "Piers Morgan Uncensored",
+    "next": "2026-12-21T19:15:48+00:00",
+    "title": "\"I DON'T Fear Death!\" Graham Hancock On AI Apocalypse, \"Power Of Gods\" & The Afterlife",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=VyNynQYeRVI"
    },
    "WaZt2YPvZn4": {
     "channel": "LiveNOW from FOX",
@@ -1594,6 +1608,20 @@
     "title": "Nick Cannon | Club Random with Bill Maher",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=jVQKE1aloXE"
+   },
+   "kZ9I-2FYwxQ": {
+    "channel": "The White House",
+    "next": "2026-12-21T19:15:48+00:00",
+    "title": "President Trump Makes an Announcement on Trump Accounts",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=kZ9I-2FYwxQ"
+   },
+   "lmy_pRbcXyA": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-21T19:15:48+00:00",
+    "title": "INTERVIEW - Doug Mastriano Joins Matthew Alvarez for an Interview - 12/21/26",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=lmy_pRbcXyA"
    },
    "md0NO3iyU8A": {
     "channel": "Guardian News",
@@ -22719,6 +22747,11 @@
   "source": "yt-transcripts",
   "title": "\"Bitcoin is Over...\" Here\u2019s What Comes Next"
  },
+ "ytv:J_sF9fCSQxc": {
+  "first_seen": "2026-12-21T19:15:48+00:00",
+  "source": "yt-transcripts",
+  "title": "OpenAI cuts off AI model that prioritized \"self-selected\" goals"
+ },
  "ytv:Jd1RQ_Di5ng": {
   "first_seen": "2026-12-17T03:40:46+00:00",
   "source": "yt-transcripts",
@@ -28198,6 +28231,11 @@
   "first_seen": "2026-12-21T11:25:28+00:00",
   "source": "yt-transcripts",
   "title": "America is BOOMING: Larry Kudlow"
+ },
+ "ytv:VyNynQYeRVI": {
+  "first_seen": "2026-12-21T19:15:48+00:00",
+  "source": "yt-transcripts",
+  "title": "\"I DON'T Fear Death!\" Graham Hancock On AI Apocalypse, \"Power Of Gods\" & The Afterlife"
  },
  "ytv:W0OJ66bj9gY": {
   "first_seen": "2026-12-08T22:35:21+00:00",
@@ -34979,6 +35017,11 @@
   "source": "yt-transcripts",
   "title": "FULL DEBATE: The American Dream: Broken or Booming? - 12/20/26"
  },
+ "ytv:kZ9I-2FYwxQ": {
+  "first_seen": "2026-12-21T19:15:48+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Makes an Announcement on Trump Accounts"
+ },
  "ytv:kaAhuZP7A44": {
   "first_seen": "2026-12-19T16:10:46+00:00",
   "source": "yt-transcripts",
@@ -35543,6 +35586,11 @@
   "first_seen": "2026-12-03T11:10:38+00:00",
   "source": "yt-transcripts",
   "title": "My husband seems to resent the time I spend being grandma"
+ },
+ "ytv:lmy_pRbcXyA": {
+  "first_seen": "2026-12-21T19:15:48+00:00",
+  "source": "yt-transcripts",
+  "title": "INTERVIEW - Doug Mastriano Joins Matthew Alvarez for an Interview - 12/21/26"
  },
  "ytv:loIhgU3_USI": {
   "first_seen": "2026-12-10T18:50:38+00:00",
