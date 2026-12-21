@@ -1217,6 +1217,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=0TNlkkW7iNM"
    },
+   "1ajKe14Ntn8": {
+    "channel": "Fox Business",
+    "next": "2026-12-21T23:20:34+00:00",
+    "title": "JD Vance CONFRONTS hecklers at Turning Point USA's AmericaFest",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=1ajKe14Ntn8"
+   },
    "2GwDbM4-fGI": {
     "channel": "The Economist",
     "next": "2026-12-21T13:25:44+00:00",
@@ -2154,6 +2161,13 @@
     "title": "REVEALED: CIA Mind Control Doc LINKED To Sirhan Sirhan, McVeigh, Jack Ruby & More",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=wUPWVdKJ3o4"
+   },
+   "wfyW6eleSD0": {
+    "channel": "C-SPAN",
+    "next": "2026-12-21T23:20:34+00:00",
+    "title": "Boebert speaks after resignation from Congress",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=wfyW6eleSD0"
    },
    "x4je6ugTnsE": {
     "channel": "Fox Business",
@@ -15418,6 +15432,11 @@
   "first_seen": "2026-12-01T00:20:30+00:00",
   "source": "yt-transcripts",
   "title": "These Georgia Politicians Will Turn Georgia Into South Africa"
+ },
+ "ytv:1ajKe14Ntn8": {
+  "first_seen": "2026-12-21T23:20:34+00:00",
+  "source": "yt-transcripts",
+  "title": "JD Vance CONFRONTS hecklers at Turning Point USA's AmericaFest"
  },
  "ytv:1bB3At2WE0M": {
   "first_seen": "2026-12-03T23:10:27+00:00",
@@ -40883,6 +40902,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Sleepy Trump Gets Chummy with Putin and Xi & Accomplishes \u201cNothing of Substance\u201d | The Daily Show"
+ },
+ "ytv:wfyW6eleSD0": {
+  "first_seen": "2026-12-21T23:20:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Boebert speaks after resignation from Congress"
  },
  "ytv:wg2i6DdUV-k": {
   "first_seen": "2026-12-09T19:15:42+00:00",
