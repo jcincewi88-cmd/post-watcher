@@ -1504,6 +1504,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=sWfXgV8BozQ"
    },
+   "t_nxyOBFxaw": {
+    "channel": "Business Insider",
+    "next": "2026-12-21T17:15:31+00:00",
+    "title": "How does a toxic #vegetable become a popular #Japanese #snack? #konjac #jerky #bigbusiness",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=t_nxyOBFxaw"
+   },
    "uygbbGj5qnI": {
     "channel": "POLITICO",
     "next": "2026-12-21T13:25:44+00:00",
@@ -38501,6 +38508,11 @@
   "first_seen": "2026-12-02T12:10:24+00:00",
   "source": "yt-transcripts",
   "title": "Rubio takes questions from reporters following NATO discussions on Ukraine"
+ },
+ "ytv:t_nxyOBFxaw": {
+  "first_seen": "2026-12-21T17:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "How does a toxic #vegetable become a popular #Japanese #snack? #konjac #jerky #bigbusiness"
  },
  "ytv:t_rqBmkYD1E": {
   "first_seen": "2026-12-15T20:40:32+00:00",
