@@ -1196,6 +1196,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=2GwDbM4-fGI"
    },
+   "7_o75_XbWGc": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-21T11:40:26+00:00",
+    "title": "Yahoo Finance at the Close (4:00\u20134:30 p.m. ET)",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=7_o75_XbWGc"
+   },
    "7kyzbsFj06E": {
     "channel": "Guardian News",
     "next": "2026-12-21T08:15:30+00:00",
@@ -1209,6 +1216,13 @@
     "title": "Ruben Gallego on why Republicans lost their edge on immigration | From March",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=DDJQvNyyqb4"
+   },
+   "OhJoqJVFB-o": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-21T11:40:26+00:00",
+    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=OhJoqJVFB-o"
    },
    "VxChy0D1swg": {
     "channel": "Fox Business",
@@ -16930,6 +16944,11 @@
   "source": "yt-transcripts",
   "title": "Why are the King and Andy Burnham at odds? | FT #shorts"
  },
+ "ytv:7_o75_XbWGc": {
+  "first_seen": "2026-12-21T11:40:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Yahoo Finance at the Close (4:00\u20134:30 p.m. ET)"
+ },
  "ytv:7a9omPZH3do": {
   "first_seen": "2026-12-03T22:40:29+00:00",
   "source": "yt-transcripts",
@@ -24309,6 +24328,11 @@
   "first_seen": "2026-12-08T01:45:30+00:00",
   "source": "yt-transcripts",
   "title": "Trump threatens Ukraine aid cuts, troop withdrawals if government shuts down"
+ },
+ "ytv:OhJoqJVFB-o": {
+  "first_seen": "2026-12-21T11:40:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Market Hang (12:30\u20131:30 p.m. ET)"
  },
  "ytv:Ojrs1UjZIZA": {
   "first_seen": "2026-12-13T02:30:36+00:00",
