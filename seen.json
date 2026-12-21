@@ -1130,6 +1130,7 @@
   ],
   "warned": [
    "apify",
+   "nvidia",
    "usmint"
   ],
   "yt_channels": [
@@ -1223,6 +1224,13 @@
     "title": "Ruben Gallego on why Republicans lost their edge on immigration | From March",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=DDJQvNyyqb4"
+   },
+   "Id87wHRcdGQ": {
+    "channel": "Fox Business",
+    "next": "2026-12-21T13:55:49+00:00",
+    "title": "LEGAL SHOWDOWN: NYC's gas ban faces potential DEVASTATING legal challenge",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Id87wHRcdGQ"
    },
    "OhJoqJVFB-o": {
     "channel": "Yahoo Finance",
@@ -21757,6 +21765,11 @@
   "first_seen": "2026-11-29T03:30:32+00:00",
   "source": "yt-transcripts",
   "title": "Can a Record Label Control an Artist?"
+ },
+ "ytv:Id87wHRcdGQ": {
+  "first_seen": "2026-12-21T13:55:49+00:00",
+  "source": "yt-transcripts",
+  "title": "LEGAL SHOWDOWN: NYC's gas ban faces potential DEVASTATING legal challenge"
  },
  "ytv:Idpn4Op7dbg": {
   "first_seen": "2026-12-07T16:05:40+00:00",
