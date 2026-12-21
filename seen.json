@@ -1476,6 +1476,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=NLiMuO4xBq8"
    },
+   "NpH9iAxD3gk": {
+    "channel": "Vox",
+    "next": "2026-12-21T21:35:28+00:00",
+    "title": "The myth behind the US military\u2019s Santa tracker",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=NpH9iAxD3gk"
+   },
    "OJp_h6ceZEQ": {
     "channel": "C-SPAN",
     "next": "2026-12-21T21:25:28+00:00",
@@ -24974,6 +24981,11 @@
   "first_seen": "2026-12-16T18:10:24+00:00",
   "source": "yt-transcripts",
   "title": "Delta Force Told Saddam Hussein Exactly What Was Coming \ud83d\ude33"
+ },
+ "ytv:NpH9iAxD3gk": {
+  "first_seen": "2026-12-21T21:35:28+00:00",
+  "source": "yt-transcripts",
+  "title": "The myth behind the US military\u2019s Santa tracker"
  },
  "ytv:NpoF-Ql6PGU": {
   "first_seen": "2026-11-28T22:30:28+00:00",
