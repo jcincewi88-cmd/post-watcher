@@ -1189,6 +1189,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "--tsgoM5tng": {
+    "channel": "The Daily Show",
+    "next": "2026-12-21T14:15:33+00:00",
+    "title": "30 F**king Years of Christmas on TDS: Michael Kosta & Troy Iwata Raise a Glass | The Daily Show",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=--tsgoM5tng"
+   },
    "-b3RHD7RGl0": {
     "channel": "Bankless",
     "next": "2026-12-21T13:25:44+00:00",
@@ -13367,6 +13374,11 @@
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "xai",
   "title": "xAI joins SpaceX SpaceX announced today that it has acquired xAI. Feb 2, 2026"
+ },
+ "ytv:--tsgoM5tng": {
+  "first_seen": "2026-12-21T14:15:33+00:00",
+  "source": "yt-transcripts",
+  "title": "30 F**king Years of Christmas on TDS: Michael Kosta & Troy Iwata Raise a Glass | The Daily Show"
  },
  "ytv:-0C2qjngZ0A": {
   "first_seen": "2026-12-11T15:25:43+00:00",
