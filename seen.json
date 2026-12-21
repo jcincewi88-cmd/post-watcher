@@ -1546,6 +1546,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Mo0lrRY7Ums"
    },
+   "N6ywaWNar98": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-21T23:55:29+00:00",
+    "title": "Boebert resigns from Congress",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=N6ywaWNar98"
+   },
    "NLiMuO4xBq8": {
     "channel": "Yahoo Finance",
     "next": "2026-12-21T18:45:49+00:00",
@@ -11505,6 +11512,11 @@
   "first_seen": "2026-12-14T23:35:41+00:00",
   "source": "anthropic-news",
   "title": "Physical AI"
+ },
+ "https://www.anthropic.com/news/piloting-a-speed-limit": {
+  "first_seen": "2026-12-21T23:55:29+00:00",
+  "source": "anthropic-news",
+  "title": "Piloting a speed limit on AI self-improvement"
  },
  "https://www.anthropic.com/news/policy": {
   "first_seen": "2026-11-21T00:05:17+00:00",
@@ -24925,6 +24937,11 @@
   "first_seen": "2026-12-03T08:40:26+00:00",
   "source": "yt-transcripts",
   "title": "US trade rep explains Trump admin's NEWLY proposed TARIFFS"
+ },
+ "ytv:N6ywaWNar98": {
+  "first_seen": "2026-12-21T23:55:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Boebert resigns from Congress"
  },
  "ytv:N74MOzeZ1oo": {
   "first_seen": "2026-12-15T14:15:39+00:00",
