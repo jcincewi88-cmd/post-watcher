@@ -1273,6 +1273,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=qUZwriRnobM"
    },
+   "rUc_e0wXJPA": {
+    "channel": "Vox",
+    "next": "2026-12-21T13:10:49+00:00",
+    "title": "Why does soy milk cost so much more than cow\u2019s milk?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=rUc_e0wXJPA"
+   },
    "sWfXgV8BozQ": {
     "channel": "Anthony Pompliano",
     "next": "2026-12-21T12:30:53+00:00",
@@ -37259,6 +37266,11 @@
   "first_seen": "2026-12-01T22:25:29+00:00",
   "source": "yt-transcripts",
   "title": "FAA chief clashes with Democrat over nationwide ground stop"
+ },
+ "ytv:rUc_e0wXJPA": {
+  "first_seen": "2026-12-21T13:10:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Why does soy milk cost so much more than cow\u2019s milk?"
  },
  "ytv:rVEEEbWZwdg": {
   "first_seen": "2026-12-07T20:45:22+00:00",
