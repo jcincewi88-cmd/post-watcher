@@ -1301,6 +1301,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=78j4PpeqAQc"
    },
+   "7YHKsmOJ9E4": {
+    "channel": "Business Insider",
+    "next": "2026-12-21T23:15:30+00:00",
+    "title": "What does a typical day look like for the #CEO of David's Bridal? #leadership #dayinlife #powerhours",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=7YHKsmOJ9E4"
+   },
    "7_o75_XbWGc": {
     "channel": "Yahoo Finance",
     "next": "2026-12-21T14:25:44+00:00",
@@ -1671,6 +1678,13 @@
     "title": "You're Scrolling Right Now for a Reason",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=VhHLDLYW2Bk"
+   },
+   "Vr0aAP2fPqo": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-21T23:15:30+00:00",
+    "title": "NEW: House passes bill to crack down on AI chip smuggling amid Nvidia scandal",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Vr0aAP2fPqo"
    },
    "VxChy0D1swg": {
     "channel": "Fox Business",
@@ -17950,6 +17964,11 @@
   "source": "yt-transcripts",
   "title": "'PARASITE': Former Trump adviser issues CHILLING bankruptcy warning to major cities"
  },
+ "ytv:7YHKsmOJ9E4": {
+  "first_seen": "2026-12-21T23:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "What does a typical day look like for the #CEO of David's Bridal? #leadership #dayinlife #powerhours"
+ },
  "ytv:7YLL-SUAOKY": {
   "first_seen": "2026-12-05T03:50:28+00:00",
   "source": "yt-transcripts",
@@ -28729,6 +28748,11 @@
   "first_seen": "2026-12-14T17:15:31+00:00",
   "source": "yt-transcripts",
   "title": "Russian President Putin Addresses G20, Lists Demands to End War"
+ },
+ "ytv:Vr0aAP2fPqo": {
+  "first_seen": "2026-12-21T23:15:30+00:00",
+  "source": "yt-transcripts",
+  "title": "NEW: House passes bill to crack down on AI chip smuggling amid Nvidia scandal"
  },
  "ytv:VrAhVJgTa7s": {
   "first_seen": "2026-11-23T22:30:30+00:00",
