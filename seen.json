@@ -1420,6 +1420,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=P6OZG0k3w_U"
    },
+   "PzMYgy4U_rA": {
+    "channel": "Matt Walsh",
+    "next": "2026-12-21T19:40:37+00:00",
+    "title": "PETA, it's not what it looks like",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=PzMYgy4U_rA"
+   },
    "Q-cNAZ82CQQ": {
     "channel": "Shawn Ryan Show",
     "next": "2026-12-21T19:05:47+00:00",
@@ -1692,6 +1699,13 @@
     "title": "INTERVIEW - Christian Collins Joins Matthew Alvarez for an Interview - 12/21/26",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=npxMS1KYNIc"
+   },
+   "nrEEN_9itKU": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-21T19:40:37+00:00",
+    "title": "Why I Invested in a Quantum Project That Helps Bitcoin",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=nrEEN_9itKU"
    },
    "ohbX86kVMQQ": {
     "channel": "LiveNOW from FOX",
@@ -25598,6 +25612,11 @@
   "source": "yt-transcripts",
   "title": "FULL EVENT: President Trump Holds Important Bilateral Meeting with To Lam of Vietnam - 12/14/26"
  },
+ "ytv:PzMYgy4U_rA": {
+  "first_seen": "2026-12-21T19:40:37+00:00",
+  "source": "yt-transcripts",
+  "title": "PETA, it's not what it looks like"
+ },
  "ytv:Pzhpbme3WsY": {
   "first_seen": "2026-12-10T20:10:27+00:00",
   "source": "yt-transcripts",
@@ -36572,6 +36591,11 @@
   "first_seen": "2026-12-21T19:05:47+00:00",
   "source": "yt-transcripts",
   "title": "INTERVIEW - Christian Collins Joins Matthew Alvarez for an Interview - 12/21/26"
+ },
+ "ytv:nrEEN_9itKU": {
+  "first_seen": "2026-12-21T19:40:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Why I Invested in a Quantum Project That Helps Bitcoin"
  },
  "ytv:nrQSicTQCsA": {
   "first_seen": "2026-12-02T02:30:35+00:00",
