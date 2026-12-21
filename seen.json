@@ -1658,6 +1658,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=eWlOC7QSd8o"
    },
+   "fZEyKMS24vE": {
+    "channel": "C-SPAN",
+    "next": "2026-12-21T21:05:28+00:00",
+    "title": "Vance: \"We are not giving you amnesty.\"",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=fZEyKMS24vE"
+   },
    "gErnuByYkyc": {
     "channel": "Yahoo Finance",
     "next": "2026-12-21T16:25:52+00:00",
@@ -1916,6 +1923,13 @@
     "title": "How does a toxic #vegetable become a popular #Japanese #snack? #konjac #jerky #bigbusiness",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=t_nxyOBFxaw"
+   },
+   "tptbF125RNs": {
+    "channel": "C-SPAN",
+    "next": "2026-12-21T21:05:28+00:00",
+    "title": "President Trump: \"...enemies have [said]\u2026Trump Accounts is amazing\"",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=tptbF125RNs"
    },
    "uKO7jvSpOdY": {
     "channel": "Washington Post",
@@ -33036,6 +33050,11 @@
   "source": "yt-transcripts",
   "title": "LIVE: President Trump Participates in Arizona Semiconductor Groundbreaking Ceremony - 12/04/26"
  },
+ "ytv:fZEyKMS24vE": {
+  "first_seen": "2026-12-21T21:05:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Vance: \"We are not giving you amnesty.\""
+ },
  "ytv:fbGwvwAGtbI": {
   "first_seen": "2026-12-08T14:55:24+00:00",
   "source": "yt-transcripts",
@@ -39345,6 +39364,11 @@
   "first_seen": "2026-12-20T00:20:48+00:00",
   "source": "yt-transcripts",
   "title": "I Gave $1,000 to AI Agents and Let Them Invest It: Here\u2019s How It Went"
+ },
+ "ytv:tptbF125RNs": {
+  "first_seen": "2026-12-21T21:05:28+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump: \"...enemies have [said]\u2026Trump Accounts is amazing\""
  },
  "ytv:trFZxu9bzac": {
   "first_seen": "2026-12-15T21:15:33+00:00",
