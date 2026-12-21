@@ -1518,6 +1518,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=c-x5mBuXK3s"
    },
+   "cMH_HHCbeBU": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-21T19:30:42+00:00",
+    "title": "Why I'm Still Holding My Micron Short From 820",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=cMH_HHCbeBU"
+   },
    "dslskqUjB-I": {
     "channel": "Anthony Pompliano",
     "next": "2026-12-21T18:20:42+00:00",
@@ -31378,6 +31385,11 @@
   "first_seen": "2026-12-09T15:20:31+00:00",
   "source": "yt-transcripts",
   "title": "This Brooklyn Bathhouse Mines Bitcoin to Heat Its Saunas"
+ },
+ "ytv:cMH_HHCbeBU": {
+  "first_seen": "2026-12-21T19:30:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Why I'm Still Holding My Micron Short From 820"
  },
  "ytv:cPdMTsTDctI": {
   "first_seen": "2026-11-23T22:30:30+00:00",
