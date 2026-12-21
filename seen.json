@@ -1462,6 +1462,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=K4yr2-TA87s"
    },
+   "LWyM89YXDlo": {
+    "channel": "C-SPAN",
+    "next": "2026-12-21T22:30:32+00:00",
+    "title": "SpaceX launches 16th Starship flight test",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=LWyM89YXDlo"
+   },
    "LdMlcaSVZ5g": {
     "channel": "Piers Morgan Uncensored",
     "next": "2026-12-21T22:05:56+00:00",
@@ -24044,6 +24051,11 @@
   "first_seen": "2026-12-01T22:05:36+00:00",
   "source": "yt-transcripts",
   "title": "23 arrested outside Hakeem Jeffries\u2019s office while protesting bill that fast-tracks data centers"
+ },
+ "ytv:LWyM89YXDlo": {
+  "first_seen": "2026-12-21T22:30:32+00:00",
+  "source": "yt-transcripts",
+  "title": "SpaceX launches 16th Starship flight test"
  },
  "ytv:LXJs8L9CiwE": {
   "first_seen": "2026-11-25T14:40:27+00:00",
