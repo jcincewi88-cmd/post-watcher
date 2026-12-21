@@ -1350,6 +1350,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=eWlOC7QSd8o"
    },
+   "gErnuByYkyc": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-21T16:25:52+00:00",
+    "title": "Dan Niles: The AI bubble and why I'm skipping Nvidia",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=gErnuByYkyc"
+   },
    "gPHAtlCBtjk": {
     "channel": "Fox Business",
     "next": "2026-12-21T15:35:30+00:00",
@@ -32541,6 +32548,11 @@
   "first_seen": "2026-11-29T13:15:29+00:00",
   "source": "yt-transcripts",
   "title": "HUMANITARIAN PUSH: Adviser says Melania Trump puts people ABOVE geopolitics"
+ },
+ "ytv:gErnuByYkyc": {
+  "first_seen": "2026-12-21T16:25:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Dan Niles: The AI bubble and why I'm skipping Nvidia"
  },
  "ytv:gEzp9lqicFU": {
   "first_seen": "2026-12-12T21:15:28+00:00",
