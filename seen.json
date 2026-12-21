@@ -1189,6 +1189,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "2GwDbM4-fGI": {
+    "channel": "The Economist",
+    "next": "2026-12-21T11:20:26+00:00",
+    "title": "How has Vladimir Putin weaponised wine? | The Economist",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=2GwDbM4-fGI"
+   },
    "7kyzbsFj06E": {
     "channel": "Guardian News",
     "next": "2026-12-21T08:15:30+00:00",
@@ -14710,6 +14717,11 @@
   "first_seen": "2026-12-02T07:15:27+00:00",
   "source": "yt-transcripts",
   "title": "Zendaya on Dune Coming to an End, Dancing with the Stars Loss & Huge Spider in Hotel Room"
+ },
+ "ytv:2GwDbM4-fGI": {
+  "first_seen": "2026-12-21T11:20:26+00:00",
+  "source": "yt-transcripts",
+  "title": "How has Vladimir Putin weaponised wine? | The Economist"
  },
  "ytv:2I3e49KpD2w": {
   "first_seen": "2026-11-25T04:45:27+00:00",
