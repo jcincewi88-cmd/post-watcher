@@ -1259,6 +1259,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Id87wHRcdGQ"
    },
+   "JVJHJLS4ljo": {
+    "channel": "Face the Nation",
+    "next": "2026-12-21T15:55:43+00:00",
+    "title": "Sens. John Kennedy, Bernie Sanders and more | Face the Nation Full Broadcast - Dec. 20, 2026",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=JVJHJLS4ljo"
+   },
    "M0A21zXhH4A": {
     "channel": "Fox Business",
     "next": "2026-12-21T15:20:31+00:00",
@@ -22254,6 +22261,11 @@
   "first_seen": "2026-12-15T20:10:27+00:00",
   "source": "yt-transcripts",
   "title": "Trump expands South Caucasus peace initiative"
+ },
+ "ytv:JVJHJLS4ljo": {
+  "first_seen": "2026-12-21T15:55:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Sens. John Kennedy, Bernie Sanders and more | Face the Nation Full Broadcast - Dec. 20, 2026"
  },
  "ytv:JVOw8slGQmg": {
   "first_seen": "2026-11-25T01:50:23+00:00",
