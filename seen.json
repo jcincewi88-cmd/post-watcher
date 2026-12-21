@@ -1224,6 +1224,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=2GwDbM4-fGI"
    },
+   "38HHKxmfios": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-21T23:10:33+00:00",
+    "title": "The Moment Joe Rogan Refused to Back Down \ud83d\ude33",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=38HHKxmfios"
+   },
    "3SoIQKS3FP8": {
     "channel": "Andrew Huberman",
     "next": "2026-12-21T17:10:28+00:00",
@@ -1518,12 +1525,26 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=NLiMuO4xBq8"
    },
+   "N_1nz0laeLQ": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-21T23:10:33+00:00",
+    "title": "The BIBLICAL Debate Over Modern Israel",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=N_1nz0laeLQ"
+   },
    "NpH9iAxD3gk": {
     "channel": "Vox",
     "next": "2026-12-21T21:35:28+00:00",
     "title": "The myth behind the US military\u2019s Santa tracker",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=NpH9iAxD3gk"
+   },
+   "O7THfCroS-s": {
+    "channel": "C-SPAN",
+    "next": "2026-12-21T23:10:33+00:00",
+    "title": "SpaceX Launches 16th Starship Flight Test",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=O7THfCroS-s"
    },
    "OJp_h6ceZEQ": {
     "channel": "C-SPAN",
@@ -1601,6 +1622,13 @@
     "title": "he\u2019s so pensive",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=S0KpNTg2zjg"
+   },
+   "SXeiQU99G2I": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-21T23:10:33+00:00",
+    "title": "This has bothered me...",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=SXeiQU99G2I"
    },
    "SvUU6gGgqWc": {
     "channel": "Financial Times",
@@ -16082,6 +16110,11 @@
   "source": "yt-transcripts",
   "title": "Why Bitcoin Wasn't ENOUGH For Vitalik Buterin"
  },
+ "ytv:38HHKxmfios": {
+  "first_seen": "2026-12-21T23:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "The Moment Joe Rogan Refused to Back Down \ud83d\ude33"
+ },
  "ytv:39Zy-2ybsaw": {
   "first_seen": "2026-12-09T21:15:22+00:00",
   "source": "yt-transcripts",
@@ -25012,6 +25045,11 @@
   "source": "yt-transcripts",
   "title": "Rep. Thomas Massie to Trump: \"Compliance is not optional after this\""
  },
+ "ytv:N_1nz0laeLQ": {
+  "first_seen": "2026-12-21T23:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "The BIBLICAL Debate Over Modern Israel"
+ },
  "ytv:N_rSiG70v5U": {
   "first_seen": "2026-11-26T01:15:29+00:00",
   "source": "yt-transcripts",
@@ -25236,6 +25274,11 @@
   "first_seen": "2026-11-28T03:20:36+00:00",
   "source": "yt-transcripts",
   "title": "A wealth tax would 'anti-America': Affirm CEO #shorts"
+ },
+ "ytv:O7THfCroS-s": {
+  "first_seen": "2026-12-21T23:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "SpaceX Launches 16th Starship Flight Test"
  },
  "ytv:O8OMbLLOvyk": {
   "first_seen": "2026-12-04T14:25:36+00:00",
@@ -27226,6 +27269,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Why Trump listens to Scott Bessent | The Axios Show Recap"
+ },
+ "ytv:SXeiQU99G2I": {
+  "first_seen": "2026-12-21T23:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "This has bothered me..."
  },
  "ytv:SXrLKxJpBXM": {
   "first_seen": "2026-12-10T15:50:42+00:00",
