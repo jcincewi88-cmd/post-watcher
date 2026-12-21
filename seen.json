@@ -1196,6 +1196,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=--tsgoM5tng"
    },
+   "-XSYXGVqKNk": {
+    "channel": "CNBC",
+    "next": "2026-12-21T15:10:30+00:00",
+    "title": "Why On And Hoka-Parent Deckers Stocks Struggle While Running Booms",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=-XSYXGVqKNk"
+   },
    "-b3RHD7RGl0": {
     "channel": "Bankless",
     "next": "2026-12-21T13:25:44+00:00",
@@ -1272,6 +1279,13 @@
     "title": "America is BOOMING: Larry Kudlow",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=VxChy0D1swg"
+   },
+   "YVdK_x2NNJs": {
+    "channel": "CNBC",
+    "next": "2026-12-21T15:10:30+00:00",
+    "title": "How automakers are trying to win back used car buyers",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=YVdK_x2NNJs"
    },
    "_9dnErqifl4": {
     "channel": "The Wall Street Journal",
@@ -13677,6 +13691,11 @@
   "first_seen": "2026-11-26T18:05:21+00:00",
   "source": "yt-transcripts",
   "title": "Joe Rogan Experience #2587 - Anthony Kim"
+ },
+ "ytv:-XSYXGVqKNk": {
+  "first_seen": "2026-12-21T15:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Why On And Hoka-Parent Deckers Stocks Struggle While Running Booms"
  },
  "ytv:-YGSvqeOCkw": {
   "first_seen": "2026-12-10T15:25:30+00:00",
@@ -28742,6 +28761,11 @@
   "first_seen": "2026-12-02T07:15:27+00:00",
   "source": "yt-transcripts",
   "title": "Ezra Frech on Dancing with the Stars Win, Prosthetic Leg Falling Off in Finale & Bestie Guillermo"
+ },
+ "ytv:YVdK_x2NNJs": {
+  "first_seen": "2026-12-21T15:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "How automakers are trying to win back used car buyers"
  },
  "ytv:YWcT46n7O_E": {
   "first_seen": "2026-12-13T17:35:32+00:00",
