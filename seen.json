@@ -1294,6 +1294,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=AY9MI1E0Ekc"
    },
+   "B2fp1lIevJg": {
+    "channel": "Danny Jones",
+    "next": "2026-12-21T20:15:34+00:00",
+    "title": "Obama Lied To You.",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=B2fp1lIevJg"
+   },
    "DDJQvNyyqb4": {
     "channel": "POLITICO",
     "next": "2026-12-21T13:25:44+00:00",
@@ -1384,6 +1391,13 @@
     "title": "OpenAI cuts off AI model that prioritized \"self-selected\" goals",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=J_sF9fCSQxc"
+   },
+   "K4yr2-TA87s": {
+    "channel": "Matt Walsh",
+    "next": "2026-12-21T20:15:34+00:00",
+    "title": "Five Hate Hoaxes We Debunked This Year",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=K4yr2-TA87s"
    },
    "LrxEPDxpCNo": {
     "channel": "Fox Business",
@@ -1510,6 +1524,13 @@
     "title": "Broadway 'Jersey Boys' actors remember Frankie Valli",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=WaZt2YPvZn4"
+   },
+   "WcHRVWJJffE": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-21T20:15:34+00:00",
+    "title": "Why I'm Not Buying Anthropic Stock",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=WcHRVWJJffE"
    },
    "XOGHM8xKsPE": {
     "channel": "Breaking Points",
@@ -1741,6 +1762,13 @@
     "title": "Jersey Boys Broadway actors who played Frankie Valli & the Four Seasons recall time with music icon",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=ohbX86kVMQQ"
+   },
+   "pceCbien_ac": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-21T20:15:34+00:00",
+    "title": "Why a Select Few Altcoins Are Beating Bitcoin",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=pceCbien_ac"
    },
    "plUxLhy1h4M": {
     "channel": "Saturday Night Live",
@@ -19079,6 +19107,11 @@
   "source": "yt-transcripts",
   "title": "Stanford student uses AI to reconstruct and organize shredded documents"
  },
+ "ytv:B2fp1lIevJg": {
+  "first_seen": "2026-12-21T20:15:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Obama Lied To You."
+ },
  "ytv:B2v3v_sGF9s": {
   "first_seen": "2026-12-07T16:25:30+00:00",
   "source": "yt-transcripts",
@@ -23048,6 +23081,11 @@
   "first_seen": "2026-11-27T21:55:26+00:00",
   "source": "yt-transcripts",
   "title": "Elderly woman on mobility scooter appears to damage neighbour's Christmas lights"
+ },
+ "ytv:K4yr2-TA87s": {
+  "first_seen": "2026-12-21T20:15:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Five Hate Hoaxes We Debunked This Year"
  },
  "ytv:K55dRfTeCuE": {
   "first_seen": "2026-12-06T06:45:37+00:00",
@@ -28633,6 +28671,11 @@
   "first_seen": "2026-11-26T21:00:58+00:00",
   "source": "yt-transcripts",
   "title": "XRP's 2025 record was only 29% above 2018"
+ },
+ "ytv:WcHRVWJJffE": {
+  "first_seen": "2026-12-21T20:15:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Why I'm Not Buying Anthropic Stock"
  },
  "ytv:WcrFRihnBYg": {
   "first_seen": "2026-12-16T18:15:33+00:00",
@@ -37433,6 +37476,11 @@
   "first_seen": "2026-12-03T23:10:27+00:00",
   "source": "yt-transcripts",
   "title": "FAA bars Airbus A220 takeoffs during freezing fog"
+ },
+ "ytv:pceCbien_ac": {
+  "first_seen": "2026-12-21T20:15:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Why a Select Few Altcoins Are Beating Bitcoin"
  },
  "ytv:pdp6hAhmd70": {
   "first_seen": "2026-12-20T19:20:29+00:00",
