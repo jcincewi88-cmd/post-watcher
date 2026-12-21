@@ -1301,6 +1301,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=uygbbGj5qnI"
    },
+   "x4je6ugTnsE": {
+    "channel": "Fox Business",
+    "next": "2026-12-21T13:20:51+00:00",
+    "title": "WATCH LIVE: Trump makes BIG announcement on Trump Accounts for children",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=x4je6ugTnsE"
+   },
    "xxu6uc6Xxdc": {
     "channel": "The Diary Of A CEO",
     "next": "2026-12-21T13:25:44+00:00",
@@ -39528,6 +39535,11 @@
   "first_seen": "2026-11-30T19:45:37+00:00",
   "source": "yt-transcripts",
   "title": "Abby Martin DISMANTLES US ARMY Lies On Iowa Lead Explosion"
+ },
+ "ytv:x4je6ugTnsE": {
+  "first_seen": "2026-12-21T13:20:51+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: Trump makes BIG announcement on Trump Accounts for children"
  },
  "ytv:x6w3UJbISCA": {
   "first_seen": "2026-12-12T15:10:29+00:00",
