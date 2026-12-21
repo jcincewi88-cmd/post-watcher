@@ -1196,6 +1196,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=7kyzbsFj06E"
    },
+   "md0NO3iyU8A": {
+    "channel": "Guardian News",
+    "next": "2026-12-21T09:55:41+00:00",
+    "title": "Memphis judge gives emotional speech to wrongfully convicted man",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=md0NO3iyU8A"
+   },
    "qUZwriRnobM": {
     "channel": "Financial Times",
     "next": "2026-12-21T08:15:49+00:00",
@@ -35020,6 +35027,11 @@
   "first_seen": "2026-12-03T19:00:56+00:00",
   "source": "yt-transcripts",
   "title": "The Worst Prediction in Country Music History \ud83d\ude02"
+ },
+ "ytv:md0NO3iyU8A": {
+  "first_seen": "2026-12-21T09:55:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Memphis judge gives emotional speech to wrongfully convicted man"
  },
  "ytv:mdISzm20qF0": {
   "first_seen": "2026-12-09T21:25:31+00:00",
