@@ -1399,6 +1399,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=H5vbd-BMEYQ"
    },
+   "HGyXOc3YUKE": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-21T21:10:33+00:00",
+    "title": "A Real-Life Yellowstone Showdown \ud83d\ude33",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=HGyXOc3YUKE"
+   },
    "Id87wHRcdGQ": {
     "channel": "Fox Business",
     "next": "2026-12-21T13:55:49+00:00",
@@ -1510,6 +1517,13 @@
     "title": "What Will Bitcoin Be Worth at the End of This Bull Run?",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Rmk_7_0jx3Y"
+   },
+   "S0KpNTg2zjg": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-21T21:10:33+00:00",
+    "title": "he\u2019s so pensive",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=S0KpNTg2zjg"
    },
    "SvUU6gGgqWc": {
     "channel": "Financial Times",
@@ -22005,6 +22019,11 @@
   "source": "yt-transcripts",
   "title": "Nick Offerman Says Consumerism Sold Us a Lie About Work"
  },
+ "ytv:HGyXOc3YUKE": {
+  "first_seen": "2026-12-21T21:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "A Real-Life Yellowstone Showdown \ud83d\ude33"
+ },
  "ytv:HHWC2VIOFZc": {
   "first_seen": "2026-12-01T13:05:28+00:00",
   "source": "yt-transcripts",
@@ -26764,6 +26783,11 @@
   "first_seen": "2026-12-10T15:35:28+00:00",
   "source": "yt-transcripts",
   "title": "Who is Vincent Bollor\u00e9, the billionaire who got slapped? | Explainer"
+ },
+ "ytv:S0KpNTg2zjg": {
+  "first_seen": "2026-12-21T21:10:33+00:00",
+  "source": "yt-transcripts",
+  "title": "he\u2019s so pensive"
  },
  "ytv:S0UKsU2d4zo": {
   "first_seen": "2026-12-08T20:10:30+00:00",
