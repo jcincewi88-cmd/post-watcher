@@ -1931,6 +1931,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=kZ9I-2FYwxQ"
    },
+   "kcinhDx6C08": {
+    "channel": "C-SPAN",
+    "next": "2026-12-21T23:30:33+00:00",
+    "title": "Washington Today (12/21/26): Congress Wraps Up 119th Session with AI Bills",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=kcinhDx6C08"
+   },
    "lmy_pRbcXyA": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-21T19:15:48+00:00",
@@ -35702,6 +35709,11 @@
   "first_seen": "2026-12-10T19:15:49+00:00",
   "source": "yt-transcripts",
   "title": "\"YOU Are The Useful Idiot!\" Tucker Carlson Doha Fury + Iran Lockdown & Saudi Attack"
+ },
+ "ytv:kcinhDx6C08": {
+  "first_seen": "2026-12-21T23:30:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Washington Today (12/21/26): Congress Wraps Up 119th Session with AI Bills"
  },
  "ytv:kd6ItBLW6lA": {
   "first_seen": "2026-12-02T10:20:38+00:00",
