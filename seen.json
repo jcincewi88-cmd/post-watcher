@@ -1490,6 +1490,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=TaFt2wWcTpA"
    },
+   "U-TruMXCGD4": {
+    "channel": "The White House",
+    "next": "2026-12-21T20:21:01+00:00",
+    "title": "CLAIM YOUR TRUMP ACCOUNT TODAY! TrumpAccounts.gov",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=U-TruMXCGD4"
+   },
    "UEGBGogwj74": {
     "channel": "Financial Times",
     "next": "2026-12-21T16:45:48+00:00",
@@ -1622,6 +1629,13 @@
     "title": "America just passed its biggest energy law in years. How will it work?",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=gyI076ZOtsM"
+   },
+   "h3WDlxS2-fw": {
+    "channel": "Theo Von",
+    "next": "2026-12-21T20:21:01+00:00",
+    "title": "we had some bangers \ud83c\udf84",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=h3WDlxS2-fw"
    },
    "hFPPVVwviPo": {
     "channel": "Guardian News",
@@ -27532,6 +27546,11 @@
   "source": "yt-transcripts",
   "title": "What Putin Wants From Trump at the APEC Summit"
  },
+ "ytv:U-TruMXCGD4": {
+  "first_seen": "2026-12-21T20:21:01+00:00",
+  "source": "yt-transcripts",
+  "title": "CLAIM YOUR TRUMP ACCOUNT TODAY! TrumpAccounts.gov"
+ },
  "ytv:U0PpQYD_cOo": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -33531,6 +33550,11 @@
   "first_seen": "2026-12-04T20:00:50+00:00",
   "source": "yt-transcripts",
   "title": "Sens. Merkley & Daines on Nvidia Hearing"
+ },
+ "ytv:h3WDlxS2-fw": {
+  "first_seen": "2026-12-21T20:21:01+00:00",
+  "source": "yt-transcripts",
+  "title": "we had some bangers \ud83c\udf84"
  },
  "ytv:h4JhXQoW6kE": {
   "first_seen": "2026-11-23T22:30:30+00:00",
