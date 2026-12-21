@@ -1777,6 +1777,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=nrEEN_9itKU"
    },
+   "o57igPyA2I8": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-21T20:30:37+00:00",
+    "title": "Is It Time to Close My Zcash Short?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=o57igPyA2I8"
+   },
    "ohbX86kVMQQ": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-21T18:35:33+00:00",
@@ -36837,6 +36844,11 @@
   "first_seen": "2026-12-20T05:50:50+00:00",
   "source": "yt-transcripts",
   "title": "howard lutnick testifies before the senate banking committee"
+ },
+ "ytv:o57igPyA2I8": {
+  "first_seen": "2026-12-21T20:30:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Is It Time to Close My Zcash Short?"
  },
  "ytv:o5VJo-XzzGo": {
   "first_seen": "2026-11-25T08:15:25+00:00",
