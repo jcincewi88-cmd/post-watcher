@@ -1210,6 +1210,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=-b3RHD7RGl0"
    },
+   "0TNlkkW7iNM": {
+    "channel": "C-SPAN",
+    "next": "2026-12-21T20:50:32+00:00",
+    "title": "President Trump on Trump Accounts: \"Your child has a real chance of...becoming wealthy.\"",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=0TNlkkW7iNM"
+   },
    "2GwDbM4-fGI": {
     "channel": "The Economist",
     "next": "2026-12-21T13:25:44+00:00",
@@ -1251,6 +1258,13 @@
     "title": "How Tokenization Reshapes the Capital Markets; AI Agents Start Trading for Retail",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=47ElueDSgGQ"
+   },
+   "4Qm7icPzJZ0": {
+    "channel": "C-SPAN",
+    "next": "2026-12-21T20:50:32+00:00",
+    "title": "Trump on Farm Bill Passage",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=4Qm7icPzJZ0"
    },
    "5LcceumOa9s": {
     "channel": "Saturday Night Live",
@@ -1328,6 +1342,13 @@
     "title": "Cash Shortage?\ud83d\udea8Bank Cyberattacks vs Crypto\ud83d\udd25",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=DtyQecGcdsc"
+   },
+   "Dvnb6z9UrIE": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-21T20:50:32+00:00",
+    "title": "comet\u2019s all drama",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Dvnb6z9UrIE"
    },
    "EOD9TTLKGy4": {
     "channel": "Fox Business",
@@ -1546,6 +1567,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=WcHRVWJJffE"
    },
+   "XIFyS5kYQOg": {
+    "channel": "C-SPAN",
+    "next": "2026-12-21T20:50:32+00:00",
+    "title": "Vance confronts hecklers at TPUSA Conference",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=XIFyS5kYQOg"
+   },
    "XOGHM8xKsPE": {
     "channel": "Breaking Points",
     "next": "2026-12-21T17:05:45+00:00",
@@ -1580,6 +1608,13 @@
     "title": "Worst Bear Market Ever? \ud83d\udcc9 King of All Bears Has Arrived",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=a4CtHiQuURw"
+   },
+   "awQu_9WtfdQ": {
+    "channel": "Business Insider",
+    "next": "2026-12-21T20:50:32+00:00",
+    "title": "What The Military Taught Navy Federal's CEO About Building Trust",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=awQu_9WtfdQ"
    },
    "c-x5mBuXK3s": {
     "channel": "Shawn Ryan Show",
@@ -14694,6 +14729,11 @@
   "source": "yt-transcripts",
   "title": "Jordi Visser: America HATES AI"
  },
+ "ytv:0TNlkkW7iNM": {
+  "first_seen": "2026-12-21T20:50:32+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump on Trump Accounts: \"Your child has a real chance of...becoming wealthy.\""
+ },
  "ytv:0TQNTVRajgo": {
   "first_seen": "2026-12-02T23:15:25+00:00",
   "source": "yt-transcripts",
@@ -16393,6 +16433,11 @@
   "first_seen": "2026-11-29T22:10:31+00:00",
   "source": "yt-transcripts",
   "title": "President Trump takes questions from reporters"
+ },
+ "ytv:4Qm7icPzJZ0": {
+  "first_seen": "2026-12-21T20:50:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump on Farm Bill Passage"
  },
  "ytv:4R0ZJkCSjqY": {
   "first_seen": "2026-12-13T19:25:31+00:00",
@@ -20378,6 +20423,11 @@
   "first_seen": "2026-12-01T15:45:31+00:00",
   "source": "yt-transcripts",
   "title": "Early DPI is just NOISE"
+ },
+ "ytv:Dvnb6z9UrIE": {
+  "first_seen": "2026-12-21T20:50:32+00:00",
+  "source": "yt-transcripts",
+  "title": "comet\u2019s all drama"
  },
  "ytv:DvsrZqYxJBM": {
   "first_seen": "2026-12-04T18:10:27+00:00",
@@ -28979,6 +29029,11 @@
   "source": "yt-transcripts",
   "title": "Could history help predict the next two years of US politics? | Martin Wolf on the US midterms"
  },
+ "ytv:XIFyS5kYQOg": {
+  "first_seen": "2026-12-21T20:50:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Vance confronts hecklers at TPUSA Conference"
+ },
  "ytv:XLVEBBZ9h3g": {
   "first_seen": "2026-12-03T01:20:31+00:00",
   "source": "yt-transcripts",
@@ -31008,6 +31063,11 @@
   "first_seen": "2026-12-12T19:00:56+00:00",
   "source": "yt-transcripts",
   "title": "President Trump takes questions from reporters"
+ },
+ "ytv:awQu_9WtfdQ": {
+  "first_seen": "2026-12-21T20:50:32+00:00",
+  "source": "yt-transcripts",
+  "title": "What The Military Taught Navy Federal's CEO About Building Trust"
  },
  "ytv:awmETCxaJEI": {
   "first_seen": "2026-12-10T14:45:40+00:00",
