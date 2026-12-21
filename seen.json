@@ -1707,6 +1707,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=jVQKE1aloXE"
    },
+   "kGZNUjBzpgM": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-21T20:45:37+00:00",
+    "title": "FULL SPEECH - President Trump Makes an Announcement on Trump Accounts - 12/21/26",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=kGZNUjBzpgM"
+   },
    "kZ9I-2FYwxQ": {
     "channel": "The White House",
     "next": "2026-12-21T19:15:48+00:00",
@@ -1720,6 +1727,13 @@
     "title": "INTERVIEW - Doug Mastriano Joins Matthew Alvarez for an Interview - 12/21/26",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=lmy_pRbcXyA"
+   },
+   "ltEBDxR711Y": {
+    "channel": "Fox Business",
+    "next": "2026-12-21T20:45:37+00:00",
+    "title": "ECONOMIC STRANGULATION: It's SO HARD to be patient in foreign policy, KT McFarland says",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=ltEBDxR711Y"
    },
    "md0NO3iyU8A": {
     "channel": "Guardian News",
@@ -35085,6 +35099,11 @@
   "source": "yt-transcripts",
   "title": "Why Bitwise Is Publishing Its ETF Addresses"
  },
+ "ytv:kGZNUjBzpgM": {
+  "first_seen": "2026-12-21T20:45:37+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL SPEECH - President Trump Makes an Announcement on Trump Accounts - 12/21/26"
+ },
  "ytv:kHn6mB3LtN8": {
   "first_seen": "2026-12-09T20:40:43+00:00",
   "source": "yt-transcripts",
@@ -35869,6 +35888,11 @@
   "first_seen": "2026-12-15T17:25:43+00:00",
   "source": "yt-transcripts",
   "title": "Trump gets sleepy during G20 summit"
+ },
+ "ytv:ltEBDxR711Y": {
+  "first_seen": "2026-12-21T20:45:37+00:00",
+  "source": "yt-transcripts",
+  "title": "ECONOMIC STRANGULATION: It's SO HARD to be patient in foreign policy, KT McFarland says"
  },
  "ytv:ltxw8aDc8qA": {
   "first_seen": "2026-12-17T17:15:24+00:00",
