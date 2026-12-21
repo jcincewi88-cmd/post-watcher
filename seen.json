@@ -1245,6 +1245,20 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=3zIo1PIwGHw"
    },
+   "5LcceumOa9s": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-21T19:05:47+00:00",
+    "title": "respectfully, pause",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=5LcceumOa9s"
+   },
+   "5SPKvM6oXNE": {
+    "channel": "20VC with Harry Stebbings",
+    "next": "2026-12-21T19:05:47+00:00",
+    "title": "Why You Only Need to Get Lucky Once",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=5SPKvM6oXNE"
+   },
    "6rlnX31PqCg": {
     "channel": "Tucker Carlson",
     "next": "2026-12-21T18:11:00+00:00",
@@ -1293,6 +1307,13 @@
     "title": "Legendary singer Frankie Valli dead at 92",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Dlu_n350wA8"
+   },
+   "EOD9TTLKGy4": {
+    "channel": "Fox Business",
+    "next": "2026-12-21T19:05:47+00:00",
+    "title": "SHUT DOWN: OpenAI pulls plug on experimental AI model after it goes ROGUE",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=EOD9TTLKGy4"
    },
    "Eb-Pz4bpP0U": {
     "channel": "Fox Business",
@@ -1370,6 +1391,13 @@
     "title": "How Psychedelics Change Your Brain | Dr. G\u00fcl D\u00f6len",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=P6OZG0k3w_U"
+   },
+   "Q-cNAZ82CQQ": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-21T19:05:47+00:00",
+    "title": "The Biggest Lie Hollywood Tells Itself \ud83d\ude33",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Q-cNAZ82CQQ"
    },
    "QBZr443ttJs": {
     "channel": "Fox Business",
@@ -1601,6 +1629,13 @@
     "title": "Bitcoin Live: Tuesday's Plan | VirtualBacon 9:30 AM ET",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=nWZb1HhqysQ"
+   },
+   "npxMS1KYNIc": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-21T19:05:47+00:00",
+    "title": "INTERVIEW - Christian Collins Joins Matthew Alvarez for an Interview - 12/21/26",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=npxMS1KYNIc"
    },
    "ohbX86kVMQQ": {
     "channel": "LiveNOW from FOX",
@@ -16557,6 +16592,11 @@
   "source": "yt-transcripts",
   "title": "Liberal BRAGS About Kicking Nick Fuentes Out of Bar, This Is LAME"
  },
+ "ytv:5LcceumOa9s": {
+  "first_seen": "2026-12-21T19:05:47+00:00",
+  "source": "yt-transcripts",
+  "title": "respectfully, pause"
+ },
  "ytv:5LgiiNl95wE": {
   "first_seen": "2026-12-11T20:10:22+00:00",
   "source": "yt-transcripts",
@@ -16591,6 +16631,11 @@
   "first_seen": "2026-12-13T22:45:22+00:00",
   "source": "yt-transcripts",
   "title": "Milwaukee mosque shooting: Mother of fallen security guard speaks out"
+ },
+ "ytv:5SPKvM6oXNE": {
+  "first_seen": "2026-12-21T19:05:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Why You Only Need to Get Lucky Once"
  },
  "ytv:5Saor51vtJo": {
   "first_seen": "2026-12-11T16:45:39+00:00",
@@ -20331,6 +20376,11 @@
   "first_seen": "2026-12-20T00:00:45+00:00",
   "source": "yt-transcripts",
   "title": "FULL SPEECH: Jack Posobiec Delivers Remarks at TPUSA's AmFest - 12/19/26"
+ },
+ "ytv:EOD9TTLKGy4": {
+  "first_seen": "2026-12-21T19:05:47+00:00",
+  "source": "yt-transcripts",
+  "title": "SHUT DOWN: OpenAI pulls plug on experimental AI model after it goes ROGUE"
  },
  "ytv:EOw_S4lGkbk": {
   "first_seen": "2026-12-10T03:15:38+00:00",
@@ -25481,6 +25531,11 @@
   "first_seen": "2026-12-03T23:10:27+00:00",
   "source": "yt-transcripts",
   "title": "President Trump and the First Lady Participate in the 2026 National Christmas Tree Lighting"
+ },
+ "ytv:Q-cNAZ82CQQ": {
+  "first_seen": "2026-12-21T19:05:47+00:00",
+  "source": "yt-transcripts",
+  "title": "The Biggest Lie Hollywood Tells Itself \ud83d\ude33"
  },
  "ytv:Q-yGRC0xRI8": {
   "first_seen": "2026-12-09T16:05:23+00:00",
@@ -36416,6 +36471,11 @@
   "first_seen": "2026-12-04T20:50:26+00:00",
   "source": "yt-transcripts",
   "title": "Trump goes on another crazy rant about not winning the Nobel Peace Prize..."
+ },
+ "ytv:npxMS1KYNIc": {
+  "first_seen": "2026-12-21T19:05:47+00:00",
+  "source": "yt-transcripts",
+  "title": "INTERVIEW - Christian Collins Joins Matthew Alvarez for an Interview - 12/21/26"
  },
  "ytv:nrQSicTQCsA": {
   "first_seen": "2026-12-02T02:30:35+00:00",
