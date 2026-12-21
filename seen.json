@@ -1413,6 +1413,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=md0NO3iyU8A"
    },
+   "nWZb1HhqysQ": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-21T16:40:28+00:00",
+    "title": "Bitcoin Live: Tuesday's Plan | VirtualBacon 9:30 AM ET",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=nWZb1HhqysQ"
+   },
    "q1x2G3Tocp4": {
     "channel": "Saturday Night Live",
     "next": "2026-12-21T14:10:34+00:00",
@@ -1426,6 +1433,13 @@
     "title": "Quickfire questions with Reckitt CEO Kris Licht FT #shorts",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=qUZwriRnobM"
+   },
+   "rBDtR1zyvAA": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-21T16:40:28+00:00",
+    "title": "TOP STORIES: Trump accounts update; Holiday travel concerns",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=rBDtR1zyvAA"
    },
    "rJHDU-1IxCc": {
     "channel": "20VC with Harry Stebbings",
@@ -35914,6 +35928,11 @@
   "source": "yt-transcripts",
   "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
  },
+ "ytv:nWZb1HhqysQ": {
+  "first_seen": "2026-12-21T16:40:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin Live: Tuesday's Plan | VirtualBacon 9:30 AM ET"
+ },
  "ytv:nXD6HJ1u1Lc": {
   "first_seen": "2026-12-10T16:55:31+00:00",
   "source": "yt-transcripts",
@@ -37423,6 +37442,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Why Union Voters Shifted Back to Democrats"
+ },
+ "ytv:rBDtR1zyvAA": {
+  "first_seen": "2026-12-21T16:40:28+00:00",
+  "source": "yt-transcripts",
+  "title": "TOP STORIES: Trump accounts update; Holiday travel concerns"
  },
  "ytv:rBSpIGLbbp0": {
   "first_seen": "2026-12-11T21:10:41+00:00",
