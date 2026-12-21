@@ -1224,6 +1224,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=3fpd_EmFM9k"
    },
+   "3zIo1PIwGHw": {
+    "channel": "The Daily Wire",
+    "next": "2026-12-21T16:15:33+00:00",
+    "title": "You Probably Forgot This Video Existed",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=3zIo1PIwGHw"
+   },
    "7_o75_XbWGc": {
     "channel": "Yahoo Finance",
     "next": "2026-12-21T14:25:44+00:00",
@@ -1454,6 +1461,13 @@
     "title": "Passive Income Experts: They're Making $1M With Zero Employees! | Daniel Priestley & Chris Koerner",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=xxu6uc6Xxdc"
+   },
+   "z6os7G7KbLY": {
+    "channel": "The Daily Show",
+    "next": "2026-12-21T16:15:33+00:00",
+    "title": "Aziz Abu Sarah on the experience that shifted his outlook on Israeli-Palestinian relations",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=z6os7G7KbLY"
    }
   },
   "yt_stats": {
@@ -15750,6 +15764,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Anthropic\u2019s Record IPO Sends Bitcoin to 4-Month Low"
+ },
+ "ytv:3zIo1PIwGHw": {
+  "first_seen": "2026-12-21T16:15:33+00:00",
+  "source": "yt-transcripts",
+  "title": "You Probably Forgot This Video Existed"
  },
  "ytv:3zRqFYwlcgY": {
   "first_seen": "2026-12-08T22:25:30+00:00",
@@ -40770,6 +40789,11 @@
   "first_seen": "2026-11-24T17:35:23+00:00",
   "source": "yt-transcripts",
   "title": "Is Jensen Huang Worth $1 Trillion to Nvidia?"
+ },
+ "ytv:z6os7G7KbLY": {
+  "first_seen": "2026-12-21T16:15:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Aziz Abu Sarah on the experience that shifted his outlook on Israeli-Palestinian relations"
  },
  "ytv:z6pDk_AKD-Y": {
   "first_seen": "2026-12-08T03:05:20+00:00",
