@@ -1245,6 +1245,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=3zIo1PIwGHw"
    },
+   "47ElueDSgGQ": {
+    "channel": "CoinDesk",
+    "next": "2026-12-21T20:25:39+00:00",
+    "title": "How Tokenization Reshapes the Capital Markets; AI Agents Start Trading for Retail",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=47ElueDSgGQ"
+   },
    "5LcceumOa9s": {
     "channel": "Saturday Night Live",
     "next": "2026-12-21T19:05:47+00:00",
@@ -16280,6 +16287,11 @@
   "first_seen": "2026-12-11T17:55:40+00:00",
   "source": "yt-transcripts",
   "title": "BREAKING: Rubio To Resign? Plots 2028 Bid Against Vance"
+ },
+ "ytv:47ElueDSgGQ": {
+  "first_seen": "2026-12-21T20:25:39+00:00",
+  "source": "yt-transcripts",
+  "title": "How Tokenization Reshapes the Capital Markets; AI Agents Start Trading for Retail"
  },
  "ytv:47MF7lN5BrQ": {
   "first_seen": "2026-12-10T19:40:36+00:00",
