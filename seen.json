@@ -1259,6 +1259,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=gyI076ZOtsM"
    },
+   "hFPPVVwviPo": {
+    "channel": "Guardian News",
+    "next": "2026-12-21T13:45:27+00:00",
+    "title": "Mass rightwing protests in Israel against new government",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=hFPPVVwviPo"
+   },
    "jVQKE1aloXE": {
     "channel": "Club Random Podcast",
     "next": "2026-12-21T13:25:44+00:00",
@@ -32740,6 +32747,11 @@
   "first_seen": "2026-12-20T01:40:28+00:00",
   "source": "yt-transcripts",
   "title": "FULL SPEECH: Jesse Watters & Andrew Kolvet Delivers Remarks at TPUSA's AmFest - 12/19/26"
+ },
+ "ytv:hFPPVVwviPo": {
+  "first_seen": "2026-12-21T13:45:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Mass rightwing protests in Israel against new government"
  },
  "ytv:hGnRYPmYJLw": {
   "first_seen": "2026-12-14T23:00:40+00:00",
