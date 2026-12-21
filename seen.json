@@ -1245,12 +1245,26 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=DDJQvNyyqb4"
    },
+   "Dlu_n350wA8": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-21T15:20:31+00:00",
+    "title": "Legendary singer Frankie Valli dead at 92",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Dlu_n350wA8"
+   },
    "Id87wHRcdGQ": {
     "channel": "Fox Business",
     "next": "2026-12-21T13:55:49+00:00",
     "title": "LEGAL SHOWDOWN: NYC's gas ban faces potential DEVASTATING legal challenge",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Id87wHRcdGQ"
+   },
+   "M0A21zXhH4A": {
+    "channel": "Fox Business",
+    "next": "2026-12-21T15:20:31+00:00",
+    "title": "'UNCONSTITUTIONAL': Congress BREAKS 65-year defense bill streak",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=M0A21zXhH4A"
    },
    "OhJoqJVFB-o": {
     "channel": "Yahoo Finance",
@@ -19697,6 +19711,11 @@
   "source": "yt-transcripts",
   "title": "Johnson Heckled at Christmas Tree Lighting"
  },
+ "ytv:Dlu_n350wA8": {
+  "first_seen": "2026-12-21T15:20:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Legendary singer Frankie Valli dead at 92"
+ },
  "ytv:DlyDdvXgr10": {
   "first_seen": "2026-12-10T23:05:30+00:00",
   "source": "yt-transcripts",
@@ -23411,6 +23430,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "HOW SPIES ARE TRAINED TO HONEYTRAP"
+ },
+ "ytv:M0A21zXhH4A": {
+  "first_seen": "2026-12-21T15:20:31+00:00",
+  "source": "yt-transcripts",
+  "title": "'UNCONSTITUTIONAL': Congress BREAKS 65-year defense bill streak"
  },
  "ytv:M0KkcONUhiM": {
   "first_seen": "2026-12-18T01:15:28+00:00",
