@@ -1273,6 +1273,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=VxChy0D1swg"
    },
+   "_9dnErqifl4": {
+    "channel": "The Wall Street Journal",
+    "next": "2026-12-21T14:20:33+00:00",
+    "title": "What El Ni\u00f1o Actually Is\u2014and Why It Matters",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=_9dnErqifl4"
+   },
    "eWlOC7QSd8o": {
     "channel": "Yahoo Finance",
     "next": "2026-12-21T14:00:44+00:00",
@@ -29564,6 +29571,11 @@
   "first_seen": "2026-11-28T20:10:23+00:00",
   "source": "yt-transcripts",
   "title": "Ian's CRAZY Night in Hollywood with Ron Jeremy"
+ },
+ "ytv:_9dnErqifl4": {
+  "first_seen": "2026-12-21T14:20:33+00:00",
+  "source": "yt-transcripts",
+  "title": "What El Ni\u00f1o Actually Is\u2014and Why It Matters"
  },
  "ytv:_A2gOZ-AM5k": {
   "first_seen": "2026-12-07T02:35:27+00:00",
