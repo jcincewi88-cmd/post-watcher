@@ -1602,6 +1602,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=TaFt2wWcTpA"
    },
+   "TuODrOJmc_Q": {
+    "channel": "Financial Times",
+    "next": "2026-12-21T22:35:26+00:00",
+    "title": "Did Roman Abramovich help Russia build a money-laundering network? | FT #shorts",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=TuODrOJmc_Q"
+   },
    "U-TruMXCGD4": {
     "channel": "The White House",
     "next": "2026-12-21T20:21:01+00:00",
@@ -2035,6 +2042,13 @@
     "title": "Floods surge through Indonesian streets, prompting evacuations",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=uKO7jvSpOdY"
+   },
+   "uMjr3zTfW5U": {
+    "channel": "Tucker Carlson",
+    "next": "2026-12-21T22:35:26+00:00",
+    "title": "\u201cThis Is Not Sustainable\u201d",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=uMjr3zTfW5U"
    },
    "uygbbGj5qnI": {
     "channel": "POLITICO",
@@ -27812,6 +27826,11 @@
   "source": "yt-transcripts",
   "title": "Why Is Injective Holding Up Against the Down Market?"
  },
+ "ytv:TuODrOJmc_Q": {
+  "first_seen": "2026-12-21T22:35:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Did Roman Abramovich help Russia build a money-laundering network? | FT #shorts"
+ },
  "ytv:Tuv6u7k0fDk": {
   "first_seen": "2026-12-10T18:05:28+00:00",
   "source": "yt-transcripts",
@@ -39811,6 +39830,11 @@
   "first_seen": "2026-12-14T20:10:45+00:00",
   "source": "yt-transcripts",
   "title": "RECESSION WORRIES: CIO analyzes the likelihood of a recession"
+ },
+ "ytv:uMjr3zTfW5U": {
+  "first_seen": "2026-12-21T22:35:26+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cThis Is Not Sustainable\u201d"
  },
  "ytv:uNLIfkleowk": {
   "first_seen": "2026-11-28T22:30:28+00:00",
