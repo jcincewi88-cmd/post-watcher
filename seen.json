@@ -1308,6 +1308,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Dlu_n350wA8"
    },
+   "DtyQecGcdsc": {
+    "channel": "Paul Barron Network",
+    "next": "2026-12-21T19:55:32+00:00",
+    "title": "Cash Shortage?\ud83d\udea8Bank Cyberattacks vs Crypto\ud83d\udd25",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=DtyQecGcdsc"
+   },
    "EOD9TTLKGy4": {
     "channel": "Fox Business",
     "next": "2026-12-21T19:05:47+00:00",
@@ -1531,6 +1538,13 @@
     "title": "What El Ni\u00f1o Actually Is\u2014and Why It Matters",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=_9dnErqifl4"
+   },
+   "a4CtHiQuURw": {
+    "channel": "Paul Barron Network",
+    "next": "2026-12-21T19:55:32+00:00",
+    "title": "Worst Bear Market Ever? \ud83d\udcc9 King of All Bears Has Arrived",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=a4CtHiQuURw"
    },
    "c-x5mBuXK3s": {
     "channel": "Shawn Ryan Show",
@@ -20248,6 +20262,11 @@
   "source": "yt-transcripts",
   "title": "\u2018I am not AI, I promise\u2019: Sara Bareilles on how technology can\u2019t replicate the soul of human art"
  },
+ "ytv:DtyQecGcdsc": {
+  "first_seen": "2026-12-21T19:55:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Cash Shortage?\ud83d\udea8Bank Cyberattacks vs Crypto\ud83d\udd25"
+ },
  "ytv:DuXTKZtRyPU": {
   "first_seen": "2026-11-30T16:05:25+00:00",
   "source": "yt-transcripts",
@@ -30597,6 +30616,11 @@
   "first_seen": "2026-12-15T15:05:40+00:00",
   "source": "yt-transcripts",
   "title": "Pres. Trump Announces \"Trump Route Accords\" Allowing Booming Trade for Multiple Countries - 12/15/26"
+ },
+ "ytv:a4CtHiQuURw": {
+  "first_seen": "2026-12-21T19:55:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Worst Bear Market Ever? \ud83d\udcc9 King of All Bears Has Arrived"
  },
  "ytv:a58eGii8D3g": {
   "first_seen": "2026-12-18T11:10:34+00:00",
