@@ -1130,7 +1130,6 @@
   ],
   "warned": [
    "apify",
-   "nvidia",
    "usmint"
   ],
   "yt_channels": [
@@ -1308,6 +1307,13 @@
     "title": "AI EXPOSES Scientific Papers That May Have Used FAKE Data, This Is CRAZY",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=GXpQRSOiDP0"
+   },
+   "H5vbd-BMEYQ": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-21T18:31:05+00:00",
+    "title": "Taylor Sheridan - Yellowstone Director: \u201cI\u2019m Never Compromising Again\u201d | SRS #367",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=H5vbd-BMEYQ"
    },
    "Id87wHRcdGQ": {
     "channel": "Fox Business",
@@ -21545,6 +21551,11 @@
   "first_seen": "2026-12-02T19:30:32+00:00",
   "source": "yt-transcripts",
   "title": "President Trump in Awe of Replica Oval Office Built for History Museum - 12/02/26"
+ },
+ "ytv:H5vbd-BMEYQ": {
+  "first_seen": "2026-12-21T18:31:05+00:00",
+  "source": "yt-transcripts",
+  "title": "Taylor Sheridan - Yellowstone Director: \u201cI\u2019m Never Compromising Again\u201d | SRS #367"
  },
  "ytv:H60LSbBH2hQ": {
   "first_seen": "2026-12-18T18:45:33+00:00",
