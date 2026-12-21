@@ -1204,9 +1204,9 @@
    },
    "2mHsF4Yp3iM": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-21T00:10:31+00:00",
+    "next": "2026-12-21T05:30:51+00:00",
     "title": "there\u2019s a new lead reindeer",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=2mHsF4Yp3iM"
    },
    "Gvn5ndYnjMk": {
@@ -18334,6 +18334,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang & Chinese Spies - Tim Dillon Show"
+ },
+ "ytv:B2JjPUFBHlI": {
+  "first_seen": "2026-12-21T00:10:51+00:00",
+  "source": "yt-transcripts",
+  "title": "Stanford student uses AI to reconstruct and organize shredded documents"
  },
  "ytv:B2v3v_sGF9s": {
   "first_seen": "2026-12-07T16:25:30+00:00",
