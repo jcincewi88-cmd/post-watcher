@@ -1322,6 +1322,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Eb-Pz4bpP0U"
    },
+   "Fa4MUOtStjM": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-21T19:45:35+00:00",
+    "title": "cut away, o\u2019dell!",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Fa4MUOtStjM"
+   },
    "GKFh46cZFV4": {
     "channel": "The Daily Show",
     "next": "2026-12-21T19:10:36+00:00",
@@ -1623,6 +1630,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=iIIOqlb297E"
    },
+   "iRtV5OmwVlk": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-21T19:45:35+00:00",
+    "title": "Snowfall sweeps across Seattle metro area",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=iRtV5OmwVlk"
+   },
    "iZV7j489-Mc": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-21T17:50:31+00:00",
@@ -1776,6 +1790,13 @@
     "title": "How does a toxic #vegetable become a popular #Japanese #snack? #konjac #jerky #bigbusiness",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=t_nxyOBFxaw"
+   },
+   "uKO7jvSpOdY": {
+    "channel": "Washington Post",
+    "next": "2026-12-21T19:45:35+00:00",
+    "title": "Floods surge through Indonesian streets, prompting evacuations",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=uKO7jvSpOdY"
    },
    "uygbbGj5qnI": {
     "channel": "POLITICO",
@@ -9951,6 +9972,11 @@
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "anthropic-news",
   "title": "Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads."
+ },
+ "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+  "first_seen": "2026-12-21T19:45:35+00:00",
+  "source": "anthropic-news",
+  "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes."
  },
  "https://www.anthropic.com/claude-sonnet-5-5": {
   "first_seen": "2026-11-21T00:05:17+00:00",
@@ -20996,6 +21022,11 @@
   "first_seen": "2026-12-07T19:50:32+00:00",
   "source": "yt-transcripts",
   "title": "Teen indicted on murder charges for New York subway beating"
+ },
+ "ytv:Fa4MUOtStjM": {
+  "first_seen": "2026-12-21T19:45:35+00:00",
+  "source": "yt-transcripts",
+  "title": "cut away, o\u2019dell!"
  },
  "ytv:FajhbMCAwZI": {
   "first_seen": "2026-12-01T23:40:33+00:00",
@@ -34052,6 +34083,11 @@
   "source": "yt-transcripts",
   "title": "Why 42 MACRO Thinks Bitcoin Could Still Crash to $38,400"
  },
+ "ytv:iRtV5OmwVlk": {
+  "first_seen": "2026-12-21T19:45:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Snowfall sweeps across Seattle metro area"
+ },
  "ytv:iRvkzcjE-aM": {
   "first_seen": "2026-12-11T17:10:29+00:00",
   "source": "yt-transcripts",
@@ -39296,6 +39332,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "The Demon That Talks Is Never the One in Charge \ud83d\ude33"
+ },
+ "ytv:uKO7jvSpOdY": {
+  "first_seen": "2026-12-21T19:45:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Floods surge through Indonesian streets, prompting evacuations"
  },
  "ytv:uKav2lxesJw": {
   "first_seen": "2026-12-15T21:10:34+00:00",
