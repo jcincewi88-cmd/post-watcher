@@ -1469,6 +1469,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=K4yr2-TA87s"
    },
+   "LOtMBYj-a8I": {
+    "channel": "Matt Walsh",
+    "next": "2026-12-21T22:50:50+00:00",
+    "title": "Not a single one",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=LOtMBYj-a8I"
+   },
    "LWyM89YXDlo": {
     "channel": "C-SPAN",
     "next": "2026-12-21T22:30:32+00:00",
@@ -24034,6 +24041,11 @@
   "first_seen": "2026-11-25T20:25:28+00:00",
   "source": "yt-transcripts",
   "title": "Inside the Protests in Europe"
+ },
+ "ytv:LOtMBYj-a8I": {
+  "first_seen": "2026-12-21T22:50:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Not a single one"
  },
  "ytv:LPZhSupQCk8": {
   "first_seen": "2026-12-13T07:40:25+00:00",
