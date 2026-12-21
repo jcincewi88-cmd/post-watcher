@@ -1322,6 +1322,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=SvUU6gGgqWc"
    },
+   "UEGBGogwj74": {
+    "channel": "Financial Times",
+    "next": "2026-12-21T16:45:48+00:00",
+    "title": "Are we building up to a \u2018catastrophic\u2019 AI hacking event? | FT #shorts",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=UEGBGogwj74"
+   },
    "VxChy0D1swg": {
     "channel": "Fox Business",
     "next": "2026-12-21T13:25:44+00:00",
@@ -1412,6 +1419,20 @@
     "title": "Memphis judge gives emotional speech to wrongfully convicted man",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=md0NO3iyU8A"
+   },
+   "nM8nt1oy-_k": {
+    "channel": "Washington Post",
+    "next": "2026-12-21T16:45:48+00:00",
+    "title": "How do I uninvite my divorced friend from our family's Christmas?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=nM8nt1oy-_k"
+   },
+   "nSxG8biwsZ8": {
+    "channel": "Fox Business",
+    "next": "2026-12-21T16:45:48+00:00",
+    "title": "'REALLY, REALLY BAD': What could happen if Republicans get THIS wrong",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=nSxG8biwsZ8"
    },
    "nWZb1HhqysQ": {
     "channel": "VirtualBacon",
@@ -27083,6 +27104,11 @@
   "source": "yt-transcripts",
   "title": "Why I Held Bitcoin All the Way Down to 40K"
  },
+ "ytv:UEGBGogwj74": {
+  "first_seen": "2026-12-21T16:45:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Are we building up to a \u2018catastrophic\u2019 AI hacking event? | FT #shorts"
+ },
  "ytv:UEGXZAbxMYU": {
   "first_seen": "2026-12-03T21:00:36+00:00",
   "source": "yt-transcripts",
@@ -35838,6 +35864,11 @@
   "source": "yt-transcripts",
   "title": "No one thought Jensen Huang would EVER return to Nvidia\u2026until like four minutes after they said that"
  },
+ "ytv:nM8nt1oy-_k": {
+  "first_seen": "2026-12-21T16:45:48+00:00",
+  "source": "yt-transcripts",
+  "title": "How do I uninvite my divorced friend from our family's Christmas?"
+ },
  "ytv:nMW40bLwqfY": {
   "first_seen": "2026-11-28T15:40:36+00:00",
   "source": "yt-transcripts",
@@ -35902,6 +35933,11 @@
   "first_seen": "2026-12-21T02:30:39+00:00",
   "source": "yt-transcripts",
   "title": "Bitcoin Lets You Move Money Without Asking PERMISSION"
+ },
+ "ytv:nSxG8biwsZ8": {
+  "first_seen": "2026-12-21T16:45:48+00:00",
+  "source": "yt-transcripts",
+  "title": "'REALLY, REALLY BAD': What could happen if Republicans get THIS wrong"
  },
  "ytv:nTABm6j5PlI": {
   "first_seen": "2026-11-25T12:50:22+00:00",
