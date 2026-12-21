@@ -1511,6 +1511,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=hOkOrVcR1II"
    },
+   "hV4U8pWp018": {
+    "channel": "Guardian News",
+    "next": "2026-12-21T18:35:33+00:00",
+    "title": "Heavy snow blankets Seattle roads and airport",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=hV4U8pWp018"
+   },
    "hbAc_i_KZU8": {
     "channel": "Business Insider",
     "next": "2026-12-21T14:10:34+00:00",
@@ -1573,6 +1580,13 @@
     "title": "Bitcoin Live: Tuesday's Plan | VirtualBacon 9:30 AM ET",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=nWZb1HhqysQ"
+   },
+   "ohbX86kVMQQ": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-21T18:35:33+00:00",
+    "title": "Jersey Boys Broadway actors who played Frankie Valli & the Four Seasons recall time with music icon",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=ohbX86kVMQQ"
    },
    "plUxLhy1h4M": {
     "channel": "Saturday Night Live",
@@ -33477,6 +33491,11 @@
   "source": "yt-transcripts",
   "title": "How Trump plans to combat China\u2019s control of minerals"
  },
+ "ytv:hV4U8pWp018": {
+  "first_seen": "2026-12-21T18:35:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Heavy snow blankets Seattle roads and airport"
+ },
  "ytv:hVJ361UAgTo": {
   "first_seen": "2026-12-19T05:05:32+00:00",
   "source": "yt-transcripts",
@@ -36711,6 +36730,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "DECADES OF FRAUD"
+ },
+ "ytv:ohbX86kVMQQ": {
+  "first_seen": "2026-12-21T18:35:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Jersey Boys Broadway actors who played Frankie Valli & the Four Seasons recall time with music icon"
  },
  "ytv:ohnQ3OS5EsI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
