@@ -1371,6 +1371,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=_9dnErqifl4"
    },
+   "e9p3iyw3tH0": {
+    "channel": "Fox Business",
+    "next": "2026-12-21T17:20:32+00:00",
+    "title": "TAX TROUBLE: Liberal city eyes NEW TAXES after losing thousands of jobs",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=e9p3iyw3tH0"
+   },
    "eWlOC7QSd8o": {
     "channel": "Yahoo Finance",
     "next": "2026-12-21T14:00:44+00:00",
@@ -31728,6 +31735,11 @@
   "first_seen": "2026-12-02T03:15:26+00:00",
   "source": "yt-transcripts",
   "title": "Jim Norton\u2019s NSFW Marriage Joke for Bill Maher"
+ },
+ "ytv:e9p3iyw3tH0": {
+  "first_seen": "2026-12-21T17:20:32+00:00",
+  "source": "yt-transcripts",
+  "title": "TAX TROUBLE: Liberal city eyes NEW TAXES after losing thousands of jobs"
  },
  "ytv:eAY7XDBi7nM": {
   "first_seen": "2026-12-15T17:35:40+00:00",
