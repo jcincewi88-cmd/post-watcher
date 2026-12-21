@@ -1266,6 +1266,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=qUZwriRnobM"
    },
+   "sWfXgV8BozQ": {
+    "channel": "Anthony Pompliano",
+    "next": "2026-12-21T12:30:53+00:00",
+    "title": "Peter Schiff: Get OUT of New York While You Can",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=sWfXgV8BozQ"
+   },
    "uygbbGj5qnI": {
     "channel": "POLITICO",
     "next": "2026-12-21T10:50:34+00:00",
@@ -37620,6 +37627,11 @@
   "first_seen": "2026-12-17T13:55:27+00:00",
   "source": "yt-transcripts",
   "title": "UK PM Burnham lays out plan to abolish House of Lords"
+ },
+ "ytv:sWfXgV8BozQ": {
+  "first_seen": "2026-12-21T12:30:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Peter Schiff: Get OUT of New York While You Can"
  },
  "ytv:sWy0icTINs8": {
   "first_seen": "2026-11-25T01:50:23+00:00",
