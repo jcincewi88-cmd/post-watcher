@@ -1130,7 +1130,6 @@
   ],
   "warned": [
    "apify",
-   "nvidia",
    "usmint"
   ],
   "yt_channels": [
@@ -1259,6 +1258,13 @@
     "title": "America is BOOMING: Larry Kudlow",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=VxChy0D1swg"
+   },
+   "eWlOC7QSd8o": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-21T14:00:44+00:00",
+    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=eWlOC7QSd8o"
    },
    "gyI076ZOtsM": {
     "channel": "POLITICO",
@@ -9120,6 +9126,11 @@
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
   "title": "Virgin Atlantic sharpens customer journeys with ChatGPT Work"
+ },
+ "https://openai.com/index/voyager": {
+  "first_seen": "2026-12-21T14:00:44+00:00",
+  "source": "openai-all",
+  "title": "Introducing OpenAI Voyager Release Dec 21, 2026"
  },
  "https://openai.com/index/vpt": {
   "first_seen": "2026-11-23T21:45:23+00:00",
@@ -31600,6 +31611,11 @@
   "first_seen": "2026-12-09T19:15:42+00:00",
   "source": "yt-transcripts",
   "title": "Secretary of State Marco Rubio holds end-of-year press conference"
+ },
+ "ytv:eWlOC7QSd8o": {
+  "first_seen": "2026-12-21T14:00:44+00:00",
+  "source": "yt-transcripts",
+  "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
  },
  "ytv:eWtkUbbNnYc": {
   "first_seen": "2026-11-25T01:50:23+00:00",
