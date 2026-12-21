@@ -1217,6 +1217,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=0TNlkkW7iNM"
    },
+   "1WehyZ3xC6o": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-21T23:43:49+00:00",
+    "title": "WATCH: SpaceX catches rocket booster, attempts historic double recovery",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=1WehyZ3xC6o"
+   },
    "1ajKe14Ntn8": {
     "channel": "Fox Business",
     "next": "2026-12-21T23:20:34+00:00",
@@ -2182,6 +2189,13 @@
     "title": "Boebert speaks after resignation from Congress",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=wfyW6eleSD0"
+   },
+   "wz1dibeO-Ng": {
+    "channel": "Tucker Carlson",
+    "next": "2026-12-21T23:43:49+00:00",
+    "title": "Neocons Enraged at Tucker\u2019s Christmas Party",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=wz1dibeO-Ng"
    },
    "x4je6ugTnsE": {
     "channel": "Fox Business",
@@ -15401,6 +15415,11 @@
   "first_seen": "2026-12-10T15:30:49+00:00",
   "source": "yt-transcripts",
   "title": "\"You've Made Your Country Proud\" President Trump Honors Graduating FBI Class - 12/10/26"
+ },
+ "ytv:1WehyZ3xC6o": {
+  "first_seen": "2026-12-21T23:43:49+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH: SpaceX catches rocket booster, attempts historic double recovery"
  },
  "ytv:1Wh2SYG6EJs": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -41076,6 +41095,11 @@
   "first_seen": "2026-12-10T17:50:42+00:00",
   "source": "yt-transcripts",
   "title": "Patel names Trump honorary FBI special agent"
+ },
+ "ytv:wz1dibeO-Ng": {
+  "first_seen": "2026-12-21T23:43:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Neocons Enraged at Tucker\u2019s Christmas Party"
  },
  "ytv:wzhaJjUgVHU": {
   "first_seen": "2026-12-14T23:25:33+00:00",
