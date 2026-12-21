@@ -429,6 +429,62 @@ def find_keywords(segments, title, keywords):
     return hits
 
 
+YT_DIRECT_MAX = 60        # most videos fetched straight from YouTube in one check (free)
+YT_DIRECT_SECONDS = 150   # ...and at most this long, so a check never runs over
+
+
+def yt_direct(vid):
+    """Get a video's English transcript straight from YouTube (free, no Apify).
+
+    Returns ("ok", segments) / ("none", None) when the video has no English captions yet /
+    ("blocked", None) when YouTube refused (bot check, rate limit, error) - those go to Apify.
+    Segments look like Apify's: [{"text": ..., "start": seconds}, ...]."""
+    hdr = {"User-Agent": BROWSER_UA, "Accept-Language": "en-US,en;q=0.9", "Cookie": "CONSENT=YES+1; SOCS=CAI"}
+    try:
+        req = urllib.request.Request(f"https://www.youtube.com/watch?v={vid}&hl=en", headers=hdr)
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            final, page = resp.geturl(), resp.read().decode("utf-8", "replace")
+        if "/sorry/" in final or 'class="g-recaptcha"' in page:
+            return "blocked", None
+        m = re.search(r'"INNERTUBE_API_KEY":\s*"([\w-]+)"', page)
+        if not m:
+            return "blocked", None
+        body = json.dumps({"context": {"client": {"clientName": "ANDROID", "clientVersion": "20.10.38"}},
+                           "videoId": vid}).encode("utf-8")
+        req = urllib.request.Request(f"https://www.youtube.com/youtubei/v1/player?key={m.group(1)}", data=body,
+                                     headers={**hdr, "Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            pr = json.loads(resp.read().decode("utf-8"))
+        ps = pr.get("playabilityStatus") or {}
+        if ps.get("status") != "OK":
+            why = (str(ps.get("reason", "")) + " " + json.dumps(ps.get("errorScreen", ""))).lower()
+            if "bot" in why or "sign in" in why:
+                return "blocked", None
+            return "none", None               # live / upcoming / private / removed: no transcript (yet)
+        tracks = ((pr.get("captions") or {}).get("playerCaptionsTracklistRenderer") or {}).get("captionTracks") or []
+        en = [t for t in tracks if str(t.get("languageCode", "")).lower().startswith("en")]
+        en.sort(key=lambda t: (t.get("kind") == "asr", t.get("languageCode") != "en"))   # typed captions first
+        if not en:
+            return "none", None
+        url = en[0]["baseUrl"].replace("&fmt=srv3", "")
+        req = urllib.request.Request(url, headers=hdr)
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            xml = resp.read().decode("utf-8", "replace").strip()
+        if not xml:
+            return "blocked", None            # YouTube wanted extra proof: let Apify do this one
+        root = ET.fromstring(xml)
+        segs = [{"text": html.unescape("".join(e.itertext())), "start": float(e.get("start") or 0)}
+                for e in root.iter("text")]
+        if not segs:                          # newer format: <p t="ms">
+            segs = [{"text": html.unescape("".join(e.itertext())), "start": int(e.get("t") or 0) / 1000}
+                    for e in root.iter("p")]
+        segs = [x for x in segs if x["text"].strip()]
+        return ("ok", segs) if segs else ("none", None)
+    except Exception as exc:  # rate limit, timeout, page changed: Apify takes this one
+        print("WARN YouTube direct:", vid, exc)
+        return "blocked", None
+
+
 def apify_transcripts(urls):
     """Run the Apify transcript tool on these videos and return its results."""
     data = json.dumps({"urls": [{"url": u} for u in urls], "languages": ["en"],
@@ -453,10 +509,32 @@ def process_youtube(meta, warned, now_dt):
     due = [v for v, p in pending.items() if datetime.fromisoformat(p["next"]) <= now_dt]
     if not due:
         return
+    stats = meta.setdefault("yt_stats", {"direct": 0, "apify": 0})
+    got = {}                    # vid -> segments, or None = no captions yet
+    need_apify = []             # YouTube refused these
+    import time as _t
+    t0, refused_in_row = _t.time(), 0
+    for vid in due:
+        if len(got) + len(need_apify) >= YT_DIRECT_MAX or _t.time() - t0 > YT_DIRECT_SECONDS or refused_in_row >= 3:
+            need_apify.append(vid)              # YouTube is refusing right now / out of time: Apify for the rest
+            continue
+        status, segs = yt_direct(vid)
+        if status == "blocked":
+            need_apify.append(vid); refused_in_row += 1
+        else:
+            got[vid] = segs; refused_in_row = 0
+            if status == "ok":
+                stats["direct"] += 1
+    print(f"YouTube direct: {sum(1 for v in got.values() if v)} transcripts, "
+          f"{sum(1 for v in got.values() if not v)} without captions yet, {len(need_apify)} for Apify")
+    for vid in list(got):
+        yt_handle(pending, vid, got[vid], keywords, now_dt)
+    if not need_apify:
+        return
     if not APIFY_TOKEN:
         print("WARN APIFY_TOKEN secret is not set; skipping transcripts")
         return
-    batch = due[:YT_BATCH]
+    batch = need_apify[:YT_BATCH]
     try:
         results = apify_transcripts([pending[v]["url"] for v in batch])
     except urllib.error.HTTPError as exc:
@@ -465,7 +543,7 @@ def process_youtube(meta, warned, now_dt):
             why = {401: "the Apify key was rejected (expired or deleted?)",
                    402: "the Apify account is out of credit for this month",
                    403: "the Apify key isn't allowed to run the transcript tool"}[exc.code]
-            notify("Can't get YouTube transcripts", f"Transcript keyword alerts are paused: {why}.",
+            notify("Apify can't help right now", f"Most videos are read free straight from YouTube. The few YouTube refuses wait for Apify, and {why}; they're retried free every check.",
                    tags="warning")
             warned.add("apify")
         return
@@ -480,9 +558,15 @@ def process_youtube(meta, warned, now_dt):
         if m and item.get("transcript"):
             by_vid[m.group(1)] = item["transcript"]
 
+    stats["apify"] += sum(1 for v in batch if by_vid.get(v))
     for vid in batch:
+        yt_handle(pending, vid, by_vid.get(vid), keywords, now_dt)
+
+
+def yt_handle(pending, vid, segs, keywords, now_dt):
+    """One video's transcript (or none yet): retry later, give up, or check the keywords and ping."""
+    if True:
         p = pending[vid]
-        segs = by_vid.get(vid)
         if not segs:  # no captions yet: wait and try again, then give up
             if p["tries"] >= len(YT_RETRY_MINUTES):
                 print("GAVE UP (no transcript)", vid)
@@ -490,12 +574,12 @@ def process_youtube(meta, warned, now_dt):
             else:
                 p["next"] = (now_dt + timedelta(minutes=YT_RETRY_MINUTES[p["tries"]])).isoformat(timespec="seconds")
                 p["tries"] += 1
-            continue
+            return
         del pending[vid]
         hits = find_keywords(segs, p["title"], keywords)
         print("TRANSCRIPT", vid, "hits:", sorted(hits))
         if not hits:
-            continue
+            return
         first_kw = min(hits, key=lambda k: (hits[k][1] is None, hits[k][1] or 0))
         count, start, snippet = hits[first_kw]
         said = ", ".join(f'"{k}"' + (f" x{hits[k][0]}" if hits[k][0] > 1 else "") for k in hits)
