@@ -1273,6 +1273,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=47ElueDSgGQ"
    },
+   "4F61mrLmc7Y": {
+    "channel": "Fox Business",
+    "next": "2026-12-21T23:35:55+00:00",
+    "title": "\u2018It won\u2019t all be pretty\u2019: Investment strategist flags market risks for 2027",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=4F61mrLmc7Y"
+   },
    "4Qm7icPzJZ0": {
     "channel": "C-SPAN",
     "next": "2026-12-21T20:50:32+00:00",
@@ -16639,6 +16646,11 @@
   "first_seen": "2026-12-18T00:30:39+00:00",
   "source": "yt-transcripts",
   "title": "PreBorn President Daniel Steiner Joins RSBN for Exclusive Interview - 12/17/26"
+ },
+ "ytv:4F61mrLmc7Y": {
+  "first_seen": "2026-12-21T23:35:55+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018It won\u2019t all be pretty\u2019: Investment strategist flags market risks for 2027"
  },
  "ytv:4FmqOi3VPwc": {
   "first_seen": "2026-12-02T15:40:42+00:00",
