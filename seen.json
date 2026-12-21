@@ -1224,6 +1224,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=qUZwriRnobM"
    },
+   "uygbbGj5qnI": {
+    "channel": "POLITICO",
+    "next": "2026-12-21T10:50:34+00:00",
+    "title": "Trump\u2019s Trumpiest era?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=uygbbGj5qnI"
+   },
    "xxu6uc6Xxdc": {
     "channel": "The Diary Of A CEO",
     "next": "2026-12-21T08:10:29+00:00",
@@ -38576,6 +38583,11 @@
   "first_seen": "2026-11-24T15:15:42+00:00",
   "source": "yt-transcripts",
   "title": "Should we ban teenagers from Vinted and eBay? | FT #shorts"
+ },
+ "ytv:uygbbGj5qnI": {
+  "first_seen": "2026-12-21T10:50:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump\u2019s Trumpiest era?"
  },
  "ytv:uz6G6hncV0I": {
   "first_seen": "2026-12-17T12:20:45+00:00",
