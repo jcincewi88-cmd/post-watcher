@@ -1707,6 +1707,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=awQu_9WtfdQ"
    },
+   "bajq5xBDj_8": {
+    "channel": "Vox",
+    "next": "2026-12-21T22:40:39+00:00",
+    "title": "The truth about the US military\u2019s Santa Tracker",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=bajq5xBDj_8"
+   },
    "c-x5mBuXK3s": {
     "channel": "Shawn Ryan Show",
     "next": "2026-12-21T18:11:00+00:00",
@@ -31555,6 +31562,11 @@
   "first_seen": "2026-12-16T21:05:26+00:00",
   "source": "yt-transcripts",
   "title": "Retiring Sen. Mitch McConnell speaks at official portrait unveiling"
+ },
+ "ytv:bajq5xBDj_8": {
+  "first_seen": "2026-12-21T22:40:39+00:00",
+  "source": "yt-transcripts",
+  "title": "The truth about the US military\u2019s Santa Tracker"
  },
  "ytv:bapo2CrcRT0": {
   "first_seen": "2026-12-12T05:20:24+00:00",
