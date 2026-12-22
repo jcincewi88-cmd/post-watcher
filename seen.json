@@ -1427,6 +1427,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=BmSg7pwMBNY"
    },
+   "CYSanhgg5xM": {
+    "channel": "Fox Business",
+    "next": "2026-12-22T09:55:44+00:00",
+    "title": "\u2018BIG DEAL\u2019: Economist says new bill could extend life expectancy by three years",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=CYSanhgg5xM"
+   },
    "ClUBDU4ioBg": {
     "channel": "Fox Business",
     "next": "2026-12-22T05:00:55+00:00",
@@ -20380,6 +20387,11 @@
   "first_seen": "2026-11-30T21:15:39+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang Heads to Congress. Will It Clear the Air for Nvidia?"
+ },
+ "ytv:CYSanhgg5xM": {
+  "first_seen": "2026-12-22T09:55:44+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018BIG DEAL\u2019: Economist says new bill could extend life expectancy by three years"
  },
  "ytv:CYs13p70rwo": {
   "first_seen": "2026-11-23T22:30:30+00:00",
