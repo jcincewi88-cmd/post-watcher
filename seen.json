@@ -2120,6 +2120,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=iZV7j489-Mc"
    },
+   "j239iUMaMPc": {
+    "channel": "Fox Business",
+    "next": "2026-12-22T08:50:33+00:00",
+    "title": "\u2018AI DOOM & GLOOM\u2019: From Samuel Butler in 1863 to Timoth\u00e9e Chalamet in 2026",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=j239iUMaMPc"
+   },
    "jROyZyBBli0": {
     "channel": "Fox Business",
     "next": "2026-12-22T01:15:31+00:00",
@@ -35341,6 +35348,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "This was a mistake"
+ },
+ "ytv:j239iUMaMPc": {
+  "first_seen": "2026-12-22T08:50:33+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018AI DOOM & GLOOM\u2019: From Samuel Butler in 1863 to Timoth\u00e9e Chalamet in 2026"
  },
  "ytv:j2zoVJ8exXs": {
   "first_seen": "2026-12-11T16:20:42+00:00",
