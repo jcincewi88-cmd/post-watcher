@@ -1196,6 +1196,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=--tsgoM5tng"
    },
+   "-2nzHwvMcRA": {
+    "channel": "Fox Business",
+    "next": "2026-12-22T02:45:34+00:00",
+    "title": "'A REALLY BIG MOMENT IN HISTORY\u2019: The fall of two governments could come soon",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=-2nzHwvMcRA"
+   },
    "-XSYXGVqKNk": {
     "channel": "CNBC",
     "next": "2026-12-21T15:10:30+00:00",
@@ -1769,6 +1776,13 @@
     "title": "Are we building up to a \u2018catastrophic\u2019 AI hacking event? | FT #shorts",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=UEGBGogwj74"
+   },
+   "UW2f76F0ePY": {
+    "channel": "Anthony Pompliano",
+    "next": "2026-12-22T02:45:34+00:00",
+    "title": "What Going to War Taught Me About Death",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=UW2f76F0ePY"
    },
    "VhHLDLYW2Bk": {
     "channel": "PBD Podcast",
@@ -14462,6 +14476,11 @@
   "first_seen": "2026-11-25T12:50:22+00:00",
   "source": "yt-transcripts",
   "title": "Market Hang (12:30\u20131:30 p.m. ET)"
+ },
+ "ytv:-2nzHwvMcRA": {
+  "first_seen": "2026-12-22T02:45:34+00:00",
+  "source": "yt-transcripts",
+  "title": "'A REALLY BIG MOMENT IN HISTORY\u2019: The fall of two governments could come soon"
  },
  "ytv:-3ILbQ4yWFs": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -28447,6 +28466,11 @@
   "first_seen": "2026-11-29T01:15:28+00:00",
   "source": "yt-transcripts",
   "title": "Lectures in History Podcast Kentucky and Slavery From Statehood to the Civil War"
+ },
+ "ytv:UW2f76F0ePY": {
+  "first_seen": "2026-12-22T02:45:34+00:00",
+  "source": "yt-transcripts",
+  "title": "What Going to War Taught Me About Death"
  },
  "ytv:UYaoDjH2_YA": {
   "first_seen": "2026-12-14T17:55:29+00:00",
