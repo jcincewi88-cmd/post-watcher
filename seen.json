@@ -2833,6 +2833,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=nCe4sVq7epM"
    },
+   "nGlHlprIzNo": {
+    "channel": "The White House",
+    "next": "2026-12-22T22:10:46+00:00",
+    "title": "Gruesome Violence & Rampant Criminality Continue to Plague Democrat-Run Cities",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=nGlHlprIzNo"
+   },
    "nM8nt1oy-_k": {
     "channel": "Washington Post",
     "next": "2026-12-21T16:45:48+00:00",
@@ -3021,6 +3028,13 @@
     "title": "\u201cGod's Gonna Find Out How Bad I Want It\u201d \ud83d\ude33",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=sgGirHCHkm0"
+   },
+   "t1sA8yVY_Go": {
+    "channel": "Piers Morgan Uncensored",
+    "next": "2026-12-22T22:10:46+00:00",
+    "title": "Piers Morgan Gives Arsenal Themed Christmas Card To Kemi Badenoch",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=t1sA8yVY_Go"
    },
    "t3P0ZgzVcsA": {
     "channel": "C-SPAN",
@@ -38623,6 +38637,11 @@
   "source": "yt-transcripts",
   "title": "Why Morgan Stanley Thinks Tokenization Makes More Sense for Alts Than Equities"
  },
+ "ytv:nGlHlprIzNo": {
+  "first_seen": "2026-12-22T22:10:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Gruesome Violence & Rampant Criminality Continue to Plague Democrat-Run Cities"
+ },
  "ytv:nHZILP9hkOk": {
   "first_seen": "2026-11-30T12:05:21+00:00",
   "source": "yt-transcripts",
@@ -41177,6 +41196,11 @@
   "first_seen": "2026-12-09T23:35:29+00:00",
   "source": "yt-transcripts",
   "title": "SPOTLIGHT: Nvidia under scrutiny for alleged chip diversion by Chinese nationals"
+ },
+ "ytv:t1sA8yVY_Go": {
+  "first_seen": "2026-12-22T22:10:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Piers Morgan Gives Arsenal Themed Christmas Card To Kemi Badenoch"
  },
  "ytv:t2f2kw2-vQg": {
   "first_seen": "2026-12-10T07:20:37+00:00",
