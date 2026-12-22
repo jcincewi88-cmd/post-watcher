@@ -1411,6 +1411,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=8alhXyPfxiA"
    },
+   "8rz4XJezRn8": {
+    "channel": "Fox Business",
+    "next": "2026-12-22T20:15:37+00:00",
+    "title": "'WE DON'T TRUST YOU': Congress' STUNNING vote sends BRUTAL message",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=8rz4XJezRn8"
+   },
    "8sFB7EWzYOA": {
     "channel": "PBD Podcast",
     "next": "2026-12-22T01:10:32+00:00",
@@ -1571,6 +1578,13 @@
     "title": "The best films of 2026 | FT #shorts",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Et32W2hxI5Y"
+   },
+   "F1VE_j6KF3Y": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-22T20:15:37+00:00",
+    "title": "A Navy SEAL and a Cowboy Walk Onto a Gun Range\u2026",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=F1VE_j6KF3Y"
    },
    "F8IIF7P2nXs": {
     "channel": "Fox Business",
@@ -1999,6 +2013,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=TaFt2wWcTpA"
    },
+   "TbNyrTwvVrM": {
+    "channel": "C-SPAN",
+    "next": "2026-12-22T20:15:37+00:00",
+    "title": "Gov. Newsom (D-CA) Speaks Against Death Penalty",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=TbNyrTwvVrM"
+   },
    "Tm9e020SSX8": {
     "channel": "The Daily Wire",
     "next": "2026-12-22T18:35:33+00:00",
@@ -2412,6 +2433,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=h3WDlxS2-fw"
    },
+   "h7HVESwuzP0": {
+    "channel": "C-SPAN",
+    "next": "2026-12-22T20:15:37+00:00",
+    "title": "\"The holy grail!\"",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=h7HVESwuzP0"
+   },
    "hDqYNXV19q0": {
     "channel": "Fox Business",
     "next": "2026-12-22T14:05:31+00:00",
@@ -2460,6 +2488,13 @@
     "title": "How I Survive As A Street Poet In New York City | The Pay Check",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=hbAc_i_KZU8"
+   },
+   "hczmaQyDdR4": {
+    "channel": "Danny Jones",
+    "next": "2026-12-22T20:15:37+00:00",
+    "title": "What's actually hiding at the bottom of the ocean?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=hczmaQyDdR4"
    },
    "hyf37eDcbDo": {
     "channel": "PBD Podcast",
@@ -19503,6 +19538,11 @@
   "source": "yt-transcripts",
   "title": "Equinix\u2019s CEO: You can walk past a data center and not realize it"
  },
+ "ytv:8rz4XJezRn8": {
+  "first_seen": "2026-12-22T20:15:37+00:00",
+  "source": "yt-transcripts",
+  "title": "'WE DON'T TRUST YOU': Congress' STUNNING vote sends BRUTAL message"
+ },
  "ytv:8sFB7EWzYOA": {
   "first_seen": "2026-12-22T01:10:32+00:00",
   "source": "yt-transcripts",
@@ -22152,6 +22192,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Are the rich taxed too much? | The Economist"
+ },
+ "ytv:F1VE_j6KF3Y": {
+  "first_seen": "2026-12-22T20:15:37+00:00",
+  "source": "yt-transcripts",
+  "title": "A Navy SEAL and a Cowboy Walk Onto a Gun Range\u2026"
  },
  "ytv:F2XZeZPF09w": {
   "first_seen": "2026-12-02T22:30:27+00:00",
@@ -28943,6 +28988,11 @@
   "source": "yt-transcripts",
   "title": "Mexico\u2019s Claudia Sheinbaum responds to Trump calling her a 'great ballet dancer'"
  },
+ "ytv:TbNyrTwvVrM": {
+  "first_seen": "2026-12-22T20:15:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Gov. Newsom (D-CA) Speaks Against Death Penalty"
+ },
  "ytv:TbmnHQN4YsE": {
   "first_seen": "2026-12-14T14:01:06+00:00",
   "source": "yt-transcripts",
@@ -35293,6 +35343,11 @@
   "source": "yt-transcripts",
   "title": "Sen Mitch McConnell (R-KY) speaks on Senate floor"
  },
+ "ytv:h7HVESwuzP0": {
+  "first_seen": "2026-12-22T20:15:37+00:00",
+  "source": "yt-transcripts",
+  "title": "\"The holy grail!\""
+ },
  "ytv:h8YHDgHAfhI": {
   "first_seen": "2026-12-03T23:10:27+00:00",
   "source": "yt-transcripts",
@@ -35582,6 +35637,11 @@
   "first_seen": "2026-12-20T06:25:35+00:00",
   "source": "yt-transcripts",
   "title": "Variety's Actors on Actors - SNL"
+ },
+ "ytv:hczmaQyDdR4": {
+  "first_seen": "2026-12-22T20:15:37+00:00",
+  "source": "yt-transcripts",
+  "title": "What's actually hiding at the bottom of the ocean?"
  },
  "ytv:heV0nTYJCKw": {
   "first_seen": "2026-12-15T19:05:29+00:00",
