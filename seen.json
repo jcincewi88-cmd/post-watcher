@@ -1525,6 +1525,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=CCtMoOmYvBg"
    },
+   "CJeKmfVL2V0": {
+    "channel": "Fox Business",
+    "next": "2026-12-22T21:16:03+00:00",
+    "title": "'HOSPICE CARE': US pressure taking toll as Iran's crisis DEEPENS",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=CJeKmfVL2V0"
+   },
    "CYSanhgg5xM": {
     "channel": "Fox Business",
     "next": "2026-12-22T09:55:44+00:00",
@@ -1791,6 +1798,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=J_sF9fCSQxc"
    },
+   "JtYATDMvmL4": {
+    "channel": "Fox Business",
+    "next": "2026-12-22T21:16:03+00:00",
+    "title": "'I'M 100% BACK': Nvidia's Jensen Huang DECLARES his return",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=JtYATDMvmL4"
+   },
    "K4yr2-TA87s": {
     "channel": "Matt Walsh",
     "next": "2026-12-21T20:15:34+00:00",
@@ -2056,6 +2070,13 @@
     "title": "Japan reaches for the stars as it tries to create space-brewed beer",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=S987TiFp_co"
+   },
+   "SEZiDdBLNzM": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-22T21:16:03+00:00",
+    "title": "The Darkest Prison Story You'll Ever Hear \ud83d\ude33",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=SEZiDdBLNzM"
    },
    "SQD5WppA_5o": {
     "channel": "Guardian News",
@@ -21073,6 +21094,11 @@
   "source": "yt-transcripts",
   "title": "What We Saw at the Biggest Russia-Ukraine Prisoner Swap"
  },
+ "ytv:CJeKmfVL2V0": {
+  "first_seen": "2026-12-22T21:16:03+00:00",
+  "source": "yt-transcripts",
+  "title": "'HOSPICE CARE': US pressure taking toll as Iran's crisis DEEPENS"
+ },
  "ytv:CJgD_Um_yU4": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -24602,6 +24628,11 @@
   "first_seen": "2026-11-24T22:05:27+00:00",
   "source": "yt-transcripts",
   "title": "Anthropic closes below its $83 IPO price less than a week later from its debut."
+ },
+ "ytv:JtYATDMvmL4": {
+  "first_seen": "2026-12-22T21:16:03+00:00",
+  "source": "yt-transcripts",
+  "title": "'I'M 100% BACK': Nvidia's Jensen Huang DECLARES his return"
  },
  "ytv:JtvCN8Eg9fU": {
   "first_seen": "2026-12-06T05:30:34+00:00",
@@ -28462,6 +28493,11 @@
   "first_seen": "2026-12-03T23:10:27+00:00",
   "source": "yt-transcripts",
   "title": "Recapping Nvidia CEO Jensen Huang's Senate testimony"
+ },
+ "ytv:SEZiDdBLNzM": {
+  "first_seen": "2026-12-22T21:16:03+00:00",
+  "source": "yt-transcripts",
+  "title": "The Darkest Prison Story You'll Ever Hear \ud83d\ude33"
  },
  "ytv:SEd5mI4phjY": {
   "first_seen": "2026-12-15T16:40:39+00:00",
