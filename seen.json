@@ -1595,6 +1595,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=IvyIOzhCems"
    },
+   "JFkrJjvGFMk": {
+    "channel": "Vox",
+    "next": "2026-12-22T13:25:27+00:00",
+    "title": "What do companies owe you after a layoff? | Best of Luck",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=JFkrJjvGFMk"
+   },
    "JVJHJLS4ljo": {
     "channel": "Face the Nation",
     "next": "2026-12-21T15:55:43+00:00",
@@ -23560,6 +23567,11 @@
   "first_seen": "2026-12-18T09:55:20+00:00",
   "source": "yt-transcripts",
   "title": "The House\u2019s top progressive is prepared to push his party to the left"
+ },
+ "ytv:JFkrJjvGFMk": {
+  "first_seen": "2026-12-22T13:25:27+00:00",
+  "source": "yt-transcripts",
+  "title": "What do companies owe you after a layoff? | Best of Luck"
  },
  "ytv:JG-4T4-iYlM": {
   "first_seen": "2026-12-19T16:10:46+00:00",
