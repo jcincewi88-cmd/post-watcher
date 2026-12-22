@@ -1392,6 +1392,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=B2fp1lIevJg"
    },
+   "BmSg7pwMBNY": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-22T01:15:31+00:00",
+    "title": "Democrats Are MORE CORRUPT Than Republicans DEBATE",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=BmSg7pwMBNY"
+   },
    "DDJQvNyyqb4": {
     "channel": "POLITICO",
     "next": "2026-12-21T13:25:44+00:00",
@@ -1959,6 +1966,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=hbAc_i_KZU8"
    },
+   "iF0mUsWmQvg": {
+    "channel": "Fox Business",
+    "next": "2026-12-22T01:15:31+00:00",
+    "title": "Former Reagan economist predicts energy price drop",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=iF0mUsWmQvg"
+   },
    "iIIOqlb297E": {
     "channel": "Yahoo Finance",
     "next": "2026-12-21T14:45:33+00:00",
@@ -1979,6 +1993,13 @@
     "title": "LIVE: President Trump makes an announcement on Trump Accounts",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=iZV7j489-Mc"
+   },
+   "jROyZyBBli0": {
+    "channel": "Fox Business",
+    "next": "2026-12-22T01:15:31+00:00",
+    "title": "'DUMB MOVE': Forbes SLAMS potential interest rate hike",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=jROyZyBBli0"
    },
    "jVQKE1aloXE": {
     "channel": "Club Random Podcast",
@@ -19894,6 +19915,11 @@
   "source": "yt-transcripts",
   "title": "Gwyneth Paltrow on Cooking Topless, Note from Madonna, Interviewing Robert Downey Jr & Goop Gifts"
  },
+ "ytv:BmSg7pwMBNY": {
+  "first_seen": "2026-12-22T01:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Democrats Are MORE CORRUPT Than Republicans DEBATE"
+ },
  "ytv:BmaEKpp2JDk": {
   "first_seen": "2026-11-30T19:25:32+00:00",
   "source": "yt-transcripts",
@@ -34704,6 +34730,11 @@
   "source": "yt-transcripts",
   "title": "The Craziest Part of the Boston Manhunt\u2026 \ud83d\ude33"
  },
+ "ytv:iF0mUsWmQvg": {
+  "first_seen": "2026-12-22T01:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Former Reagan economist predicts energy price drop"
+ },
  "ytv:iFj7t0Qrtvg": {
   "first_seen": "2026-12-10T15:10:33+00:00",
   "source": "yt-transcripts",
@@ -35278,6 +35309,11 @@
   "first_seen": "2026-11-27T21:55:26+00:00",
   "source": "yt-transcripts",
   "title": "AI chip shortage pushes up tech prices amid memory chip squeeze"
+ },
+ "ytv:jROyZyBBli0": {
+  "first_seen": "2026-12-22T01:15:31+00:00",
+  "source": "yt-transcripts",
+  "title": "'DUMB MOVE': Forbes SLAMS potential interest rate hike"
  },
  "ytv:jRcnf_o2iwQ": {
   "first_seen": "2026-12-11T22:50:36+00:00",
