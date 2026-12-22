@@ -1882,6 +1882,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=UW2f76F0ePY"
    },
+   "VLm0yDTFOnM": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-22T14:10:50+00:00",
+    "title": "Timcast Panel CLASHES Over Tucker Carlson's Integrity, This Got HEATED",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=VLm0yDTFOnM"
+   },
    "VhHLDLYW2Bk": {
     "channel": "PBD Podcast",
     "next": "2026-12-21T17:23:52+00:00",
@@ -29073,6 +29080,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "This Was the Deadliest Epidemic in Human History \ud83d\ude33"
+ },
+ "ytv:VLm0yDTFOnM": {
+  "first_seen": "2026-12-22T14:10:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Timcast Panel CLASHES Over Tucker Carlson's Integrity, This Got HEATED"
  },
  "ytv:VOLBGQhQ_9k": {
   "first_seen": "2026-12-10T19:45:50+00:00",
