@@ -2099,6 +2099,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=iIIOqlb297E"
    },
+   "iN1n-ZN49LQ": {
+    "channel": "Fox Business",
+    "next": "2026-12-22T07:35:27+00:00",
+    "title": "Mollie Hemingway: We need to tackle this head-on",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=iN1n-ZN49LQ"
+   },
    "iRtV5OmwVlk": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-21T19:45:35+00:00",
@@ -35027,6 +35034,11 @@
   "first_seen": "2026-12-18T20:12:53+00:00",
   "source": "yt-transcripts",
   "title": "They Don't Want Doctors To Know This."
+ },
+ "ytv:iN1n-ZN49LQ": {
+  "first_seen": "2026-12-22T07:35:27+00:00",
+  "source": "yt-transcripts",
+  "title": "Mollie Hemingway: We need to tackle this head-on"
  },
  "ytv:iPZqfvkiajw": {
   "first_seen": "2026-11-26T17:40:55+00:00",
