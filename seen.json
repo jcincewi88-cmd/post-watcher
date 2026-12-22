@@ -1321,6 +1321,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=3SoIQKS3FP8"
    },
+   "3cTzI7ylj8I": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-22T22:30:46+00:00",
+    "title": "WATCH: Trump greets Israeli Prime Minister Gadi Eisenkot",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=3cTzI7ylj8I"
+   },
    "3fJywaF0pXM": {
     "channel": "Yahoo Finance",
     "next": "2026-12-22T01:50:41+00:00",
@@ -17577,6 +17584,11 @@
   "first_seen": "2026-12-01T16:50:33+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Reacts to Sen. Schumer's Re-Election as Majority Leader"
+ },
+ "ytv:3cTzI7ylj8I": {
+  "first_seen": "2026-12-22T22:30:46+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH: Trump greets Israeli Prime Minister Gadi Eisenkot"
  },
  "ytv:3dS-ygJQAvk": {
   "first_seen": "2026-12-09T20:40:43+00:00",
