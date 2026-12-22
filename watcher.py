@@ -26,6 +26,19 @@ from urllib.parse import urljoin, urlsplit
 
 SEEN_FILE = Path(__file__).with_name("seen.json")
 META_KEY = "__meta__"
+# GitHub orgs watched for new/made-public repos: (org, label, crypto/quantum words only?)
+GH_ORGS = [
+    ("openai", "OpenAI", False),
+    ("xai-org", "xAI", False),
+    ("quantumlib", "Google Quantum AI", False),
+    ("stripe", "Stripe", False),
+    ("google", "Google", True),
+    ("microsoft", "Microsoft", True),
+]
+CRYPTO_WORDS = re.compile(
+    r"crypto|quantum|qubit|bitcoin|ethereum|solana|blockchain|wallet|stablecoin|usdc|web3|defi"
+    r"|post-?quantum|pqc|\bzk|zero-?knowledge|snark|stark\b|lattice|kyber|dilithium|ml-?kem|ml-?dsa"
+    r"|falcon|sphincs|shor\b|elliptic|secp256|signature|cirq", re.I)
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
 CONGRESS_API_KEY = os.environ.get("CONGRESS_API_KEY", "").strip()
 GH_TOKEN = os.environ.get("GH_TOKEN", "").strip()  # GitHub's automatic per-run key (higher rate limits)
@@ -162,6 +175,21 @@ SOURCES = [
      "https://api.github.com/orgs/anthropics/events?per_page=100", {"only": ["CreateEvent", "PublicEvent"]}),
     ("anthropic-crypto-notes", "Anthropic crypto-notes", "rss",
      "https://github.com/anthropics/crypto-notes/commits/main.atom", {}),
+    # Big tech / AI GitHub orgs: new or made-public repos only (no everyday pushes or releases).
+    # Google and Microsoft open dozens of repos a day, so theirs ping only on crypto/quantum words
+    # in the repo name or description; their new-repo list is read too, as their activity feed
+    # moves too fast to hold every new repo.
+] + [
+    (f"gh-{org}", f"{label} GitHub", "gh_events",
+     f"https://api.github.com/orgs/{org}/events?per_page=100",
+     {"only": ["CreateEvent", "PublicEvent"], "repo_ids": True, "words": words})
+    for org, label, words in GH_ORGS
+] + [
+    (f"gh-{org}", f"{label} GitHub", "gh_repos",
+     f"https://api.github.com/orgs/{org}/repos?sort=created&direction=desc&per_page=30",
+     {"words": words})
+    for org, label, words in GH_ORGS if words
+] + [
     ("karpathy-gist", "Karpathy gist", "rss", "https://gist.github.com/karpathy.atom", {}),
     ("karpathy-blog", "Karpathy blog post", "rss", "https://karpathy.github.io/feed.xml", {}),
 ] + [
@@ -286,7 +314,9 @@ def collect():
             elif kind == "crec_govinfo":
                 items = parse_crec_govinfo(body)
             elif kind == "gh_events":
-                items = parse_gh_events(body, opts.get("only"))
+                items = parse_gh_events(body, opts.get("only"), opts.get("repo_ids"), opts.get("words"))
+            elif kind == "gh_repos":
+                items = parse_gh_repos(body, opts.get("words"))
             elif kind == "gh_gists":
                 items = parse_gh_gists(body)
             elif kind == "yt_channel":
@@ -297,7 +327,7 @@ def collect():
                 items = parse_sitemap(body, url, opts["path"])
             else:
                 items = parse_page(body, url, opts["path"])
-            if items or kind in ("gh_events", "gh_gists"):  # quiet stretches are normal on GitHub
+            if items or kind in ("gh_events", "gh_gists", "gh_repos"):  # quiet stretches are normal on GitHub
                 ok_keys.add(key)
             else:
                 problems.setdefault(key, []).append(f"{url}: no posts found")
@@ -342,7 +372,7 @@ def parse_crec_govinfo(body):
     return [crec_item(d, url=f"https://www.govinfo.gov/app/details/CREC-{d}") for d in sorted(ids)]
 
 
-def parse_gh_events(body, only=None):
+def parse_gh_events(body, only=None, repo_ids=False, words=False):
     """Public GitHub activity worth knowing about: new repos, pushes, releases, repos made public."""
     items = []
     for e in json.loads(body):
@@ -366,7 +396,26 @@ def parse_gh_events(body, only=None):
             url = rel.get("html_url") or f"https://github.com/{repo}/releases"
         else:
             continue  # stars, follows, comments etc. are skipped
-        items.append({"id": f"ghe:{e.get('id')}", "title": title, "url": url})
+        if words and not CRYPTO_WORDS.search(title):
+            continue
+        new_repo = kind in ("CreateEvent", "PublicEvent")
+        ident = f"repo:{repo.lower()}" if repo_ids and new_repo else f"ghe:{e.get('id')}"
+        items.append({"id": ident, "title": title, "url": url})
+    return items
+
+
+def parse_gh_repos(body, words=False):
+    """An org's newest repos (GitHub's own list), same ids as parse_gh_events with repo_ids."""
+    items = []
+    for r in json.loads(body):
+        if r.get("private"):
+            continue
+        name, desc = r.get("full_name", ""), r.get("description") or ""
+        title = f"New repo: {name}" + (f" — {desc}" if desc else "")
+        if words and not CRYPTO_WORDS.search(title):
+            continue
+        items.append({"id": f"repo:{name.lower()}", "title": title,
+                      "url": r.get("html_url") or f"https://github.com/{name}"})
     return items
 
 
