@@ -1945,12 +1945,26 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=VLm0yDTFOnM"
    },
+   "VccFqNfPRXo": {
+    "channel": "Fox Business",
+    "next": "2026-12-22T17:15:34+00:00",
+    "title": "MONEY TO STAY HOME: Trump floats new proposal for married parents",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=VccFqNfPRXo"
+   },
    "VhHLDLYW2Bk": {
     "channel": "PBD Podcast",
     "next": "2026-12-21T17:23:52+00:00",
     "title": "You're Scrolling Right Now for a Reason",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=VhHLDLYW2Bk"
+   },
+   "VqseZLMJqZg": {
+    "channel": "Fox Business",
+    "next": "2026-12-22T17:15:34+00:00",
+    "title": "Why Dems reportedly wanted to RESTRICT Trump\u2019s military options",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=VqseZLMJqZg"
    },
    "Vr0aAP2fPqo": {
     "channel": "LiveNOW from FOX",
@@ -29465,6 +29479,11 @@
   "source": "yt-transcripts",
   "title": "\u2018BUY NOW OR BUY YESTERDAY\u2019: Real estate expert urges buyers to act"
  },
+ "ytv:VccFqNfPRXo": {
+  "first_seen": "2026-12-22T17:15:34+00:00",
+  "source": "yt-transcripts",
+  "title": "MONEY TO STAY HOME: Trump floats new proposal for married parents"
+ },
  "ytv:Vdp5xEVT3Mk": {
   "first_seen": "2026-12-17T01:10:25+00:00",
   "source": "yt-transcripts",
@@ -29554,6 +29573,11 @@
   "first_seen": "2026-12-12T17:15:27+00:00",
   "source": "yt-transcripts",
   "title": "It's going to be a LONG TIME before we see this in DC, Steve Forbes says"
+ },
+ "ytv:VqseZLMJqZg": {
+  "first_seen": "2026-12-22T17:15:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Dems reportedly wanted to RESTRICT Trump\u2019s military options"
  },
  "ytv:Vr-rxjbm3u8": {
   "first_seen": "2026-12-14T17:15:31+00:00",
