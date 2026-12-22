@@ -2127,6 +2127,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=h3WDlxS2-fw"
    },
+   "hDqYNXV19q0": {
+    "channel": "Fox Business",
+    "next": "2026-12-22T14:05:31+00:00",
+    "title": "ON THE BRINK: Trump makes STRIKING claim about Iran's position",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=hDqYNXV19q0"
+   },
    "hFPPVVwviPo": {
     "channel": "Guardian News",
     "next": "2026-12-21T13:45:27+00:00",
@@ -8711,6 +8718,11 @@
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
   "title": "OpenAI welcomes Sarah Friar (CFO) and Kevin Weil (CPO)"
+ },
+ "https://openai.com/index/opening-an-openai-office-in-canada": {
+  "first_seen": "2026-12-22T14:05:31+00:00",
+  "source": "openai-all",
+  "title": "Opening an OpenAI Office in Canada"
  },
  "https://openai.com/index/operator-system-card": {
   "first_seen": "2026-11-23T21:45:23+00:00",
@@ -34666,6 +34678,11 @@
   "first_seen": "2026-12-18T22:15:39+00:00",
   "source": "yt-transcripts",
   "title": "Schumer lays out Democrats' first 100 days agenda"
+ },
+ "ytv:hDqYNXV19q0": {
+  "first_seen": "2026-12-22T14:05:31+00:00",
+  "source": "yt-transcripts",
+  "title": "ON THE BRINK: Trump makes STRIKING claim about Iran's position"
  },
  "ytv:hF3E_FnF8-g": {
   "first_seen": "2026-12-20T01:40:28+00:00",
