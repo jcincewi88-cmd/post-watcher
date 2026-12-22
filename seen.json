@@ -1558,6 +1558,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=F8IIF7P2nXs"
    },
+   "FUpnNHV72QE": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-22T19:15:38+00:00",
+    "title": "Will Trump sign the bill limiting China's access to US chips? | The 8:30",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=FUpnNHV72QE"
+   },
    "FW7VI99eFcs": {
     "channel": "20VC with Harry Stebbings",
     "next": "2026-12-22T06:15:36+00:00",
@@ -1585,6 +1592,13 @@
     "title": "AI EXPOSES Scientific Papers That May Have Used FAKE Data, This Is CRAZY",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=GXpQRSOiDP0"
+   },
+   "GZQXtpM1cpc": {
+    "channel": "The Daily Show",
+    "next": "2026-12-22T19:15:38+00:00",
+    "title": "Gen Z is shopping in-store? This warms Michael Kosta\u2019s heart #DailyShow #ChristmasGifts",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=GZQXtpM1cpc"
    },
    "GqRIfRik9A0": {
     "channel": "Guardian News",
@@ -1880,6 +1894,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=QSZi_RtW7SU"
    },
+   "RYQVnR6zlrc": {
+    "channel": "Fox Business",
+    "next": "2026-12-22T19:15:38+00:00",
+    "title": "General drops EXPLOSIVE warning about what could happen in Cuba",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=RYQVnR6zlrc"
+   },
    "RaVBwRr_y84": {
     "channel": "Anthony Pompliano",
     "next": "2026-12-21T22:10:35+00:00",
@@ -1900,6 +1921,13 @@
     "title": "What Will Bitcoin Be Worth at the End of This Bull Run?",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Rmk_7_0jx3Y"
+   },
+   "RxOG-5xLsOo": {
+    "channel": "Fox Business",
+    "next": "2026-12-22T19:15:38+00:00",
+    "title": "Mamdani's political predicament gets BRUTALLY laid out",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=RxOG-5xLsOo"
    },
    "S0KpNTg2zjg": {
     "channel": "Saturday Night Live",
@@ -22252,6 +22280,11 @@
   "source": "yt-transcripts",
   "title": "5 takeaways from Jensen Huang's testimony."
  },
+ "ytv:FUpnNHV72QE": {
+  "first_seen": "2026-12-22T19:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Will Trump sign the bill limiting China's access to US chips? | The 8:30"
+ },
  "ytv:FV7YvDs-COw": {
   "first_seen": "2026-12-19T01:10:46+00:00",
   "source": "yt-transcripts",
@@ -22736,6 +22769,11 @@
   "first_seen": "2026-12-05T02:05:28+00:00",
   "source": "yt-transcripts",
   "title": "Trump speaks at groundbreaking ceremony in Arizona"
+ },
+ "ytv:GZQXtpM1cpc": {
+  "first_seen": "2026-12-22T19:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Gen Z is shopping in-store? This warms Michael Kosta\u2019s heart #DailyShow #ChristmasGifts"
  },
  "ytv:GZULNmLXhpY": {
   "first_seen": "2026-12-08T02:20:28+00:00",
@@ -27812,6 +27850,11 @@
   "source": "yt-transcripts",
   "title": "Bitcoin Is Waiting On One Thing Before Institutions Go All-In"
  },
+ "ytv:RYQVnR6zlrc": {
+  "first_seen": "2026-12-22T19:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "General drops EXPLOSIVE warning about what could happen in Cuba"
+ },
  "ytv:RYn8d5hmKgw": {
   "first_seen": "2026-11-30T08:05:30+00:00",
   "source": "yt-transcripts",
@@ -28006,6 +28049,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Bill Maher: 'I Was Too Embarrassed To Say I Wanted To Be a Comedian'"
+ },
+ "ytv:RxOG-5xLsOo": {
+  "first_seen": "2026-12-22T19:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Mamdani's political predicament gets BRUTALLY laid out"
  },
  "ytv:RzTfDVIFE10": {
   "first_seen": "2026-12-12T21:15:28+00:00",
