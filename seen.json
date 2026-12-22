@@ -1343,6 +1343,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=47ElueDSgGQ"
    },
+   "4DfcUYtIF40": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-22T21:55:35+00:00",
+    "title": "SpaceX caught both halves of its Starship in one mission. \ud83d\ude80",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=4DfcUYtIF40"
+   },
    "4F61mrLmc7Y": {
     "channel": "Fox Business",
     "next": "2026-12-21T23:35:55+00:00",
@@ -3078,6 +3085,13 @@
     "title": "The Conspiracy Theories About Antarctica with Matt McCusker",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=v3rHIrQtUm8"
+   },
+   "vQ_GtPSUnQA": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-22T21:55:35+00:00",
+    "title": "Costco is lowering its prices using tariff refunds",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=vQ_GtPSUnQA"
    },
    "veafhLvAf4k": {
     "channel": "Yahoo Finance",
@@ -17750,6 +17764,11 @@
   "first_seen": "2026-12-01T15:20:40+00:00",
   "source": "yt-transcripts",
   "title": "WE HAVE 18 MONTHS LEFT..."
+ },
+ "ytv:4DfcUYtIF40": {
+  "first_seen": "2026-12-22T21:55:35+00:00",
+  "source": "yt-transcripts",
+  "title": "SpaceX caught both halves of its Starship in one mission. \ud83d\ude80"
  },
  "ytv:4E6ddwNT_IA": {
   "first_seen": "2026-12-18T00:30:39+00:00",
@@ -42135,6 +42154,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Oh wait we\u2019re actually working this week?"
+ },
+ "ytv:vQ_GtPSUnQA": {
+  "first_seen": "2026-12-22T21:55:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Costco is lowering its prices using tariff refunds"
  },
  "ytv:vRKRgxF7-zg": {
   "first_seen": "2026-12-04T00:05:25+00:00",
