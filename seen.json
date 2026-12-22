@@ -2901,6 +2901,13 @@
     "title": "Jake Paul vs Logan Paul: Who Wins?",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=zYwXovbZlOI"
+   },
+   "zcDmrfVIyPE": {
+    "channel": "The Wall Street Journal",
+    "next": "2026-12-22T19:05:41+00:00",
+    "title": "Why This Mall Succeeds Without Shopping",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=zcDmrfVIyPE"
    }
   },
   "yt_stats": {
@@ -4867,6 +4874,11 @@
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
   "title": "ChatGPT\u2019s expanding world of work"
+ },
+ "https://openai.com/index/chatgpt-financial-services-updates": {
+  "first_seen": "2026-12-22T19:05:41+00:00",
+  "source": "openai-all",
+  "title": "ChatGPT for Financial Services Product Dec 22, 2026"
  },
  "https://openai.com/index/chatgpt-for-academic-researchers": {
   "first_seen": "2026-11-23T21:45:23+00:00",
@@ -43612,6 +43624,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "'From Curiosity to Execution': With Solana Foundation's Rachel Conlan"
+ },
+ "ytv:zcDmrfVIyPE": {
+  "first_seen": "2026-12-22T19:05:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Why This Mall Succeeds Without Shopping"
  },
  "ytv:zcyvU8FQMp0": {
   "first_seen": "2026-12-01T17:05:31+00:00",
