@@ -1196,13 +1196,6 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=--tsgoM5tng"
    },
-   "-2nzHwvMcRA": {
-    "channel": "Fox Business",
-    "next": "2026-12-22T02:45:34+00:00",
-    "title": "'A REALLY BIG MOMENT IN HISTORY\u2019: The fall of two governments could come soon",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=-2nzHwvMcRA"
-   },
    "-XSYXGVqKNk": {
     "channel": "CNBC",
     "next": "2026-12-21T15:10:30+00:00",
@@ -1777,6 +1770,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=NtEXTjSja4g"
    },
+   "NuKgISRM9-Q": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-22T18:15:36+00:00",
+    "title": "Can Electronic Voting Be TRUSTED?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=NuKgISRM9-Q"
+   },
    "O7THfCroS-s": {
     "channel": "C-SPAN",
     "next": "2026-12-21T23:10:33+00:00",
@@ -1979,6 +1979,13 @@
     "title": "Timcast Panel CLASHES Over Tucker Carlson's Integrity, This Got HEATED",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=VLm0yDTFOnM"
+   },
+   "VUGmgJgHWDs": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-22T18:15:36+00:00",
+    "title": "Are you feeling less confident about the economy too?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=VUGmgJgHWDs"
    },
    "VccFqNfPRXo": {
     "channel": "Fox Business",
@@ -2834,6 +2841,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=ykoTdoFVT9Q"
    },
+   "z-nrweCTOn0": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-22T18:15:36+00:00",
+    "title": "Nobody is stepping in to buy Bitcoin",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=z-nrweCTOn0"
+   },
    "z6os7G7KbLY": {
     "channel": "The Daily Show",
     "next": "2026-12-21T16:15:33+00:00",
@@ -2858,7 +2872,7 @@
   },
   "yt_stats": {
    "apify": 0,
-   "direct": 0
+   "direct": 1
   }
  },
  "http://karpathy.github.io/2015/11/14/ai/": {
@@ -26096,6 +26110,11 @@
   "source": "yt-transcripts",
   "title": "Washington Today (12-8-26): House GOP moves CR to prevent gov't shutdown | Rep. AOC runs for Senate"
  },
+ "ytv:NuKgISRM9-Q": {
+  "first_seen": "2026-12-22T18:15:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Can Electronic Voting Be TRUSTED?"
+ },
  "ytv:NwaafFwvYYE": {
   "first_seen": "2026-12-10T01:15:30+00:00",
   "source": "yt-transcripts",
@@ -29505,6 +29524,11 @@
   "first_seen": "2026-12-10T11:10:26+00:00",
   "source": "yt-transcripts",
   "title": "'HORRIFIC': Mamdani fails to mention subway killing at rally"
+ },
+ "ytv:VUGmgJgHWDs": {
+  "first_seen": "2026-12-22T18:15:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Are you feeling less confident about the economy too?"
  },
  "ytv:VV8u21U3PWc": {
   "first_seen": "2026-12-16T21:05:26+00:00",
@@ -43130,6 +43154,11 @@
   "first_seen": "2026-12-03T18:30:41+00:00",
   "source": "yt-transcripts",
   "title": "Sen. Warren Grilled Nvidia CEO Jensen Huang on his Communications with the U.S. Government"
+ },
+ "ytv:z-nrweCTOn0": {
+  "first_seen": "2026-12-22T18:15:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Nobody is stepping in to buy Bitcoin"
  },
  "ytv:z-yhe1cQDZs": {
   "first_seen": "2026-12-10T20:55:21+00:00",
