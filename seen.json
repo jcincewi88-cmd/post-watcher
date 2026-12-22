@@ -2162,6 +2162,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=sWfXgV8BozQ"
    },
+   "sgGirHCHkm0": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-22T01:05:28+00:00",
+    "title": "\u201cGod's Gonna Find Out How Bad I Want It\u201d \ud83d\ude33",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=sgGirHCHkm0"
+   },
    "t_nxyOBFxaw": {
     "channel": "Business Insider",
     "next": "2026-12-21T17:15:31+00:00",
@@ -39399,6 +39406,11 @@
   "first_seen": "2026-12-08T02:40:38+00:00",
   "source": "yt-transcripts",
   "title": "Cleveland Guardians pitchers convicted in gambling conspiracy"
+ },
+ "ytv:sgGirHCHkm0": {
+  "first_seen": "2026-12-22T01:05:28+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cGod's Gonna Find Out How Bad I Want It\u201d \ud83d\ude33"
  },
  "ytv:si9ZF3OdWEo": {
   "first_seen": "2026-12-01T18:15:33+00:00",
