@@ -2652,6 +2652,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=wfyW6eleSD0"
    },
+   "wx010bRxYac": {
+    "channel": "Fox Business",
+    "next": "2026-12-22T16:25:31+00:00",
+    "title": "'HUGE, HUGE CONCERN': GOP rep drops ALARMING warning about China's research",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=wx010bRxYac"
+   },
    "wz1dibeO-Ng": {
     "channel": "Tucker Carlson",
     "next": "2026-12-21T23:43:49+00:00",
@@ -41904,6 +41911,11 @@
   "first_seen": "2026-11-24T16:05:25+00:00",
   "source": "yt-transcripts",
   "title": "Nava is a #popstar whose music draws on her Persian roots. She also happens to be #AI-generated."
+ },
+ "ytv:wx010bRxYac": {
+  "first_seen": "2026-12-22T16:25:31+00:00",
+  "source": "yt-transcripts",
+  "title": "'HUGE, HUGE CONCERN': GOP rep drops ALARMING warning about China's research"
  },
  "ytv:wxpj-bCFesw": {
   "first_seen": "2026-12-04T14:20:27+00:00",
