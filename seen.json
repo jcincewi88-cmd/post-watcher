@@ -2105,6 +2105,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=RxOG-5xLsOo"
    },
+   "RzvVuJwnRP4": {
+    "channel": "Fox Business",
+    "next": "2026-12-22T22:40:49+00:00",
+    "title": "\u2018VERY SLIPPERY SLOPE\u2019: Strategist warns against excessive AI regulation",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=RzvVuJwnRP4"
+   },
    "S0KpNTg2zjg": {
     "channel": "Saturday Night Live",
     "next": "2026-12-21T21:10:33+00:00",
@@ -28524,6 +28531,11 @@
   "first_seen": "2026-12-12T21:15:28+00:00",
   "source": "yt-transcripts",
   "title": "WATCH LIVE: Family holds vigil for Jacky Liang, chef fatally beaten at NYC subway station"
+ },
+ "ytv:RzvVuJwnRP4": {
+  "first_seen": "2026-12-22T22:40:49+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018VERY SLIPPERY SLOPE\u2019: Strategist warns against excessive AI regulation"
  },
  "ytv:S-SmuuqAsNk": {
   "first_seen": "2026-12-10T15:35:28+00:00",
