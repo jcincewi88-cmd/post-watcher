@@ -2441,6 +2441,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=bajq5xBDj_8"
    },
+   "bixbkj528Hw": {
+    "channel": "Business Insider",
+    "next": "2026-12-22T22:06:05+00:00",
+    "title": "How this family turned a #Christmas #tree farm into a destination that draws more than 20K visitors",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=bixbkj528Hw"
+   },
    "br7JGaJV9q0": {
     "channel": "Anthony Pompliano",
     "next": "2026-12-22T15:10:51+00:00",
@@ -33305,6 +33312,11 @@
   "first_seen": "2026-12-02T16:15:31+00:00",
   "source": "yt-transcripts",
   "title": "Warren Buffett's biggest mistake was cutting off a winner, says a former Berkshire owner | The 8:30"
+ },
+ "ytv:bixbkj528Hw": {
+  "first_seen": "2026-12-22T22:06:05+00:00",
+  "source": "yt-transcripts",
+  "title": "How this family turned a #Christmas #tree farm into a destination that draws more than 20K visitors"
  },
  "ytv:bmIRtYVGuK8": {
   "first_seen": "2026-11-30T19:10:30+00:00",
