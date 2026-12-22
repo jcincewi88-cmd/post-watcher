@@ -1805,6 +1805,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=a4CtHiQuURw"
    },
+   "abB-sUzrWZk": {
+    "channel": "C-SPAN",
+    "next": "2026-12-22T00:45:46+00:00",
+    "title": "Speaker Johnson on 119th Congress",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=abB-sUzrWZk"
+   },
    "awQu_9WtfdQ": {
     "channel": "Business Insider",
     "next": "2026-12-21T20:50:32+00:00",
@@ -1839,6 +1846,13 @@
     "title": "Why I'm Still Holding My Micron Short From 820",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=cMH_HHCbeBU"
+   },
+   "dCboM0BwdBg": {
+    "channel": "C-SPAN",
+    "next": "2026-12-22T00:45:46+00:00",
+    "title": "Rep. Lauren Boebert (R-CO) Resigns from Congress",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=dCboM0BwdBg"
    },
    "dslskqUjB-I": {
     "channel": "Anthony Pompliano",
@@ -31416,6 +31430,11 @@
   "source": "yt-transcripts",
   "title": "President Trump, Xi and Putin Hold Trilateral Talks in China"
  },
+ "ytv:abB-sUzrWZk": {
+  "first_seen": "2026-12-22T00:45:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Speaker Johnson on 119th Congress"
+ },
  "ytv:abJ_y-GZY-8": {
   "first_seen": "2026-12-02T17:40:38+00:00",
   "source": "yt-transcripts",
@@ -32470,6 +32489,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Joe Rogan Experience #2572 - Colum Tyrrell"
+ },
+ "ytv:dCboM0BwdBg": {
+  "first_seen": "2026-12-22T00:45:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Lauren Boebert (R-CO) Resigns from Congress"
  },
  "ytv:dDuh5Ipzk5g": {
   "first_seen": "2026-12-10T18:50:38+00:00",
