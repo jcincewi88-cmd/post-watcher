@@ -1265,6 +1265,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=0ahN2zDx5eE"
    },
+   "1TR2NypnfzQ": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-22T23:50:43+00:00",
+    "title": "When Is an Altcoin a Better Buy?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=1TR2NypnfzQ"
+   },
    "1WehyZ3xC6o": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-21T23:43:49+00:00",
@@ -16639,6 +16646,11 @@
   "first_seen": "2026-12-20T16:20:28+00:00",
   "source": "yt-transcripts",
   "title": "Open: This is \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026"
+ },
+ "ytv:1TR2NypnfzQ": {
+  "first_seen": "2026-12-22T23:50:43+00:00",
+  "source": "yt-transcripts",
+  "title": "When Is an Altcoin a Better Buy?"
  },
  "ytv:1TvHeC-JNf0": {
   "first_seen": "2026-12-01T18:05:30+00:00",
