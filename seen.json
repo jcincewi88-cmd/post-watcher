@@ -2477,6 +2477,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=tptbF125RNs"
    },
+   "u9QoUpHQSOI": {
+    "channel": "Vox",
+    "next": "2026-12-22T14:25:29+00:00",
+    "title": "Why the Trump administration keeps expanding ICE",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=u9QoUpHQSOI"
+   },
    "uKO7jvSpOdY": {
     "channel": "Washington Post",
     "next": "2026-12-21T19:45:35+00:00",
@@ -40542,6 +40549,11 @@
   "first_seen": "2026-12-02T21:05:29+00:00",
   "source": "yt-transcripts",
   "title": "What Warren Buffett's Rules Say About Nvidia Right Now"
+ },
+ "ytv:u9QoUpHQSOI": {
+  "first_seen": "2026-12-22T14:25:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Why the Trump administration keeps expanding ICE"
  },
  "ytv:uAARLh7_Mhc": {
   "first_seen": "2026-12-16T16:20:49+00:00",
