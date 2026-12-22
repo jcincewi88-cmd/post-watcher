@@ -1258,6 +1258,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=0YfAe47HYuQ"
    },
+   "0ahN2zDx5eE": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-22T22:20:41+00:00",
+    "title": "Does God EXPECT More From Christians?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=0ahN2zDx5eE"
+   },
    "1WehyZ3xC6o": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-21T23:43:49+00:00",
@@ -2385,6 +2392,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=_9dnErqifl4"
    },
+   "_P8WgWskxHA": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-22T22:20:41+00:00",
+    "title": "Nike Drops Durant, MAGA Revolt Against Vance & OpenAI's Rogue AI | PBD Podcast #911",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=_P8WgWskxHA"
+   },
    "_PsKjg9H1nI": {
     "channel": "CNBC Make It",
     "next": "2026-12-22T17:10:28+00:00",
@@ -3000,6 +3014,13 @@
     "title": "Ben Crump & Dr. Bernice A. King call for Congressional Investigation into Nolan Wells' Death",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=rmWNqysJTvM"
+   },
+   "s22XAJUcDs4": {
+    "channel": "C-SPAN",
+    "next": "2026-12-22T22:20:41+00:00",
+    "title": "Newsom on death penalty: \"it's a barbaric act\"",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=s22XAJUcDs4"
    },
    "sOi1iQNYLSE": {
     "channel": "Yahoo Finance",
@@ -16171,6 +16192,11 @@
   "first_seen": "2026-12-09T19:15:42+00:00",
   "source": "yt-transcripts",
   "title": "Watch Live: Warsh holds news conference after Fed hikes interest rates"
+ },
+ "ytv:0ahN2zDx5eE": {
+  "first_seen": "2026-12-22T22:20:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Does God EXPECT More From Christians?"
  },
  "ytv:0arEf5b7tM0": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -32427,6 +32453,11 @@
   "source": "yt-transcripts",
   "title": "Somali Pirates Are Back. Are the Houthis Helping Them?"
  },
+ "ytv:_P8WgWskxHA": {
+  "first_seen": "2026-12-22T22:20:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Nike Drops Durant, MAGA Revolt Against Vance & OpenAI's Rogue AI | PBD Podcast #911"
+ },
  "ytv:_PsKjg9H1nI": {
   "first_seen": "2026-12-22T17:10:28+00:00",
   "source": "yt-transcripts",
@@ -40741,6 +40772,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Thunderbirds Shot Corn Kernels Like Bullets?! \ud83e\udd2f"
+ },
+ "ytv:s22XAJUcDs4": {
+  "first_seen": "2026-12-22T22:20:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Newsom on death penalty: \"it's a barbaric act\""
  },
  "ytv:s2LvSjrAVzU": {
   "first_seen": "2026-12-15T14:55:41+00:00",
