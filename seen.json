@@ -1742,6 +1742,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=P6OZG0k3w_U"
    },
+   "PWSkvyjhCfY": {
+    "channel": "Fox Business",
+    "next": "2026-12-22T13:10:28+00:00",
+    "title": "MAMDANI MUTINY: Socialists turn on Zohran amid crime explosion",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=PWSkvyjhCfY"
+   },
    "PzMYgy4U_rA": {
     "channel": "Matt Walsh",
     "next": "2026-12-21T19:40:37+00:00",
@@ -1797,6 +1804,13 @@
     "title": "he\u2019s so pensive",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=S0KpNTg2zjg"
+   },
+   "S987TiFp_co": {
+    "channel": "Washington Post",
+    "next": "2026-12-22T13:10:28+00:00",
+    "title": "Japan reaches for the stars as it tries to create space-brewed beer",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=S987TiFp_co"
    },
    "SXeiQU99G2I": {
     "channel": "Shawn Ryan Show",
@@ -26417,6 +26431,11 @@
   "source": "yt-transcripts",
   "title": "Dan Ives on Jensen Huang, Nvidia, SpaceX, Tesla, and Blue Wave"
  },
+ "ytv:PWSkvyjhCfY": {
+  "first_seen": "2026-12-22T13:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "MAMDANI MUTINY: Socialists turn on Zohran amid crime explosion"
+ },
  "ytv:PYwEa22-e1o": {
   "first_seen": "2026-12-16T13:40:25+00:00",
   "source": "yt-transcripts",
@@ -27561,6 +27580,11 @@
   "first_seen": "2026-12-15T15:25:31+00:00",
   "source": "yt-transcripts",
   "title": "Armenian PM & President of Kazakhstan Laud Praise on Pres. Trump for Master Negotiations - 12/15/26"
+ },
+ "ytv:S987TiFp_co": {
+  "first_seen": "2026-12-22T13:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "Japan reaches for the stars as it tries to create space-brewed beer"
  },
  "ytv:S9DEiGAs1JU": {
   "first_seen": "2026-12-09T16:05:23+00:00",
