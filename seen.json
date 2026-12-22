@@ -1496,6 +1496,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=8sFB7EWzYOA"
    },
+   "9YoC172HTyA": {
+    "channel": "The White House",
+    "next": "2026-12-22T22:50:51+00:00",
+    "title": "President Trump Participates in a Working Visit with the Prime Minister of the State of Israel",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=9YoC172HTyA"
+   },
    "9fdZ18VtdUw": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-22T19:25:27+00:00",
@@ -1691,6 +1698,13 @@
     "title": "A Navy SEAL and a Cowboy Walk Onto a Gun Range\u2026",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=F1VE_j6KF3Y"
+   },
+   "F5xIxcibs3w": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-22T22:50:51+00:00",
+    "title": "Trump greets new Israeli PM",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=F5xIxcibs3w"
    },
    "F8IIF7P2nXs": {
     "channel": "Fox Business",
@@ -20127,6 +20141,11 @@
   "source": "yt-transcripts",
   "title": "'WE'RE ALL FACING BANKRUPTCY': Homeowners reveal DEVASTATING HOA fee hikes"
  },
+ "ytv:9YoC172HTyA": {
+  "first_seen": "2026-12-22T22:50:51+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Participates in a Working Visit with the Prime Minister of the State of Israel"
+ },
  "ytv:9_JHJjugXLU": {
   "first_seen": "2026-12-06T06:00:45+00:00",
   "source": "yt-transcripts",
@@ -22536,6 +22555,11 @@
   "first_seen": "2026-12-17T15:20:31+00:00",
   "source": "yt-transcripts",
   "title": "Rep. Mike Kennedy on AI Regulation and Political News of the Day"
+ },
+ "ytv:F5xIxcibs3w": {
+  "first_seen": "2026-12-22T22:50:51+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump greets new Israeli PM"
  },
  "ytv:F7LOVLgwsww": {
   "first_seen": "2026-12-12T18:10:38+00:00",
