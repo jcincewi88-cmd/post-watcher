@@ -1378,6 +1378,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=7kyzbsFj06E"
    },
+   "7lbIPm3_Sd0": {
+    "channel": "Fox Business",
+    "next": "2026-12-22T18:05:35+00:00",
+    "title": "Iran orders THIRD nationwide shutdown amid SEVERE energy crisis",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=7lbIPm3_Sd0"
+   },
    "7u7ss7xeBmo": {
     "channel": "Saturday Night Live",
     "next": "2026-12-21T17:23:52+00:00",
@@ -2826,6 +2833,13 @@
     "title": "LIVE: Covering the Latest News From the Trump White House - 12/22/26",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=zEASkNzN_cg"
+   },
+   "zYwXovbZlOI": {
+    "channel": "Anthony Pompliano",
+    "next": "2026-12-22T18:05:35+00:00",
+    "title": "Jake Paul vs Logan Paul: Who Wins?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=zYwXovbZlOI"
    }
   },
   "yt_stats": {
@@ -13303,6 +13317,11 @@
   "source": "anthropic",
   "title": "Open source circuit tracing"
  },
+ "https://www.anthropic.com/research/oss-scanner-dec-2026": {
+  "first_seen": "2026-12-22T18:05:35+00:00",
+  "source": "anthropic",
+  "title": "OSS Scanner: Early results and updates"
+ },
  "https://www.anthropic.com/research/persona-selection-model": {
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "anthropic",
@@ -18792,6 +18811,11 @@
   "first_seen": "2026-12-10T23:10:26+00:00",
   "source": "yt-transcripts",
   "title": "Why did we bring her here?!"
+ },
+ "ytv:7lbIPm3_Sd0": {
+  "first_seen": "2026-12-22T18:05:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Iran orders THIRD nationwide shutdown amid SEVERE energy crisis"
  },
  "ytv:7liX4xtQw9k": {
   "first_seen": "2026-12-01T13:15:25+00:00",
@@ -43457,6 +43481,11 @@
   "first_seen": "2026-11-26T08:50:24+00:00",
   "source": "yt-transcripts",
   "title": "Russia's crypto list has 3 coins. Where's XRP?"
+ },
+ "ytv:zYwXovbZlOI": {
+  "first_seen": "2026-12-22T18:05:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Jake Paul vs Logan Paul: Who Wins?"
  },
  "ytv:zZjCsu1IDGM": {
   "first_seen": "2026-12-10T17:05:33+00:00",
