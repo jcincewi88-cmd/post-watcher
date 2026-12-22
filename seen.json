@@ -1839,6 +1839,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=JFkrJjvGFMk"
    },
+   "JRIGCLZbP_M": {
+    "channel": "Matt Walsh",
+    "next": "2026-12-22T23:15:46+00:00",
+    "title": "Mental health awareness goes a long way",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=JRIGCLZbP_M"
+   },
    "JVJHJLS4ljo": {
     "channel": "Face the Nation",
     "next": "2026-12-21T15:55:43+00:00",
@@ -2546,6 +2553,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=cnILwywWwxQ"
    },
+   "d7IKsNPRoF4": {
+    "channel": "C-SPAN",
+    "next": "2026-12-22T23:15:46+00:00",
+    "title": "Trump welcomes new Israeli PM Eisenkot to Mar-A-Lago",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=d7IKsNPRoF4"
+   },
    "dCboM0BwdBg": {
     "channel": "C-SPAN",
     "next": "2026-12-22T00:45:46+00:00",
@@ -3141,6 +3155,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=uMjr3zTfW5U"
    },
+   "ua0d6sISies": {
+    "channel": "Washington Post",
+    "next": "2026-12-22T23:15:46+00:00",
+    "title": "I don\u2019t drink alcohol, but my guest wants to bring Prosecco to the brunch I\u2019m hosting",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=ua0d6sISies"
+   },
    "utTTa5vPlrw": {
     "channel": "20VC with Harry Stebbings",
     "next": "2026-12-22T15:10:51+00:00",
@@ -3217,6 +3238,13 @@
     "title": "Boebert speaks after resignation from Congress",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=wfyW6eleSD0"
+   },
+   "wvOyykDm3os": {
+    "channel": "Fox Business",
+    "next": "2026-12-22T23:15:46+00:00",
+    "title": "Elon Musk's HISTORIC donation reaches Trump accounts",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=wvOyykDm3os"
    },
    "wx010bRxYac": {
     "channel": "Fox Business",
@@ -24590,6 +24618,11 @@
   "source": "yt-transcripts",
   "title": "TONIGHT: Andrew Branca | Timcast IRL"
  },
+ "ytv:JRIGCLZbP_M": {
+  "first_seen": "2026-12-22T23:15:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Mental health awareness goes a long way"
+ },
  "ytv:JRQ9bI8xf_g": {
   "first_seen": "2026-12-06T01:20:24+00:00",
   "source": "yt-transcripts",
@@ -34065,6 +34098,11 @@
   "source": "yt-transcripts",
   "title": "The Second Amendment Exists to Make Oppressing the People Too Costly for the Government #shorts"
  },
+ "ytv:d7IKsNPRoF4": {
+  "first_seen": "2026-12-22T23:15:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump welcomes new Israeli PM Eisenkot to Mar-A-Lago"
+ },
  "ytv:d9ZDZURQrZA": {
   "first_seen": "2026-12-13T07:40:25+00:00",
   "source": "yt-transcripts",
@@ -41940,6 +41978,11 @@
   "source": "yt-transcripts",
   "title": "pov you\u2019re home for the holidays"
  },
+ "ytv:ua0d6sISies": {
+  "first_seen": "2026-12-22T23:15:46+00:00",
+  "source": "yt-transcripts",
+  "title": "I don\u2019t drink alcohol, but my guest wants to bring Prosecco to the brunch I\u2019m hosting"
+ },
  "ytv:uaBmpVEVZOg": {
   "first_seen": "2026-12-12T19:50:30+00:00",
   "source": "yt-transcripts",
@@ -42939,6 +42982,11 @@
   "first_seen": "2026-12-03T22:35:19+00:00",
   "source": "yt-transcripts",
   "title": "John Wayne endorsing white supremacy makes him a white supremacist? This is just cancel culture"
+ },
+ "ytv:wvOyykDm3os": {
+  "first_seen": "2026-12-22T23:15:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Elon Musk's HISTORIC donation reaches Trump accounts"
  },
  "ytv:wvUt7M2Ju4A": {
   "first_seen": "2026-12-09T20:35:29+00:00",
