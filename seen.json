@@ -2092,6 +2092,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=hFPPVVwviPo"
    },
+   "hKyOEP4es4U": {
+    "channel": "Anthony Pompliano",
+    "next": "2026-12-22T12:10:30+00:00",
+    "title": "Jordi Visser: Banks Get Hacked. Bitcoin Doesn't.",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=hKyOEP4es4U"
+   },
    "hNOlFBr3uXo": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-21T16:20:51+00:00",
@@ -34642,6 +34649,11 @@
   "first_seen": "2026-12-17T17:21:04+00:00",
   "source": "yt-transcripts",
   "title": "Howard Lutnick says Jensen Huang texted him about the H200 licenses."
+ },
+ "ytv:hKyOEP4es4U": {
+  "first_seen": "2026-12-22T12:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Jordi Visser: Banks Get Hacked. Bitcoin Doesn't."
  },
  "ytv:hLZHa8qk4bU": {
   "first_seen": "2026-12-10T10:20:29+00:00",
