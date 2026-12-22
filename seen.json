@@ -1341,6 +1341,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=4Qm7icPzJZ0"
    },
+   "505QDXVOHGE": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-22T20:45:55+00:00",
+    "title": "INTERVIEW - Grover Norquist Joins Matthew Alvarez for an Interview - 12/22/26",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=505QDXVOHGE"
+   },
    "5LcceumOa9s": {
     "channel": "Saturday Night Live",
     "next": "2026-12-21T19:05:47+00:00",
@@ -1487,6 +1494,13 @@
     "title": "Democrats Are MORE CORRUPT Than Republicans DEBATE",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=BmSg7pwMBNY"
+   },
+   "CCtMoOmYvBg": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-22T20:45:55+00:00",
+    "title": "SpaceX makes history with starship catch",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=CCtMoOmYvBg"
    },
    "CYSanhgg5xM": {
     "channel": "Fox Business",
@@ -2012,6 +2026,13 @@
     "title": "Japan reaches for the stars as it tries to create space-brewed beer",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=S987TiFp_co"
+   },
+   "SQD5WppA_5o": {
+    "channel": "Guardian News",
+    "next": "2026-12-22T20:45:55+00:00",
+    "title": "Gaza braces for winter as baby dies from hypothermia",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=SQD5WppA_5o"
    },
    "SXeiQU99G2I": {
     "channel": "Shawn Ryan Show",
@@ -14160,6 +14181,11 @@
   "source": "cftc-press",
   "title": "CFTC Obtains Civil Monetary Penalty and Trading Ban Against Former Head of Rates for Interest Rate Swap Violations"
  },
+ "https://www.cftc.gov/PressRoom/PressReleases/9341-26": {
+  "first_seen": "2026-12-22T20:45:55+00:00",
+  "source": "cftc-press",
+  "title": "CFTC Highlights 2026 Accomplishments"
+ },
  "https://www.cftc.gov/PressRoom/SpeechesTestimony/opagunewardena1": {
   "first_seen": "2026-11-25T06:45:34+00:00",
   "source": "cftc-speech",
@@ -17920,6 +17946,11 @@
   "source": "yt-transcripts",
   "title": "Netanyahu's Shills Won't Tell You This"
  },
+ "ytv:505QDXVOHGE": {
+  "first_seen": "2026-12-22T20:45:55+00:00",
+  "source": "yt-transcripts",
+  "title": "INTERVIEW - Grover Norquist Joins Matthew Alvarez for an Interview - 12/22/26"
+ },
  "ytv:508jXJlXW3c": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -20949,6 +20980,11 @@
   "first_seen": "2026-12-20T19:05:45+00:00",
   "source": "yt-transcripts",
   "title": "SpaceX share to hit Trump accounts SOONER than you think"
+ },
+ "ytv:CCtMoOmYvBg": {
+  "first_seen": "2026-12-22T20:45:55+00:00",
+  "source": "yt-transcripts",
+  "title": "SpaceX makes history with starship catch"
  },
  "ytv:CEESyTZ5OhY": {
   "first_seen": "2026-12-01T14:15:22+00:00",
@@ -28469,6 +28505,11 @@
   "first_seen": "2026-11-29T21:15:31+00:00",
   "source": "yt-transcripts",
   "title": "Elon Musk pledges SpaceX shares to Trump Accounts as contributions hit $1B"
+ },
+ "ytv:SQD5WppA_5o": {
+  "first_seen": "2026-12-22T20:45:55+00:00",
+  "source": "yt-transcripts",
+  "title": "Gaza braces for winter as baby dies from hypothermia"
  },
  "ytv:SQN52DXNsAQ": {
   "first_seen": "2026-12-14T17:15:31+00:00",
