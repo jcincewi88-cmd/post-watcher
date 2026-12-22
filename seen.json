@@ -2015,6 +2015,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=hbAc_i_KZU8"
    },
+   "i-F5ZW4dDvE": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-22T02:30:41+00:00",
+    "title": "WATCH: Lauren Boebert resigns from Congress before end of term",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=i-F5ZW4dDvE"
+   },
    "iF0mUsWmQvg": {
     "channel": "Fox Business",
     "next": "2026-12-22T01:15:31+00:00",
@@ -34720,6 +34727,11 @@
   "first_seen": "2026-12-11T12:50:23+00:00",
   "source": "yt-transcripts",
   "title": "STRATEGIC SIGNAL: Putin reinforces nuclear ambitions as war RAGES on"
+ },
+ "ytv:i-F5ZW4dDvE": {
+  "first_seen": "2026-12-22T02:30:41+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH: Lauren Boebert resigns from Congress before end of term"
  },
  "ytv:i-zwhED4yX8": {
   "first_seen": "2026-12-20T17:20:58+00:00",
