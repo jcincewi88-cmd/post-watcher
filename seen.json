@@ -1117,6 +1117,8 @@
  "__meta__": {
   "seeded": [
    "anthropic",
+   "anthropic-crypto-notes",
+   "anthropic-github",
    "anthropic-news",
    "cftc-press",
    "cftc-speech",
@@ -1222,6 +1224,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=-qZ4-Hpeev4"
    },
+   "-w1w7cz_xiY": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-22T21:05:58+00:00",
+    "title": "Are Altcoins Really Beating Bitcoin? I Had My AI Check",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=-w1w7cz_xiY"
+   },
    "0JXliEyVZtM": {
     "channel": "Yahoo Finance",
     "next": "2026-12-22T01:50:41+00:00",
@@ -1256,6 +1265,13 @@
     "title": "JD Vance CONFRONTS hecklers at Turning Point USA's AmericaFest",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=1ajKe14Ntn8"
+   },
+   "1miQtfgsv58": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-22T21:05:58+00:00",
+    "title": "INTERVIEW - Jack Brewer Joins Matthew Alvarez for an Interview - 12/22/26",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=1miQtfgsv58"
    },
    "1sD6d7r4lu0": {
     "channel": "Yahoo Finance",
@@ -2377,6 +2393,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=c-x5mBuXK3s"
    },
+   "c0gE0DNfrsI": {
+    "channel": "The Wall Street Journal",
+    "next": "2026-12-22T21:05:58+00:00",
+    "title": "How JetBlue\u2019s $3.8B Bet on Spirit Airlines Backfired | WSJ What Went Wrong",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=c0gE0DNfrsI"
+   },
    "c6ZX0fuF99s": {
     "channel": "Yahoo Finance",
     "next": "2026-12-22T00:25:25+00:00",
@@ -3447,6 +3470,11 @@
   "first_seen": "2026-11-21T02:35:16+00:00",
   "source": "karpathy-gist",
   "title": "HELLO.md , written by Claude Opus 4.6 when asked to be free in a directory on my computer"
+ },
+ "https://github.com/anthropics/crypto-notes/commit/a9d52cd52f439085d5bcb306a8c318cd258878e9": {
+  "first_seen": "2026-12-22T21:05:58+00:00",
+  "source": "anthropic-crypto-notes",
+  "title": "Initial release"
  },
  "https://neuralink.com/updates/72-hour-voice-hackathon/": {
   "first_seen": "2026-11-21T00:05:17+00:00",
@@ -15678,6 +15706,11 @@
   "source": "yt-transcripts",
   "title": "Beloved 'Punch the Monkey' dies after infection"
  },
+ "ytv:-w1w7cz_xiY": {
+  "first_seen": "2026-12-22T21:05:58+00:00",
+  "source": "yt-transcripts",
+  "title": "Are Altcoins Really Beating Bitcoin? I Had My AI Check"
+ },
  "ytv:-xzOu3_0fZk": {
   "first_seen": "2026-12-07T21:10:29+00:00",
   "source": "yt-transcripts",
@@ -16532,6 +16565,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Russian Sex Spy: I Was Trained To Control A Man's Mind With Sex! | John Kiriakou & Aliia Roza"
+ },
+ "ytv:1miQtfgsv58": {
+  "first_seen": "2026-12-22T21:05:58+00:00",
+  "source": "yt-transcripts",
+  "title": "INTERVIEW - Jack Brewer Joins Matthew Alvarez for an Interview - 12/22/26"
  },
  "ytv:1n8DJZ6jR_Q": {
   "first_seen": "2026-12-07T17:40:46+00:00",
@@ -33247,6 +33285,11 @@
   "first_seen": "2026-12-21T18:11:00+00:00",
   "source": "yt-transcripts",
   "title": "The Moment Yellowstone Got a Little Too Real \ud83d\ude02"
+ },
+ "ytv:c0gE0DNfrsI": {
+  "first_seen": "2026-12-22T21:05:58+00:00",
+  "source": "yt-transcripts",
+  "title": "How JetBlue\u2019s $3.8B Bet on Spirit Airlines Backfired | WSJ What Went Wrong"
  },
  "ytv:c1C80IpeMKQ": {
   "first_seen": "2026-12-16T01:15:30+00:00",
