@@ -2139,6 +2139,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=X1VIwb4zln0"
    },
+   "XG8CSKWNZAw": {
+    "channel": "Washington Post",
+    "next": "2026-12-22T20:10:30+00:00",
+    "title": "\u2018It\u2019s not what America is about\u2019: Dozens protest against ICE presence at San Francisco airport",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=XG8CSKWNZAw"
+   },
    "XIFyS5kYQOg": {
     "channel": "C-SPAN",
     "next": "2026-12-21T20:50:32+00:00",
@@ -2600,6 +2607,13 @@
     "title": "'Jo Young is a hero of our times,' says judge in rape case",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=n0XI7_TPD5A"
+   },
+   "nBLirneBCQU": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-22T20:10:30+00:00",
+    "title": "Who REALLY Benefits From China's Factories?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=nBLirneBCQU"
    },
    "nCe4sVq7epM": {
     "channel": "Breaking Points",
@@ -30509,6 +30523,11 @@
   "source": "yt-transcripts",
   "title": "Why Volodymyr Zelenskyy is \u2018more frustrated\u2019 than ever | Full Interview"
  },
+ "ytv:XG8CSKWNZAw": {
+  "first_seen": "2026-12-22T20:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018It\u2019s not what America is about\u2019: Dozens protest against ICE presence at San Francisco airport"
+ },
  "ytv:XGrMpjNN7bI": {
   "first_seen": "2026-12-20T07:40:45+00:00",
   "source": "yt-transcripts",
@@ -38173,6 +38192,11 @@
   "first_seen": "2026-11-25T13:05:27+00:00",
   "source": "yt-transcripts",
   "title": "Barbecue, Anthony Bourdain and the American dream"
+ },
+ "ytv:nBLirneBCQU": {
+  "first_seen": "2026-12-22T20:10:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Who REALLY Benefits From China's Factories?"
  },
  "ytv:nC-_ghDoDwM": {
   "first_seen": "2026-12-20T19:55:55+00:00",
