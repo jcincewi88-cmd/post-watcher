@@ -1868,6 +1868,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=QMuLPXRDOdg"
    },
+   "QSZi_RtW7SU": {
+    "channel": "Paul Barron Network",
+    "next": "2026-12-22T18:41:05+00:00",
+    "title": "Generational Short Squeeze\ud83d\ude80Is The Bitcoin Bottom In?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=QSZi_RtW7SU"
+   },
    "RaVBwRr_y84": {
     "channel": "Anthony Pompliano",
     "next": "2026-12-21T22:10:35+00:00",
@@ -2084,6 +2091,13 @@
     "title": "CIA Psychiatrist Jolly West\u2019s connection to Jack Ruby",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=XOGHM8xKsPE"
+   },
+   "XOfNJnh4fMk": {
+    "channel": "VICE News",
+    "next": "2026-12-22T18:41:05+00:00",
+    "title": "Be Ready or Be Dead",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=XOfNJnh4fMk"
    },
    "Xwc3IjD2Srw": {
     "channel": "Yahoo Finance",
@@ -27297,6 +27311,11 @@
   "source": "yt-transcripts",
   "title": "Top Trump officials cajoled Nvidia to reinstate Jensen Huang. Here's what we know."
  },
+ "ytv:QSZi_RtW7SU": {
+  "first_seen": "2026-12-22T18:41:05+00:00",
+  "source": "yt-transcripts",
+  "title": "Generational Short Squeeze\ud83d\ude80Is The Bitcoin Bottom In?"
+ },
  "ytv:QSjFIxTCQ9A": {
   "first_seen": "2026-11-27T21:10:32+00:00",
   "source": "yt-transcripts",
@@ -30381,6 +30400,11 @@
   "first_seen": "2026-12-21T17:05:45+00:00",
   "source": "yt-transcripts",
   "title": "CIA Psychiatrist Jolly West\u2019s connection to Jack Ruby"
+ },
+ "ytv:XOfNJnh4fMk": {
+  "first_seen": "2026-12-22T18:41:05+00:00",
+  "source": "yt-transcripts",
+  "title": "Be Ready or Be Dead"
  },
  "ytv:XP8UkkNDrTs": {
   "first_seen": "2026-12-21T01:20:55+00:00",
