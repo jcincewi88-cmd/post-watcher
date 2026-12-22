@@ -1399,6 +1399,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=8sFB7EWzYOA"
    },
+   "AAxine3XrqA": {
+    "channel": "Guardian News",
+    "next": "2026-12-22T12:45:29+00:00",
+    "title": "Joanne Young called 'hero of our times' as ex-husband jailed for drugging and raping her",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=AAxine3XrqA"
+   },
    "ACQ0cvNqrJ0": {
     "channel": "Fox Business",
     "next": "2026-12-22T03:50:39+00:00",
@@ -19474,6 +19481,11 @@
   "first_seen": "2026-12-15T15:45:47+00:00",
   "source": "yt-transcripts",
   "title": "The Historic Trump Route Accords Are Signed at G20 Summit - 12/15/26"
+ },
+ "ytv:AAxine3XrqA": {
+  "first_seen": "2026-12-22T12:45:29+00:00",
+  "source": "yt-transcripts",
+  "title": "Joanne Young called 'hero of our times' as ex-husband jailed for drugging and raping her"
  },
  "ytv:ABFszZvRVlU": {
   "first_seen": "2026-12-19T05:55:28+00:00",
