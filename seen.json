@@ -2477,6 +2477,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=e9p3iyw3tH0"
    },
+   "eN5pKbQ3VXw": {
+    "channel": "Matt Walsh",
+    "next": "2026-12-22T21:35:26+00:00",
+    "title": "Scared of covid in 2026?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=eN5pKbQ3VXw"
+   },
    "eWlOC7QSd8o": {
     "channel": "Yahoo Finance",
     "next": "2026-12-21T14:00:44+00:00",
@@ -34318,6 +34325,11 @@
   "first_seen": "2026-12-15T21:00:41+00:00",
   "source": "yt-transcripts",
   "title": "LIVE: Hennepin County Attorney\u2019s Office to provide update on Metro Surge case"
+ },
+ "ytv:eN5pKbQ3VXw": {
+  "first_seen": "2026-12-22T21:35:26+00:00",
+  "source": "yt-transcripts",
+  "title": "Scared of covid in 2026?"
  },
  "ytv:eNHebFdwWgc": {
   "first_seen": "2026-12-03T18:00:52+00:00",
