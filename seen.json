@@ -1915,6 +1915,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=QSZi_RtW7SU"
    },
+   "Qm3IeJyDqJI": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-22T20:01:06+00:00",
+    "title": "INTERVIEW - Kayleigh Kozak Joins Matthew Alvarez for an Interview - 12/22/26",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Qm3IeJyDqJI"
+   },
    "RYQVnR6zlrc": {
     "channel": "Fox Business",
     "next": "2026-12-22T19:15:38+00:00",
@@ -2341,6 +2348,13 @@
     "title": "Expert says Hakeem Jeffries puts Republicans in a TOUGH spot",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=fH2-4NHEiKM"
+   },
+   "fHFv-9n4JNw": {
+    "channel": "Washington Post",
+    "next": "2026-12-22T20:01:06+00:00",
+    "title": "My mother-in-law calls my gifts \u2018garbage.\u2019 Should I stop trying?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=fHFv-9n4JNw"
    },
    "fZEyKMS24vE": {
     "channel": "C-SPAN",
@@ -27595,6 +27609,11 @@
   "source": "yt-transcripts",
   "title": "Trump Pressures Nvidia to Reinstate CEO Jensen Huang & He Tries to Explain Calling Putin His Friend"
  },
+ "ytv:Qm3IeJyDqJI": {
+  "first_seen": "2026-12-22T20:01:06+00:00",
+  "source": "yt-transcripts",
+  "title": "INTERVIEW - Kayleigh Kozak Joins Matthew Alvarez for an Interview - 12/22/26"
+ },
  "ytv:Qo7G-yZfPwI": {
   "first_seen": "2026-11-25T04:45:27+00:00",
   "source": "yt-transcripts",
@@ -34424,6 +34443,11 @@
   "first_seen": "2026-12-21T21:15:30+00:00",
   "source": "yt-transcripts",
   "title": "Expert says Hakeem Jeffries puts Republicans in a TOUGH spot"
+ },
+ "ytv:fHFv-9n4JNw": {
+  "first_seen": "2026-12-22T20:01:06+00:00",
+  "source": "yt-transcripts",
+  "title": "My mother-in-law calls my gifts \u2018garbage.\u2019 Should I stop trying?"
  },
  "ytv:fIAJauzFP5M": {
   "first_seen": "2026-11-25T01:50:23+00:00",
