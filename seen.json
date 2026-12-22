@@ -2181,6 +2181,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=a4CtHiQuURw"
    },
+   "aWj3xPJgT2A": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-22T19:10:57+00:00",
+    "title": "A WW2 Story That\u2019ll Break Your Heart \ud83d\ude14",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=aWj3xPJgT2A"
+   },
    "abB-sUzrWZk": {
     "channel": "C-SPAN",
     "next": "2026-12-22T00:45:46+00:00",
@@ -32344,6 +32351,11 @@
   "first_seen": "2026-12-13T06:15:27+00:00",
   "source": "yt-transcripts",
   "title": "Sebastian Maniscalco: New Mall Santa - SNL"
+ },
+ "ytv:aWj3xPJgT2A": {
+  "first_seen": "2026-12-22T19:10:57+00:00",
+  "source": "yt-transcripts",
+  "title": "A WW2 Story That\u2019ll Break Your Heart \ud83d\ude14"
  },
  "ytv:aWrlD3bCO3w": {
   "first_seen": "2026-12-09T22:05:25+00:00",
