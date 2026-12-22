@@ -1798,6 +1798,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Vr0aAP2fPqo"
    },
+   "Vw9Oy-FGar0": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-22T03:05:44+00:00",
+    "title": "Winter weather: High winds, king tides hit Southern California",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Vw9Oy-FGar0"
+   },
    "VxChy0D1swg": {
     "channel": "Fox Business",
     "next": "2026-12-21T13:25:44+00:00",
@@ -29086,6 +29093,11 @@
   "first_seen": "2026-12-14T18:15:26+00:00",
   "source": "yt-transcripts",
   "title": "Tucker FLAMES Rubio As Cuba Regime Change Op IMMINENT"
+ },
+ "ytv:Vw9Oy-FGar0": {
+  "first_seen": "2026-12-22T03:05:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Winter weather: High winds, king tides hit Southern California"
  },
  "ytv:Vws_L-5p5Rs": {
   "first_seen": "2026-12-18T22:10:41+00:00",
