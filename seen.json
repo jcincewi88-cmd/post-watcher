@@ -2351,6 +2351,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=rUc_e0wXJPA"
    },
+   "sRXyts9V5MA": {
+    "channel": "Washington Post",
+    "next": "2026-12-22T10:40:31+00:00",
+    "title": "Friends spend $1,000 a kid at Christmas. Am I a Grinch if I don\u2019t?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=sRXyts9V5MA"
+   },
    "sWfXgV8BozQ": {
     "channel": "Anthony Pompliano",
     "next": "2026-12-21T13:25:44+00:00",
@@ -39639,6 +39646,11 @@
   "first_seen": "2026-11-24T01:05:22+00:00",
   "source": "yt-transcripts",
   "title": "Mike will NEVER Get Married \ud83d\udc8d\u274c"
+ },
+ "ytv:sRXyts9V5MA": {
+  "first_seen": "2026-12-22T10:40:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Friends spend $1,000 a kid at Christmas. Am I a Grinch if I don\u2019t?"
  },
  "ytv:sRqkUKovHFA": {
   "first_seen": "2026-12-19T00:15:42+00:00",
