@@ -11928,6 +11928,11 @@
   "source": "anthropic",
   "title": "Agents judgment calls"
  },
+ "https://www.anthropic.com/research/ai-changing-ai-research": {
+  "first_seen": "2026-12-22T00:01:10+00:00",
+  "source": "anthropic",
+  "title": "How AI is changing AI research"
+ },
  "https://www.anthropic.com/research/ai-expectations-gap": {
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "anthropic",
