@@ -1545,6 +1545,20 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=BEWUsCVGQaM"
    },
+   "BEqDcIS72Xs": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-22T23:20:57+00:00",
+    "title": "Anthropic fell on its Nasdaq-100 debut. Why? | The 8:30",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=BEqDcIS72Xs"
+   },
+   "B_2pF2UVPdE": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-22T23:20:57+00:00",
+    "title": "This Is How Cowboys Open Presents \ud83d\ude02",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=B_2pF2UVPdE"
+   },
    "BmSg7pwMBNY": {
     "channel": "Timcast IRL",
     "next": "2026-12-22T01:15:31+00:00",
@@ -2692,6 +2706,13 @@
     "title": "Jordi Visser: Banks Get Hacked. Bitcoin Doesn't.",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=hKyOEP4es4U"
+   },
+   "hMzlhm2QcoQ": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-22T23:20:57+00:00",
+    "title": "LIVE: Trump Visits with the Prime Minister of the State of Israel - 12/22/26",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=hMzlhm2QcoQ"
    },
    "hNOlFBr3uXo": {
     "channel": "Right Side Broadcasting Network",
@@ -20878,6 +20899,11 @@
   "source": "yt-transcripts",
   "title": "Why did Nike end its lifetime deal with Kevin Durant? | The 8:30"
  },
+ "ytv:BEqDcIS72Xs": {
+  "first_seen": "2026-12-22T23:20:57+00:00",
+  "source": "yt-transcripts",
+  "title": "Anthropic fell on its Nasdaq-100 debut. Why? | The 8:30"
+ },
  "ytv:BFHQJRTXxmo": {
   "first_seen": "2026-11-30T10:20:24+00:00",
   "source": "yt-transcripts",
@@ -20997,6 +21023,11 @@
   "first_seen": "2026-12-02T21:35:31+00:00",
   "source": "yt-transcripts",
   "title": "Warren Buffett on the most important decision you'll ever make"
+ },
+ "ytv:B_2pF2UVPdE": {
+  "first_seen": "2026-12-22T23:20:57+00:00",
+  "source": "yt-transcripts",
+  "title": "This Is How Cowboys Open Presents \ud83d\ude02"
  },
  "ytv:B_Z-1QjKLc4": {
   "first_seen": "2026-12-14T13:15:35+00:00",
@@ -35967,6 +35998,11 @@
   "first_seen": "2026-12-03T11:10:38+00:00",
   "source": "yt-transcripts",
   "title": "Enron journalist: beware of the cult of personality in business | FT #shorts"
+ },
+ "ytv:hMzlhm2QcoQ": {
+  "first_seen": "2026-12-22T23:20:57+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: Trump Visits with the Prime Minister of the State of Israel - 12/22/26"
  },
  "ytv:hNOlFBr3uXo": {
   "first_seen": "2026-12-21T16:20:51+00:00",
