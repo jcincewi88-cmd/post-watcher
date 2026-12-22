@@ -1812,6 +1812,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=c-x5mBuXK3s"
    },
+   "c6ZX0fuF99s": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-22T00:25:25+00:00",
+    "title": "SpaceX\u2019s latest rocket launch was a success. \ud83d\ude80",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=c6ZX0fuF99s"
+   },
    "cMH_HHCbeBU": {
     "channel": "VirtualBacon",
     "next": "2026-12-21T19:30:42+00:00",
@@ -31959,6 +31966,11 @@
   "first_seen": "2026-12-16T15:15:48+00:00",
   "source": "yt-transcripts",
   "title": "Why It\u2019s So Hard To Fix Air Travel In The U.S."
+ },
+ "ytv:c6ZX0fuF99s": {
+  "first_seen": "2026-12-22T00:25:25+00:00",
+  "source": "yt-transcripts",
+  "title": "SpaceX\u2019s latest rocket launch was a success. \ud83d\ude80"
  },
  "ytv:c8eFnMjSScA": {
   "first_seen": "2026-11-24T14:35:34+00:00",
