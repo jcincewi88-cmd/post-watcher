@@ -1399,6 +1399,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=8sFB7EWzYOA"
    },
+   "ACQ0cvNqrJ0": {
+    "channel": "Fox Business",
+    "next": "2026-12-22T03:50:39+00:00",
+    "title": "Expert WARNS rogue employees could bypass AI safety standards",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=ACQ0cvNqrJ0"
+   },
    "AY9MI1E0Ekc": {
     "channel": "C-SPAN",
     "next": "2026-12-21T18:01:05+00:00",
@@ -19360,6 +19367,11 @@
   "first_seen": "2026-12-19T05:55:28+00:00",
   "source": "yt-transcripts",
   "title": "US soldier convicted of wire fraud in Maduro raid betting case"
+ },
+ "ytv:ACQ0cvNqrJ0": {
+  "first_seen": "2026-12-22T03:50:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Expert WARNS rogue employees could bypass AI safety standards"
  },
  "ytv:ADIZL0rRoY8": {
   "first_seen": "2026-11-25T19:05:28+00:00",
