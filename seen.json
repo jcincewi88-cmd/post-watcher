@@ -1574,6 +1574,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=HGyXOc3YUKE"
    },
+   "IKX7p76RvcU": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-22T13:50:31+00:00",
+    "title": "New Israeli Prime Minister Eisenkot, President Trump to meet for the first time",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=IKX7p76RvcU"
+   },
    "Id87wHRcdGQ": {
     "channel": "Fox Business",
     "next": "2026-12-21T13:55:49+00:00",
@@ -23142,6 +23149,11 @@
   "first_seen": "2026-12-13T06:30:32+00:00",
   "source": "yt-transcripts",
   "title": "he\u2019s a natural"
+ },
+ "ytv:IKX7p76RvcU": {
+  "first_seen": "2026-12-22T13:50:31+00:00",
+  "source": "yt-transcripts",
+  "title": "New Israeli Prime Minister Eisenkot, President Trump to meet for the first time"
  },
  "ytv:IK_V1PzGNhU": {
   "first_seen": "2026-12-11T14:40:31+00:00",
