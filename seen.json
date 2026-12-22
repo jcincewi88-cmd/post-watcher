@@ -1553,6 +1553,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=GXpQRSOiDP0"
    },
+   "GqRIfRik9A0": {
+    "channel": "Guardian News",
+    "next": "2026-12-22T13:56:21+00:00",
+    "title": "Moment Space X launches and catches rocket booster out of mid-air",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=GqRIfRik9A0"
+   },
    "GvHyiH0L1vM": {
     "channel": "Fox Business",
     "next": "2026-12-22T11:10:32+00:00",
@@ -22459,6 +22466,11 @@
   "first_seen": "2026-12-01T21:05:25+00:00",
   "source": "yt-transcripts",
   "title": "Full Metal Jacket Boot Camp in Real Life \ud83d\ude33"
+ },
+ "ytv:GqRIfRik9A0": {
+  "first_seen": "2026-12-22T13:56:21+00:00",
+  "source": "yt-transcripts",
+  "title": "Moment Space X launches and catches rocket booster out of mid-air"
  },
  "ytv:GqRWoNSJRxo": {
   "first_seen": "2026-12-10T04:45:32+00:00",
