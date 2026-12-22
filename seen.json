@@ -2071,6 +2071,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=_9dnErqifl4"
    },
+   "_PsKjg9H1nI": {
+    "channel": "CNBC Make It",
+    "next": "2026-12-22T17:10:28+00:00",
+    "title": "How Our Mexican Ice Pop Business Brings In $2 Million/Year",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=_PsKjg9H1nI"
+   },
    "_jmQqZiZPoA": {
     "channel": "Guardian News",
     "next": "2026-12-22T10:45:28+00:00",
@@ -2196,6 +2203,13 @@
     "title": "Dan Niles: The AI bubble and why I'm skipping Nvidia",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=gErnuByYkyc"
+   },
+   "gJFK_qD4_GE": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-22T17:10:28+00:00",
+    "title": "the face of dunkin\u2019",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=gJFK_qD4_GE"
    },
    "gPHAtlCBtjk": {
     "channel": "Fox Business",
@@ -2652,6 +2666,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=uzkStktcVyM"
    },
+   "v3rHIrQtUm8": {
+    "channel": "JRE Clips",
+    "next": "2026-12-22T17:10:28+00:00",
+    "title": "The Conspiracy Theories About Antarctica with Matt McCusker",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=v3rHIrQtUm8"
+   },
    "veafhLvAf4k": {
     "channel": "Yahoo Finance",
     "next": "2026-12-21T17:05:45+00:00",
@@ -2721,6 +2742,13 @@
     "title": "Passive Income Experts: They're Making $1M With Zero Employees! | Daniel Priestley & Chris Koerner",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=xxu6uc6Xxdc"
+   },
+   "yGg8N9jF9dU": {
+    "channel": "Business Insider",
+    "next": "2026-12-22T17:10:28+00:00",
+    "title": "She used to be a teacher. Now she makes $150K a year as a #designer and #contentcreator. #career",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=yGg8N9jF9dU"
    },
    "ykoTdoFVT9Q": {
     "channel": "Business Insider",
@@ -31667,6 +31695,11 @@
   "source": "yt-transcripts",
   "title": "Somali Pirates Are Back. Are the Houthis Helping Them?"
  },
+ "ytv:_PsKjg9H1nI": {
+  "first_seen": "2026-12-22T17:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "How Our Mexican Ice Pop Business Brings In $2 Million/Year"
+ },
  "ytv:_Q8yDpINb48": {
   "first_seen": "2026-12-17T17:30:39+00:00",
   "source": "yt-transcripts",
@@ -34501,6 +34534,11 @@
   "first_seen": "2026-11-24T16:25:20+00:00",
   "source": "yt-transcripts",
   "title": "Trump takes credit for Jensen Huang's return to Nvidia"
+ },
+ "ytv:gJFK_qD4_GE": {
+  "first_seen": "2026-12-22T17:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "the face of dunkin\u2019"
  },
  "ytv:gKjII2rHGvI": {
   "first_seen": "2026-12-17T22:50:29+00:00",
@@ -41257,6 +41295,11 @@
   "source": "yt-transcripts",
   "title": "President Trump Delivers Remarks, Dec. 3, 2026"
  },
+ "ytv:v3rHIrQtUm8": {
+  "first_seen": "2026-12-22T17:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "The Conspiracy Theories About Antarctica with Matt McCusker"
+ },
  "ytv:v8-UqJy5NHQ": {
   "first_seen": "2026-11-30T15:25:20+00:00",
   "source": "yt-transcripts",
@@ -42576,6 +42619,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "The only true way to travel"
+ },
+ "ytv:yGg8N9jF9dU": {
+  "first_seen": "2026-12-22T17:10:28+00:00",
+  "source": "yt-transcripts",
+  "title": "She used to be a teacher. Now she makes $150K a year as a #designer and #contentcreator. #career"
  },
  "ytv:yHRPlWp2NFw": {
   "first_seen": "2026-11-28T15:25:26+00:00",
