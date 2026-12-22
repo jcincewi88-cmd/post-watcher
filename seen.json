@@ -1371,6 +1371,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=8alhXyPfxiA"
    },
+   "8sFB7EWzYOA": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-22T01:10:32+00:00",
+    "title": "SHORTS PBD BOMB SC",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=8sFB7EWzYOA"
+   },
    "AY9MI1E0Ekc": {
     "channel": "C-SPAN",
     "next": "2026-12-21T18:01:05+00:00",
@@ -3011,6 +3018,11 @@
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
   "title": "Hebbia sees improvements in financial research with GPT-6 Astra"
+ },
+ "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": {
+  "first_seen": "2026-12-22T01:10:32+00:00",
+  "source": "openai-all",
+  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3"
  },
  "https://openai.com/business/customer-stories/holiday-extras-dots": {
   "first_seen": "2026-11-23T21:45:23+00:00",
@@ -18701,6 +18713,11 @@
   "first_seen": "2026-12-02T20:10:25+00:00",
   "source": "yt-transcripts",
   "title": "Equinix\u2019s CEO: You can walk past a data center and not realize it"
+ },
+ "ytv:8sFB7EWzYOA": {
+  "first_seen": "2026-12-22T01:10:32+00:00",
+  "source": "yt-transcripts",
+  "title": "SHORTS PBD BOMB SC"
  },
  "ytv:8tCyup37ocs": {
   "first_seen": "2026-12-08T18:55:31+00:00",
