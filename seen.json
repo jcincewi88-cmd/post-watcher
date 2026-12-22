@@ -1980,6 +1980,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Xwc3IjD2Srw"
    },
+   "Y0sHqGX9qtQ": {
+    "channel": "Fox Business",
+    "next": "2026-12-22T15:10:51+00:00",
+    "title": "'CLONE THE BOSS': CEO plans to REPLACE himself with AI by 2028",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Y0sHqGX9qtQ"
+   },
    "YVdK_x2NNJs": {
     "channel": "CNBC",
     "next": "2026-12-21T15:10:30+00:00",
@@ -2049,6 +2056,13 @@
     "title": "The truth about the US military\u2019s Santa Tracker",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=bajq5xBDj_8"
+   },
+   "br7JGaJV9q0": {
+    "channel": "Anthony Pompliano",
+    "next": "2026-12-22T15:10:51+00:00",
+    "title": "How Susquehanna's Founders Went From Horse Bets to Stocks",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=br7JGaJV9q0"
    },
    "brc97HFmSw8": {
     "channel": "Yahoo Finance",
@@ -2435,6 +2449,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=rJHDU-1IxCc"
    },
+   "rOTtkQTmvEM": {
+    "channel": "Fox Business",
+    "next": "2026-12-22T15:10:51+00:00",
+    "title": "NYC subway crime: DSA CLASHES With Mamdani",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=rOTtkQTmvEM"
+   },
    "rU9Rj0V6Tqo": {
     "channel": "Fox Business",
     "next": "2026-12-22T06:20:46+00:00",
@@ -2504,6 +2525,13 @@
     "title": "\u201cThis Is Not Sustainable\u201d",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=uMjr3zTfW5U"
+   },
+   "utTTa5vPlrw": {
+    "channel": "20VC with Harry Stebbings",
+    "next": "2026-12-22T15:10:51+00:00",
+    "title": "Best Founder, Best Investor, Biggest Comeback & Surprise of the Year | The 2026 Startup Awards",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=utTTa5vPlrw"
    },
    "uygbbGj5qnI": {
     "channel": "POLITICO",
@@ -30342,6 +30370,11 @@
   "source": "yt-transcripts",
   "title": "THURSDAY: Chicago Thanksgiving Day Parade on C-SPAN"
  },
+ "ytv:Y0sHqGX9qtQ": {
+  "first_seen": "2026-12-22T15:10:51+00:00",
+  "source": "yt-transcripts",
+  "title": "'CLONE THE BOSS': CEO plans to REPLACE himself with AI by 2028"
+ },
  "ytv:Y1rloIF5t6Y": {
   "first_seen": "2026-12-03T23:25:26+00:00",
   "source": "yt-transcripts",
@@ -32371,6 +32404,11 @@
   "first_seen": "2026-12-13T16:15:27+00:00",
   "source": "yt-transcripts",
   "title": "This war is so won #DailyShow #IranWar #Trump"
+ },
+ "ytv:br7JGaJV9q0": {
+  "first_seen": "2026-12-22T15:10:51+00:00",
+  "source": "yt-transcripts",
+  "title": "How Susquehanna's Founders Went From Horse Bets to Stocks"
  },
  "ytv:brVtTvICdx4": {
   "first_seen": "2026-12-02T19:20:25+00:00",
@@ -39442,6 +39480,11 @@
   "source": "yt-transcripts",
   "title": "NVIDIA Too Little Too Late? \ud83d\udcc9 Recession Fears Grow"
  },
+ "ytv:rOTtkQTmvEM": {
+  "first_seen": "2026-12-22T15:10:51+00:00",
+  "source": "yt-transcripts",
+  "title": "NYC subway crime: DSA CLASHES With Mamdani"
+ },
  "ytv:rP3p0W5uVMo": {
   "first_seen": "2026-12-16T15:15:48+00:00",
   "source": "yt-transcripts",
@@ -40911,6 +40954,11 @@
   "first_seen": "2026-11-25T16:20:26+00:00",
   "source": "yt-transcripts",
   "title": "No Industry Is Too BIG to Disrupt"
+ },
+ "ytv:utTTa5vPlrw": {
+  "first_seen": "2026-12-22T15:10:51+00:00",
+  "source": "yt-transcripts",
+  "title": "Best Founder, Best Investor, Biggest Comeback & Surprise of the Year | The 2026 Startup Awards"
  },
  "ytv:uu5ErFjtgW0": {
   "first_seen": "2026-12-01T14:00:41+00:00",
