@@ -156,6 +156,12 @@ SOURCES = [
     # Andrej Karpathy: public GitHub activity (new repos, pushes, releases), gists, and blog
     ("karpathy-github", "Karpathy GitHub", "gh_events",
      "https://api.github.com/users/karpathy/events/public?per_page=50", {}),
+    # Anthropic: new public repos (like crypto-notes) and new commits to crypto-notes.
+    # Only new/made-public repos from the org: its pushes and SDK releases would ping all day.
+    ("anthropic-github", "Anthropic GitHub", "gh_events",
+     "https://api.github.com/orgs/anthropics/events?per_page=100", {"only": ["CreateEvent", "PublicEvent"]}),
+    ("anthropic-crypto-notes", "Anthropic crypto-notes", "rss",
+     "https://github.com/anthropics/crypto-notes/commits/main.atom", {}),
     ("karpathy-gist", "Karpathy gist", "rss", "https://gist.github.com/karpathy.atom", {}),
     ("karpathy-blog", "Karpathy blog post", "rss", "https://karpathy.github.io/feed.xml", {}),
 ] + [
@@ -280,7 +286,7 @@ def collect():
             elif kind == "crec_govinfo":
                 items = parse_crec_govinfo(body)
             elif kind == "gh_events":
-                items = parse_gh_events(body)
+                items = parse_gh_events(body, opts.get("only"))
             elif kind == "gh_gists":
                 items = parse_gh_gists(body)
             elif kind == "yt_channel":
@@ -336,13 +342,15 @@ def parse_crec_govinfo(body):
     return [crec_item(d, url=f"https://www.govinfo.gov/app/details/CREC-{d}") for d in sorted(ids)]
 
 
-def parse_gh_events(body):
+def parse_gh_events(body, only=None):
     """Public GitHub activity worth knowing about: new repos, pushes, releases, repos made public."""
     items = []
     for e in json.loads(body):
         repo = (e.get("repo") or {}).get("name", "")
         p = e.get("payload") or {}
         kind = e.get("type")
+        if only and kind not in only:
+            continue
         if kind == "PushEvent":
             commits = p.get("commits") or []
             msg = (commits[-1].get("message", "").splitlines() or [""])[0] if commits else ""
