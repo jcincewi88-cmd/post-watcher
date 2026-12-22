@@ -1924,6 +1924,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Ym-7mNgI6fk"
    },
+   "Z1ROpp42L6s": {
+    "channel": "POLITICO",
+    "next": "2026-12-22T10:10:38+00:00",
+    "title": "Red state Democratic governor tells us how Dems can win back Trump country | From March",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Z1ROpp42L6s"
+   },
    "_9dnErqifl4": {
     "channel": "The Wall Street Journal",
     "next": "2026-12-21T14:20:33+00:00",
@@ -30607,6 +30614,11 @@
   "first_seen": "2026-12-08T13:00:38+00:00",
   "source": "yt-transcripts",
   "title": "FRAUD BOMBSHELL: 30 Venezuelan nationals charged in alleged $730M insurance scam"
+ },
+ "ytv:Z1ROpp42L6s": {
+  "first_seen": "2026-12-22T10:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Red state Democratic governor tells us how Dems can win back Trump country | From March"
  },
  "ytv:Z1jzJI4SIGM": {
   "first_seen": "2026-12-07T21:05:27+00:00",
