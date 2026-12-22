@@ -1658,6 +1658,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=JVJHJLS4ljo"
    },
+   "JXb80I5DQZg": {
+    "channel": "C-SPAN",
+    "next": "2026-12-22T18:00:46+00:00",
+    "title": "Rep. Jackson Speaks Against Military Action in Cuba",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=JXb80I5DQZg"
+   },
    "J_sF9fCSQxc": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-21T19:15:48+00:00",
@@ -2812,6 +2819,13 @@
     "title": "Aziz Abu Sarah on the experience that shifted his outlook on Israeli-Palestinian relations",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=z6os7G7KbLY"
+   },
+   "zEASkNzN_cg": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-22T18:00:46+00:00",
+    "title": "LIVE: Covering the Latest News From the Trump White House - 12/22/26",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=zEASkNzN_cg"
    }
   },
   "yt_stats": {
@@ -24009,6 +24023,11 @@
   "source": "yt-transcripts",
   "title": "Venezuela opposition figure Edmundo Gonz\u00e1lez returns from exile"
  },
+ "ytv:JXb80I5DQZg": {
+  "first_seen": "2026-12-22T18:00:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Jackson Speaks Against Military Action in Cuba"
+ },
  "ytv:JY6O-4CAIq8": {
   "first_seen": "2026-12-09T17:35:23+00:00",
   "source": "yt-transcripts",
@@ -43228,6 +43247,11 @@
   "first_seen": "2026-12-16T14:05:40+00:00",
   "source": "yt-transcripts",
   "title": "The Best of Ronny Chieng at the Desk in 2026 | The Daily Show"
+ },
+ "ytv:zEASkNzN_cg": {
+  "first_seen": "2026-12-22T18:00:46+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: Covering the Latest News From the Trump White House - 12/22/26"
  },
  "ytv:zEOB9cdaj5M": {
   "first_seen": "2026-12-08T17:20:31+00:00",
