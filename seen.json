@@ -3169,6 +3169,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=vQ_GtPSUnQA"
    },
+   "v_FGXlv50h4": {
+    "channel": "Washington Post",
+    "next": "2026-12-22T22:56:05+00:00",
+    "title": "Do I have to give my wishlist to my mom?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=v_FGXlv50h4"
+   },
    "veafhLvAf4k": {
     "channel": "Yahoo Finance",
     "next": "2026-12-21T17:05:45+00:00",
@@ -42360,6 +42367,11 @@
   "first_seen": "2026-12-15T00:50:40+00:00",
   "source": "yt-transcripts",
   "title": "Judge dismisses criminal leak case against ex-FBI chief James Comey"
+ },
+ "ytv:v_FGXlv50h4": {
+  "first_seen": "2026-12-22T22:56:05+00:00",
+  "source": "yt-transcripts",
+  "title": "Do I have to give my wishlist to my mom?"
  },
  "ytv:vaA4p_fEUM4": {
   "first_seen": "2026-12-17T17:11:00+00:00",
