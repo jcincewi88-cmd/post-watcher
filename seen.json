@@ -1504,6 +1504,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=B2fp1lIevJg"
    },
+   "BEWUsCVGQaM": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-22T21:10:59+00:00",
+    "title": "Why did Nike end its lifetime deal with Kevin Durant? | The 8:30",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=BEWUsCVGQaM"
+   },
    "BmSg7pwMBNY": {
     "channel": "Timcast IRL",
     "next": "2026-12-22T01:15:31+00:00",
@@ -20650,6 +20657,11 @@
   "first_seen": "2026-12-12T21:15:28+00:00",
   "source": "yt-transcripts",
   "title": "\u201c[Israel\u2019s] survival depends on more war\u2026\u201d"
+ },
+ "ytv:BEWUsCVGQaM": {
+  "first_seen": "2026-12-22T21:10:59+00:00",
+  "source": "yt-transcripts",
+  "title": "Why did Nike end its lifetime deal with Kevin Durant? | The 8:30"
  },
  "ytv:BFHQJRTXxmo": {
   "first_seen": "2026-11-30T10:20:24+00:00",
