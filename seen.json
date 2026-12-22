@@ -1931,6 +1931,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=TaFt2wWcTpA"
    },
+   "Tm9e020SSX8": {
+    "channel": "The Daily Wire",
+    "next": "2026-12-22T18:35:33+00:00",
+    "title": "Why are they always singing",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Tm9e020SSX8"
+   },
    "TuODrOJmc_Q": {
     "channel": "Financial Times",
     "next": "2026-12-21T22:35:26+00:00",
@@ -28794,6 +28801,11 @@
   "first_seen": "2026-12-03T18:05:24+00:00",
   "source": "yt-transcripts",
   "title": "Bitcoin just broke something"
+ },
+ "ytv:Tm9e020SSX8": {
+  "first_seen": "2026-12-22T18:35:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Why are they always singing"
  },
  "ytv:TngUG0obbO0": {
   "first_seen": "2026-12-08T19:45:35+00:00",
