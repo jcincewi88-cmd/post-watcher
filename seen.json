@@ -1210,6 +1210,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=-b3RHD7RGl0"
    },
+   "0JXliEyVZtM": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-22T01:50:41+00:00",
+    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=0JXliEyVZtM"
+   },
    "0TNlkkW7iNM": {
     "channel": "C-SPAN",
     "next": "2026-12-21T20:50:32+00:00",
@@ -1258,6 +1265,13 @@
     "title": "DURATION OF A PSYCHEDELIC TRIP DETERMINES THE DURATION OF LATER BRAIN CHANGES | Dr. G\u00fcl D\u00f6len",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=3SoIQKS3FP8"
+   },
+   "3fJywaF0pXM": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-22T01:50:41+00:00",
+    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=3fJywaF0pXM"
    },
    "3fpd_EmFM9k": {
     "channel": "Timcast IRL",
@@ -1412,6 +1426,13 @@
     "title": "Trump Accounts announcement: Musk, SpaceX donating shares to millions of children",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=DKa5pjODi0E"
+   },
+   "Dgpsh1Cv_aw": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-22T01:50:41+00:00",
+    "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Dgpsh1Cv_aw"
    },
    "Dlu_n350wA8": {
     "channel": "LiveNOW from FOX",
@@ -1573,6 +1594,13 @@
     "title": "'UNCONSTITUTIONAL': Congress BREAKS 65-year defense bill streak",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=M0A21zXhH4A"
+   },
+   "MXsngZe4-S8": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-22T01:50:41+00:00",
+    "title": "Nike cuts ties with Kevin Durant after nearly 20 years",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=MXsngZe4-S8"
    },
    "Mo0lrRY7Ums": {
     "channel": "Anthony Pompliano",
@@ -1798,6 +1826,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=XOGHM8xKsPE"
    },
+   "Xwc3IjD2Srw": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-22T01:50:41+00:00",
+    "title": "Yahoo Finance at the Close (4:00\u20134:30 p.m. ET)",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Xwc3IjD2Srw"
+   },
    "YVdK_x2NNJs": {
     "channel": "CNBC",
     "next": "2026-12-21T15:10:30+00:00",
@@ -1846,6 +1881,13 @@
     "title": "The truth about the US military\u2019s Santa Tracker",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=bajq5xBDj_8"
+   },
+   "brc97HFmSw8": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-22T01:50:41+00:00",
+    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=brc97HFmSw8"
    },
    "c-x5mBuXK3s": {
     "channel": "Shawn Ryan Show",
@@ -15019,6 +15061,11 @@
   "source": "yt-transcripts",
   "title": "Forgive Student Loan INTEREST, PAY BACK the Principal #shorts"
  },
+ "ytv:0JXliEyVZtM": {
+  "first_seen": "2026-12-22T01:50:41+00:00",
+  "source": "yt-transcripts",
+  "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
+ },
  "ytv:0KIjpYn2RE4": {
   "first_seen": "2026-12-05T15:50:26+00:00",
   "source": "yt-transcripts",
@@ -16558,6 +16605,11 @@
   "first_seen": "2026-12-09T16:30:29+00:00",
   "source": "yt-transcripts",
   "title": "Unwrap Roku's top streaming gifts for the holidays"
+ },
+ "ytv:3fJywaF0pXM": {
+  "first_seen": "2026-12-22T01:50:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)"
  },
  "ytv:3fpd_EmFM9k": {
   "first_seen": "2026-12-21T14:10:34+00:00",
@@ -20759,6 +20811,11 @@
   "source": "yt-transcripts",
   "title": "'MASSIVE COLLAPSE': Major bank failure could be HUGE warning of what's to come"
  },
+ "ytv:Dgpsh1Cv_aw": {
+  "first_seen": "2026-12-22T01:50:41+00:00",
+  "source": "yt-transcripts",
+  "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
+ },
  "ytv:DgwWRLLnxzM": {
   "first_seen": "2026-12-19T21:15:56+00:00",
   "source": "yt-transcripts",
@@ -24823,6 +24880,11 @@
   "first_seen": "2026-12-19T22:50:27+00:00",
   "source": "yt-transcripts",
   "title": "Why the Ebola Response Collapsed in This Congolese Town"
+ },
+ "ytv:MXsngZe4-S8": {
+  "first_seen": "2026-12-22T01:50:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Nike cuts ties with Kevin Durant after nearly 20 years"
  },
  "ytv:MYUckVRLzhA": {
   "first_seen": "2026-12-18T18:50:43+00:00",
@@ -29904,6 +29966,11 @@
   "source": "yt-transcripts",
   "title": "How much American AI tech has China got hold of?"
  },
+ "ytv:Xwc3IjD2Srw": {
+  "first_seen": "2026-12-22T01:50:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Yahoo Finance at the Close (4:00\u20134:30 p.m. ET)"
+ },
  "ytv:XxTvJbD2w8Y": {
   "first_seen": "2026-12-07T19:34:58+00:00",
   "source": "yt-transcripts",
@@ -31948,6 +32015,11 @@
   "first_seen": "2026-12-02T19:20:25+00:00",
   "source": "yt-transcripts",
   "title": "solid foundation \ud83d\udc77"
+ },
+ "ytv:brc97HFmSw8": {
+  "first_seen": "2026-12-22T01:50:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Market Hang (12:30\u20131:30 p.m. ET)"
  },
  "ytv:brzZ24cf3L0": {
   "first_seen": "2026-11-24T05:10:23+00:00",
