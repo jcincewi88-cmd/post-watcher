@@ -1945,6 +1945,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=UW2f76F0ePY"
    },
+   "VBXR_OL8zmU": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-22T17:30:41+00:00",
+    "title": "AI is now auditing science itself, and it's turning up problems.",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=VBXR_OL8zmU"
+   },
    "VLm0yDTFOnM": {
     "channel": "Timcast IRL",
     "next": "2026-12-22T14:10:50+00:00",
@@ -2518,6 +2525,13 @@
     "title": "Jersey Boys Broadway actors who played Frankie Valli & the Four Seasons recall time with music icon",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=ohbX86kVMQQ"
+   },
+   "p-IRjZrcHgQ": {
+    "channel": "The White House",
+    "next": "2026-12-22T17:30:41+00:00",
+    "title": "Vice President Vance Joins Turning Point's AmericaFest",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=p-IRjZrcHgQ"
    },
    "pceCbien_ac": {
     "channel": "VirtualBacon",
@@ -29331,6 +29345,11 @@
   "source": "yt-transcripts",
   "title": "Jean-No\u00ebl Barrot and Ed Miliband deliver joint statement on Russia \u2013 watch live"
  },
+ "ytv:VBXR_OL8zmU": {
+  "first_seen": "2026-12-22T17:30:41+00:00",
+  "source": "yt-transcripts",
+  "title": "AI is now auditing science itself, and it's turning up problems."
+ },
  "ytv:VEw5LfWtt2A": {
   "first_seen": "2026-12-15T02:05:37+00:00",
   "source": "yt-transcripts",
@@ -38650,6 +38669,11 @@
   "first_seen": "2026-12-01T23:10:26+00:00",
   "source": "yt-transcripts",
   "title": "Joey Diaz Ice Cream Moment - JRE Toons"
+ },
+ "ytv:p-IRjZrcHgQ": {
+  "first_seen": "2026-12-22T17:30:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Vice President Vance Joins Turning Point's AmericaFest"
  },
  "ytv:p-WRJ38VKMc": {
   "first_seen": "2026-12-20T17:25:50+00:00",
