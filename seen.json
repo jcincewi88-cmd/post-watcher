@@ -1215,6 +1215,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=-b3RHD7RGl0"
    },
+   "-qZ4-Hpeev4": {
+    "channel": "C-SPAN",
+    "next": "2026-12-22T20:35:25+00:00",
+    "title": "President Donald Trump meets with Israeli Prime Minister Gadi Eisenkot",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=-qZ4-Hpeev4"
+   },
    "0JXliEyVZtM": {
     "channel": "Yahoo Finance",
     "next": "2026-12-22T01:50:41+00:00",
@@ -15577,6 +15584,11 @@
   "first_seen": "2026-12-07T08:00:36+00:00",
   "source": "yt-transcripts",
   "title": "Quickfire questions with Metinvest CEO Yuriy Ryzhenkov | FT #shorts"
+ },
+ "ytv:-qZ4-Hpeev4": {
+  "first_seen": "2026-12-22T20:35:25+00:00",
+  "source": "yt-transcripts",
+  "title": "President Donald Trump meets with Israeli Prime Minister Gadi Eisenkot"
  },
  "ytv:-rec7Y_P99E": {
   "first_seen": "2026-11-25T02:50:36+00:00",
