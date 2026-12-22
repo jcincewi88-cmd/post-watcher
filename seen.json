@@ -2393,6 +2393,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=ltEBDxR711Y"
    },
+   "mSYbf4NbtqA": {
+    "channel": "Breaking Points",
+    "next": "2026-12-22T17:05:33+00:00",
+    "title": "\u201cIt\u2019s Over!\u201d Richard Wolff on DANGERS Of Defeated US Empire",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=mSYbf4NbtqA"
+   },
    "md0NO3iyU8A": {
     "channel": "Guardian News",
     "next": "2026-12-21T13:25:44+00:00",
@@ -13494,6 +13501,11 @@
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "anthropic",
   "title": "What work can robots do"
+ },
+ "https://www.anthropic.com/research/will-claude-discover-dark-matter": {
+  "first_seen": "2026-12-22T17:05:33+00:00",
+  "source": "anthropic",
+  "title": "Will Claude discover dark matter? No, but it can help (a lot)"
  },
  "https://www.anthropic.com/research/working-with-ai": {
   "first_seen": "2026-11-23T20:55:17+00:00",
@@ -37409,6 +37421,11 @@
   "first_seen": "2026-12-06T04:25:20+00:00",
   "source": "yt-transcripts",
   "title": "Fort Hood Shooter Is Executed by Firing Squad"
+ },
+ "ytv:mSYbf4NbtqA": {
+  "first_seen": "2026-12-22T17:05:33+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cIt\u2019s Over!\u201d Richard Wolff on DANGERS Of Defeated US Empire"
  },
  "ytv:mSmmOuVvfNA": {
   "first_seen": "2026-12-14T17:40:33+00:00",
