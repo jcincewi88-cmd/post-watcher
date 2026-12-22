@@ -1411,6 +1411,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=8sFB7EWzYOA"
    },
+   "9fdZ18VtdUw": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-22T19:25:27+00:00",
+    "title": "United Air and the Chicago Bears teamed up to reunite an employee with his active-duty Navy son.",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=9fdZ18VtdUw"
+   },
    "AAxine3XrqA": {
     "channel": "Guardian News",
     "next": "2026-12-22T12:45:29+00:00",
@@ -2775,6 +2782,13 @@
     "title": "President Trump: \"...enemies have [said]\u2026Trump Accounts is amazing\"",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=tptbF125RNs"
+   },
+   "u0tK_epZdFw": {
+    "channel": "Breaking Points",
+    "next": "2026-12-22T19:25:27+00:00",
+    "title": "America is a DECLINING EMPIRE in DENIAL",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=u0tK_epZdFw"
    },
    "u9QoUpHQSOI": {
     "channel": "Vox",
@@ -19769,6 +19783,11 @@
   "first_seen": "2026-12-16T16:35:28+00:00",
   "source": "yt-transcripts",
   "title": "It's a long and messy process"
+ },
+ "ytv:9fdZ18VtdUw": {
+  "first_seen": "2026-12-22T19:25:27+00:00",
+  "source": "yt-transcripts",
+  "title": "United Air and the Chicago Bears teamed up to reunite an employee with his active-duty Navy son."
  },
  "ytv:9gLM2AQTws4": {
   "first_seen": "2026-11-30T18:45:32+00:00",
@@ -41064,6 +41083,11 @@
   "first_seen": "2026-12-06T18:30:46+00:00",
   "source": "yt-transcripts",
   "title": "AG Todd Blanche says he's seen \"no evidence\" Nvidia's Jensen Huang has been offered a pardon"
+ },
+ "ytv:u0tK_epZdFw": {
+  "first_seen": "2026-12-22T19:25:27+00:00",
+  "source": "yt-transcripts",
+  "title": "America is a DECLINING EMPIRE in DENIAL"
  },
  "ytv:u2496xEmUW8": {
   "first_seen": "2026-12-07T22:30:38+00:00",
