@@ -2251,6 +2251,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=_PsKjg9H1nI"
    },
+   "_ebehV8_EAw": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-22T20:20:34+00:00",
+    "title": "he has high standards",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=_ebehV8_EAw"
+   },
    "_jmQqZiZPoA": {
     "channel": "Guardian News",
     "next": "2026-12-22T10:45:28+00:00",
@@ -2495,6 +2502,13 @@
     "title": "What's actually hiding at the bottom of the ocean?",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=hczmaQyDdR4"
+   },
+   "hrkNW_p_izA": {
+    "channel": "C-SPAN",
+    "next": "2026-12-22T20:20:34+00:00",
+    "title": "Rep. Jackson: Cuba needs surgeons, not soldiers",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=hrkNW_p_izA"
    },
    "hyf37eDcbDo": {
     "channel": "PBD Podcast",
@@ -32198,6 +32212,11 @@
   "source": "yt-transcripts",
   "title": "Tucker Destroys Kratom Salesman Markwayne Mullin"
  },
+ "ytv:_ebehV8_EAw": {
+  "first_seen": "2026-12-22T20:20:34+00:00",
+  "source": "yt-transcripts",
+  "title": "he has high standards"
+ },
  "ytv:_fHvQIpGvF4": {
   "first_seen": "2026-11-29T19:05:27+00:00",
   "source": "yt-transcripts",
@@ -35732,6 +35751,11 @@
   "first_seen": "2026-12-12T20:15:24+00:00",
   "source": "yt-transcripts",
   "title": "Family of victim in Milwaukee Islamic center shooting speaks out"
+ },
+ "ytv:hrkNW_p_izA": {
+  "first_seen": "2026-12-22T20:20:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Jackson: Cuba needs surgeons, not soldiers"
  },
  "ytv:hroXJ17-Kbo": {
   "first_seen": "2026-12-19T19:35:31+00:00",
