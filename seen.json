@@ -1889,6 +1889,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=YZmnnUPWKp4"
    },
+   "Ym-7mNgI6fk": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-22T04:50:42+00:00",
+    "title": "SpaceX shares hit Trump Accounts",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Ym-7mNgI6fk"
+   },
    "_9dnErqifl4": {
     "channel": "The Wall Street Journal",
     "next": "2026-12-21T14:20:33+00:00",
@@ -30379,6 +30386,11 @@
   "first_seen": "2026-11-28T01:05:23+00:00",
   "source": "yt-transcripts",
   "title": "The Betrayal That Proves the Bible Is Real?! \ud83d\ude33"
+ },
+ "ytv:Ym-7mNgI6fk": {
+  "first_seen": "2026-12-22T04:50:42+00:00",
+  "source": "yt-transcripts",
+  "title": "SpaceX shares hit Trump Accounts"
  },
  "ytv:YmuHCbOi_bg": {
   "first_seen": "2026-11-30T17:15:41+00:00",
