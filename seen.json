@@ -1469,6 +1469,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=DKa5pjODi0E"
    },
+   "DWqWQXdXR2s": {
+    "channel": "CNBC",
+    "next": "2026-12-22T15:20:35+00:00",
+    "title": "How Apple quietly had one of the best years in tech",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=DWqWQXdXR2s"
+   },
    "Dgpsh1Cv_aw": {
     "channel": "Yahoo Finance",
     "next": "2026-12-22T01:50:41+00:00",
@@ -21039,6 +21046,11 @@
   "first_seen": "2026-11-25T19:20:37+00:00",
   "source": "yt-transcripts",
   "title": "Country Star Says the Diddy Parties Start With One Pitch \ud83d\ude33"
+ },
+ "ytv:DWqWQXdXR2s": {
+  "first_seen": "2026-12-22T15:20:35+00:00",
+  "source": "yt-transcripts",
+  "title": "How Apple quietly had one of the best years in tech"
  },
  "ytv:DX7mT6nkVQA": {
   "first_seen": "2026-12-17T20:35:29+00:00",
