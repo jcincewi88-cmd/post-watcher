@@ -1959,6 +1959,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=VyNynQYeRVI"
    },
+   "W40LfihtDpo": {
+    "channel": "The New York Times",
+    "next": "2026-12-22T16:05:39+00:00",
+    "title": "How The New York Times Went Global",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=W40LfihtDpo"
+   },
    "WaZt2YPvZn4": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-21T16:50:36+00:00",
@@ -2113,6 +2120,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=cMH_HHCbeBU"
    },
+   "cnILwywWwxQ": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-22T16:05:39+00:00",
+    "title": "Is Brazil the Next Venezuela? \u2013 Bolsonaro Brothers Sound the Alarm | PBD Podcast #910",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=cnILwywWwxQ"
+   },
    "dCboM0BwdBg": {
     "channel": "C-SPAN",
     "next": "2026-12-22T00:45:46+00:00",
@@ -2239,6 +2253,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=hbAc_i_KZU8"
    },
+   "hyf37eDcbDo": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-22T16:05:39+00:00",
+    "title": "Brazil's Crime Crisis Is Getting UGLY",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=hyf37eDcbDo"
+   },
    "i-F5ZW4dDvE": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-22T02:30:41+00:00",
@@ -2301,6 +2322,13 @@
     "title": "Nick Cannon | Club Random with Bill Maher",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=jVQKE1aloXE"
+   },
+   "jbP-6T50D48": {
+    "channel": "The Daily Show",
+    "next": "2026-12-22T16:05:39+00:00",
+    "title": "Besides the humiliation of wearing a giant AirTag, what are the benefits of having an AI friend?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=jbP-6T50D48"
    },
    "kGZNUjBzpgM": {
     "channel": "Right Side Broadcasting Network",
@@ -29550,6 +29578,11 @@
   "source": "yt-transcripts",
   "title": "House overrides Trump\u2019s veto of Epstein bill"
  },
+ "ytv:W40LfihtDpo": {
+  "first_seen": "2026-12-22T16:05:39+00:00",
+  "source": "yt-transcripts",
+  "title": "How The New York Times Went Global"
+ },
  "ytv:W4HdZZrqjPo": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -32910,6 +32943,11 @@
   "source": "yt-transcripts",
   "title": "How Investment in A.I. Is Driving Up Costs"
  },
+ "ytv:cnILwywWwxQ": {
+  "first_seen": "2026-12-22T16:05:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Is Brazil the Next Venezuela? \u2013 Bolsonaro Brothers Sound the Alarm | PBD Podcast #910"
+ },
  "ytv:coDR48NLmzA": {
   "first_seen": "2026-11-30T18:25:20+00:00",
   "source": "yt-transcripts",
@@ -35180,6 +35218,11 @@
   "source": "yt-transcripts",
   "title": "The Garage is on FIRE #shorts"
  },
+ "ytv:hyf37eDcbDo": {
+  "first_seen": "2026-12-22T16:05:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Brazil's Crime Crisis Is Getting UGLY"
+ },
  "ytv:i-7j33BmTDw": {
   "first_seen": "2026-12-11T12:50:23+00:00",
   "source": "yt-transcripts",
@@ -35959,6 +36002,11 @@
   "first_seen": "2026-12-09T20:50:28+00:00",
   "source": "yt-transcripts",
   "title": "White House Press Secretary, Mike Waltz"
+ },
+ "ytv:jbP-6T50D48": {
+  "first_seen": "2026-12-22T16:05:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Besides the humiliation of wearing a giant AirTag, what are the benefits of having an AI friend?"
  },
  "ytv:jcRbUi3ytxE": {
   "first_seen": "2026-12-14T18:35:38+00:00",
