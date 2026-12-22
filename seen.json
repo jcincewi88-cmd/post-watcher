@@ -1903,6 +1903,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=UEGBGogwj74"
    },
+   "UEUFN77Cyh0": {
+    "channel": "Tucker Carlson",
+    "next": "2026-12-22T16:01:22+00:00",
+    "title": "Mother Agapia Returns\u2026",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=UEUFN77Cyh0"
+   },
    "UW2f76F0ePY": {
     "channel": "Anthony Pompliano",
     "next": "2026-12-22T02:45:34+00:00",
@@ -28712,6 +28719,11 @@
   "first_seen": "2026-12-03T21:00:36+00:00",
   "source": "yt-transcripts",
   "title": "Lou Basenese: Is this an harbinger of compromise and cooperation?"
+ },
+ "ytv:UEUFN77Cyh0": {
+  "first_seen": "2026-12-22T16:01:22+00:00",
+  "source": "yt-transcripts",
+  "title": "Mother Agapia Returns\u2026"
  },
  "ytv:UEWww6E6Xz8": {
   "first_seen": "2026-11-23T22:30:30+00:00",
