@@ -2288,6 +2288,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=x4je6ugTnsE"
    },
+   "xbDSTNQccsA": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-22T01:35:30+00:00",
+    "title": "Winter storm hits Pacific Northwest causing major power outages",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=xbDSTNQccsA"
+   },
    "xxu6uc6Xxdc": {
     "channel": "The Diary Of A CEO",
     "next": "2026-12-21T13:25:44+00:00",
@@ -41534,6 +41541,11 @@
   "first_seen": "2026-12-17T11:45:28+00:00",
   "source": "yt-transcripts",
   "title": "Andy Burnham sets out 'Hope for Britain' plan to parliament - watch live"
+ },
+ "ytv:xbDSTNQccsA": {
+  "first_seen": "2026-12-22T01:35:30+00:00",
+  "source": "yt-transcripts",
+  "title": "Winter storm hits Pacific Northwest causing major power outages"
  },
  "ytv:xbGw3sl97Fc": {
   "first_seen": "2026-11-24T01:35:19+00:00",
