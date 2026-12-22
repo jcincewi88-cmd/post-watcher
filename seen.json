@@ -1602,6 +1602,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=H5vbd-BMEYQ"
    },
+   "HFy5cRHa3Pg": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-22T16:35:37+00:00",
+    "title": "Kevin Durant is \u201cshocked and saddened\u201d by Nike abruptly terminating his deal.",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=HFy5cRHa3Pg"
+   },
    "HGyXOc3YUKE": {
     "channel": "Shawn Ryan Show",
     "next": "2026-12-21T21:10:33+00:00",
@@ -1881,6 +1888,13 @@
     "title": "Why is China winning the car wars? | FT #shorts",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=SvUU6gGgqWc"
+   },
+   "TJgldDntqLY": {
+    "channel": "Financial Times",
+    "next": "2026-12-22T16:35:37+00:00",
+    "title": "What\u2019s in store for UK politics in 2027? | FT #shorts",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=TJgldDntqLY"
    },
    "TaFt2wWcTpA": {
     "channel": "Yahoo Finance",
@@ -22889,6 +22903,11 @@
   "source": "yt-transcripts",
   "title": "Nick Offerman Says Consumerism Sold Us a Lie About Work"
  },
+ "ytv:HFy5cRHa3Pg": {
+  "first_seen": "2026-12-22T16:35:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Kevin Durant is \u201cshocked and saddened\u201d by Nike abruptly terminating his deal."
+ },
  "ytv:HGyXOc3YUKE": {
   "first_seen": "2026-12-21T21:10:33+00:00",
   "source": "yt-transcripts",
@@ -28403,6 +28422,11 @@
   "first_seen": "2026-12-13T20:20:35+00:00",
   "source": "yt-transcripts",
   "title": "Neel Kashkari says Fed is \"focused on long-term success of the U.S. economy\""
+ },
+ "ytv:TJgldDntqLY": {
+  "first_seen": "2026-12-22T16:35:37+00:00",
+  "source": "yt-transcripts",
+  "title": "What\u2019s in store for UK politics in 2027? | FT #shorts"
  },
  "ytv:TJmd89ORw_k": {
   "first_seen": "2026-12-18T02:29:53+00:00",
