@@ -1797,6 +1797,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=HGyXOc3YUKE"
    },
+   "HrOlfryxw8s": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-22T23:05:45+00:00",
+    "title": "WATCH: Starship returns to Earth as SpaceX achieves world-first 'double-catch'",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=HrOlfryxw8s"
+   },
    "IKX7p76RvcU": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-22T13:50:31+00:00",
@@ -23932,6 +23939,11 @@
   "first_seen": "2026-11-25T01:25:27+00:00",
   "source": "yt-transcripts",
   "title": "CIA suffers cyber breach, senior US official says"
+ },
+ "ytv:HrOlfryxw8s": {
+  "first_seen": "2026-12-22T23:05:45+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH: Starship returns to Earth as SpaceX achieves world-first 'double-catch'"
  },
  "ytv:HrcT5tZyQ8E": {
   "first_seen": "2026-11-25T16:50:30+00:00",
