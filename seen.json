@@ -1250,6 +1250,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=1ajKe14Ntn8"
    },
+   "1sD6d7r4lu0": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-22T20:25:37+00:00",
+    "title": "Mohamed El-Erian: Where to put your money before 2027",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=1sD6d7r4lu0"
+   },
    "1vU4IK51Wlo": {
     "channel": "Matt Walsh",
     "next": "2026-12-22T00:20:44+00:00",
@@ -1375,6 +1382,13 @@
     "title": "Yahoo Finance at the Close (4:00\u20134:30 p.m. ET)",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=7_o75_XbWGc"
+   },
+   "7c8O040nJ0g": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-22T20:25:37+00:00",
+    "title": "For the first time in human history, a Starship has fully recovered an orbital landing system. #news",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=7c8O040nJ0g"
    },
    "7kyzbsFj06E": {
     "channel": "Guardian News",
@@ -1935,6 +1949,13 @@
     "title": "INTERVIEW - Kayleigh Kozak Joins Matthew Alvarez for an Interview - 12/22/26",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Qm3IeJyDqJI"
+   },
+   "R4u5p_NvPro": {
+    "channel": "C-SPAN",
+    "next": "2026-12-22T20:25:37+00:00",
+    "title": "SpaceX catches 16th Starship test flight",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=R4u5p_NvPro"
    },
    "RYQVnR6zlrc": {
     "channel": "Fox Business",
@@ -16502,6 +16523,11 @@
   "source": "yt-transcripts",
   "title": "Essentials: How Emotions & Social Factors Impact Learning | Dr. Mary Helen Immordino-Yang"
  },
+ "ytv:1sD6d7r4lu0": {
+  "first_seen": "2026-12-22T20:25:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Mohamed El-Erian: Where to put your money before 2027"
+ },
  "ytv:1ubBPc-CYUM": {
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
@@ -18976,6 +19002,11 @@
   "first_seen": "2026-12-02T23:05:28+00:00",
   "source": "yt-transcripts",
   "title": "Nvidia's top lawyer testifies on Capitol Hill, Huang to testify publicly Thursday"
+ },
+ "ytv:7c8O040nJ0g": {
+  "first_seen": "2026-12-22T20:25:37+00:00",
+  "source": "yt-transcripts",
+  "title": "For the first time in human history, a Starship has fully recovered an orbital landing system. #news"
  },
  "ytv:7cLzLqyKAUQ": {
   "first_seen": "2026-12-16T16:20:49+00:00",
@@ -27781,6 +27812,11 @@
   "first_seen": "2026-12-06T20:35:25+00:00",
   "source": "yt-transcripts",
   "title": "Elon Musk Predicts AI and Robots Could Make Human Labor Obsolete #shorts"
+ },
+ "ytv:R4u5p_NvPro": {
+  "first_seen": "2026-12-22T20:25:37+00:00",
+  "source": "yt-transcripts",
+  "title": "SpaceX catches 16th Starship test flight"
  },
  "ytv:R5PbDlrcTT4": {
   "first_seen": "2026-12-01T02:00:37+00:00",
