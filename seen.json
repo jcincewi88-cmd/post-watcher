@@ -1307,6 +1307,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=2GwDbM4-fGI"
    },
+   "32eHR6OgWjg": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-22T23:35:40+00:00",
+    "title": "Powerful Christmas week storm to impact travel across the US",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=32eHR6OgWjg"
+   },
    "38HHKxmfios": {
     "channel": "Shawn Ryan Show",
     "next": "2026-12-21T23:10:33+00:00",
@@ -3203,6 +3210,13 @@
     "title": "Stacy London wants you to sell what you don't wear",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=uzkStktcVyM"
+   },
+   "v08kxnMzva4": {
+    "channel": "Guardian News",
+    "next": "2026-12-22T23:35:40+00:00",
+    "title": "SpaceX recovers Starship rocket, completing a 'double catch' for the first time",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=v08kxnMzva4"
    },
    "v3rHIrQtUm8": {
     "channel": "JRE Clips",
@@ -17383,6 +17397,11 @@
   "first_seen": "2026-12-16T20:55:40+00:00",
   "source": "yt-transcripts",
   "title": "A parade of stupidity"
+ },
+ "ytv:32eHR6OgWjg": {
+  "first_seen": "2026-12-22T23:35:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Powerful Christmas week storm to impact travel across the US"
  },
  "ytv:344IbovyCUA": {
   "first_seen": "2026-12-04T23:25:27+00:00",
@@ -42248,6 +42267,11 @@
   "first_seen": "2026-12-05T01:10:28+00:00",
   "source": "yt-transcripts",
   "title": "Charlie Hurt: You can\u2019t get down the street in NYC due to shoppers"
+ },
+ "ytv:v08kxnMzva4": {
+  "first_seen": "2026-12-22T23:35:40+00:00",
+  "source": "yt-transcripts",
+  "title": "SpaceX recovers Starship rocket, completing a 'double catch' for the first time"
  },
  "ytv:v09jYIKaHvQ": {
   "first_seen": "2026-12-18T21:41:06+00:00",
