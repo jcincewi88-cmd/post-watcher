@@ -1215,13 +1215,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=4MsVY9458f8"
    },
-   "Ad-ClwoOIKc": {
-    "channel": "Fox Business",
-    "next": "2026-12-23T20:35:52+00:00",
-    "title": "WATCH LIVE: Hegseth serves Christmas meals to US troops at Fort Bliss",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=Ad-ClwoOIKc"
-   },
    "BKxIvv9rXOk": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-23T23:05:43+00:00",
@@ -1235,6 +1228,13 @@
     "title": "Every Tactic The Left Used To Destroy Schools",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=DhLeN2M94kc"
+   },
+   "FzRMMUC_dEY": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-23T20:46:01+00:00",
+    "title": "The #1 Advice for Chinese Entrepreneurs | CZ Binance Interview",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=FzRMMUC_dEY"
    },
    "O7THfCroS-s": {
     "channel": "C-SPAN",
@@ -1280,9 +1280,9 @@
    },
    "Y3kz6-JHUeY": {
     "channel": "The Daily Wire",
-    "next": "2026-12-23T20:35:52+00:00",
+    "next": "2026-12-23T21:56:01+00:00",
     "title": "It's my time to shine \ud83d\ude0c",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=Y3kz6-JHUeY"
    },
    "_ebehV8_EAw": {
@@ -1350,23 +1350,23 @@
    },
    "sOi1iQNYLSE": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-23T20:35:52+00:00",
+    "next": "2026-12-23T21:56:01+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=sOi1iQNYLSE"
    },
    "t_nxyOBFxaw": {
     "channel": "Business Insider",
-    "next": "2026-12-23T20:35:52+00:00",
+    "next": "2026-12-23T21:56:01+00:00",
     "title": "How does a toxic #vegetable become a popular #Japanese #snack? #konjac #jerky #bigbusiness",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=t_nxyOBFxaw"
    },
    "uKO7jvSpOdY": {
     "channel": "Washington Post",
-    "next": "2026-12-23T20:35:52+00:00",
+    "next": "2026-12-23T21:56:01+00:00",
     "title": "Floods surge through Indonesian streets, prompting evacuations",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=uKO7jvSpOdY"
    },
    "veafhLvAf4k": {
@@ -1378,9 +1378,9 @@
    },
    "x-1nMigSPZQ": {
     "channel": "The Wall Street Journal",
-    "next": "2026-12-23T20:30:58+00:00",
+    "next": "2026-12-23T21:16:01+00:00",
     "title": "Clint Eastwood, Actor and Oscar-winning Director, Dies at 96",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=x-1nMigSPZQ"
    },
    "xq4N9yz1CAs": {
@@ -1413,7 +1413,7 @@
    }
   },
   "yt_stats": {
-   "apify": 397,
+   "apify": 398,
    "direct": 1
   }
  },
@@ -21331,6 +21331,11 @@
   "first_seen": "2026-12-22T21:50:36+00:00",
   "source": "yt-transcripts",
   "title": "Newsom calls for AI kill switch"
+ },
+ "ytv:FzRMMUC_dEY": {
+  "first_seen": "2026-12-23T20:36:01+00:00",
+  "source": "yt-transcripts",
+  "title": "The #1 Advice for Chinese Entrepreneurs | CZ Binance Interview"
  },
  "ytv:FzsFwpsxn64": {
   "first_seen": "2026-11-27T01:10:26+00:00",
