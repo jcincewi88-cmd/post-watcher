@@ -1371,7 +1371,7 @@
    }
   },
   "yt_stats": {
-   "apify": 440,
+   "apify": 441,
    "direct": 1
   }
  },
@@ -41094,6 +41094,11 @@
   "first_seen": "2026-12-05T01:10:28+00:00",
   "source": "yt-transcripts",
   "title": "Charlie Hurt: You can\u2019t get down the street in NYC due to shoppers"
+ },
+ "ytv:v-YuSCPBvlM": {
+  "first_seen": "2026-12-23T23:50:50+00:00",
+  "source": "yt-transcripts",
+  "title": "A Binance Executive Tied to Drug Traffickers"
  },
  "ytv:v08kxnMzva4": {
   "first_seen": "2026-12-22T23:35:40+00:00",
