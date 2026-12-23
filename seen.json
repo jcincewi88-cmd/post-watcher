@@ -1201,13 +1201,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "1oJUMnYN9xU": {
-    "channel": "IMPAULSIVE",
-    "next": "2026-12-23T20:10:58+00:00",
-    "title": "Logan Paul's Surprising Reaction to Ethan Klein's Piss Scandal, Mike RAGES, Logan BLASTS WWE Fans",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=1oJUMnYN9xU"
-   },
    "2l2iiFNXhdg": {
     "channel": "Guardian News",
     "next": "2026-12-23T22:00:38+00:00",
@@ -1228,13 +1221,6 @@
     "title": "WATCH LIVE: Hegseth serves Christmas meals to US troops at Fort Bliss",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=Ad-ClwoOIKc"
-   },
-   "AxFTJKUvIEU": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-23T20:10:58+00:00",
-    "title": "The US vs. China AI War: Who Will Control the World's Tech Stack?",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=AxFTJKUvIEU"
    },
    "BKxIvv9rXOk": {
     "channel": "LiveNOW from FOX",
@@ -1420,63 +1406,14 @@
    },
    "yGg8N9jF9dU": {
     "channel": "Business Insider",
-    "next": "2026-12-22T17:10:28+00:00",
+    "next": "2026-12-23T20:25:45+00:00",
     "title": "She used to be a teacher. Now she makes $150K a year as a #designer and #contentcreator. #career",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=yGg8N9jF9dU"
-   },
-   "ygRrheRtUCU": {
-    "channel": "CNBC",
-    "next": "2026-12-23T15:20:39+00:00",
-    "title": "Why big pizza chains are struggling",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=ygRrheRtUCU"
-   },
-   "ykoTdoFVT9Q": {
-    "channel": "Business Insider",
-    "next": "2026-12-21T22:10:35+00:00",
-    "title": "#WarrenBuffett on how to be known as someone who delivers results at work. #careeradvice",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=ykoTdoFVT9Q"
-   },
-   "z-nrweCTOn0": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-22T18:15:36+00:00",
-    "title": "Nobody is stepping in to buy Bitcoin",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=z-nrweCTOn0"
-   },
-   "z6os7G7KbLY": {
-    "channel": "The Daily Show",
-    "next": "2026-12-21T16:15:33+00:00",
-    "title": "Aziz Abu Sarah on the experience that shifted his outlook on Israeli-Palestinian relations",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=z6os7G7KbLY"
-   },
-   "zEASkNzN_cg": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-22T18:00:46+00:00",
-    "title": "LIVE: Covering the Latest News From the Trump White House - 12/22/26",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=zEASkNzN_cg"
-   },
-   "zYwXovbZlOI": {
-    "channel": "Anthony Pompliano",
-    "next": "2026-12-22T18:05:35+00:00",
-    "title": "Jake Paul vs Logan Paul: Who Wins?",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=zYwXovbZlOI"
-   },
-   "zcDmrfVIyPE": {
-    "channel": "The Wall Street Journal",
-    "next": "2026-12-22T19:05:41+00:00",
-    "title": "Why This Mall Succeeds Without Shopping",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=zcDmrfVIyPE"
    }
   },
   "yt_stats": {
-   "apify": 383,
+   "apify": 393,
    "direct": 1
   }
  },
@@ -38114,6 +38051,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Trump got a warm welcome in Manila as he walked a long red carpet, followed by even more carpet"
+ },
+ "ytv:ofxFov9Tnys": {
+  "first_seen": "2026-12-23T20:15:45+00:00",
+  "source": "yt-transcripts",
+  "title": "BLACKOUT ALARM: Nation's largest POWER GRID issues DIRE WARNING"
  },
  "ytv:og6jSupvcdg": {
   "first_seen": "2026-12-11T00:40:32+00:00",
