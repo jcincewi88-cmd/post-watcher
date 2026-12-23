@@ -1468,6 +1468,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=7c8O040nJ0g"
    },
+   "7dmCukB1H7o": {
+    "channel": "Club Random Podcast",
+    "next": "2026-12-23T00:11:21+00:00",
+    "title": "Nick Cannon Reveals the Truth About His Public and Private Life",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=7dmCukB1H7o"
+   },
    "7kyzbsFj06E": {
     "channel": "Guardian News",
     "next": "2026-12-21T18:35:44+00:00",
@@ -1551,6 +1558,13 @@
     "title": "Christmas Eve - America's Holiday Concerts Marathon",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=AY9MI1E0Ekc"
+   },
+   "AtENjMAyFTs": {
+    "channel": "Financial Times",
+    "next": "2026-12-23T00:11:21+00:00",
+    "title": "What exactly is happening in the UN? | FT #shorts",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=AtENjMAyFTs"
    },
    "B2fp1lIevJg": {
     "channel": "Danny Jones",
@@ -3217,6 +3231,13 @@
     "title": "I don\u2019t drink alcohol, but my guest wants to bring Prosecco to the brunch I\u2019m hosting",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=ua0d6sISies"
+   },
+   "ukPIGINOpEE": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-23T00:11:21+00:00",
+    "title": "Lula's Economic Priorities Under FIRE",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=ukPIGINOpEE"
    },
    "utTTa5vPlrw": {
     "channel": "20VC with Harry Stebbings",
@@ -19411,6 +19432,11 @@
   "source": "yt-transcripts",
   "title": "Russian President Putin on his Country's Nuclear Arsenal"
  },
+ "ytv:7dmCukB1H7o": {
+  "first_seen": "2026-12-23T00:11:21+00:00",
+  "source": "yt-transcripts",
+  "title": "Nick Cannon Reveals the Truth About His Public and Private Life"
+ },
  "ytv:7dtm3-2VmrE": {
   "first_seen": "2026-12-10T16:20:38+00:00",
   "source": "yt-transcripts",
@@ -20805,6 +20831,11 @@
   "first_seen": "2026-12-13T07:40:25+00:00",
   "source": "yt-transcripts",
   "title": "Slayyyter: CRANK (Live) - SNL"
+ },
+ "ytv:AtENjMAyFTs": {
+  "first_seen": "2026-12-23T00:11:21+00:00",
+  "source": "yt-transcripts",
+  "title": "What exactly is happening in the UN? | FT #shorts"
  },
  "ytv:AvfklpTGu9U": {
   "first_seen": "2026-12-20T00:40:58+00:00",
@@ -42155,6 +42186,11 @@
   "first_seen": "2026-12-03T22:05:31+00:00",
   "source": "yt-transcripts",
   "title": "Nvidia CEO Jensen Huang questioned by lawmakers"
+ },
+ "ytv:ukPIGINOpEE": {
+  "first_seen": "2026-12-23T00:11:21+00:00",
+  "source": "yt-transcripts",
+  "title": "Lula's Economic Priorities Under FIRE"
  },
  "ytv:ulF8yZ0R0Og": {
   "first_seen": "2026-12-03T00:30:46+00:00",
