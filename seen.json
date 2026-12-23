@@ -1376,6 +1376,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=VUGmgJgHWDs"
    },
+   "W50AP2BR3ho": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-23T14:21:04+00:00",
+    "title": "Fl\u00e1vio Bolsonaro QUESTIONS Brazil's Election Results",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=W50AP2BR3ho"
+   },
    "WdS_USVFNEE": {
     "channel": "Yahoo Finance",
     "next": "2026-12-23T14:35:46+00:00",
@@ -29756,6 +29763,11 @@
   "first_seen": "2026-12-09T09:20:24+00:00",
   "source": "yt-transcripts",
   "title": "Security minister Dan Jarvis launches national cyber plan \u2013 watch live"
+ },
+ "ytv:W50AP2BR3ho": {
+  "first_seen": "2026-12-23T14:21:04+00:00",
+  "source": "yt-transcripts",
+  "title": "Fl\u00e1vio Bolsonaro QUESTIONS Brazil's Election Results"
  },
  "ytv:W5KQBxF_15s": {
   "first_seen": "2026-12-02T20:20:42+00:00",
