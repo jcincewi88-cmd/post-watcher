@@ -1362,6 +1362,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=Y3kz6-JHUeY"
    },
+   "YOT0_AEsQM0": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-23T20:00:49+00:00",
+    "title": "INTERVIEW - Erin Lee Joins Matthew Alvarez for an Interview - 12/23/25",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=YOT0_AEsQM0"
+   },
    "_ebehV8_EAw": {
     "channel": "Saturday Night Live",
     "next": "2026-12-23T21:41:04+00:00",
@@ -30167,6 +30174,11 @@
   "first_seen": "2026-12-08T23:05:21+00:00",
   "source": "yt-transcripts",
   "title": "AOC is not running for president. Here's why it matters | FT #shorts"
+ },
+ "ytv:YOT0_AEsQM0": {
+  "first_seen": "2026-12-23T20:00:49+00:00",
+  "source": "yt-transcripts",
+  "title": "INTERVIEW - Erin Lee Joins Matthew Alvarez for an Interview - 12/23/25"
  },
  "ytv:YOWR0x16_Co": {
   "first_seen": "2026-12-07T16:10:32+00:00",
