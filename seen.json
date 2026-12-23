@@ -1280,9 +1280,9 @@
    },
    "iFNLTzow7JQ": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-23T23:25:38+00:00",
+    "next": "2026-12-24T00:50:47+00:00",
     "title": "\ud83c\udf85 LIVE: Tracking Santa on Christmas Eve 2026 NORAD Santa Tracker \ud83c\udf85",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=iFNLTzow7JQ"
    },
    "kAfMxVhIDYU": {
@@ -1371,7 +1371,7 @@
    }
   },
   "yt_stats": {
-   "apify": 435,
+   "apify": 437,
    "direct": 1
   }
  },
@@ -16435,6 +16435,11 @@
   "source": "yt-transcripts",
   "title": "Nasdaq president: We are the home for next-gen firms"
  },
+ "ytv:57A-zg1y-WY": {
+  "first_seen": "2026-12-23T23:30:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Andreessen Horowitz invested in 'nudify' apps and sex chatbots | FT #shorts"
+ },
  "ytv:58rDgpBqOxU": {
   "first_seen": "2026-11-27T18:35:27+00:00",
   "source": "yt-transcripts",
@@ -24384,6 +24389,11 @@
   "first_seen": "2026-12-01T17:05:31+00:00",
   "source": "yt-transcripts",
   "title": "How to help children think critically in the age of AI | The Economist"
+ },
+ "ytv:M4I-TK_nLFY": {
+  "first_seen": "2026-12-23T23:30:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump: \"We're gonna work with the Democrats\""
  },
  "ytv:M5OUtF3Ymek": {
   "first_seen": "2026-12-18T14:01:05+00:00",
