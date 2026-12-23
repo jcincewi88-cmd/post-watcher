@@ -2090,6 +2090,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=dCboM0BwdBg"
    },
+   "dIGvGvRW3VE": {
+    "channel": "Fox Business",
+    "next": "2026-12-23T02:16:09+00:00",
+    "title": "\u2018THAT\u2019S CREATING THE FEAR\u2019: AI chip regulation could be market concern",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=dIGvGvRW3VE"
+   },
    "dslskqUjB-I": {
     "channel": "Anthony Pompliano",
     "next": "2026-12-21T18:20:42+00:00",
@@ -33808,6 +33815,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "We left the U.S. for Spain and bought a house for $72K \u2014 take a look inside"
+ },
+ "ytv:dIGvGvRW3VE": {
+  "first_seen": "2026-12-23T02:16:09+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018THAT\u2019S CREATING THE FEAR\u2019: AI chip regulation could be market concern"
  },
  "ytv:dJjaNyA0foM": {
   "first_seen": "2026-11-25T01:50:23+00:00",
