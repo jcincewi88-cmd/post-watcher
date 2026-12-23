@@ -1378,7 +1378,7 @@
    }
   },
   "yt_stats": {
-   "apify": 428,
+   "apify": 430,
    "direct": 1
   }
  },
@@ -17876,6 +17876,11 @@
   "first_seen": "2026-12-13T19:15:22+00:00",
   "source": "yt-transcripts",
   "title": "'SIGNS OF WEAKNESS': Main Street faces GROWING economic pessimism"
+ },
+ "ytv:8QPcB5jKf-Y": {
+  "first_seen": "2026-12-23T23:10:59+00:00",
+  "source": "yt-transcripts",
+  "title": "The Hells Angels' Warning to Every New Recruit \ud83d\ude33"
  },
  "ytv:8QqK8Meq8_8": {
   "first_seen": "2026-12-07T21:00:45+00:00",
@@ -43256,6 +43261,11 @@
   "first_seen": "2026-12-20T11:15:40+00:00",
   "source": "yt-transcripts",
   "title": "What could derail the global economy in 2027? | The Economist"
+ },
+ "ytv:zb3eTDu0y9Y": {
+  "first_seen": "2026-12-23T23:10:59+00:00",
+  "source": "yt-transcripts",
+  "title": "Conor McGregor's Real Superpower \ud83e\udd2f"
  },
  "ytv:zb8ChS8bwBg": {
   "first_seen": "2026-11-23T22:30:30+00:00",
