@@ -1203,45 +1203,24 @@
   "yt_pending": {
    "2l2iiFNXhdg": {
     "channel": "Guardian News",
-    "next": "2026-12-23T14:50:44+00:00",
+    "next": "2026-12-23T16:25:38+00:00",
     "title": "'When will this finally end?': 10 killed in Ukraine hours before Christmas truce",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=2l2iiFNXhdg"
    },
-   "3nQcEku40X0": {
-    "channel": "The Daily Wire",
-    "next": "2026-12-23T16:00:39+00:00",
-    "title": "This aged like milk \ud83e\udd0c",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=3nQcEku40X0"
+   "2lE2UCOL25c": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-23T16:05:38+00:00",
+    "title": "One Decision CHANGED Three Generations",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=2lE2UCOL25c"
    },
    "4MsVY9458f8": {
     "channel": "Washington Post",
-    "next": "2026-12-23T14:50:44+00:00",
+    "next": "2026-12-23T16:25:38+00:00",
     "title": "\u2018Snow-white\u2019 mantled guereza monkeys born at Prague Zoo",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=4MsVY9458f8"
-   },
-   "5LcceumOa9s": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-23T16:00:39+00:00",
-    "title": "respectfully, pause",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=5LcceumOa9s"
-   },
-   "8Oa5LdDOu7Y": {
-    "channel": "C-SPAN",
-    "next": "2026-12-23T15:40:39+00:00",
-    "title": "Trump on Red Cross HQ: \"Looks like it's not very busy\"",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=8Oa5LdDOu7Y"
-   },
-   "8YoOi5qYqGk": {
-    "channel": "Jimmy Kimmel Live",
-    "next": "2026-12-23T16:00:39+00:00",
-    "title": "Our Favorite Holiday Bits - Jimmy Kimmel LiveSTREAM!",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=8YoOi5qYqGk"
    },
    "CCtMoOmYvBg": {
     "channel": "LiveNOW from FOX",
@@ -1264,13 +1243,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Dvnb6z9UrIE"
    },
-   "E-sN4m58NYI": {
-    "channel": "The Wall Street Journal",
-    "next": "2026-12-23T14:55:54+00:00",
-    "title": "Clint Eastwood, Actor and Oscar-winning Director, Dies at 96",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=E-sN4m58NYI"
-   },
    "EoLJAVt7eUI": {
     "channel": "Yahoo Finance",
     "next": "2026-12-23T20:00:44+00:00",
@@ -1292,13 +1264,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Fa4MUOtStjM"
    },
-   "Gs87e4_2AT8": {
-    "channel": "Financial Times",
-    "next": "2026-12-23T15:15:38+00:00",
-    "title": "The Unhedged 2026 year-end quiz | FT #shorts",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=Gs87e4_2AT8"
-   },
    "HFy5cRHa3Pg": {
     "channel": "Yahoo Finance",
     "next": "2026-12-23T20:00:44+00:00",
@@ -1312,13 +1277,6 @@
     "title": "New Israeli Prime Minister Eisenkot, President Trump to meet for the first time",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=IKX7p76RvcU"
-   },
-   "K5AjRwArdRw": {
-    "channel": "Fox Business",
-    "next": "2026-12-23T15:30:52+00:00",
-    "title": "Amazon's AI glasses IGNITE privacy fears over what could be recorded at YOUR home",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=K5AjRwArdRw"
    },
    "LWyM89YXDlo": {
     "channel": "C-SPAN",
@@ -1343,23 +1301,23 @@
    },
    "O7THfCroS-s": {
     "channel": "C-SPAN",
-    "next": "2026-12-23T15:55:46+00:00",
+    "next": "2026-12-23T21:25:38+00:00",
     "title": "SpaceX Launches 16th Starship Flight Test",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=O7THfCroS-s"
    },
    "R4u5p_NvPro": {
     "channel": "C-SPAN",
-    "next": "2026-12-23T15:55:46+00:00",
+    "next": "2026-12-23T21:25:38+00:00",
     "title": "SpaceX catches 16th Starship test flight",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=R4u5p_NvPro"
    },
    "S0KpNTg2zjg": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-23T15:55:46+00:00",
+    "next": "2026-12-23T21:25:38+00:00",
     "title": "he\u2019s so pensive",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=S0KpNTg2zjg"
    },
    "SQD5WppA_5o": {
@@ -1369,26 +1327,12 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=SQD5WppA_5o"
    },
-   "Upv-4iB_hXw": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-23T14:50:44+00:00",
-    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=Upv-4iB_hXw"
-   },
    "VUGmgJgHWDs": {
     "channel": "Yahoo Finance",
     "next": "2026-12-23T17:20:44+00:00",
     "title": "Are you feeling less confident about the economy too?",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=VUGmgJgHWDs"
-   },
-   "VVc9IRVqdpM": {
-    "channel": "The White House",
-    "next": "2026-12-23T14:50:42+00:00",
-    "title": "President Trump Hosts Trump Accounts Roundtable",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=VVc9IRVqdpM"
    },
    "WdS_USVFNEE": {
     "channel": "Yahoo Finance",
@@ -1399,80 +1343,31 @@
    },
    "_P8WgWskxHA": {
     "channel": "PBD Podcast",
-    "next": "2026-12-23T15:00:44+00:00",
+    "next": "2026-12-23T16:45:38+00:00",
     "title": "Nike Drops Durant, MAGA Revolt Against Vance & OpenAI's Rogue AI | PBD Podcast #911",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=_P8WgWskxHA"
    },
    "_ebehV8_EAw": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-23T15:00:44+00:00",
+    "next": "2026-12-23T16:45:38+00:00",
     "title": "he has high standards",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=_ebehV8_EAw"
-   },
-   "c0gE0DNfrsI": {
-    "channel": "The Wall Street Journal",
-    "next": "2026-12-22T21:05:58+00:00",
-    "title": "How JetBlue\u2019s $3.8B Bet on Spirit Airlines Backfired | WSJ What Went Wrong",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=c0gE0DNfrsI"
-   },
-   "c6ZX0fuF99s": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-22T00:25:25+00:00",
-    "title": "SpaceX\u2019s latest rocket launch was a success. \ud83d\ude80",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=c6ZX0fuF99s"
    },
    "cJkAGVs17iw": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-23T01:11:14+00:00",
+    "next": "2026-12-23T16:15:38+00:00",
     "title": "Iran war latest: Trump says \u2018no immediate plan' for new military strikes",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=cJkAGVs17iw"
-   },
-   "cMH_HHCbeBU": {
-    "channel": "VirtualBacon",
-    "next": "2026-12-21T19:30:42+00:00",
-    "title": "Why I'm Still Holding My Micron Short From 820",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=cMH_HHCbeBU"
-   },
-   "cnILwywWwxQ": {
-    "channel": "PBD Podcast",
-    "next": "2026-12-22T16:05:39+00:00",
-    "title": "Is Brazil the Next Venezuela? \u2013 Bolsonaro Brothers Sound the Alarm | PBD Podcast #910",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=cnILwywWwxQ"
-   },
-   "d7IKsNPRoF4": {
-    "channel": "C-SPAN",
-    "next": "2026-12-22T23:15:46+00:00",
-    "title": "Trump welcomes new Israeli PM Eisenkot to Mar-A-Lago",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=d7IKsNPRoF4"
-   },
-   "dCboM0BwdBg": {
-    "channel": "C-SPAN",
-    "next": "2026-12-22T00:45:46+00:00",
-    "title": "Rep. Lauren Boebert (R-CO) Resigns from Congress",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=dCboM0BwdBg"
    },
    "dFS9zcQ2Rv4": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-23T14:05:46+00:00",
+    "next": "2026-12-23T16:15:38+00:00",
     "title": "TOP STORIES: Christmas week storm tracking, Iran war update, remembering Clint Eastwood",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=dFS9zcQ2Rv4"
-   },
-   "dIGvGvRW3VE": {
-    "channel": "Fox Business",
-    "next": "2026-12-23T02:16:09+00:00",
-    "title": "\u2018THAT\u2019S CREATING THE FEAR\u2019: AI chip regulation could be market concern",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=dIGvGvRW3VE"
    },
    "dslskqUjB-I": {
     "channel": "Anthony Pompliano",
@@ -2407,7 +2302,7 @@
    }
   },
   "yt_stats": {
-   "apify": 205,
+   "apify": 218,
    "direct": 1
   }
  },
@@ -16325,6 +16220,11 @@
   "first_seen": "2026-12-23T13:15:46+00:00",
   "source": "yt-transcripts",
   "title": "'When will this finally end?': 10 killed in Ukraine hours before Christmas truce"
+ },
+ "ytv:2lE2UCOL25c": {
+  "first_seen": "2026-12-23T16:05:38+00:00",
+  "source": "yt-transcripts",
+  "title": "One Decision CHANGED Three Generations"
  },
  "ytv:2lV4pYnKt5I": {
   "first_seen": "2026-12-05T11:15:27+00:00",
