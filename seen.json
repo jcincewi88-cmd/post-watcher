@@ -1341,6 +1341,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=WdS_USVFNEE"
    },
+   "XDKOBkGYu_s": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-23T18:05:43+00:00",
+    "title": "Mayor Mamdani\u2019s next big tech fight? \ud83e\udd4a",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=XDKOBkGYu_s"
+   },
    "_P8WgWskxHA": {
     "channel": "PBD Podcast",
     "next": "2026-12-23T18:30:38+00:00",
@@ -1354,6 +1361,13 @@
     "title": "he has high standards",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=_ebehV8_EAw"
+   },
+   "avHkG2n6Odo": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-23T18:05:43+00:00",
+    "title": "Jensen Huang still \"needs to go\": Bradley Tusk",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=avHkG2n6Odo"
    },
    "dFS9zcQ2Rv4": {
     "channel": "LiveNOW from FOX",
@@ -1390,6 +1404,20 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=hV4U8pWp018"
    },
+   "meDC_y1tGDg": {
+    "channel": "JRE Clips",
+    "next": "2026-12-23T18:05:43+00:00",
+    "title": "Breaking Down Upcoming UFC Fights and Potential Matchups",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=meDC_y1tGDg"
+   },
+   "mrc5zJ52z_Q": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-23T18:05:43+00:00",
+    "title": "Bitcoin just got the answer it needed",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=mrc5zJ52z_Q"
+   },
    "plUxLhy1h4M": {
     "channel": "Saturday Night Live",
     "next": "2026-12-23T18:05:36+00:00",
@@ -1406,9 +1434,9 @@
    },
    "rBDtR1zyvAA": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-23T18:05:36+00:00",
+    "next": "2026-12-23T18:25:43+00:00",
     "title": "TOP STORIES: Trump accounts update; Holiday travel concerns",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=rBDtR1zyvAA"
    },
    "rzLY5npEbrk": {
@@ -29705,6 +29733,11 @@
   "source": "yt-transcripts",
   "title": "'AMERICAN CAPITALISM': Warren Buffett's legacy lives on"
  },
+ "ytv:XDKOBkGYu_s": {
+  "first_seen": "2026-12-23T18:05:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Mayor Mamdani\u2019s next big tech fight? \ud83e\udd4a"
+ },
  "ytv:XDlermX-ilw": {
   "first_seen": "2026-12-15T18:00:40+00:00",
   "source": "yt-transcripts",
@@ -31834,6 +31867,11 @@
   "first_seen": "2026-12-04T15:30:28+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang ADMITS Affair Under Oath"
+ },
+ "ytv:avHkG2n6Odo": {
+  "first_seen": "2026-12-23T18:05:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Jensen Huang still \"needs to go\": Bradley Tusk"
  },
  "ytv:awIWGTspA4E": {
   "first_seen": "2026-12-04T17:20:33+00:00",
@@ -37275,6 +37313,11 @@
   "source": "yt-transcripts",
   "title": "This 1 Hidden Part Of Your Brain Is The Reason You'll FAIL Your New Year's Goals! | Joe Hudson"
  },
+ "ytv:meDC_y1tGDg": {
+  "first_seen": "2026-12-23T18:05:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Breaking Down Upcoming UFC Fights and Potential Matchups"
+ },
  "ytv:mfLfu-p7Ybo": {
   "first_seen": "2026-11-25T18:45:24+00:00",
   "source": "yt-transcripts",
@@ -37364,6 +37407,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Will Jensen Huang Return To Nvidia After Affairs Scandal?"
+ },
+ "ytv:mrc5zJ52z_Q": {
+  "first_seen": "2026-12-23T18:05:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin just got the answer it needed"
  },
  "ytv:mt51Q-Z7dQk": {
   "first_seen": "2026-11-24T22:50:25+00:00",
