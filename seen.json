@@ -1222,6 +1222,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=8YoOi5qYqGk"
    },
+   "9LiAtZPvmnQ": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-23T04:21:13+00:00",
+    "title": "Former Oakland Mayor Sheng Thao convicted in corruption trial",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=9LiAtZPvmnQ"
+   },
    "CCtMoOmYvBg": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-23T04:41:03+00:00",
@@ -19478,6 +19485,11 @@
   "first_seen": "2026-12-15T16:15:32+00:00",
   "source": "yt-transcripts",
   "title": "FULL EVENT: President Trump Signs Historic Trade Accords at G20 Summit - 12/15/26"
+ },
+ "ytv:9LiAtZPvmnQ": {
+  "first_seen": "2026-12-23T04:21:13+00:00",
+  "source": "yt-transcripts",
+  "title": "Former Oakland Mayor Sheng Thao convicted in corruption trial"
  },
  "ytv:9M8Mz_45b1w": {
   "first_seen": "2026-12-01T19:30:28+00:00",
