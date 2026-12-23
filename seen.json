@@ -1411,6 +1411,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=hV4U8pWp018"
    },
+   "nK5N8Epi6A4": {
+    "channel": "Tucker Carlson",
+    "next": "2026-12-23T20:05:43+00:00",
+    "title": "The Heritage Foundation Is Pro Genocide?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=nK5N8Epi6A4"
+   },
    "plUxLhy1h4M": {
     "channel": "Saturday Night Live",
     "next": "2026-12-23T21:15:52+00:00",
@@ -1439,6 +1446,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=sOi1iQNYLSE"
    },
+   "tP7pbHB_eaI": {
+    "channel": "CoinDesk",
+    "next": "2026-12-23T20:05:43+00:00",
+    "title": "Why Ether Beats Hyperliquid in 2027",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=tP7pbHB_eaI"
+   },
    "t_nxyOBFxaw": {
     "channel": "Business Insider",
     "next": "2026-12-23T20:35:52+00:00",
@@ -1452,6 +1466,13 @@
     "title": "Floods surge through Indonesian streets, prompting evacuations",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=uKO7jvSpOdY"
+   },
+   "vA6_wZUirIk": {
+    "channel": "C-SPAN",
+    "next": "2026-12-23T20:05:43+00:00",
+    "title": "Mamdani mourns Liang & Frimpong amid holidays",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=vA6_wZUirIk"
    },
    "veafhLvAf4k": {
     "channel": "Yahoo Finance",
@@ -37590,6 +37611,11 @@
   "source": "yt-transcripts",
   "title": "Even Bitcoin Believers Are Losing Faith"
  },
+ "ytv:nK5N8Epi6A4": {
+  "first_seen": "2026-12-23T20:05:43+00:00",
+  "source": "yt-transcripts",
+  "title": "The Heritage Foundation Is Pro Genocide?"
+ },
  "ytv:nKSsFZrrPYU": {
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
@@ -40300,6 +40326,11 @@
   "source": "yt-transcripts",
   "title": "Jensen Huang, Trump and the 11 Days That Rocked Nvidia | WSJ"
  },
+ "ytv:tP7pbHB_eaI": {
+  "first_seen": "2026-12-23T20:05:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Ether Beats Hyperliquid in 2027"
+ },
  "ytv:tPoNKWxAUe0": {
   "first_seen": "2026-12-03T07:20:33+00:00",
   "source": "yt-transcripts",
@@ -41114,6 +41145,11 @@
   "first_seen": "2026-12-13T19:25:31+00:00",
   "source": "yt-transcripts",
   "title": "Australian lifesavers commemorate victims of Hanukkah shooting - watch live"
+ },
+ "ytv:vA6_wZUirIk": {
+  "first_seen": "2026-12-23T20:05:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Mamdani mourns Liang & Frimpong amid holidays"
  },
  "ytv:vAHkLHnxnc0": {
   "first_seen": "2026-12-17T15:16:04+00:00",
