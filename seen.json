@@ -1222,6 +1222,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=8YoOi5qYqGk"
    },
+   "9XWRPlxH3N8": {
+    "channel": "Club Random Podcast",
+    "next": "2026-12-23T03:10:38+00:00",
+    "title": "12 Kids, One Ex and THAT Christmas Song",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=9XWRPlxH3N8"
+   },
    "CCtMoOmYvBg": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-23T03:25:44+00:00",
@@ -19736,6 +19743,11 @@
   "first_seen": "2026-12-13T01:10:38+00:00",
   "source": "yt-transcripts",
   "title": "'WE'RE ALL FACING BANKRUPTCY': Homeowners reveal DEVASTATING HOA fee hikes"
+ },
+ "ytv:9XWRPlxH3N8": {
+  "first_seen": "2026-12-23T03:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "12 Kids, One Ex and THAT Christmas Song"
  },
  "ytv:9YoC172HTyA": {
   "first_seen": "2026-12-22T22:50:51+00:00",
