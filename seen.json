@@ -1224,9 +1224,9 @@
    },
    "FzRMMUC_dEY": {
     "channel": "VirtualBacon",
-    "next": "2026-12-23T21:10:47+00:00",
+    "next": "2026-12-23T21:56:18+00:00",
     "title": "The #1 Advice for Chinese Entrepreneurs | CZ Binance Interview",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=FzRMMUC_dEY"
    },
    "O7THfCroS-s": {
@@ -1235,6 +1235,13 @@
     "title": "SpaceX Launches 16th Starship Flight Test",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=O7THfCroS-s"
+   },
+   "OM8uxnfCqwo": {
+    "channel": "The White House",
+    "next": "2026-12-23T21:26:18+00:00",
+    "title": "President Trump Participates in Signing Time, Dec. 23, 2026",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=OM8uxnfCqwo"
    },
    "R4u5p_NvPro": {
     "channel": "C-SPAN",
@@ -1322,23 +1329,23 @@
    },
    "plUxLhy1h4M": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-23T21:15:52+00:00",
+    "next": "2026-12-23T23:56:18+00:00",
     "title": "get your silk on",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=plUxLhy1h4M"
    },
    "q1x2G3Tocp4": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-23T21:15:52+00:00",
+    "next": "2026-12-23T23:56:18+00:00",
     "title": "Weekend Update ft. Jeremy Culhane - SNL",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=q1x2G3Tocp4"
    },
    "rBDtR1zyvAA": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-23T21:15:52+00:00",
+    "next": "2026-12-23T23:56:18+00:00",
     "title": "TOP STORIES: Trump accounts update; Holiday travel concerns",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=rBDtR1zyvAA"
    },
    "sOi1iQNYLSE": {
@@ -1371,9 +1378,9 @@
    },
    "x-1nMigSPZQ": {
     "channel": "The Wall Street Journal",
-    "next": "2026-12-23T21:16:01+00:00",
+    "next": "2026-12-23T22:36:18+00:00",
     "title": "Clint Eastwood, Actor and Oscar-winning Director, Dies at 96",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=x-1nMigSPZQ"
    },
    "xq4N9yz1CAs": {
@@ -1406,7 +1413,7 @@
    }
   },
   "yt_stats": {
-   "apify": 405,
+   "apify": 407,
    "direct": 1
   }
  },
@@ -15560,6 +15567,11 @@
   "source": "yt-transcripts",
   "title": "The Moment Joe Rogan Refused to Back Down \ud83d\ude33"
  },
+ "ytv:3950YlMNFy4": {
+  "first_seen": "2026-12-23T21:16:18+00:00",
+  "source": "yt-transcripts",
+  "title": "'WAY OFF BASE': Marcus Lemonis QUESTIONS California Democrats' latest move"
+ },
  "ytv:39Zy-2ybsaw": {
   "first_seen": "2026-12-09T21:15:22+00:00",
   "source": "yt-transcripts",
@@ -25335,6 +25347,11 @@
   "source": "yt-transcripts",
   "title": "Katt and the Rat nutcrackers available now!"
  },
+ "ytv:OM8uxnfCqwo": {
+  "first_seen": "2026-12-23T21:16:18+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Participates in Signing Time, Dec. 23, 2026"
+ },
  "ytv:ON9uO6eHhrE": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -27124,6 +27141,11 @@
   "first_seen": "2026-12-17T14:45:42+00:00",
   "source": "yt-transcripts",
   "title": "Democrats\u2019 obsession is not \u2018corruption,\u2019 it\u2019s THIS, GOP senator says"
+ },
+ "ytv:SASVmuqiVXo": {
+  "first_seen": "2026-12-23T21:16:18+00:00",
+  "source": "yt-transcripts",
+  "title": "'GONNA BE A FIGHT': Dem senator introduces Supreme Court OVERHAUL bill"
  },
  "ytv:SBDRI_fRjyo": {
   "first_seen": "2026-12-07T14:10:39+00:00",
