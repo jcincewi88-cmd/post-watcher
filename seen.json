@@ -1754,6 +1754,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=xxu6uc6Xxdc"
    },
+   "y38-Y7P_NHU": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-23T18:15:44+00:00",
+    "title": "LIVE - President Trump Holds Made in America, Grown in America Event - 12/23/26",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=y38-Y7P_NHU"
+   },
    "yGg8N9jF9dU": {
     "channel": "Business Insider",
     "next": "2026-12-22T17:10:28+00:00",
@@ -42520,6 +42527,11 @@
   "first_seen": "2026-12-03T23:20:24+00:00",
   "source": "yt-transcripts",
   "title": "Sen. Katie Britt says China has been 'undermining us at every turn'"
+ },
+ "ytv:y38-Y7P_NHU": {
+  "first_seen": "2026-12-23T18:15:44+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE - President Trump Holds Made in America, Grown in America Event - 12/23/26"
  },
  "ytv:y3XwJg2bBWA": {
   "first_seen": "2026-11-24T01:35:19+00:00",
