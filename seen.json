@@ -1406,14 +1406,14 @@
    },
    "yGg8N9jF9dU": {
     "channel": "Business Insider",
-    "next": "2026-12-23T20:25:45+00:00",
+    "next": "2026-12-23T20:50:45+00:00",
     "title": "She used to be a teacher. Now she makes $150K a year as a #designer and #contentcreator. #career",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=yGg8N9jF9dU"
    }
   },
   "yt_stats": {
-   "apify": 395,
+   "apify": 397,
    "direct": 1
   }
  },
@@ -22462,6 +22462,11 @@
   "source": "yt-transcripts",
   "title": "Moderates want a Medicare for All rebrand"
  },
+ "ytv:IEH7Nkekryk": {
+  "first_seen": "2026-12-23T20:30:45+00:00",
+  "source": "yt-transcripts",
+  "title": "INTERVIEW - Peter Brown Joins Matthew Alvarez for an Interview - 12/23/25"
+ },
  "ytv:IEc3fyGhU8A": {
   "first_seen": "2026-12-01T17:20:31+00:00",
   "source": "yt-transcripts",
@@ -38511,6 +38516,11 @@
   "first_seen": "2026-12-21T20:15:34+00:00",
   "source": "yt-transcripts",
   "title": "Why a Select Few Altcoins Are Beating Bitcoin"
+ },
+ "ytv:pdLU2zgWmOs": {
+  "first_seen": "2026-12-23T20:30:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Jake Paul Will DESTROY Cedric Doumb\u00e9 \ud83e\udd4a"
  },
  "ytv:pdp6hAhmd70": {
   "first_seen": "2026-12-20T19:20:29+00:00",
