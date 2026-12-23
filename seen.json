@@ -1222,6 +1222,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=2l2iiFNXhdg"
    },
+   "2xc06nU2NH0": {
+    "channel": "Theo Von",
+    "next": "2026-12-23T18:55:53+00:00",
+    "title": "Cold Cigarette Christmas | This Past Weekend w/ Theo Von #703",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=2xc06nU2NH0"
+   },
    "3L9i7vaTkdM": {
     "channel": "PowerfulJRE",
     "next": "2026-12-23T18:20:54+00:00",
@@ -1404,6 +1411,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=WdS_USVFNEE"
    },
+   "Y3kz6-JHUeY": {
+    "channel": "The Daily Wire",
+    "next": "2026-12-23T18:55:53+00:00",
+    "title": "It's my time to shine \ud83d\ude0c",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Y3kz6-JHUeY"
+   },
    "Zc_b8pDDPkY": {
     "channel": "VirtualBacon",
     "next": "2026-12-23T18:36:06+00:00",
@@ -1459,6 +1473,13 @@
     "title": "Heavy snow blankets Seattle roads and airport",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=hV4U8pWp018"
+   },
+   "oZG62t5Fj9A": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-23T18:55:53+00:00",
+    "title": "Sec. Hegseth visits troops at Fort Bliss, Texas.",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=oZG62t5Fj9A"
    },
    "plUxLhy1h4M": {
     "channel": "Saturday Night Live",
@@ -15820,6 +15841,11 @@
   "first_seen": "2026-12-03T15:50:24+00:00",
   "source": "yt-transcripts",
   "title": "'REAL PROBLEM': Senator wants to 'get to the BOTTOM' of what happened with Nvidia, China"
+ },
+ "ytv:2xc06nU2NH0": {
+  "first_seen": "2026-12-23T18:55:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Cold Cigarette Christmas | This Past Weekend w/ Theo Von #703"
  },
  "ytv:2ybIM_QiGO4": {
   "first_seen": "2026-12-17T13:16:02+00:00",
@@ -30221,6 +30247,11 @@
   "source": "yt-transcripts",
   "title": "Mamdani Pushes \"Tax The Rich\" Message at NYC Rally, He's LYING"
  },
+ "ytv:Y3kz6-JHUeY": {
+  "first_seen": "2026-12-23T18:55:53+00:00",
+  "source": "yt-transcripts",
+  "title": "It's my time to shine \ud83d\ude0c"
+ },
  "ytv:Y4nVTE5TbXI": {
   "first_seen": "2026-12-08T22:15:31+00:00",
   "source": "yt-transcripts",
@@ -38270,6 +38301,11 @@
   "first_seen": "2026-12-04T20:45:31+00:00",
   "source": "yt-transcripts",
   "title": "Evan Thomas on writing: 'If you've got the gifts, do it'"
+ },
+ "ytv:oZG62t5Fj9A": {
+  "first_seen": "2026-12-23T18:55:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Sec. Hegseth visits troops at Fort Bliss, Texas."
  },
  "ytv:oZQ1DHcxlwQ": {
   "first_seen": "2026-12-03T01:50:33+00:00",
