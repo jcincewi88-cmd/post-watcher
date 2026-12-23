@@ -1391,6 +1391,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=4F61mrLmc7Y"
    },
+   "4JPGgQqbnwE": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-23T00:05:48+00:00",
+    "title": "Shake Shack's next big challenge isn't getting people in the door. \ud83c\udf5f",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=4JPGgQqbnwE"
+   },
    "4Qm7icPzJZ0": {
     "channel": "C-SPAN",
     "next": "2026-12-21T20:50:32+00:00",
@@ -3000,6 +3007,13 @@
     "title": "Jersey Boys Broadway actors who played Frankie Valli & the Four Seasons recall time with music icon",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=ohbX86kVMQQ"
+   },
+   "ojlIHJSQYvw": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-23T00:05:48+00:00",
+    "title": "Ross Buhrdorf on Mark Cuban, AI, and paying his staff to start side hustles",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=ojlIHJSQYvw"
    },
    "p-IRjZrcHgQ": {
     "channel": "The White House",
@@ -17981,6 +17995,11 @@
   "first_seen": "2026-12-07T19:34:58+00:00",
   "source": "yt-transcripts",
   "title": "Is AI Leading Stocks Into a Bear Market?"
+ },
+ "ytv:4JPGgQqbnwE": {
+  "first_seen": "2026-12-23T00:05:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Shake Shack's next big challenge isn't getting people in the door. \ud83c\udf5f"
  },
  "ytv:4KFkR-OHZdM": {
   "first_seen": "2026-12-09T16:25:29+00:00",
@@ -39511,6 +39530,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Could Ro Khanna be America\u2019s next president?"
+ },
+ "ytv:ojlIHJSQYvw": {
+  "first_seen": "2026-12-23T00:05:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Ross Buhrdorf on Mark Cuban, AI, and paying his staff to start side hustles"
  },
  "ytv:okCAKMWIvRI": {
   "first_seen": "2026-12-11T16:20:42+00:00",
