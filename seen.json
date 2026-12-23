@@ -1215,6 +1215,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=4MsVY9458f8"
    },
+   "9hTSlnbrypw": {
+    "channel": "The Daily Wire",
+    "next": "2026-12-23T17:15:41+00:00",
+    "title": "Even Hollywood couldn\u2019t make him woke \ud83e\udee1",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=9hTSlnbrypw"
+   },
    "BKxIvv9rXOk": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-23T17:20:38+00:00",
@@ -1228,6 +1235,13 @@
     "title": "SpaceX makes history with starship catch",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=CCtMoOmYvBg"
+   },
+   "Ch1CIwyr0ok": {
+    "channel": "Breaking Points",
+    "next": "2026-12-23T17:15:41+00:00",
+    "title": "Nate Soares: 2027 Could Make Or Break Humanity",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Ch1CIwyr0ok"
    },
    "Dgpsh1Cv_aw": {
     "channel": "Yahoo Finance",
@@ -19170,6 +19184,11 @@
   "source": "yt-transcripts",
   "title": "FULL SPEECH: President Trump Delivers Opening Remarks at Day Two G20 Plenary Session - 12/15/26"
  },
+ "ytv:9hTSlnbrypw": {
+  "first_seen": "2026-12-23T17:15:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Even Hollywood couldn\u2019t make him woke \ud83e\udee1"
+ },
  "ytv:9i5VBuUtTbg": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -20434,6 +20453,11 @@
   "first_seen": "2026-12-18T19:15:33+00:00",
   "source": "yt-transcripts",
   "title": "Why Nike may need to sell fewer Jordans"
+ },
+ "ytv:Ch1CIwyr0ok": {
+  "first_seen": "2026-12-23T17:15:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Nate Soares: 2027 Could Make Or Break Humanity"
  },
  "ytv:ChjAlCOx-Zc": {
   "first_seen": "2026-12-19T14:05:35+00:00",
