@@ -2139,6 +2139,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Ym-7mNgI6fk"
    },
+   "YnlTPWVkIqQ": {
+    "channel": "C-SPAN",
+    "next": "2026-12-23T00:25:49+00:00",
+    "title": "President Trump alludes to Red Cross building deal as White House extension",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=YnlTPWVkIqQ"
+   },
    "Z1ROpp42L6s": {
     "channel": "POLITICO",
     "next": "2026-12-22T10:10:38+00:00",
@@ -3034,6 +3041,13 @@
     "title": "Winter storm hits Pacific Northwest causing major power outages",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=xbDSTNQccsA"
+   },
+   "xgFHosbyZVQ": {
+    "channel": "C-SPAN",
+    "next": "2026-12-23T00:25:49+00:00",
+    "title": "President Trump on U.S. aid to Israel",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=xgFHosbyZVQ"
    },
    "xxu6uc6Xxdc": {
     "channel": "The Diary Of A CEO",
@@ -31532,6 +31546,11 @@
   "source": "yt-transcripts",
   "title": "GOP lawmaker says midterms \"woke up a lot of the Republicans\" about White House relationship"
  },
+ "ytv:YnlTPWVkIqQ": {
+  "first_seen": "2026-12-23T00:25:49+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump alludes to Red Cross building deal as White House extension"
+ },
  "ytv:Yo76cUo0lIY": {
   "first_seen": "2026-12-08T18:15:45+00:00",
   "source": "yt-transcripts",
@@ -43161,6 +43180,11 @@
   "first_seen": "2026-12-01T20:10:26+00:00",
   "source": "yt-transcripts",
   "title": "Vance: \"We should have listened to the American people\""
+ },
+ "ytv:xgFHosbyZVQ": {
+  "first_seen": "2026-12-23T00:25:49+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump on U.S. aid to Israel"
  },
  "ytv:xg_JILjCjPc": {
   "first_seen": "2026-12-01T17:25:29+00:00",
