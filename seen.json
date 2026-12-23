@@ -1406,7 +1406,7 @@
    }
   },
   "yt_stats": {
-   "apify": 404,
+   "apify": 405,
    "direct": 1
   }
  },
@@ -17159,6 +17159,11 @@
   "first_seen": "2026-12-02T04:20:30+00:00",
   "source": "yt-transcripts",
   "title": "The MOST INSANE Phone Call a Landowner Ever Got \ud83d\ude02"
+ },
+ "ytv:6izRaDfRpVs": {
+  "first_seen": "2026-12-23T21:10:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Bradley Tusk says it's time for Jensen Huang to go"
  },
  "ytv:6j05Rs-XxrA": {
   "first_seen": "2026-12-14T15:15:26+00:00",
