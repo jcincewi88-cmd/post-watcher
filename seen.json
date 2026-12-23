@@ -1243,13 +1243,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=SQD5WppA_5o"
    },
-   "UX1VUoMW4OY": {
-    "channel": "IMPAULSIVE",
-    "next": "2026-12-23T21:40:53+00:00",
-    "title": "Ethan Klein\u2019s Piss Scandal \ud83d\ude33",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=UX1VUoMW4OY"
-   },
    "VUGmgJgHWDs": {
     "channel": "Yahoo Finance",
     "next": "2026-12-23T22:45:42+00:00",
@@ -1273,9 +1266,9 @@
    },
    "_ebehV8_EAw": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-23T21:41:04+00:00",
+    "next": "2026-12-24T03:05:37+00:00",
     "title": "he has high standards",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=_ebehV8_EAw"
    },
    "dFS9zcQ2Rv4": {
@@ -1305,6 +1298,13 @@
     "title": "\"The holy grail!\"",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=h7HVESwuzP0"
+   },
+   "hN1_h_-UTqs": {
+    "channel": "Fox Business",
+    "next": "2026-12-23T21:55:37+00:00",
+    "title": "WATCH LIVE: President Trump speaks at \u2018Made in America, Grown in America\u2019 event at Mar-a-Lago",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=hN1_h_-UTqs"
    },
    "hV4U8pWp018": {
     "channel": "Guardian News",
@@ -1399,7 +1399,7 @@
    }
   },
   "yt_stats": {
-   "apify": 409,
+   "apify": 412,
    "direct": 1
   }
  },
@@ -24333,6 +24333,11 @@
   "source": "yt-transcripts",
   "title": "FULL SPEECH: President Trump Delivers Remarks at G20 Leaders' Banquet Dinner - 12/14/26"
  },
+ "ytv:M0Yawjspw9Y": {
+  "first_seen": "2026-12-23T21:45:37+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cJews Spitting on Churches\u201d"
+ },
  "ytv:M12m819zZMk": {
   "first_seen": "2026-12-20T17:01:06+00:00",
   "source": "yt-transcripts",
@@ -30638,6 +30643,11 @@
   "source": "yt-transcripts",
   "title": "LIVE: First Lady Melania Trump Attends Marine Corps Toys for Tots Christmas Event - 12/02/26"
  },
+ "ytv:ZWUD-IhqrzQ": {
+  "first_seen": "2026-12-23T21:45:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Millions hear #SalvationArmy #bells every #holiday season. But what goes into making them?"
+ },
  "ytv:ZXC_WGaSBjA": {
   "first_seen": "2026-12-18T00:25:48+00:00",
   "source": "yt-transcripts",
@@ -34597,6 +34607,11 @@
   "first_seen": "2026-12-22T23:20:57+00:00",
   "source": "yt-transcripts",
   "title": "LIVE: Trump Visits with the Prime Minister of the State of Israel - 12/22/26"
+ },
+ "ytv:hN1_h_-UTqs": {
+  "first_seen": "2026-12-23T21:45:37+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: President Trump speaks at \u2018Made in America, Grown in America\u2019 event at Mar-a-Lago"
  },
  "ytv:hNOlFBr3uXo": {
   "first_seen": "2026-12-21T16:20:51+00:00",
