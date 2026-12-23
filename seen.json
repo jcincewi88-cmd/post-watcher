@@ -1341,6 +1341,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=SQD5WppA_5o"
    },
+   "Upv-4iB_hXw": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-23T13:45:46+00:00",
+    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Upv-4iB_hXw"
+   },
    "VUGmgJgHWDs": {
     "channel": "Yahoo Finance",
     "next": "2026-12-23T14:35:46+00:00",
@@ -29104,6 +29111,11 @@
   "first_seen": "2026-12-07T17:25:23+00:00",
   "source": "yt-transcripts",
   "title": "Mark Zuckerberg says Meta\u2019s Muse Charm is now shipping."
+ },
+ "ytv:Upv-4iB_hXw": {
+  "first_seen": "2026-12-23T13:45:46+00:00",
+  "source": "yt-transcripts",
+  "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
  },
  "ytv:UqXP9lq4YcU": {
   "first_seen": "2026-12-14T21:45:26+00:00",
