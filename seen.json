@@ -1364,9 +1364,9 @@
    },
    "veafhLvAf4k": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-23T21:00:47+00:00",
+    "next": "2026-12-23T22:20:55+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=veafhLvAf4k"
    },
    "x-1nMigSPZQ": {
@@ -1406,7 +1406,7 @@
    }
   },
   "yt_stats": {
-   "apify": 402,
+   "apify": 403,
    "direct": 1
   }
  },
@@ -16044,6 +16044,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "HOW DID A SPY GET INTO NVIDIA?"
+ },
+ "ytv:4ApWiWUM8Wk": {
+  "first_seen": "2026-12-23T21:00:55+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump: \u2018Iran better behave themselves\u2019"
  },
  "ytv:4BoV6r9b_1g": {
   "first_seen": "2026-11-27T20:20:32+00:00",
