@@ -1215,6 +1215,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=5LcceumOa9s"
    },
+   "8BbPS9zHeec": {
+    "channel": "Fox Business",
+    "next": "2026-12-23T01:00:56+00:00",
+    "title": "DOJ CRACKS DOWN on alleged nationwide gang crime network",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=8BbPS9zHeec"
+   },
    "8YoOi5qYqGk": {
     "channel": "Jimmy Kimmel Live",
     "next": "2026-12-23T00:30:41+00:00",
@@ -19374,6 +19381,11 @@
   "first_seen": "2026-12-19T23:10:55+00:00",
   "source": "yt-transcripts",
   "title": "LONE STAR LOSS: Wealthy Texans eye MAJOR move to Florida's billionaire hub"
+ },
+ "ytv:8BbPS9zHeec": {
+  "first_seen": "2026-12-23T01:00:56+00:00",
+  "source": "yt-transcripts",
+  "title": "DOJ CRACKS DOWN on alleged nationwide gang crime network"
  },
  "ytv:8BnHqm5BSdI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
