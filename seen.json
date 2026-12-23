@@ -1663,6 +1663,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=YnlTPWVkIqQ"
    },
+   "Yoz0mwL61aE": {
+    "channel": "Fox Business",
+    "next": "2026-12-23T06:05:51+00:00",
+    "title": "\u2018AMERICA FIRST\u2019: Lara Trump URGES 2028 GOP candidates to push back against socialism",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Yoz0mwL61aE"
+   },
    "Z1ROpp42L6s": {
     "channel": "POLITICO",
     "next": "2026-12-22T10:10:38+00:00",
@@ -31206,6 +31213,11 @@
   "first_seen": "2026-12-08T18:15:45+00:00",
   "source": "yt-transcripts",
   "title": "\u201cMossad Shut Us Down\u201d"
+ },
+ "ytv:Yoz0mwL61aE": {
+  "first_seen": "2026-12-23T06:05:51+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018AMERICA FIRST\u2019: Lara Trump URGES 2028 GOP candidates to push back against socialism"
  },
  "ytv:YpNnUfXKhHI": {
   "first_seen": "2026-12-12T15:10:29+00:00",
