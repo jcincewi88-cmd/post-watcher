@@ -1201,6 +1201,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "1hWna7-tC64": {
+    "channel": "Anthony Pompliano",
+    "next": "2026-12-23T11:55:37+00:00",
+    "title": "Jordi Visser: Anthropic Will Surprise On The Upside",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=1hWna7-tC64"
+   },
    "3nQcEku40X0": {
     "channel": "The Daily Wire",
     "next": "2026-12-23T16:00:39+00:00",
@@ -15826,6 +15833,11 @@
   "first_seen": "2026-12-20T19:25:46+00:00",
   "source": "yt-transcripts",
   "title": "he\u2019s just looking out for his seat buddy"
+ },
+ "ytv:1hWna7-tC64": {
+  "first_seen": "2026-12-23T11:55:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Jordi Visser: Anthropic Will Surprise On The Upside"
  },
  "ytv:1i9vLXa3cok": {
   "first_seen": "2026-12-06T06:35:40+00:00",
