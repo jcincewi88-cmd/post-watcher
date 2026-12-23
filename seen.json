@@ -1294,9 +1294,9 @@
    },
    "hN1_h_-UTqs": {
     "channel": "Fox Business",
-    "next": "2026-12-23T22:15:50+00:00",
+    "next": "2026-12-23T22:55:59+00:00",
     "title": "WATCH LIVE: President Trump speaks at \u2018Made in America, Grown in America\u2019 event at Mar-a-Lago",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=hN1_h_-UTqs"
    },
    "hV4U8pWp018": {
@@ -1392,7 +1392,7 @@
    }
   },
   "yt_stats": {
-   "apify": 421,
+   "apify": 422,
    "direct": 1
   }
  },
@@ -21385,6 +21385,11 @@
   "first_seen": "2026-12-02T15:00:41+00:00",
   "source": "yt-transcripts",
   "title": "Police officer & 2 children killed in NJ shooting"
+ },
+ "ytv:G2ASGNhFPcM": {
+  "first_seen": "2026-12-23T22:15:59+00:00",
+  "source": "yt-transcripts",
+  "title": "The 2026 Farm Bill fights for American farmers, providing long term certainty and other victories.\ud83c\uddfa\ud83c\uddf8"
  },
  "ytv:G4gpEr6jeBY": {
   "first_seen": "2026-12-01T14:20:35+00:00",
