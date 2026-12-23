@@ -1306,6 +1306,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=hV4U8pWp018"
    },
+   "iFNLTzow7JQ": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-23T22:20:38+00:00",
+    "title": "\ud83c\udf85 LIVE: Tracking Santa on Christmas Eve 2026 NORAD Santa Tracker \ud83c\udf85",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=iFNLTzow7JQ"
+   },
    "plUxLhy1h4M": {
     "channel": "Saturday Night Live",
     "next": "2026-12-23T23:56:18+00:00",
@@ -1385,7 +1392,7 @@
    }
   },
   "yt_stats": {
-   "apify": 418,
+   "apify": 421,
    "direct": 1
   }
  },
@@ -13879,6 +13886,11 @@
   "source": "yt-transcripts",
   "title": "Vance defends Huang, calls for stronger chip export controls"
  },
+ "ytv:-kJEVy0yU00": {
+  "first_seen": "2026-12-23T22:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump: Israel no longer needs US military aid"
+ },
  "ytv:-lImJOC_EB4": {
   "first_seen": "2026-12-20T18:15:55+00:00",
   "source": "yt-transcripts",
@@ -25254,6 +25266,11 @@
   "source": "yt-transcripts",
   "title": "How to Get Eaten by a Great White (Tutorial) \ud83e\udd2f"
  },
+ "ytv:O8sBL_Gp3qY": {
+  "first_seen": "2026-12-23T22:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "$100 Million To Zero Overnight: The Craziest Comeback In Tech"
+ },
  "ytv:OAZShnfKYbs": {
   "first_seen": "2026-12-07T18:00:52+00:00",
   "source": "yt-transcripts",
@@ -33234,6 +33251,11 @@
   "source": "yt-transcripts",
   "title": "Bank Fails Blamed on Stablecoin Yields??\ud83d\ude02Kristin Smith INTERVIEW\ud83d\udea8Solana Policy Institute"
  },
+ "ytv:eScS7HlzmKs": {
+  "first_seen": "2026-12-23T22:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Bolsonaro's Trial Under SCRUTINY"
+ },
  "ytv:eShmNoxhF4g": {
   "first_seen": "2026-12-02T23:15:25+00:00",
   "source": "yt-transcripts",
@@ -35013,6 +35035,11 @@
   "first_seen": "2026-12-22T01:15:31+00:00",
   "source": "yt-transcripts",
   "title": "Former Reagan economist predicts energy price drop"
+ },
+ "ytv:iFNLTzow7JQ": {
+  "first_seen": "2026-12-23T22:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "\ud83c\udf85 LIVE: Tracking Santa on Christmas Eve 2026 NORAD Santa Tracker \ud83c\udf85"
  },
  "ytv:iFj7t0Qrtvg": {
   "first_seen": "2026-12-10T15:10:33+00:00",
