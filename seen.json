@@ -1215,6 +1215,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=5LcceumOa9s"
    },
+   "8YKEom6Xa_s": {
+    "channel": "Financial Times",
+    "next": "2026-12-23T07:35:42+00:00",
+    "title": "Are we prepared for AI hacks? | FT #shorts",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=8YKEom6Xa_s"
+   },
    "8YoOi5qYqGk": {
     "channel": "Jimmy Kimmel Live",
     "next": "2026-12-23T10:00:41+00:00",
@@ -18944,6 +18951,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Essentials: Nicotine's Effects on the Brain & Body & How to Quit Smoking or Vaping"
+ },
+ "ytv:8YKEom6Xa_s": {
+  "first_seen": "2026-12-23T07:35:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Are we prepared for AI hacks? | FT #shorts"
  },
  "ytv:8YaSfrZr9Nw": {
   "first_seen": "2026-11-24T01:35:19+00:00",
