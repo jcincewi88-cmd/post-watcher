@@ -1250,6 +1250,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=Dgpsh1Cv_aw"
    },
+   "DhTXTDxEJ1o": {
+    "channel": "20VC with Harry Stebbings",
+    "next": "2026-12-23T06:25:54+00:00",
+    "title": "The Unexpected Winner of the AI boom",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=DhTXTDxEJ1o"
+   },
    "Dvnb6z9UrIE": {
     "channel": "Saturday Night Live",
     "next": "2026-12-23T04:41:03+00:00",
@@ -21388,6 +21395,11 @@
   "first_seen": "2026-12-19T21:15:56+00:00",
   "source": "yt-transcripts",
   "title": "Exorcist Assistant: \"You Can Die Possessed and Go to Heaven\""
+ },
+ "ytv:DhTXTDxEJ1o": {
+  "first_seen": "2026-12-23T06:25:54+00:00",
+  "source": "yt-transcripts",
+  "title": "The Unexpected Winner of the AI boom"
  },
  "ytv:DiIYy6mqX5k": {
   "first_seen": "2026-12-02T21:15:32+00:00",
