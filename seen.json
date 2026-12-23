@@ -1306,6 +1306,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=IKX7p76RvcU"
    },
+   "K5AjRwArdRw": {
+    "channel": "Fox Business",
+    "next": "2026-12-23T15:30:52+00:00",
+    "title": "Amazon's AI glasses IGNITE privacy fears over what could be recorded at YOUR home",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=K5AjRwArdRw"
+   },
    "LWyM89YXDlo": {
     "channel": "C-SPAN",
     "next": "2026-12-23T20:00:44+00:00",
@@ -1480,6 +1487,13 @@
     "title": "TAX TROUBLE: Liberal city eyes NEW TAXES after losing thousands of jobs",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=e9p3iyw3tH0"
+   },
+   "eKEftkjDl7Q": {
+    "channel": "Fox Business",
+    "next": "2026-12-23T15:30:52+00:00",
+    "title": "DAMAGE ALREADY DONE: US warned over chips reaching China",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=eKEftkjDl7Q"
    },
    "eLfqu1hNpcs": {
     "channel": "Fox Business",
@@ -24151,6 +24165,11 @@
   "source": "yt-transcripts",
   "title": "legos and dress pants swing by the desk"
  },
+ "ytv:K5AjRwArdRw": {
+  "first_seen": "2026-12-23T15:30:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Amazon's AI glasses IGNITE privacy fears over what could be recorded at YOUR home"
+ },
  "ytv:K5FRtcCMRZg": {
   "first_seen": "2026-12-13T04:20:42+00:00",
   "source": "yt-transcripts",
@@ -33810,6 +33829,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Would America Survive Another Pandemic?"
+ },
+ "ytv:eKEftkjDl7Q": {
+  "first_seen": "2026-12-23T15:30:52+00:00",
+  "source": "yt-transcripts",
+  "title": "DAMAGE ALREADY DONE: US warned over chips reaching China"
  },
  "ytv:eKg789PH8YI": {
   "first_seen": "2026-12-03T14:10:28+00:00",
