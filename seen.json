@@ -1355,6 +1355,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=VUGmgJgHWDs"
    },
+   "VVc9IRVqdpM": {
+    "channel": "The White House",
+    "next": "2026-12-23T14:50:42+00:00",
+    "title": "President Trump Hosts Trump Accounts Roundtable",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=VVc9IRVqdpM"
+   },
    "WdS_USVFNEE": {
     "channel": "Yahoo Finance",
     "next": "2026-12-23T17:20:44+00:00",
@@ -29406,6 +29413,11 @@
   "first_seen": "2026-12-20T05:55:23+00:00",
   "source": "yt-transcripts",
   "title": "Shop TV: Pear Tree - SNL"
+ },
+ "ytv:VVc9IRVqdpM": {
+  "first_seen": "2026-12-23T14:50:42+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Hosts Trump Accounts Roundtable"
  },
  "ytv:VVhxEdYJyyg": {
   "first_seen": "2026-12-18T15:40:57+00:00",
