@@ -1371,7 +1371,7 @@
    }
   },
   "yt_stats": {
-   "apify": 439,
+   "apify": 440,
    "direct": 1
   }
  },
@@ -31114,6 +31114,11 @@
   "first_seen": "2026-12-03T23:10:27+00:00",
   "source": "yt-transcripts",
   "title": "'MONEY'S TIGHT': GOP senator addresses FAA funding challenges"
+ },
+ "ytv:_HdJlZxU0ts": {
+  "first_seen": "2026-12-23T23:45:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump and Eisenkot weigh JOINT Iran strategy in first face-to-face meeting"
  },
  "ytv:_IbnkFMw-HM": {
   "first_seen": "2026-12-01T15:55:33+00:00",
