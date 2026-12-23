@@ -1677,6 +1677,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=UEUFN77Cyh0"
    },
+   "UM-Sm0Ia5gA": {
+    "channel": "Fox Business",
+    "next": "2026-12-23T03:25:52+00:00",
+    "title": "TAKING ACTION: DHS announces removal plans involving Somali refugees",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=UM-Sm0Ia5gA"
+   },
    "UW2f76F0ePY": {
     "channel": "Anthony Pompliano",
     "next": "2026-12-22T02:45:34+00:00",
@@ -29365,6 +29372,11 @@
   "first_seen": "2026-12-12T00:20:26+00:00",
   "source": "yt-transcripts",
   "title": "'Our nation is in PERIL': GOP senator"
+ },
+ "ytv:UM-Sm0Ia5gA": {
+  "first_seen": "2026-12-23T03:25:52+00:00",
+  "source": "yt-transcripts",
+  "title": "TAKING ACTION: DHS announces removal plans involving Somali refugees"
  },
  "ytv:UM5ho3icOfY": {
   "first_seen": "2026-12-14T19:20:34+00:00",
