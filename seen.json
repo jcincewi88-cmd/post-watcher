@@ -1201,6 +1201,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "0jUCC2u0dww": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-23T05:30:48+00:00",
+    "title": "Clint Eastwood dead at 96",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=0jUCC2u0dww"
+   },
    "3nQcEku40X0": {
     "channel": "The Daily Wire",
     "next": "2026-12-23T05:21:03+00:00",
@@ -15684,6 +15691,11 @@
   "first_seen": "2026-12-13T16:15:27+00:00",
   "source": "yt-transcripts",
   "title": "dopest guys in school"
+ },
+ "ytv:0jUCC2u0dww": {
+  "first_seen": "2026-12-23T05:30:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Clint Eastwood dead at 96"
  },
  "ytv:0jeykBWLTl0": {
   "first_seen": "2026-12-14T16:15:24+00:00",
