@@ -1229,27 +1229,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=OM8uxnfCqwo"
    },
-   "SQD5WppA_5o": {
-    "channel": "Guardian News",
-    "next": "2026-12-23T22:45:42+00:00",
-    "title": "Gaza braces for winter as baby dies from hypothermia",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=SQD5WppA_5o"
-   },
-   "VUGmgJgHWDs": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-23T22:45:42+00:00",
-    "title": "Are you feeling less confident about the economy too?",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=VUGmgJgHWDs"
-   },
-   "WdS_USVFNEE": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-23T22:45:42+00:00",
-    "title": "Yahoo Finance at the Close (4:00\u20134:30 p.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=WdS_USVFNEE"
-   },
    "XG1Gk1aFozw": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-23T22:50:44+00:00",
@@ -1326,6 +1305,13 @@
     "title": "Sam Altman calls for a federal AI agency in a new X post.",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=kAfMxVhIDYU"
+   },
+   "pKJvAtvvxww": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-23T23:00:41+00:00",
+    "title": "WATCH: Trump touts $1.4 trillion farm bill, signs it into law",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=pKJvAtvvxww"
    },
    "plUxLhy1h4M": {
     "channel": "Saturday Night Live",
@@ -1406,7 +1392,7 @@
    }
   },
   "yt_stats": {
-   "apify": 424,
+   "apify": 425,
    "direct": 1
   }
  },
@@ -38459,6 +38445,11 @@
   "first_seen": "2026-12-16T13:10:28+00:00",
   "source": "yt-transcripts",
   "title": "U.S. Special Envoys Jared Kushner, Steve Witkoff attend Ukraine-Russia POW swap"
+ },
+ "ytv:pKJvAtvvxww": {
+  "first_seen": "2026-12-23T22:50:41+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH: Trump touts $1.4 trillion farm bill, signs it into law"
  },
  "ytv:pKK_XYCy4YQ": {
   "first_seen": "2026-12-21T05:10:32+00:00",
