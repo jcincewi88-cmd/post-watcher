@@ -1378,7 +1378,7 @@
    }
   },
   "yt_stats": {
-   "apify": 430,
+   "apify": 432,
    "direct": 1
   }
  },
@@ -19957,6 +19957,11 @@
   "source": "yt-transcripts",
   "title": "STOP calling Florida a \u2018boom and bust\u2019 market \u2014 this wealth shift is permanent"
  },
+ "ytv:D1yCDGcRoe8": {
+  "first_seen": "2026-12-23T23:15:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Public education is over"
+ },
  "ytv:D471ig0Nv8o": {
   "first_seen": "2026-12-13T17:25:41+00:00",
   "source": "yt-transcripts",
@@ -25136,6 +25141,11 @@
   "first_seen": "2026-11-30T18:10:33+00:00",
   "source": "yt-transcripts",
   "title": "'ALL NEGATIVE': Economist DROPS BLUNT WARNING over Dems' tax hikes on the wealthy"
+ },
+ "ytv:Nq-pgXtz1D0": {
+  "first_seen": "2026-12-23T23:15:44+00:00",
+  "source": "yt-transcripts",
+  "title": "US POWER SHORTAGE: Can America's energy supply keep up with AI?"
  },
  "ytv:Nrv88V8p9XQ": {
   "first_seen": "2026-12-08T04:15:24+00:00",
