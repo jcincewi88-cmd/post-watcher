@@ -1278,13 +1278,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=h7HVESwuzP0"
    },
-   "hN1_h_-UTqs": {
-    "channel": "Fox Business",
-    "next": "2026-12-23T22:55:59+00:00",
-    "title": "WATCH LIVE: President Trump speaks at \u2018Made in America, Grown in America\u2019 event at Mar-a-Lago",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=hN1_h_-UTqs"
-   },
    "hV4U8pWp018": {
     "channel": "Guardian News",
     "next": "2026-12-23T23:05:43+00:00",
@@ -1305,13 +1298,6 @@
     "title": "Sam Altman calls for a federal AI agency in a new X post.",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=kAfMxVhIDYU"
-   },
-   "pKJvAtvvxww": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-23T23:00:41+00:00",
-    "title": "WATCH: Trump touts $1.4 trillion farm bill, signs it into law",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=pKJvAtvvxww"
    },
    "plUxLhy1h4M": {
     "channel": "Saturday Night Live",
@@ -1392,7 +1378,7 @@
    }
   },
   "yt_stats": {
-   "apify": 426,
+   "apify": 428,
    "direct": 1
   }
  },
