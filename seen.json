@@ -1292,6 +1292,20 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=IKX7p76RvcU"
    },
+   "JLFE7YzyoRs": {
+    "channel": "Fox Business",
+    "next": "2026-12-23T14:10:48+00:00",
+    "title": "Chinese car BAN heads to Trump's desk \u2014 here's what that means for the market",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=JLFE7YzyoRs"
+   },
+   "KsTtIMmQ7ZA": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-23T14:10:48+00:00",
+    "title": "Nigeria is a DEADLY Place for Christians Says Missionary",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=KsTtIMmQ7ZA"
+   },
    "LWyM89YXDlo": {
     "channel": "C-SPAN",
     "next": "2026-12-23T13:20:39+00:00",
@@ -23741,6 +23755,11 @@
   "source": "yt-transcripts",
   "title": "Should resale ticket prices be capped? | The 8:30"
  },
+ "ytv:JLFE7YzyoRs": {
+  "first_seen": "2026-12-23T14:10:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Chinese car BAN heads to Trump's desk \u2014 here's what that means for the market"
+ },
  "ytv:JLMn0wouXUg": {
   "first_seen": "2026-11-27T04:50:31+00:00",
   "source": "yt-transcripts",
@@ -24460,6 +24479,11 @@
   "first_seen": "2026-12-10T17:35:29+00:00",
   "source": "yt-transcripts",
   "title": "Trump \"disappointed\" with Fed's decision to raise interest rates"
+ },
+ "ytv:KsTtIMmQ7ZA": {
+  "first_seen": "2026-12-23T14:10:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Nigeria is a DEADLY Place for Christians Says Missionary"
  },
  "ytv:KtS2mlU3_qY": {
   "first_seen": "2026-12-08T20:45:26+00:00",
