@@ -1222,6 +1222,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=4MsVY9458f8"
    },
+   "BKxIvv9rXOk": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-23T16:25:37+00:00",
+    "title": "Fed-Up FedEx Driver Throws Package at Sprinkler",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=BKxIvv9rXOk"
+   },
    "CCtMoOmYvBg": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-23T20:00:44+00:00",
@@ -19864,6 +19871,11 @@
   "first_seen": "2026-12-17T15:10:26+00:00",
   "source": "yt-transcripts",
   "title": "Sen. Warren Grills Secretary Lutnick on Nvidia Scandal"
+ },
+ "ytv:BKxIvv9rXOk": {
+  "first_seen": "2026-12-23T16:25:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Fed-Up FedEx Driver Throws Package at Sprinkler"
  },
  "ytv:BLkTe_GChkk": {
   "first_seen": "2026-11-25T01:50:23+00:00",
