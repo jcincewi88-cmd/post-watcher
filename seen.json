@@ -1257,6 +1257,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Dvnb6z9UrIE"
    },
+   "E-sN4m58NYI": {
+    "channel": "The Wall Street Journal",
+    "next": "2026-12-23T14:55:54+00:00",
+    "title": "Clint Eastwood, Actor and Oscar-winning Director, Dies at 96",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=E-sN4m58NYI"
+   },
    "EoLJAVt7eUI": {
     "channel": "Yahoo Finance",
     "next": "2026-12-23T20:00:44+00:00",
@@ -21223,6 +21230,11 @@
   "first_seen": "2026-12-11T03:10:32+00:00",
   "source": "yt-transcripts",
   "title": "Linda Perry: Karen Carpenter Was a Great Jazz Drummer"
+ },
+ "ytv:E-sN4m58NYI": {
+  "first_seen": "2026-12-23T14:55:54+00:00",
+  "source": "yt-transcripts",
+  "title": "Clint Eastwood, Actor and Oscar-winning Director, Dies at 96"
  },
  "ytv:E12rjc8vVuE": {
   "first_seen": "2026-12-17T02:25:30+00:00",
