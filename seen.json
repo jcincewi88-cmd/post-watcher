@@ -1231,9 +1231,9 @@
    },
    "XG1Gk1aFozw": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-23T22:50:44+00:00",
+    "next": "2026-12-23T23:15:55+00:00",
     "title": "FULL SPEECH - President Trump Holds Made in America, Grown in America Event - 12/23/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=XG1Gk1aFozw"
    },
    "Y3kz6-JHUeY": {
@@ -1301,9 +1301,9 @@
    },
    "kAfMxVhIDYU": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-23T22:55:37+00:00",
+    "next": "2026-12-23T23:35:55+00:00",
     "title": "Sam Altman calls for a federal AI agency in a new X post.",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=kAfMxVhIDYU"
    },
    "pKJvAtvvxww": {
@@ -1364,35 +1364,35 @@
    },
    "xq4N9yz1CAs": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-23T22:50:53+00:00",
+    "next": "2026-12-24T01:35:55+00:00",
     "title": "they all have work tomorrow",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=xq4N9yz1CAs"
    },
    "xzsE1CgTAkI": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-23T22:50:53+00:00",
+    "next": "2026-12-24T01:35:55+00:00",
     "title": "Holiday Lights Marathon: Viewer takeover",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=xzsE1CgTAkI"
    },
    "y38-Y7P_NHU": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-23T22:50:53+00:00",
+    "next": "2026-12-24T01:35:55+00:00",
     "title": "LIVE - President Trump Holds Made in America, Grown in America Event - 12/23/26",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=y38-Y7P_NHU"
    },
    "yGg8N9jF9dU": {
     "channel": "Business Insider",
-    "next": "2026-12-23T22:50:53+00:00",
+    "next": "2026-12-24T01:35:55+00:00",
     "title": "She used to be a teacher. Now she makes $150K a year as a #designer and #contentcreator. #career",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=yGg8N9jF9dU"
    }
   },
   "yt_stats": {
-   "apify": 425,
+   "apify": 426,
    "direct": 1
   }
  },
@@ -22090,6 +22090,11 @@
   "first_seen": "2026-12-06T05:35:29+00:00",
   "source": "yt-transcripts",
   "title": "caught red-handed"
+ },
+ "ytv:HLk4Y7CjGPk": {
+  "first_seen": "2026-12-23T22:55:55+00:00",
+  "source": "yt-transcripts",
+  "title": "How \u2018The Nutcracker\u2019 Created the Sound of Christmas"
  },
  "ytv:HNAMjiEPWF4": {
   "first_seen": "2026-12-02T12:15:34+00:00",
