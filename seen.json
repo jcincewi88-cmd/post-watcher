@@ -1208,6 +1208,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=1hWna7-tC64"
    },
+   "2kWoiE3_qZs": {
+    "channel": "The White House",
+    "next": "2026-12-23T12:00:53+00:00",
+    "title": "President Trump Greets the Prime Minister of the State of Israel",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=2kWoiE3_qZs"
+   },
    "3nQcEku40X0": {
     "channel": "The Daily Wire",
     "next": "2026-12-23T16:00:39+00:00",
@@ -16298,6 +16305,11 @@
   "first_seen": "2026-12-20T07:40:45+00:00",
   "source": "yt-transcripts",
   "title": "A Country Christmas Wish"
+ },
+ "ytv:2kWoiE3_qZs": {
+  "first_seen": "2026-12-23T12:00:53+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Greets the Prime Minister of the State of Israel"
  },
  "ytv:2kx3VIWnzEY": {
   "first_seen": "2026-12-08T20:45:26+00:00",
