@@ -1565,6 +1565,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Id87wHRcdGQ"
    },
+   "IeN-g6d0Lyg": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-23T01:50:42+00:00",
+    "title": "Trump defends sale of Red Cross headquarters amid backlash",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=IeN-g6d0Lyg"
+   },
    "IhkHV0OdVz8": {
     "channel": "C-SPAN",
     "next": "2026-12-21T19:25:28+00:00",
@@ -24198,6 +24205,11 @@
   "first_seen": "2026-12-07T16:05:40+00:00",
   "source": "yt-transcripts",
   "title": "AI Company Reported User's Bomb JOKE to FBI, He Got RAIDED"
+ },
+ "ytv:IeN-g6d0Lyg": {
+  "first_seen": "2026-12-23T01:50:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump defends sale of Red Cross headquarters amid backlash"
  },
  "ytv:Ieo6-WkxNxE": {
   "first_seen": "2026-12-15T20:45:50+00:00",
