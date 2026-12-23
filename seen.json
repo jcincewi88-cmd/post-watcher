@@ -1467,6 +1467,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Fa4MUOtStjM"
    },
+   "FoHsGjG_3Hc": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-23T01:11:14+00:00",
+    "title": "EXPOSING The Nigerian Christian GENOCIDE",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=FoHsGjG_3Hc"
+   },
    "FyRkFpjuzP4": {
     "channel": "C-SPAN",
     "next": "2026-12-22T21:50:36+00:00",
@@ -1922,6 +1929,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=TJgldDntqLY"
    },
+   "TYuYUj5WSw0": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-23T01:11:14+00:00",
+    "title": "Trump on meeting with Israeli PM",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=TYuYUj5WSw0"
+   },
    "TaFt2wWcTpA": {
     "channel": "Yahoo Finance",
     "next": "2026-12-21T18:25:54+00:00",
@@ -2279,6 +2293,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=c6ZX0fuF99s"
    },
+   "cJkAGVs17iw": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-23T01:11:14+00:00",
+    "title": "Iran war latest: Trump says \u2018no immediate plan' for new military strikes",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=cJkAGVs17iw"
+   },
    "cMH_HHCbeBU": {
     "channel": "VirtualBacon",
     "next": "2026-12-21T19:30:42+00:00",
@@ -2537,6 +2558,13 @@
     "title": "LIVE: President Trump makes an announcement on Trump Accounts",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=iZV7j489-Mc"
+   },
+   "igjIvaYwskk": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-23T01:11:14+00:00",
+    "title": "How to Stay Married for 30 Years \ud83e\udd79",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=igjIvaYwskk"
    },
    "j239iUMaMPc": {
     "channel": "Fox Business",
@@ -14212,6 +14240,11 @@
   "source": "cftc-press",
   "title": "CFTC Highlights 2026 Accomplishments"
  },
+ "https://www.cftc.gov/PressRoom/PressReleases/9999-test": {
+  "first_seen": "2026-12-23T01:11:14+00:00",
+  "source": "cftc-press",
+  "title": "Test please ignore"
+ },
  "https://www.cftc.gov/PressRoom/SpeechesTestimony/opagunewardena1": {
   "first_seen": "2026-11-25T06:45:34+00:00",
   "source": "cftc-speech",
@@ -22807,6 +22840,11 @@
   "source": "yt-transcripts",
   "title": "Here's how #beekeepers protect billions of #bees from tiny but deadly #mites. #honey #aiinaction"
  },
+ "ytv:FoHsGjG_3Hc": {
+  "first_seen": "2026-12-23T01:11:14+00:00",
+  "source": "yt-transcripts",
+  "title": "EXPOSING The Nigerian Christian GENOCIDE"
+ },
  "ytv:FoVQjnmj13k": {
   "first_seen": "2026-11-23T23:15:31+00:00",
   "source": "yt-transcripts",
@@ -29222,6 +29260,11 @@
   "source": "yt-transcripts",
   "title": "Nelk Boys on Trump Renaming Lake Ontario and Talk GTA6 Release!"
  },
+ "ytv:TYuYUj5WSw0": {
+  "first_seen": "2026-12-23T01:11:14+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump on meeting with Israeli PM"
+ },
  "ytv:TZVmBBlNhqo": {
   "first_seen": "2026-12-18T19:05:34+00:00",
   "source": "yt-transcripts",
@@ -33542,6 +33585,11 @@
   "source": "yt-transcripts",
   "title": "Australians mark the one year anniversary of Bondi Beach shooting - watch live"
  },
+ "ytv:cJkAGVs17iw": {
+  "first_seen": "2026-12-23T01:11:14+00:00",
+  "source": "yt-transcripts",
+  "title": "Iran war latest: Trump says \u2018no immediate plan' for new military strikes"
+ },
  "ytv:cKCjFbABTQo": {
   "first_seen": "2026-11-25T20:10:30+00:00",
   "source": "yt-transcripts",
@@ -36441,6 +36489,11 @@
   "first_seen": "2026-12-15T19:05:29+00:00",
   "source": "yt-transcripts",
   "title": "Jordi Visser: This Scare Could Make Bitcoin STRONGER"
+ },
+ "ytv:igjIvaYwskk": {
+  "first_seen": "2026-12-23T01:11:14+00:00",
+  "source": "yt-transcripts",
+  "title": "How to Stay Married for 30 Years \ud83e\udd79"
  },
  "ytv:ih5Q6ur0SvA": {
   "first_seen": "2026-12-13T15:10:21+00:00",
