@@ -1271,6 +1271,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=Fa4MUOtStjM"
    },
+   "H2bUQTFKqWc": {
+    "channel": "Fox Business",
+    "next": "2026-12-23T10:15:43+00:00",
+    "title": "This is why the UK is \u2018FAILING\u2019: Ex-deputy Treasury secretary",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=H2bUQTFKqWc"
+   },
    "HFy5cRHa3Pg": {
     "channel": "Yahoo Finance",
     "next": "2026-12-23T08:40:41+00:00",
@@ -22721,6 +22728,11 @@
   "first_seen": "2026-11-25T04:45:27+00:00",
   "source": "yt-transcripts",
   "title": "Jackie Tohn on Nobody Wants This, Her Middle School Dreams & Who Wants to Be a Millionaire Injury"
+ },
+ "ytv:H2bUQTFKqWc": {
+  "first_seen": "2026-12-23T10:15:43+00:00",
+  "source": "yt-transcripts",
+  "title": "This is why the UK is \u2018FAILING\u2019: Ex-deputy Treasury secretary"
  },
  "ytv:H3MyyZQ3SVo": {
   "first_seen": "2026-12-02T15:10:35+00:00",
