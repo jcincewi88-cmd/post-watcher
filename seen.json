@@ -1385,23 +1385,23 @@
    },
    "xq4N9yz1CAs": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-23T20:45:43+00:00",
+    "next": "2026-12-23T21:25:51+00:00",
     "title": "they all have work tomorrow",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=xq4N9yz1CAs"
    },
    "xzsE1CgTAkI": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-23T20:45:43+00:00",
+    "next": "2026-12-23T21:25:51+00:00",
     "title": "Holiday Lights Marathon: Viewer takeover",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=xzsE1CgTAkI"
    },
    "y38-Y7P_NHU": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-23T20:45:43+00:00",
+    "next": "2026-12-23T21:25:51+00:00",
     "title": "LIVE - President Trump Holds Made in America, Grown in America Event - 12/23/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=y38-Y7P_NHU"
    },
    "yGg8N9jF9dU": {
@@ -1413,7 +1413,7 @@
    }
   },
   "yt_stats": {
-   "apify": 400,
+   "apify": 401,
    "direct": 1
   }
  },
@@ -12141,6 +12141,11 @@
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "anthropic",
   "title": "The missing map of the sky"
+ },
+ "https://www.anthropic.com/research/tools-for-a-golden-library": {
+  "first_seen": "2026-12-23T20:45:51+00:00",
+  "source": "anthropic",
+  "title": "Tools for building a golden library for all of mathematics"
  },
  "https://www.anthropic.com/research/towards-measuring-the-representation-of-subjective-global-opinions-in-language-models": {
   "first_seen": "2026-11-21T00:05:17+00:00",
@@ -32276,6 +32281,11 @@
   "first_seen": "2026-12-02T21:50:30+00:00",
   "source": "yt-transcripts",
   "title": "HOW CAN PARENTS PROTECT THEIR CHILDREN?"
+ },
+ "ytv:cRX-qtg9dWc": {
+  "first_seen": "2026-12-23T20:45:51+00:00",
+  "source": "yt-transcripts",
+  "title": "How Jewish immigrants shaped Christmas music"
  },
  "ytv:cRjwDaQdAaM": {
   "first_seen": "2026-12-19T15:20:32+00:00",
