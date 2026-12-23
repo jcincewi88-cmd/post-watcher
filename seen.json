@@ -1313,6 +1313,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=R4u5p_NvPro"
    },
+   "RiRyTalrxt4": {
+    "channel": "Paul Barron Network",
+    "next": "2026-12-23T18:10:40+00:00",
+    "title": "Santa Rally Is Here!? \ud83c\udf85 Buy The Dip Before January?\ud83d\ude80",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=RiRyTalrxt4"
+   },
    "S0KpNTg2zjg": {
     "channel": "Saturday Night Live",
     "next": "2026-12-23T21:25:38+00:00",
@@ -1404,6 +1411,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=hV4U8pWp018"
    },
+   "lvwwDW49iWs": {
+    "channel": "Fox Business",
+    "next": "2026-12-23T18:10:40+00:00",
+    "title": "'FREE MONEY': Trump Accounts aim to build generational wealth",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=lvwwDW49iWs"
+   },
    "meDC_y1tGDg": {
     "channel": "JRE Clips",
     "next": "2026-12-23T18:05:43+00:00",
@@ -1417,6 +1431,13 @@
     "title": "Bitcoin just got the answer it needed",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=mrc5zJ52z_Q"
+   },
+   "o8RwG8PANTY": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-23T18:10:40+00:00",
+    "title": "The Red Flag That Makes Founders Fail | CZ Binance Interview",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=o8RwG8PANTY"
    },
    "plUxLhy1h4M": {
     "channel": "Saturday Night Live",
@@ -1466,6 +1487,13 @@
     "title": "Friends spend $1,000 a kid at Christmas. Am I a Grinch if I don\u2019t?",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=sRXyts9V5MA"
+   },
+   "sU9S8V8-InQ": {
+    "channel": "Anthony Pompliano",
+    "next": "2026-12-23T18:10:40+00:00",
+    "title": "Eric Balchunas: Leveraged ETFs Are Like Jack Daniels",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=sU9S8V8-InQ"
    },
    "sWfXgV8BozQ": {
     "channel": "Anthony Pompliano",
@@ -27208,6 +27236,11 @@
   "source": "yt-transcripts",
   "title": "G20 Family Photo"
  },
+ "ytv:RiRyTalrxt4": {
+  "first_seen": "2026-12-23T18:10:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Santa Rally Is Here!? \ud83c\udf85 Buy The Dip Before January?\ud83d\ude80"
+ },
  "ytv:Rj8Q-YaYZFs": {
   "first_seen": "2026-11-30T21:15:39+00:00",
   "source": "yt-transcripts",
@@ -37018,6 +37051,11 @@
   "source": "yt-transcripts",
   "title": "David Mamet & Barbara Mandrell Receive Kennedy Center Honors From President Trump - 12/07/26"
  },
+ "ytv:lvwwDW49iWs": {
+  "first_seen": "2026-12-23T18:10:40+00:00",
+  "source": "yt-transcripts",
+  "title": "'FREE MONEY': Trump Accounts aim to build generational wealth"
+ },
  "ytv:lwpN4y0epWQ": {
   "first_seen": "2026-12-15T03:35:26+00:00",
   "source": "yt-transcripts",
@@ -38067,6 +38105,11 @@
   "first_seen": "2026-12-08T19:20:34+00:00",
   "source": "yt-transcripts",
   "title": "Scott Strauss & AG Uthmeier Reveal How Massive EBT Retail Fraud Scheme Operated - 12/08/26"
+ },
+ "ytv:o8RwG8PANTY": {
+  "first_seen": "2026-12-23T18:10:40+00:00",
+  "source": "yt-transcripts",
+  "title": "The Red Flag That Makes Founders Fail | CZ Binance Interview"
  },
  "ytv:o8mZAZMLjwU": {
   "first_seen": "2026-12-11T00:25:26+00:00",
@@ -39972,6 +40015,11 @@
   "first_seen": "2026-12-16T18:25:21+00:00",
   "source": "yt-transcripts",
   "title": "Why I Don't Trust Anthropic's CEO"
+ },
+ "ytv:sU9S8V8-InQ": {
+  "first_seen": "2026-12-23T18:10:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Eric Balchunas: Leveraged ETFs Are Like Jack Daniels"
  },
  "ytv:sVLKKgamBgU": {
   "first_seen": "2026-12-11T01:00:50+00:00",
