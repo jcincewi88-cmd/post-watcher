@@ -1747,6 +1747,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=jbP-6T50D48"
    },
+   "k53S0hQi8UM": {
+    "channel": "Guardian News",
+    "next": "2026-12-23T15:20:39+00:00",
+    "title": "How Clint Eastwood dominated Hollywood",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=k53S0hQi8UM"
+   },
    "kGZNUjBzpgM": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-21T20:45:37+00:00",
@@ -2313,6 +2320,13 @@
     "title": "She used to be a teacher. Now she makes $150K a year as a #designer and #contentcreator. #career",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=yGg8N9jF9dU"
+   },
+   "ygRrheRtUCU": {
+    "channel": "CNBC",
+    "next": "2026-12-23T15:20:39+00:00",
+    "title": "Why big pizza chains are struggling",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=ygRrheRtUCU"
    },
    "ykoTdoFVT9Q": {
     "channel": "Business Insider",
@@ -36547,6 +36561,11 @@
   "source": "yt-transcripts",
   "title": "French billionaire slapped as he arrives for corruption trial"
  },
+ "ytv:k53S0hQi8UM": {
+  "first_seen": "2026-12-23T15:20:39+00:00",
+  "source": "yt-transcripts",
+  "title": "How Clint Eastwood dominated Hollywood"
+ },
  "ytv:k5QcQl4t908": {
   "first_seen": "2026-12-17T16:40:30+00:00",
   "source": "yt-transcripts",
@@ -43201,6 +43220,11 @@
   "first_seen": "2026-12-15T18:45:33+00:00",
   "source": "yt-transcripts",
   "title": "Can LED lights replicate vintage Christmas lights?"
+ },
+ "ytv:ygRrheRtUCU": {
+  "first_seen": "2026-12-23T15:20:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Why big pizza chains are struggling"
  },
  "ytv:ygUq6qZmxO8": {
   "first_seen": "2026-12-16T10:05:20+00:00",
