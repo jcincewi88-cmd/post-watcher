@@ -1334,6 +1334,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=O7THfCroS-s"
    },
+   "PCta2sdXidg": {
+    "channel": "Guardian News",
+    "next": "2026-12-23T18:41:09+00:00",
+    "title": "Remarkable mosaic uncovered at site of school where Aristotle taught Alexander the Great",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=PCta2sdXidg"
+   },
    "R4u5p_NvPro": {
     "channel": "C-SPAN",
     "next": "2026-12-23T21:25:38+00:00",
@@ -26037,6 +26044,11 @@
   "first_seen": "2026-12-04T18:35:26+00:00",
   "source": "yt-transcripts",
   "title": "Report: NO EVIDENCE Boat Strike Targets Were Drug Traffickers"
+ },
+ "ytv:PCta2sdXidg": {
+  "first_seen": "2026-12-23T18:41:09+00:00",
+  "source": "yt-transcripts",
+  "title": "Remarkable mosaic uncovered at site of school where Aristotle taught Alexander the Great"
  },
  "ytv:PDbfh-N6clo": {
   "first_seen": "2026-12-08T22:20:24+00:00",
