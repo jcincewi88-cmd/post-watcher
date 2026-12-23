@@ -2594,6 +2594,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=xbDSTNQccsA"
    },
+   "xbyIgxtpGBM": {
+    "channel": "Danny Jones",
+    "next": "2026-12-23T05:05:50+00:00",
+    "title": "Why The Titan Submarine Was Destined To Fail.",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=xbyIgxtpGBM"
+   },
    "xgFHosbyZVQ": {
     "channel": "C-SPAN",
     "next": "2026-12-23T00:25:49+00:00",
@@ -42822,6 +42829,11 @@
   "first_seen": "2026-12-20T22:20:31+00:00",
   "source": "yt-transcripts",
   "title": "Bernie Sanders said he \u201cvery strongly\u201d supports Congress putting \u201ca pause on advanced AI\u201d #shorts"
+ },
+ "ytv:xbyIgxtpGBM": {
+  "first_seen": "2026-12-23T05:05:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Why The Titan Submarine Was Destined To Fail."
  },
  "ytv:xdoP7OdgljQ": {
   "first_seen": "2026-12-06T00:10:27+00:00",
