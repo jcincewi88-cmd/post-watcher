@@ -1245,9 +1245,9 @@
    },
    "DhLeN2M94kc": {
     "channel": "Matt Walsh",
-    "next": "2026-12-23T19:35:44+00:00",
+    "next": "2026-12-23T19:50:39+00:00",
     "title": "Every Tactic The Left Used To Destroy Schools",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=DhLeN2M94kc"
    },
    "Dvnb6z9UrIE": {
@@ -1417,6 +1417,13 @@
     "title": "Heavy snow blankets Seattle roads and airport",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=hV4U8pWp018"
+   },
+   "mdrYsGNfDfY": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-23T19:40:39+00:00",
+    "title": "What Asia Does Better Than the West | CZ Binance Interview",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=mdrYsGNfDfY"
    },
    "plUxLhy1h4M": {
     "channel": "Saturday Night Live",
@@ -37277,6 +37284,11 @@
   "first_seen": "2026-12-17T08:15:39+00:00",
   "source": "yt-transcripts",
   "title": "This 1 Hidden Part Of Your Brain Is The Reason You'll FAIL Your New Year's Goals! | Joe Hudson"
+ },
+ "ytv:mdrYsGNfDfY": {
+  "first_seen": "2026-12-23T19:40:39+00:00",
+  "source": "yt-transcripts",
+  "title": "What Asia Does Better Than the West | CZ Binance Interview"
  },
  "ytv:meDC_y1tGDg": {
   "first_seen": "2026-12-23T18:05:43+00:00",
