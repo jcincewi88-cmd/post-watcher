@@ -1831,6 +1831,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=rJHDU-1IxCc"
    },
+   "rNDU63h1cno": {
+    "channel": "The Daily Wire",
+    "next": "2026-12-23T16:35:42+00:00",
+    "title": "Got a pretty busy day tbh",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=rNDU63h1cno"
+   },
    "rOTtkQTmvEM": {
     "channel": "Fox Business",
     "next": "2026-12-22T15:10:51+00:00",
@@ -39853,6 +39860,11 @@
   "first_seen": "2026-12-13T06:30:32+00:00",
   "source": "yt-transcripts",
   "title": "Slayyyter: brand new chanel$ (Live) - SNL"
+ },
+ "ytv:rNDU63h1cno": {
+  "first_seen": "2026-12-23T16:35:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Got a pretty busy day tbh"
  },
  "ytv:rNGClT2zWhU": {
   "first_seen": "2026-12-02T07:20:26+00:00",
