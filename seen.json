@@ -1439,6 +1439,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=dCboM0BwdBg"
    },
+   "dFS9zcQ2Rv4": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-23T14:05:46+00:00",
+    "title": "TOP STORIES: Christmas week storm tracking, Iran war update, remembering Clint Eastwood",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=dFS9zcQ2Rv4"
+   },
    "dIGvGvRW3VE": {
     "channel": "Fox Business",
     "next": "2026-12-23T02:16:09+00:00",
@@ -33313,6 +33320,11 @@
   "first_seen": "2026-12-10T18:50:38+00:00",
   "source": "yt-transcripts",
   "title": "TONIGHT: Julio Rosas & Alex Stein | Timcast IRL"
+ },
+ "ytv:dFS9zcQ2Rv4": {
+  "first_seen": "2026-12-23T14:05:46+00:00",
+  "source": "yt-transcripts",
+  "title": "TOP STORIES: Christmas week storm tracking, Iran war update, remembering Clint Eastwood"
  },
  "ytv:dGGAkyhMrBA": {
   "first_seen": "2026-12-11T21:50:38+00:00",
