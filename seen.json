@@ -1222,6 +1222,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=4MsVY9458f8"
    },
+   "54bdLGa4Uo0": {
+    "channel": "Fox Business",
+    "next": "2026-12-23T17:05:54+00:00",
+    "title": "Dem proposal to overhaul Supreme Court would cause a 'KERFLUFFLE,' expert warns",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=54bdLGa4Uo0"
+   },
    "9j_Uugw0mUk": {
     "channel": "VirtualBacon",
     "next": "2026-12-23T16:50:44+00:00",
@@ -1256,6 +1263,13 @@
     "title": "comet\u2019s all drama",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Dvnb6z9UrIE"
+   },
+   "EBBvQd2ffi8": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-23T17:05:54+00:00",
+    "title": "What Could End Bitcoin's Down Years?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=EBBvQd2ffi8"
    },
    "EoLJAVt7eUI": {
     "channel": "Yahoo Finance",
@@ -1879,6 +1893,13 @@
     "title": "Ben Crump & Dr. Bernice A. King call for Congressional Investigation into Nolan Wells' Death",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=rmWNqysJTvM"
+   },
+   "rzLY5npEbrk": {
+    "channel": "Fox Business",
+    "next": "2026-12-23T17:05:54+00:00",
+    "title": "'HOLY GRAIL': SpaceX pulls off HISTORIC Starship catch",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=rzLY5npEbrk"
    },
    "s22XAJUcDs4": {
     "channel": "C-SPAN",
@@ -3731,6 +3752,11 @@
   "first_seen": "2026-11-23T21:45:23+00:00",
   "source": "openai-all",
   "title": "Anima helps clinics cut call waits by 75% with GPT-6 and GPT-Live"
+ },
+ "https://openai.com/index/animating-worlds": {
+  "first_seen": "2026-12-23T17:05:54+00:00",
+  "source": "openai-all",
+  "title": "Animating worlds"
  },
  "https://openai.com/index/announcing-devday-2025": {
   "first_seen": "2026-11-23T21:45:23+00:00",
@@ -17187,6 +17213,11 @@
   "source": "yt-transcripts",
   "title": "The man who sold a fake country | FT #shorts"
  },
+ "ytv:54bdLGa4Uo0": {
+  "first_seen": "2026-12-23T17:05:54+00:00",
+  "source": "yt-transcripts",
+  "title": "Dem proposal to overhaul Supreme Court would cause a 'KERFLUFFLE,' expert warns"
+ },
  "ytv:5502XYBh53o": {
   "first_seen": "2026-12-19T16:05:24+00:00",
   "source": "yt-transcripts",
@@ -21221,6 +21252,11 @@
   "first_seen": "2026-12-19T01:10:46+00:00",
   "source": "yt-transcripts",
   "title": "'MAYHEM\u2019: Sen Eric Schmitt WARNS college sports are in a chaotic state"
+ },
+ "ytv:EBBvQd2ffi8": {
+  "first_seen": "2026-12-23T17:05:54+00:00",
+  "source": "yt-transcripts",
+  "title": "What Could End Bitcoin's Down Years?"
  },
  "ytv:EBl05UuFqsA": {
   "first_seen": "2026-12-17T00:40:43+00:00",
@@ -40106,6 +40142,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Vivek Ramaswamy, French Riots, & The MAGA Cult | The Tim Dillon Show #518"
+ },
+ "ytv:rzLY5npEbrk": {
+  "first_seen": "2026-12-23T17:05:54+00:00",
+  "source": "yt-transcripts",
+  "title": "'HOLY GRAIL': SpaceX pulls off HISTORIC Starship catch"
  },
  "ytv:rzhLLzjN6Ns": {
   "first_seen": "2026-12-04T20:00:50+00:00",
