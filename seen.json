@@ -1201,6 +1201,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "-Whqs27zFik": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-23T02:30:41+00:00",
+    "title": "BREAKING: Hollywood legend Clint Eastwood dead at 96",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=-Whqs27zFik"
+   },
    "3nQcEku40X0": {
     "channel": "The Daily Wire",
     "next": "2026-12-23T02:15:37+00:00",
@@ -15325,6 +15332,11 @@
   "first_seen": "2026-11-26T18:05:21+00:00",
   "source": "yt-transcripts",
   "title": "Joe Rogan Experience #2587 - Anthony Kim"
+ },
+ "ytv:-Whqs27zFik": {
+  "first_seen": "2026-12-23T02:30:41+00:00",
+  "source": "yt-transcripts",
+  "title": "BREAKING: Hollywood legend Clint Eastwood dead at 96"
  },
  "ytv:-XSYXGVqKNk": {
   "first_seen": "2026-12-21T15:10:30+00:00",
