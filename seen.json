@@ -1308,10 +1308,17 @@
    },
    "iFNLTzow7JQ": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-23T22:20:38+00:00",
+    "next": "2026-12-23T22:40:49+00:00",
     "title": "\ud83c\udf85 LIVE: Tracking Santa on Christmas Eve 2026 NORAD Santa Tracker \ud83c\udf85",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=iFNLTzow7JQ"
+   },
+   "kAfMxVhIDYU": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-23T22:30:49+00:00",
+    "title": "Sam Altman calls for a federal AI agency in a new X post.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=kAfMxVhIDYU"
    },
    "plUxLhy1h4M": {
     "channel": "Saturday Night Live",
@@ -36020,6 +36027,11 @@
   "first_seen": "2026-12-15T21:00:41+00:00",
   "source": "yt-transcripts",
   "title": "Rubio defends US engagement with Russia amid Ukraine war"
+ },
+ "ytv:kAfMxVhIDYU": {
+  "first_seen": "2026-12-23T22:20:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Sam Altman calls for a federal AI agency in a new X post."
  },
  "ytv:kAiFNM09czA": {
   "first_seen": "2026-11-23T22:30:30+00:00",
