@@ -1231,9 +1231,9 @@
    },
    "OM8uxnfCqwo": {
     "channel": "The White House",
-    "next": "2026-12-23T21:50:53+00:00",
+    "next": "2026-12-23T22:35:50+00:00",
     "title": "President Trump Participates in Signing Time, Dec. 23, 2026",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=OM8uxnfCqwo"
    },
    "SQD5WppA_5o": {
@@ -1301,9 +1301,9 @@
    },
    "hN1_h_-UTqs": {
     "channel": "Fox Business",
-    "next": "2026-12-23T21:55:37+00:00",
+    "next": "2026-12-23T22:15:50+00:00",
     "title": "WATCH LIVE: President Trump speaks at \u2018Made in America, Grown in America\u2019 event at Mar-a-Lago",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=hN1_h_-UTqs"
    },
    "hV4U8pWp018": {
@@ -1812,6 +1812,11 @@
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "neuralink",
   "title": "Media"
+ },
+ "https://neuralink.com/updates/neuralink-completes-first-surgery-of-link-pivotal-study/": {
+  "first_seen": "2026-12-23T21:55:50+00:00",
+  "source": "neuralink",
+  "title": "Dec 23, 2026 Company Neuralink Completes First Surgery of LINK Pivotal Study The first participant of the LINK Pivotal Study has received their Neuralink implant."
  },
  "https://neuralink.com/updates/neuralink-raises-280m-series-d/": {
   "first_seen": "2026-11-21T00:05:17+00:00",
