@@ -1229,6 +1229,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=5LcceumOa9s"
    },
+   "8Oa5LdDOu7Y": {
+    "channel": "C-SPAN",
+    "next": "2026-12-23T15:40:39+00:00",
+    "title": "Trump on Red Cross HQ: \"Looks like it's not very busy\"",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=8Oa5LdDOu7Y"
+   },
    "8YoOi5qYqGk": {
     "channel": "Jimmy Kimmel Live",
     "next": "2026-12-23T16:00:39+00:00",
@@ -18791,6 +18798,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "What did China gain from the Apec summit? | FT #shorts"
+ },
+ "ytv:8Oa5LdDOu7Y": {
+  "first_seen": "2026-12-23T15:40:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump on Red Cross HQ: \"Looks like it's not very busy\""
  },
  "ytv:8OaQVX6aV4Y": {
   "first_seen": "2026-12-07T18:00:52+00:00",
