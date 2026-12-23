@@ -1222,6 +1222,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=4MsVY9458f8"
    },
+   "9j_Uugw0mUk": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-23T16:50:44+00:00",
+    "title": "Is Bitcoin Way Too Cheap Right Now?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=9j_Uugw0mUk"
+   },
    "BKxIvv9rXOk": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-23T16:25:37+00:00",
@@ -19239,6 +19246,11 @@
   "first_seen": "2026-12-15T18:25:38+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Participates in a G20 Plenary Session and Working Lunch"
+ },
+ "ytv:9j_Uugw0mUk": {
+  "first_seen": "2026-12-23T16:50:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Is Bitcoin Way Too Cheap Right Now?"
  },
  "ytv:9k47sQ0CT18": {
   "first_seen": "2026-11-23T22:30:30+00:00",
