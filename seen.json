@@ -1488,6 +1488,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=e9p3iyw3tH0"
    },
+   "eBuouUGVqBM": {
+    "channel": "Guardian News",
+    "next": "2026-12-23T15:35:48+00:00",
+    "title": "'We are suffering': parts of south-west Brazil submerged by flooding",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=eBuouUGVqBM"
+   },
    "eKEftkjDl7Q": {
     "channel": "Fox Business",
     "next": "2026-12-23T15:30:52+00:00",
@@ -33779,6 +33786,11 @@
   "first_seen": "2026-12-07T19:10:37+00:00",
   "source": "yt-transcripts",
   "title": "\"We Will Find You\" AG Blanche Delivers Message to Fraudsters; Dr. Oz on Cost of Fraud - 12/07/26"
+ },
+ "ytv:eBuouUGVqBM": {
+  "first_seen": "2026-12-23T15:35:48+00:00",
+  "source": "yt-transcripts",
+  "title": "'We are suffering': parts of south-west Brazil submerged by flooding"
  },
  "ytv:eDP4c-72Ewg": {
   "first_seen": "2026-11-27T17:50:26+00:00",
