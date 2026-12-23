@@ -1705,6 +1705,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=xxu6uc6Xxdc"
    },
+   "xzsE1CgTAkI": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-23T18:50:37+00:00",
+    "title": "Holiday Lights Marathon: Viewer takeover",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=xzsE1CgTAkI"
+   },
    "y38-Y7P_NHU": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-23T18:15:44+00:00",
@@ -42493,6 +42500,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "Toriavision with Toria Brooke EP: 018 Jackson Gosnell"
+ },
+ "ytv:xzsE1CgTAkI": {
+  "first_seen": "2026-12-23T18:50:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Holiday Lights Marathon: Viewer takeover"
  },
  "ytv:y-fRFiTrrg4": {
   "first_seen": "2026-11-23T22:30:30+00:00",
