@@ -1222,13 +1222,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=BKxIvv9rXOk"
    },
-   "DhLeN2M94kc": {
-    "channel": "Matt Walsh",
-    "next": "2026-12-23T20:50:58+00:00",
-    "title": "Every Tactic The Left Used To Destroy Schools",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=DhLeN2M94kc"
-   },
    "FzRMMUC_dEY": {
     "channel": "VirtualBacon",
     "next": "2026-12-23T21:10:47+00:00",
@@ -1413,7 +1406,7 @@
    }
   },
   "yt_stats": {
-   "apify": 401,
+   "apify": 402,
    "direct": 1
   }
  },
