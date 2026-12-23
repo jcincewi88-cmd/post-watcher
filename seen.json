@@ -1208,6 +1208,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=0UoT1zMpkBw"
    },
+   "0d55jnYxPho": {
+    "channel": "The New York Times",
+    "next": "2026-12-23T18:45:43+00:00",
+    "title": "How SNAP Cuts Left This Family Without Support at Christmas",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=0d55jnYxPho"
+   },
    "2l2iiFNXhdg": {
     "channel": "Guardian News",
     "next": "2026-12-23T19:15:36+00:00",
@@ -1340,6 +1347,13 @@
     "title": "Remarkable mosaic uncovered at site of school where Aristotle taught Alexander the Great",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=PCta2sdXidg"
+   },
+   "Pji93EeJz1Y": {
+    "channel": "All-In Podcast",
+    "next": "2026-12-23T18:45:43+00:00",
+    "title": "Amazon CEO: We will LEAVE NYC under Mamdani\u2019s new delivery law",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Pji93EeJz1Y"
    },
    "R4u5p_NvPro": {
     "channel": "C-SPAN",
@@ -14725,6 +14739,11 @@
   "source": "yt-transcripts",
   "title": "Why Zelenskyy doesn\u2019t think Trump wants Ukraine to win"
  },
+ "ytv:0d55jnYxPho": {
+  "first_seen": "2026-12-23T18:45:43+00:00",
+  "source": "yt-transcripts",
+  "title": "How SNAP Cuts Left This Family Without Support at Christmas"
+ },
  "ytv:0dHcmSo4bo0": {
   "first_seen": "2026-12-07T14:05:29+00:00",
   "source": "yt-transcripts",
@@ -26234,6 +26253,11 @@
   "first_seen": "2026-12-02T11:00:52+00:00",
   "source": "yt-transcripts",
   "title": "Huang\u2019s Maybach misstep"
+ },
+ "ytv:Pji93EeJz1Y": {
+  "first_seen": "2026-12-23T18:45:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Amazon CEO: We will LEAVE NYC under Mamdani\u2019s new delivery law"
  },
  "ytv:Pl-VYYCVsgQ": {
   "first_seen": "2026-12-20T21:50:29+00:00",
