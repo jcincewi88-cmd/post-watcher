@@ -1285,6 +1285,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Fa4MUOtStjM"
    },
+   "Gs87e4_2AT8": {
+    "channel": "Financial Times",
+    "next": "2026-12-23T15:15:38+00:00",
+    "title": "The Unhedged 2026 year-end quiz | FT #shorts",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Gs87e4_2AT8"
+   },
    "HFy5cRHa3Pg": {
     "channel": "Yahoo Finance",
     "next": "2026-12-23T20:00:44+00:00",
@@ -22609,6 +22616,11 @@
   "first_seen": "2026-12-09T21:20:25+00:00",
   "source": "yt-transcripts",
   "title": "Kevin Warsh: \u201cMy first look isn\u2019t to what\u2019s happening in the stock market.\u201d"
+ },
+ "ytv:Gs87e4_2AT8": {
+  "first_seen": "2026-12-23T15:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "The Unhedged 2026 year-end quiz | FT #shorts"
  },
  "ytv:GsP9nYjqpxQ": {
   "first_seen": "2026-12-14T16:45:42+00:00",
