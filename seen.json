@@ -1203,9 +1203,9 @@
   "yt_pending": {
    "2l2iiFNXhdg": {
     "channel": "Guardian News",
-    "next": "2026-12-23T13:15:46+00:00",
+    "next": "2026-12-23T14:50:44+00:00",
     "title": "'When will this finally end?': 10 killed in Ukraine hours before Christmas truce",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=2l2iiFNXhdg"
    },
    "3nQcEku40X0": {
@@ -1217,9 +1217,9 @@
    },
    "4MsVY9458f8": {
     "channel": "Washington Post",
-    "next": "2026-12-23T13:35:47+00:00",
+    "next": "2026-12-23T14:50:44+00:00",
     "title": "\u2018Snow-white\u2019 mantled guereza monkeys born at Prague Zoo",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=4MsVY9458f8"
    },
    "5LcceumOa9s": {
@@ -1238,93 +1238,79 @@
    },
    "CCtMoOmYvBg": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-23T13:20:39+00:00",
+    "next": "2026-12-23T20:00:44+00:00",
     "title": "SpaceX makes history with starship catch",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=CCtMoOmYvBg"
    },
    "Dgpsh1Cv_aw": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-23T13:20:39+00:00",
+    "next": "2026-12-23T20:00:44+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=Dgpsh1Cv_aw"
    },
    "Dvnb6z9UrIE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-23T13:20:39+00:00",
+    "next": "2026-12-23T20:00:44+00:00",
     "title": "comet\u2019s all drama",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=Dvnb6z9UrIE"
    },
    "EoLJAVt7eUI": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-23T13:20:39+00:00",
+    "next": "2026-12-23T20:00:44+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=EoLJAVt7eUI"
    },
    "F5xIxcibs3w": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-23T13:20:39+00:00",
+    "next": "2026-12-23T20:00:44+00:00",
     "title": "Trump greets new Israeli PM",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=F5xIxcibs3w"
    },
    "Fa4MUOtStjM": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-23T13:20:39+00:00",
+    "next": "2026-12-23T20:00:44+00:00",
     "title": "cut away, o\u2019dell!",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=Fa4MUOtStjM"
    },
    "HFy5cRHa3Pg": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-23T13:20:39+00:00",
+    "next": "2026-12-23T20:00:44+00:00",
     "title": "Kevin Durant is \u201cshocked and saddened\u201d by Nike abruptly terminating his deal.",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=HFy5cRHa3Pg"
    },
    "IKX7p76RvcU": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-23T13:20:39+00:00",
+    "next": "2026-12-23T20:00:44+00:00",
     "title": "New Israeli Prime Minister Eisenkot, President Trump to meet for the first time",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=IKX7p76RvcU"
-   },
-   "JLFE7YzyoRs": {
-    "channel": "Fox Business",
-    "next": "2026-12-23T14:10:48+00:00",
-    "title": "Chinese car BAN heads to Trump's desk \u2014 here's what that means for the market",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=JLFE7YzyoRs"
-   },
-   "KsTtIMmQ7ZA": {
-    "channel": "Timcast IRL",
-    "next": "2026-12-23T14:10:48+00:00",
-    "title": "Nigeria is a DEADLY Place for Christians Says Missionary",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=KsTtIMmQ7ZA"
    },
    "LWyM89YXDlo": {
     "channel": "C-SPAN",
-    "next": "2026-12-23T13:20:39+00:00",
+    "next": "2026-12-23T20:00:44+00:00",
     "title": "SpaceX launches 16th Starship flight test",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=LWyM89YXDlo"
    },
    "NkSnSvdHPOc": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-23T13:20:39+00:00",
+    "next": "2026-12-23T20:00:44+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=NkSnSvdHPOc"
    },
    "NtEXTjSja4g": {
     "channel": "VirtualBacon",
-    "next": "2026-12-23T13:20:39+00:00",
+    "next": "2026-12-23T20:00:44+00:00",
     "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:30 AM ET",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=NtEXTjSja4g"
    },
    "O7THfCroS-s": {
@@ -1350,73 +1336,45 @@
    },
    "SQD5WppA_5o": {
     "channel": "Guardian News",
-    "next": "2026-12-23T14:35:46+00:00",
+    "next": "2026-12-23T17:20:44+00:00",
     "title": "Gaza braces for winter as baby dies from hypothermia",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=SQD5WppA_5o"
    },
    "Upv-4iB_hXw": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-23T13:45:46+00:00",
+    "next": "2026-12-23T14:50:44+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=Upv-4iB_hXw"
-   },
-   "UyEGfTLgkgE": {
-    "channel": "The Daily Show",
-    "next": "2026-12-23T14:15:40+00:00",
-    "title": "The Best of Josh Johnson at the Desk in 2026 | The Daily Show",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=UyEGfTLgkgE"
    },
    "VUGmgJgHWDs": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-23T14:35:46+00:00",
+    "next": "2026-12-23T17:20:44+00:00",
     "title": "Are you feeling less confident about the economy too?",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=VUGmgJgHWDs"
-   },
-   "W50AP2BR3ho": {
-    "channel": "PBD Podcast",
-    "next": "2026-12-23T14:21:04+00:00",
-    "title": "Fl\u00e1vio Bolsonaro QUESTIONS Brazil's Election Results",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=W50AP2BR3ho"
    },
    "WdS_USVFNEE": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-23T14:35:46+00:00",
+    "next": "2026-12-23T17:20:44+00:00",
     "title": "Yahoo Finance at the Close (4:00\u20134:30 p.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=WdS_USVFNEE"
    },
    "_P8WgWskxHA": {
     "channel": "PBD Podcast",
-    "next": "2026-12-23T13:25:46+00:00",
+    "next": "2026-12-23T15:00:44+00:00",
     "title": "Nike Drops Durant, MAGA Revolt Against Vance & OpenAI's Rogue AI | PBD Podcast #911",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=_P8WgWskxHA"
    },
    "_ebehV8_EAw": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-23T13:25:46+00:00",
+    "next": "2026-12-23T15:00:44+00:00",
     "title": "he has high standards",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=_ebehV8_EAw"
-   },
-   "brc97HFmSw8": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-22T01:50:41+00:00",
-    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=brc97HFmSw8"
-   },
-   "c-x5mBuXK3s": {
-    "channel": "Shawn Ryan Show",
-    "next": "2026-12-21T18:11:00+00:00",
-    "title": "The Moment Yellowstone Got a Little Too Real \ud83d\ude02",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=c-x5mBuXK3s"
    },
    "c0gE0DNfrsI": {
     "channel": "The Wall Street Journal",
@@ -2365,7 +2323,7 @@
    }
   },
   "yt_stats": {
-   "apify": 199,
+   "apify": 205,
    "direct": 1
   }
  },
