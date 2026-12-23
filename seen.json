@@ -1243,6 +1243,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Dgpsh1Cv_aw"
    },
+   "DhLeN2M94kc": {
+    "channel": "Matt Walsh",
+    "next": "2026-12-23T19:35:44+00:00",
+    "title": "Every Tactic The Left Used To Destroy Schools",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=DhLeN2M94kc"
+   },
    "Dvnb6z9UrIE": {
     "channel": "Saturday Night Live",
     "next": "2026-12-23T20:00:44+00:00",
@@ -20460,6 +20467,11 @@
   "first_seen": "2026-12-19T21:15:56+00:00",
   "source": "yt-transcripts",
   "title": "Exorcist Assistant: \"You Can Die Possessed and Go to Heaven\""
+ },
+ "ytv:DhLeN2M94kc": {
+  "first_seen": "2026-12-23T19:35:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Every Tactic The Left Used To Destroy Schools"
  },
  "ytv:DhTXTDxEJ1o": {
   "first_seen": "2026-12-23T06:25:54+00:00",
