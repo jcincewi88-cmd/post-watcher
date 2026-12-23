@@ -1362,6 +1362,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Upv-4iB_hXw"
    },
+   "UyEGfTLgkgE": {
+    "channel": "The Daily Show",
+    "next": "2026-12-23T14:15:40+00:00",
+    "title": "The Best of Josh Johnson at the Desk in 2026 | The Daily Show",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=UyEGfTLgkgE"
+   },
    "VUGmgJgHWDs": {
     "channel": "Yahoo Finance",
     "next": "2026-12-23T14:35:46+00:00",
@@ -29229,6 +29236,11 @@
   "first_seen": "2026-12-04T07:50:28+00:00",
   "source": "yt-transcripts",
   "title": "Could Britain really rejoin the EU? | FT #shorts"
+ },
+ "ytv:UyEGfTLgkgE": {
+  "first_seen": "2026-12-23T14:15:40+00:00",
+  "source": "yt-transcripts",
+  "title": "The Best of Josh Johnson at the Desk in 2026 | The Daily Show"
  },
  "ytv:UyPwj8qgaLw": {
   "first_seen": "2026-12-03T16:10:23+00:00",
