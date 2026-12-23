@@ -1371,7 +1371,7 @@
    }
   },
   "yt_stats": {
-   "apify": 437,
+   "apify": 439,
    "direct": 1
   }
  },
@@ -18170,6 +18170,11 @@
   "source": "yt-transcripts",
   "title": "Jonathan Turley issues SERIOUS warning amid NYC's subway crime wave"
  },
+ "ytv:8vLCNycj_I4": {
+  "first_seen": "2026-12-23T23:35:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Las Vegas awarded NBA expansion team"
+ },
  "ytv:8wLr1WufBXM": {
   "first_seen": "2026-12-17T19:25:25+00:00",
   "source": "yt-transcripts",
@@ -28049,6 +28054,11 @@
   "first_seen": "2026-12-08T18:15:45+00:00",
   "source": "yt-transcripts",
   "title": "Did the CIA Really Kill JFK?! \ud83d\ude33"
+ },
+ "ytv:TstrDzLT4D4": {
+  "first_seen": "2026-12-23T23:35:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Judge blocks Trump admin's plan to deport Somali refugees"
  },
  "ytv:Tt1IIXrM9oE": {
   "first_seen": "2026-12-13T17:45:34+00:00",
