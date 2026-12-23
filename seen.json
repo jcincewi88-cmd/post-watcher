@@ -2349,6 +2349,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=e9p3iyw3tH0"
    },
+   "eLfqu1hNpcs": {
+    "channel": "Fox Business",
+    "next": "2026-12-23T01:15:41+00:00",
+    "title": "Ukraine is playing a 'DANGEROUS GAME' over this, Teichert warns",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=eLfqu1hNpcs"
+   },
    "eN5pKbQ3VXw": {
     "channel": "Matt Walsh",
     "next": "2026-12-22T21:35:26+00:00",
@@ -34444,6 +34451,11 @@
   "first_seen": "2026-12-15T11:00:40+00:00",
   "source": "yt-transcripts",
   "title": "Diplomacy by day, glitz by night"
+ },
+ "ytv:eLfqu1hNpcs": {
+  "first_seen": "2026-12-23T01:15:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Ukraine is playing a 'DANGEROUS GAME' over this, Teichert warns"
  },
  "ytv:eM6IuMMZ8Fk": {
   "first_seen": "2026-11-30T17:20:33+00:00",
