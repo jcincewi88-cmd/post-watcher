@@ -1397,6 +1397,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=dFS9zcQ2Rv4"
    },
+   "e15cRKNIBms": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-23T16:45:44+00:00",
+    "title": "I Asked CZ Questions Nobody Asked Before | CZ Binance Interview",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=e15cRKNIBms"
+   },
    "eBuouUGVqBM": {
     "channel": "Guardian News",
     "next": "2026-12-23T16:20:51+00:00",
@@ -2103,6 +2110,13 @@
     "title": "Washington Today (12-23-26): Pres. Trump meets Israeli PM Eisenkot | Trump Library buys Red Cross HQ",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=xT9LS15qwcU"
+   },
+   "xVhzkYtUWf0": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-23T16:45:44+00:00",
+    "title": "How Many Altcoins Actually Made Money in a Year?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=xVhzkYtUWf0"
    },
    "xa0HOyKKXuM": {
     "channel": "Paul Barron Network",
@@ -33586,6 +33600,11 @@
   "source": "yt-transcripts",
   "title": "Market Hang (12:30\u20131:30 p.m. ET)"
  },
+ "ytv:e15cRKNIBms": {
+  "first_seen": "2026-12-23T16:45:44+00:00",
+  "source": "yt-transcripts",
+  "title": "I Asked CZ Questions Nobody Asked Before | CZ Binance Interview"
+ },
  "ytv:e2NhitEdC68": {
   "first_seen": "2026-12-14T01:05:20+00:00",
   "source": "yt-transcripts",
@@ -42515,6 +42534,11 @@
   "first_seen": "2026-12-02T21:15:32+00:00",
   "source": "yt-transcripts",
   "title": "Rep. Jill Tokuda on Jensen Huang Testimony and Other News"
+ },
+ "ytv:xVhzkYtUWf0": {
+  "first_seen": "2026-12-23T16:45:44+00:00",
+  "source": "yt-transcripts",
+  "title": "How Many Altcoins Actually Made Money in a Year?"
  },
  "ytv:xWTJ2ZYqnuE": {
   "first_seen": "2026-12-02T18:45:32+00:00",
