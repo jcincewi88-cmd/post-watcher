@@ -1376,6 +1376,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=_ebehV8_EAw"
    },
+   "biWZxy7NFm0": {
+    "channel": "Face the Nation",
+    "next": "2026-12-23T16:30:45+00:00",
+    "title": "Trump's Red Cross building deal draws scrutiny; takeaways from Eisenkot meeting",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=biWZxy7NFm0"
+   },
    "cJkAGVs17iw": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-23T16:15:38+00:00",
@@ -32566,6 +32573,11 @@
   "first_seen": "2026-12-02T16:15:31+00:00",
   "source": "yt-transcripts",
   "title": "Warren Buffett's biggest mistake was cutting off a winner, says a former Berkshire owner | The 8:30"
+ },
+ "ytv:biWZxy7NFm0": {
+  "first_seen": "2026-12-23T16:30:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump's Red Cross building deal draws scrutiny; takeaways from Eisenkot meeting"
  },
  "ytv:bixbkj528Hw": {
   "first_seen": "2026-12-22T22:06:05+00:00",
