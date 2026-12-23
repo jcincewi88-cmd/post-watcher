@@ -1203,16 +1203,16 @@
   "yt_pending": {
    "2l2iiFNXhdg": {
     "channel": "Guardian News",
-    "next": "2026-12-23T22:00:38+00:00",
+    "next": "2026-12-24T03:21:00+00:00",
     "title": "'When will this finally end?': 10 killed in Ukraine hours before Christmas truce",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=2l2iiFNXhdg"
    },
    "4MsVY9458f8": {
     "channel": "Washington Post",
-    "next": "2026-12-23T22:00:38+00:00",
+    "next": "2026-12-24T03:21:00+00:00",
     "title": "\u2018Snow-white\u2019 mantled guereza monkeys born at Prague Zoo",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=4MsVY9458f8"
    },
    "BKxIvv9rXOk": {
@@ -1221,13 +1221,6 @@
     "title": "Fed-Up FedEx Driver Throws Package at Sprinkler",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=BKxIvv9rXOk"
-   },
-   "FzRMMUC_dEY": {
-    "channel": "VirtualBacon",
-    "next": "2026-12-23T21:56:18+00:00",
-    "title": "The #1 Advice for Chinese Entrepreneurs | CZ Binance Interview",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=FzRMMUC_dEY"
    },
    "OM8uxnfCqwo": {
     "channel": "The White House",
@@ -1259,9 +1252,9 @@
    },
    "Y3kz6-JHUeY": {
     "channel": "The Daily Wire",
-    "next": "2026-12-23T21:56:01+00:00",
+    "next": "2026-12-24T00:41:00+00:00",
     "title": "It's my time to shine \ud83d\ude0c",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=Y3kz6-JHUeY"
    },
    "_ebehV8_EAw": {
@@ -1334,25 +1327,18 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=rBDtR1zyvAA"
    },
-   "sOi1iQNYLSE": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-23T21:56:01+00:00",
-    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=sOi1iQNYLSE"
-   },
    "t_nxyOBFxaw": {
     "channel": "Business Insider",
-    "next": "2026-12-23T21:56:01+00:00",
+    "next": "2026-12-24T00:41:00+00:00",
     "title": "How does a toxic #vegetable become a popular #Japanese #snack? #konjac #jerky #bigbusiness",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=t_nxyOBFxaw"
    },
    "uKO7jvSpOdY": {
     "channel": "Washington Post",
-    "next": "2026-12-23T21:56:01+00:00",
+    "next": "2026-12-24T00:41:00+00:00",
     "title": "Floods surge through Indonesian streets, prompting evacuations",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=uKO7jvSpOdY"
    },
    "veafhLvAf4k": {
@@ -1399,7 +1385,7 @@
    }
   },
   "yt_stats": {
-   "apify": 414,
+   "apify": 418,
    "direct": 1
   }
  },
@@ -17907,6 +17893,11 @@
   "first_seen": "2026-12-09T15:10:25+00:00",
   "source": "yt-transcripts",
   "title": "Jamal Khashoggi and how states get away with murder"
+ },
+ "ytv:8ShM_d1zqg8": {
+  "first_seen": "2026-12-23T22:01:00+00:00",
+  "source": "yt-transcripts",
+  "title": "Piers Morgan's FIERY Clash With Daniella Weiss Over Israel & West Bank"
  },
  "ytv:8T3aIhFM5ZI": {
   "first_seen": "2026-12-02T10:15:24+00:00",
@@ -39042,6 +39033,11 @@
   "first_seen": "2026-12-08T23:05:21+00:00",
   "source": "yt-transcripts",
   "title": "9 European bison trapped in muddy swamp rescued by conservationists, fire fighters"
+ },
+ "ytv:qXaP3Y64IGI": {
+  "first_seen": "2026-12-23T22:01:00+00:00",
+  "source": "yt-transcripts",
+  "title": "AI Researcher: Could 2027 be our LAST CHRISTMAS??"
  },
  "ytv:qZ4-B-CDsBU": {
   "first_seen": "2026-12-22T15:40:34+00:00",
