@@ -1201,6 +1201,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "0UoT1zMpkBw": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-23T18:36:06+00:00",
+    "title": "How the AI Chip Bill Could Hit Anthropic and Micron",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=0UoT1zMpkBw"
+   },
    "2l2iiFNXhdg": {
     "channel": "Guardian News",
     "next": "2026-12-23T19:15:36+00:00",
@@ -1292,6 +1299,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=IKX7p76RvcU"
    },
+   "JvJHQ9m0Fxg": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-23T18:36:06+00:00",
+    "title": "Yellowstone Director Challenges a Navy SEAL to a Shootout \ud83d\ude33",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=JvJHQ9m0Fxg"
+   },
    "LWyM89YXDlo": {
     "channel": "C-SPAN",
     "next": "2026-12-23T20:00:44+00:00",
@@ -1348,6 +1362,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=SQD5WppA_5o"
    },
+   "SUXmgu3lyQ4": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-23T18:36:06+00:00",
+    "title": "Is Anthropic Really Helping Zcash?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=SUXmgu3lyQ4"
+   },
    "VUGmgJgHWDs": {
     "channel": "Yahoo Finance",
     "next": "2026-12-23T22:45:42+00:00",
@@ -1361,6 +1382,13 @@
     "title": "Yahoo Finance at the Close (4:00\u20134:30 p.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=WdS_USVFNEE"
+   },
+   "Zc_b8pDDPkY": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-23T18:36:06+00:00",
+    "title": "Why I Want to Short More Anthropic at 151",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Zc_b8pDDPkY"
    },
    "_P8WgWskxHA": {
     "channel": "PBD Podcast",
@@ -14615,6 +14643,11 @@
   "source": "yt-transcripts",
   "title": "President Trump Participates in a Bilateral Signing Ceremony with the President of Azerbaijan"
  },
+ "ytv:0UoT1zMpkBw": {
+  "first_seen": "2026-12-23T18:36:06+00:00",
+  "source": "yt-transcripts",
+  "title": "How the AI Chip Bill Could Hit Anthropic and Micron"
+ },
  "ytv:0V3mRzs3b-k": {
   "first_seen": "2026-12-14T17:00:34+00:00",
   "source": "yt-transcripts",
@@ -23480,6 +23513,11 @@
   "source": "yt-transcripts",
   "title": "America 250: Lissa Muscatine on Hillary Clinton"
  },
+ "ytv:JvJHQ9m0Fxg": {
+  "first_seen": "2026-12-23T18:36:06+00:00",
+  "source": "yt-transcripts",
+  "title": "Yellowstone Director Challenges a Navy SEAL to a Shootout \ud83d\ude33"
+ },
  "ytv:JvqAnJtUdUI": {
   "first_seen": "2026-12-07T05:10:31+00:00",
   "source": "yt-transcripts",
@@ -27515,6 +27553,11 @@
   "source": "yt-transcripts",
   "title": "'NOBODY HAS THE COURAGE\u2019: Warsh DEFIES Trump, takes aim at the 'Fed put'"
  },
+ "ytv:SUXmgu3lyQ4": {
+  "first_seen": "2026-12-23T18:36:06+00:00",
+  "source": "yt-transcripts",
+  "title": "Is Anthropic Really Helping Zcash?"
+ },
  "ytv:SW5c8nAhxxk": {
   "first_seen": "2026-12-05T15:20:31+00:00",
   "source": "yt-transcripts",
@@ -30869,6 +30912,11 @@
   "first_seen": "2026-12-05T19:45:41+00:00",
   "source": "yt-transcripts",
   "title": "Can Quantum Computers Steal Your Bitcoin?"
+ },
+ "ytv:Zc_b8pDDPkY": {
+  "first_seen": "2026-12-23T18:36:06+00:00",
+  "source": "yt-transcripts",
+  "title": "Why I Want to Short More Anthropic at 151"
  },
  "ytv:Zd1P2a1tsPQ": {
   "first_seen": "2026-11-23T22:30:30+00:00",
