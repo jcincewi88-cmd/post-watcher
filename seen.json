@@ -1229,6 +1229,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=CCtMoOmYvBg"
    },
+   "Dbe74IWj4U0": {
+    "channel": "The Economist",
+    "next": "2026-12-23T11:15:45+00:00",
+    "title": "Why are saunas booming? | The Economist",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Dbe74IWj4U0"
+   },
    "Dgpsh1Cv_aw": {
     "channel": "Yahoo Finance",
     "next": "2026-12-23T13:20:39+00:00",
@@ -2117,6 +2124,13 @@
     "title": "McGovern: \"Keep your damn hands off of Cuba.\"",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=t3P0ZgzVcsA"
+   },
+   "tJ42q9AVDa8": {
+    "channel": "Fox Business",
+    "next": "2026-12-23T11:15:45+00:00",
+    "title": "SURPRISE ATTACK FEARS grow as US threats against Cuba escalate",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=tJ42q9AVDa8"
    },
    "t_nxyOBFxaw": {
     "channel": "Business Insider",
@@ -21052,6 +21066,11 @@
   "first_seen": "2026-12-06T06:45:37+00:00",
   "source": "yt-transcripts",
   "title": "Ghost Stories - SNL"
+ },
+ "ytv:Dbe74IWj4U0": {
+  "first_seen": "2026-12-23T11:15:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Why are saunas booming? | The Economist"
  },
  "ytv:Dd9Rujjxaqg": {
   "first_seen": "2026-12-19T03:05:26+00:00",
@@ -40687,6 +40706,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "LIVE REPLAY: President Trump Delivers Remarks on Protecting America Families - 11/23/26"
+ },
+ "ytv:tJ42q9AVDa8": {
+  "first_seen": "2026-12-23T11:15:45+00:00",
+  "source": "yt-transcripts",
+  "title": "SURPRISE ATTACK FEARS grow as US threats against Cuba escalate"
  },
  "ytv:tJ_0W0Zl5QY": {
   "first_seen": "2026-11-24T01:35:19+00:00",
