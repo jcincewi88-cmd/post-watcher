@@ -1215,6 +1215,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=4MsVY9458f8"
    },
+   "4rdHZKc94U4": {
+    "channel": "The Daily Show",
+    "next": "2026-12-23T19:11:07+00:00",
+    "title": "This holiday season, an unlikely duo learns how to steal\u2026 each other\u2019s hearts #DailyShow #Hallmark",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=4rdHZKc94U4"
+   },
    "Ad-ClwoOIKc": {
     "channel": "Fox Business",
     "next": "2026-12-23T19:11:04+00:00",
@@ -1235,6 +1242,13 @@
     "title": "SpaceX makes history with starship catch",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=CCtMoOmYvBg"
+   },
+   "Ccg-UlN2CoQ": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-23T19:11:07+00:00",
+    "title": "Men Need to Hear This HARD Truth",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Ccg-UlN2CoQ"
    },
    "Dgpsh1Cv_aw": {
     "channel": "Yahoo Finance",
@@ -1264,12 +1278,26 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=F5xIxcibs3w"
    },
+   "F6n9xejNYDI": {
+    "channel": "Fox Business",
+    "next": "2026-12-23T19:11:07+00:00",
+    "title": "Bernie Sanders\u2019 $20 minimum wage push meets SHARP pushback",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=F6n9xejNYDI"
+   },
    "Fa4MUOtStjM": {
     "channel": "Saturday Night Live",
     "next": "2026-12-23T20:00:44+00:00",
     "title": "cut away, o\u2019dell!",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Fa4MUOtStjM"
+   },
+   "G0yqoB5MkFU": {
+    "channel": "Fox Business",
+    "next": "2026-12-23T19:11:07+00:00",
+    "title": "Ex-Treasury official reveals the ONE thing needed for inflation relief",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=G0yqoB5MkFU"
    },
    "HFy5cRHa3Pg": {
     "channel": "Yahoo Finance",
@@ -1368,6 +1396,13 @@
     "title": "he has high standards",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=_ebehV8_EAw"
+   },
+   "b8WIQdupdI0": {
+    "channel": "Breaking Points",
+    "next": "2026-12-23T19:11:07+00:00",
+    "title": "Should AI companies be NATIONALIZED?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=b8WIQdupdI0"
    },
    "dFS9zcQ2Rv4": {
     "channel": "LiveNOW from FOX",
@@ -16616,6 +16651,11 @@
   "source": "yt-transcripts",
   "title": "TRUCKING REVOLUTION: Humble Robotics CEO PROJECTS up to 80% freight cost savings"
  },
+ "ytv:4rdHZKc94U4": {
+  "first_seen": "2026-12-23T19:11:07+00:00",
+  "source": "yt-transcripts",
+  "title": "This holiday season, an unlikely duo learns how to steal\u2026 each other\u2019s hearts #DailyShow #Hallmark"
+ },
  "ytv:4tQo4_8Q48I": {
   "first_seen": "2026-12-11T08:45:31+00:00",
   "source": "yt-transcripts",
@@ -19991,6 +20031,11 @@
   "source": "yt-transcripts",
   "title": "Sen. Schumer pokes fun at retiring Sen. Mitch McConnell (R-KY)"
  },
+ "ytv:Ccg-UlN2CoQ": {
+  "first_seen": "2026-12-23T19:11:07+00:00",
+  "source": "yt-transcripts",
+  "title": "Men Need to Hear This HARD Truth"
+ },
  "ytv:CcvNbvYAPZc": {
   "first_seen": "2026-12-03T16:05:22+00:00",
   "source": "yt-transcripts",
@@ -21181,6 +21226,11 @@
   "source": "yt-transcripts",
   "title": "Trump greets new Israeli PM"
  },
+ "ytv:F6n9xejNYDI": {
+  "first_seen": "2026-12-23T19:11:07+00:00",
+  "source": "yt-transcripts",
+  "title": "Bernie Sanders\u2019 $20 minimum wage push meets SHARP pushback"
+ },
  "ytv:F7LOVLgwsww": {
   "first_seen": "2026-12-12T18:10:38+00:00",
   "source": "yt-transcripts",
@@ -21600,6 +21650,11 @@
   "first_seen": "2026-11-27T01:10:26+00:00",
   "source": "yt-transcripts",
   "title": "Birthrate COLLAPSE Causing \"Friendsgiving\" Emergence, Thanksgiving Special"
+ },
+ "ytv:G0yqoB5MkFU": {
+  "first_seen": "2026-12-23T19:11:07+00:00",
+  "source": "yt-transcripts",
+  "title": "Ex-Treasury official reveals the ONE thing needed for inflation relief"
  },
  "ytv:G1BXajPSWDM": {
   "first_seen": "2026-12-12T17:15:27+00:00",
@@ -31955,6 +32010,11 @@
   "first_seen": "2026-12-07T13:05:24+00:00",
   "source": "yt-transcripts",
   "title": "SCHUMER BOWS OUT: Senate dem leader announces his political exit"
+ },
+ "ytv:b8WIQdupdI0": {
+  "first_seen": "2026-12-23T19:11:07+00:00",
+  "source": "yt-transcripts",
+  "title": "Should AI companies be NATIONALIZED?"
  },
  "ytv:b95371SPyZg": {
   "first_seen": "2026-11-25T01:50:23+00:00",
