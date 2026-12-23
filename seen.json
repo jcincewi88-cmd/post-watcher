@@ -1224,9 +1224,9 @@
    },
    "OM8uxnfCqwo": {
     "channel": "The White House",
-    "next": "2026-12-23T22:35:50+00:00",
+    "next": "2026-12-24T00:00:44+00:00",
     "title": "President Trump Participates in Signing Time, Dec. 23, 2026",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=OM8uxnfCqwo"
    },
    "SQD5WppA_5o": {
@@ -1250,6 +1250,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=WdS_USVFNEE"
    },
+   "XG1Gk1aFozw": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-23T22:50:44+00:00",
+    "title": "FULL SPEECH - President Trump Holds Made in America, Grown in America Event - 12/23/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=XG1Gk1aFozw"
+   },
    "Y3kz6-JHUeY": {
     "channel": "The Daily Wire",
     "next": "2026-12-24T00:41:00+00:00",
@@ -1266,30 +1273,30 @@
    },
    "dFS9zcQ2Rv4": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-23T22:35:52+00:00",
+    "next": "2026-12-24T04:00:44+00:00",
     "title": "TOP STORIES: Christmas week storm tracking, Iran war update, remembering Clint Eastwood",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=dFS9zcQ2Rv4"
    },
    "eBuouUGVqBM": {
     "channel": "Guardian News",
-    "next": "2026-12-23T22:35:52+00:00",
+    "next": "2026-12-24T04:00:44+00:00",
     "title": "'We are suffering': parts of south-west Brazil submerged by flooding",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=eBuouUGVqBM"
    },
    "gJFK_qD4_GE": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-23T22:35:52+00:00",
+    "next": "2026-12-24T04:00:44+00:00",
     "title": "the face of dunkin\u2019",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=gJFK_qD4_GE"
    },
    "h7HVESwuzP0": {
     "channel": "C-SPAN",
-    "next": "2026-12-23T22:35:52+00:00",
+    "next": "2026-12-24T04:00:44+00:00",
     "title": "\"The holy grail!\"",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=h7HVESwuzP0"
    },
    "hN1_h_-UTqs": {
@@ -1364,9 +1371,9 @@
    },
    "x-1nMigSPZQ": {
     "channel": "The Wall Street Journal",
-    "next": "2026-12-23T22:36:18+00:00",
+    "next": "2026-12-24T01:20:44+00:00",
     "title": "Clint Eastwood, Actor and Oscar-winning Director, Dies at 96",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=x-1nMigSPZQ"
    },
    "xq4N9yz1CAs": {
@@ -1399,7 +1406,7 @@
    }
   },
   "yt_stats": {
-   "apify": 423,
+   "apify": 424,
    "direct": 1
   }
  },
@@ -29563,6 +29570,11 @@
   "source": "yt-transcripts",
   "title": "Why Volodymyr Zelenskyy is \u2018more frustrated\u2019 than ever | Full Interview"
  },
+ "ytv:XG1Gk1aFozw": {
+  "first_seen": "2026-12-23T22:40:44+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL SPEECH - President Trump Holds Made in America, Grown in America Event - 12/23/26"
+ },
  "ytv:XG8CSKWNZAw": {
   "first_seen": "2026-12-22T20:10:30+00:00",
   "source": "yt-transcripts",
@@ -39487,6 +39499,11 @@
   "first_seen": "2026-12-16T16:15:30+00:00",
   "source": "yt-transcripts",
   "title": "Grammy-winning artist Tom Morello on creating \u201ca world of unity\u201d when he performs each night"
+ },
+ "ytv:rTtAZb7PoUI": {
+  "first_seen": "2026-12-23T22:40:44+00:00",
+  "source": "yt-transcripts",
+  "title": "How America\u2019s \u2018Super Boomers\u2019 Are Rewriting the Rules of Retirement | WSJ"
  },
  "ytv:rU9Rj0V6Tqo": {
   "first_seen": "2026-12-22T06:20:46+00:00",
