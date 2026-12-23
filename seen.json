@@ -1775,6 +1775,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=jbP-6T50D48"
    },
+   "jp9GF4xz3CM": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-23T16:01:04+00:00",
+    "title": "NJ Gov. Sherrill issues state of emergency for the state",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=jp9GF4xz3CM"
+   },
    "k53S0hQi8UM": {
     "channel": "Guardian News",
     "next": "2026-12-23T15:20:39+00:00",
@@ -36483,6 +36490,11 @@
   "first_seen": "2026-12-08T21:15:38+00:00",
   "source": "yt-transcripts",
   "title": "White House Comms Director Steven Cheung resigns"
+ },
+ "ytv:jp9GF4xz3CM": {
+  "first_seen": "2026-12-23T16:01:04+00:00",
+  "source": "yt-transcripts",
+  "title": "NJ Gov. Sherrill issues state of emergency for the state"
  },
  "ytv:jpReQZjiIXU": {
   "first_seen": "2026-11-27T14:15:33+00:00",
