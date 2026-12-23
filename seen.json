@@ -1399,7 +1399,7 @@
    }
   },
   "yt_stats": {
-   "apify": 412,
+   "apify": 414,
    "direct": 1
   }
  },
@@ -21353,6 +21353,11 @@
   "source": "yt-transcripts",
   "title": "Birthrate COLLAPSE Causing \"Friendsgiving\" Emergence, Thanksgiving Special"
  },
+ "ytv:G-65O0_1ebw": {
+  "first_seen": "2026-12-23T21:50:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Robinhood CEO Vlad Tenev says the new American Dream is a Trump Account."
+ },
  "ytv:G0yqoB5MkFU": {
   "first_seen": "2026-12-23T19:11:07+00:00",
   "source": "yt-transcripts",
@@ -38222,6 +38227,11 @@
   "first_seen": "2026-12-04T17:25:31+00:00",
   "source": "yt-transcripts",
   "title": "It's happening exactly as he predicted"
+ },
+ "ytv:or_bpZx6j_0": {
+  "first_seen": "2026-12-23T21:50:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Quickfire Answers with CZ of Binance"
  },
  "ytv:os-OuXBjyTM": {
   "first_seen": "2026-12-02T19:05:35+00:00",
