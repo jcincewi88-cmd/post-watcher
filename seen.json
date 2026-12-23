@@ -1142,8 +1142,7 @@
    "yt-transcripts"
   ],
   "warned": [
-   "usmint",
-   "yt-transcripts"
+   "usmint"
   ],
   "yt_channels": [
    "UC0p5jTq6Xx_DosDFxVXnWaQ",
@@ -1320,6 +1319,13 @@
     "title": "SpaceX catches 16th Starship test flight",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=R4u5p_NvPro"
+   },
+   "RIXNXBwrYOU": {
+    "channel": "Fox Business",
+    "next": "2026-12-23T08:00:57+00:00",
+    "title": "Florida rep warns Democrats might pack US Supreme Court",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=RIXNXBwrYOU"
    },
    "S0KpNTg2zjg": {
     "channel": "Saturday Night Live",
@@ -27572,6 +27578,11 @@
   "first_seen": "2026-12-17T16:45:50+00:00",
   "source": "yt-transcripts",
   "title": "BREAKING: Senator Andy Kim (D-NJ) called on Commerce Secretary Howard Lutnick to resign. #news"
+ },
+ "ytv:RIXNXBwrYOU": {
+  "first_seen": "2026-12-23T08:00:57+00:00",
+  "source": "yt-transcripts",
+  "title": "Florida rep warns Democrats might pack US Supreme Court"
  },
  "ytv:RJ87wHgOlac": {
   "first_seen": "2026-12-08T01:45:30+00:00",
