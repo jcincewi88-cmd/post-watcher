@@ -1887,6 +1887,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=o57igPyA2I8"
    },
+   "od8tmFoqN2U": {
+    "channel": "Anthony Pompliano",
+    "next": "2026-12-23T15:05:37+00:00",
+    "title": "Gambling Will Be A National Epidemic",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=od8tmFoqN2U"
+   },
    "ohbX86kVMQQ": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-21T18:35:33+00:00",
@@ -38680,6 +38687,11 @@
   "first_seen": "2026-11-24T02:10:29+00:00",
   "source": "yt-transcripts",
   "title": "'AS SIMPLE AS THAT': You cannot tax an economy into prosperity, ex-Reagan economist argues #shorts"
+ },
+ "ytv:od8tmFoqN2U": {
+  "first_seen": "2026-12-23T15:05:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Gambling Will Be A National Epidemic"
  },
  "ytv:ofrYpFkYjjo": {
   "first_seen": "2026-11-24T01:35:19+00:00",
