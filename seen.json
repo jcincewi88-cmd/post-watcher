@@ -1231,9 +1231,9 @@
    },
    "OM8uxnfCqwo": {
     "channel": "The White House",
-    "next": "2026-12-23T21:26:18+00:00",
+    "next": "2026-12-23T21:50:53+00:00",
     "title": "President Trump Participates in Signing Time, Dec. 23, 2026",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=OM8uxnfCqwo"
    },
    "SQD5WppA_5o": {
@@ -1242,6 +1242,13 @@
     "title": "Gaza braces for winter as baby dies from hypothermia",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=SQD5WppA_5o"
+   },
+   "UX1VUoMW4OY": {
+    "channel": "IMPAULSIVE",
+    "next": "2026-12-23T21:40:53+00:00",
+    "title": "Ethan Klein\u2019s Piss Scandal \ud83d\ude33",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=UX1VUoMW4OY"
    },
    "VUGmgJgHWDs": {
     "channel": "Yahoo Finance",
@@ -1364,35 +1371,35 @@
    },
    "xq4N9yz1CAs": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-23T21:25:51+00:00",
+    "next": "2026-12-23T22:50:53+00:00",
     "title": "they all have work tomorrow",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=xq4N9yz1CAs"
    },
    "xzsE1CgTAkI": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-23T21:25:51+00:00",
+    "next": "2026-12-23T22:50:53+00:00",
     "title": "Holiday Lights Marathon: Viewer takeover",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=xzsE1CgTAkI"
    },
    "y38-Y7P_NHU": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-23T21:25:51+00:00",
+    "next": "2026-12-23T22:50:53+00:00",
     "title": "LIVE - President Trump Holds Made in America, Grown in America Event - 12/23/26",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=y38-Y7P_NHU"
    },
    "yGg8N9jF9dU": {
     "channel": "Business Insider",
-    "next": "2026-12-23T21:30:47+00:00",
+    "next": "2026-12-23T22:50:53+00:00",
     "title": "She used to be a teacher. Now she makes $150K a year as a #designer and #contentcreator. #career",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=yGg8N9jF9dU"
    }
   },
   "yt_stats": {
-   "apify": 408,
+   "apify": 409,
    "direct": 1
   }
  },
@@ -26051,6 +26058,11 @@
   "source": "yt-transcripts",
   "title": "Guillermo Goes Shopping Using His Dune Medallion - Sponsored by Block, Inc."
  },
+ "ytv:Pw4XhHVLIMU": {
+  "first_seen": "2026-12-23T21:30:53+00:00",
+  "source": "yt-transcripts",
+  "title": "INTERVIEW - Ann Vandersteel Joins Matthew Alvarez for an Interview - 12/23/25"
+ },
  "ytv:Px7Zl65EKLE": {
   "first_seen": "2026-11-28T21:20:23+00:00",
   "source": "yt-transcripts",
@@ -28265,6 +28277,11 @@
   "first_seen": "2026-12-22T02:45:34+00:00",
   "source": "yt-transcripts",
   "title": "What Going to War Taught Me About Death"
+ },
+ "ytv:UX1VUoMW4OY": {
+  "first_seen": "2026-12-23T21:30:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Ethan Klein\u2019s Piss Scandal \ud83d\ude33"
  },
  "ytv:UYaoDjH2_YA": {
   "first_seen": "2026-12-14T17:55:29+00:00",
