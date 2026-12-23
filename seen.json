@@ -1390,6 +1390,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=gJFK_qD4_GE"
    },
+   "gUWikiMadsI": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-23T19:25:40+00:00",
+    "title": "When Will Bitcoin's Bull Run Be Confirmed?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=gUWikiMadsI"
+   },
    "h7HVESwuzP0": {
     "channel": "C-SPAN",
     "next": "2026-12-23T19:40:54+00:00",
@@ -1543,6 +1550,13 @@
     "title": "President Trump on U.S. aid to Israel",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=xgFHosbyZVQ"
+   },
+   "xq4N9yz1CAs": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-23T19:25:40+00:00",
+    "title": "they all have work tomorrow",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=xq4N9yz1CAs"
    },
    "xxu6uc6Xxdc": {
     "channel": "The Diary Of A CEO",
@@ -34272,6 +34286,11 @@
   "source": "yt-transcripts",
   "title": "\u2018Lawfare\u2019 is coming"
  },
+ "ytv:gUWikiMadsI": {
+  "first_seen": "2026-12-23T19:25:40+00:00",
+  "source": "yt-transcripts",
+  "title": "When Will Bitcoin's Bull Run Be Confirmed?"
+ },
  "ytv:gVrnxKQqTrk": {
   "first_seen": "2026-12-08T14:35:24+00:00",
   "source": "yt-transcripts",
@@ -42306,6 +42325,11 @@
   "first_seen": "2026-11-30T16:35:30+00:00",
   "source": "yt-transcripts",
   "title": "Michael Dell says over 90% of the 25 million Trump Accounts he funded remain unclaimed by parents."
+ },
+ "ytv:xq4N9yz1CAs": {
+  "first_seen": "2026-12-23T19:25:40+00:00",
+  "source": "yt-transcripts",
+  "title": "they all have work tomorrow"
  },
  "ytv:xsJ0SOKS4pg": {
   "first_seen": "2026-11-24T01:35:19+00:00",
