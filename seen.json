@@ -1413,7 +1413,7 @@
    }
   },
   "yt_stats": {
-   "apify": 407,
+   "apify": 408,
    "direct": 1
   }
  },
@@ -25701,6 +25701,11 @@
   "first_seen": "2026-12-04T15:00:38+00:00",
   "source": "yt-transcripts",
   "title": "Nvidia CEO 'shouldn't be so confident now,' senator warns"
+ },
+ "ytv:P1lNJOV-trU": {
+  "first_seen": "2026-12-23T21:20:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Why is the #BayArea #housing market so #expensive? #AIinsider #realestate #sanfrancisco #AI #tech"
  },
  "ytv:P1m3_7R7O6U": {
   "first_seen": "2026-12-02T11:25:30+00:00",
