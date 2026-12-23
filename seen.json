@@ -1406,7 +1406,7 @@
    }
   },
   "yt_stats": {
-   "apify": 403,
+   "apify": 404,
    "direct": 1
   }
  },
@@ -30294,6 +30294,11 @@
   "first_seen": "2026-12-18T22:00:41+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Fields Questions on Chip Manufacturing, Farm Bill, & Epstein Override - 12/18/26"
+ },
+ "ytv:YsJNKzC9YhI": {
+  "first_seen": "2026-12-23T21:05:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Why the CIA Sent a Psychic to Mars \ud83e\udd2f"
  },
  "ytv:YtHawqI57_w": {
   "first_seen": "2026-12-02T21:05:29+00:00",
