@@ -1222,6 +1222,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=8YoOi5qYqGk"
    },
+   "9K3ROg544a8": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-23T00:35:57+00:00",
+    "title": "WATCH: Trump talks Iran, Gaza, Syria during meeting with Israel's new leader",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=9K3ROg544a8"
+   },
    "AY9MI1E0Ekc": {
     "channel": "C-SPAN",
     "next": "2026-12-21T18:01:05+00:00",
@@ -3027,6 +3034,13 @@
     "title": "WATCH LIVE: Trump makes BIG announcement on Trump Accounts for children",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=x4je6ugTnsE"
+   },
+   "xT9LS15qwcU": {
+    "channel": "C-SPAN",
+    "next": "2026-12-23T00:35:57+00:00",
+    "title": "Washington Today (12-23-26): Pres. Trump meets Israeli PM Eisenkot | Trump Library buys Red Cross HQ",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=xT9LS15qwcU"
    },
    "xa0HOyKKXuM": {
     "channel": "Paul Barron Network",
@@ -19905,6 +19919,11 @@
   "first_seen": "2026-12-18T23:55:30+00:00",
   "source": "yt-transcripts",
   "title": "Kai Schwemmer, Will Witt & More on Epstein Files & Need for Republicans to Rally - 12/18/26"
+ },
+ "ytv:9K3ROg544a8": {
+  "first_seen": "2026-12-23T00:35:57+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH: Trump talks Iran, Gaza, Syria during meeting with Israel's new leader"
  },
  "ytv:9KzL0BcyWyE": {
   "first_seen": "2026-12-15T16:15:32+00:00",
@@ -43065,6 +43084,11 @@
   "first_seen": "2026-12-09T22:45:30+00:00",
   "source": "yt-transcripts",
   "title": "Outgoing Sen. Cassidy on if he Regrets his Vote to Impeach President Trump After Jan. 6th"
+ },
+ "ytv:xT9LS15qwcU": {
+  "first_seen": "2026-12-23T00:35:57+00:00",
+  "source": "yt-transcripts",
+  "title": "Washington Today (12-23-26): Pres. Trump meets Israeli PM Eisenkot | Trump Library buys Red Cross HQ"
  },
  "ytv:xTAzsMfCU1A": {
   "first_seen": "2026-11-27T20:20:32+00:00",
