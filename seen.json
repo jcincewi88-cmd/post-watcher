@@ -2223,6 +2223,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=wz1dibeO-Ng"
    },
+   "x-1nMigSPZQ": {
+    "channel": "The Wall Street Journal",
+    "next": "2026-12-23T13:55:40+00:00",
+    "title": "Clint Eastwood, Actor and Oscar-winning Director, Dies at 96",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=x-1nMigSPZQ"
+   },
    "x4je6ugTnsE": {
     "channel": "Fox Business",
     "next": "2026-12-21T13:35:33+00:00",
@@ -42286,6 +42293,11 @@
   "first_seen": "2026-12-14T23:25:33+00:00",
   "source": "yt-transcripts",
   "title": "they worked really hard on this sketch"
+ },
+ "ytv:x-1nMigSPZQ": {
+  "first_seen": "2026-12-23T13:55:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Clint Eastwood, Actor and Oscar-winning Director, Dies at 96"
  },
  "ytv:x0PNQnTY9sQ": {
   "first_seen": "2026-11-26T19:15:40+00:00",
