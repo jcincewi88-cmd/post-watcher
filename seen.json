@@ -1201,6 +1201,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "1ZYtaJu13-E": {
+    "channel": "Washington Post",
+    "next": "2026-12-24T12:15:42+00:00",
+    "title": "Zoo animals celebrate their first Christmas",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=1ZYtaJu13-E"
+   },
    "fnOMjtlMexU": {
     "channel": "Washington Post",
     "next": "2026-12-24T12:06:04+00:00",
@@ -14632,6 +14639,11 @@
   "first_seen": "2026-12-07T05:05:19+00:00",
   "source": "yt-transcripts",
   "title": "The microorganisms making mighty returns for metal miners | FT Rethink"
+ },
+ "ytv:1ZYtaJu13-E": {
+  "first_seen": "2026-12-24T12:05:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Zoo animals celebrate their first Christmas"
  },
  "ytv:1_pBSxM57es": {
   "first_seen": "2026-12-24T10:15:40+00:00",
