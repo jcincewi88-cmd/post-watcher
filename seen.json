@@ -1208,6 +1208,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=1ZYtaJu13-E"
    },
+   "LQC4VoBSy4I": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-24T15:25:45+00:00",
+    "title": "LeBron James confirms he\u2019s still got a lifetime deal with Nike",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=LQC4VoBSy4I"
+   },
    "OMmmCr6GZZM": {
     "channel": "Yahoo Finance",
     "next": "2026-12-24T16:20:47+00:00",
@@ -1245,7 +1252,7 @@
    }
   },
   "yt_stats": {
-   "apify": 486,
+   "apify": 487,
    "direct": 1
   }
  },
@@ -24019,6 +24026,11 @@
   "source": "yt-transcripts",
   "title": "'EXCEPTIONAL': Experts weigh in on Trump's economic momentum"
  },
+ "ytv:LQC4VoBSy4I": {
+  "first_seen": "2026-12-24T15:15:45+00:00",
+  "source": "yt-transcripts",
+  "title": "LeBron James confirms he\u2019s still got a lifetime deal with Nike"
+ },
  "ytv:LQUY6epVWV8": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -33618,6 +33630,11 @@
   "first_seen": "2026-12-13T23:20:41+00:00",
   "source": "yt-transcripts",
   "title": "'MOST PRAGMATIC': Joe Manchin on Pelosi's politics"
+ },
+ "ytv:f-n8sCksWLc": {
+  "first_seen": "2026-12-24T15:15:45+00:00",
+  "source": "yt-transcripts",
+  "title": "'UNSTOPPABLE': Trump signs TRILLION dollar farm bill"
  },
  "ytv:f1H4iMIosOc": {
   "first_seen": "2026-12-02T19:10:55+00:00",
