@@ -1259,9 +1259,9 @@
    },
    "fnOMjtlMexU": {
     "channel": "Washington Post",
-    "next": "2026-12-24T01:35:38+00:00",
+    "next": "2026-12-24T02:00:34+00:00",
     "title": "Massive ancient Greek mosaic uncovered at site where Aristotle tutored Alexander the Great",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=fnOMjtlMexU"
    },
    "gJFK_qD4_GE": {
@@ -1357,35 +1357,28 @@
    },
    "xq4N9yz1CAs": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-24T01:35:55+00:00",
+    "next": "2026-12-24T07:00:34+00:00",
     "title": "they all have work tomorrow",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=xq4N9yz1CAs"
    },
    "xzsE1CgTAkI": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-24T01:35:55+00:00",
+    "next": "2026-12-24T07:00:34+00:00",
     "title": "Holiday Lights Marathon: Viewer takeover",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=xzsE1CgTAkI"
-   },
-   "y38-Y7P_NHU": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-24T01:35:55+00:00",
-    "title": "LIVE - President Trump Holds Made in America, Grown in America Event - 12/23/26",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=y38-Y7P_NHU"
    },
    "yGg8N9jF9dU": {
     "channel": "Business Insider",
-    "next": "2026-12-24T01:35:55+00:00",
+    "next": "2026-12-24T07:00:34+00:00",
     "title": "She used to be a teacher. Now she makes $150K a year as a #designer and #contentcreator. #career",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=yGg8N9jF9dU"
    }
   },
   "yt_stats": {
-   "apify": 455,
+   "apify": 456,
    "direct": 1
   }
  },
