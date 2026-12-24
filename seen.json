@@ -1224,7 +1224,7 @@
    }
   },
   "yt_stats": {
-   "apify": 471,
+   "apify": 472,
    "direct": 1
   }
  },
@@ -14632,6 +14632,11 @@
   "first_seen": "2026-12-07T05:05:19+00:00",
   "source": "yt-transcripts",
   "title": "The microorganisms making mighty returns for metal miners | FT Rethink"
+ },
+ "ytv:1_pBSxM57es": {
+  "first_seen": "2026-12-24T10:15:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Adam Hamilton on data centers and how Congress can regulate AI | From Oct."
  },
  "ytv:1aX_fytuIhc": {
   "first_seen": "2026-12-01T00:20:30+00:00",
