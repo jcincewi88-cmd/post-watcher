@@ -1208,6 +1208,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=1ZYtaJu13-E"
    },
+   "DbRfCJu3-nY": {
+    "channel": "Washington Post",
+    "next": "2026-12-24T19:20:42+00:00",
+    "title": "I think my dad is hiding either an affair or a secret child. What should I do?",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=DbRfCJu3-nY"
+   },
    "EiD9ogS_11o": {
     "channel": "Yahoo Finance",
     "next": "2026-12-24T19:55:58+00:00",
@@ -1221,6 +1228,13 @@
     "title": "LeBron James confirms he\u2019s still got a lifetime deal with Nike",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=LQC4VoBSy4I"
+   },
+   "OHb2YkPBeDw": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-24T19:20:42+00:00",
+    "title": "Christmas Eve celebrations in Bethlehem",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=OHb2YkPBeDw"
    },
    "OjJpz9yA_58": {
     "channel": "LiveNOW from FOX",
@@ -1252,7 +1266,7 @@
    }
   },
   "yt_stats": {
-   "apify": 521,
+   "apify": 523,
    "direct": 1
   }
  },
@@ -20231,6 +20245,11 @@
   "source": "yt-transcripts",
   "title": "Teen Accused of Escalating the Jacky Liang Attack is RELEASED"
  },
+ "ytv:DbRfCJu3-nY": {
+  "first_seen": "2026-12-24T19:10:42+00:00",
+  "source": "yt-transcripts",
+  "title": "I think my dad is hiding either an affair or a secret child. What should I do?"
+ },
  "ytv:DbSUDAKR-l4": {
   "first_seen": "2026-12-06T06:45:37+00:00",
   "source": "yt-transcripts",
@@ -25395,6 +25414,11 @@
   "first_seen": "2026-12-02T15:15:33+00:00",
   "source": "yt-transcripts",
   "title": "Rubio meets with NATO, voices concern that Ukraine war could metastasize into Europe"
+ },
+ "ytv:OHb2YkPBeDw": {
+  "first_seen": "2026-12-24T19:10:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Christmas Eve celebrations in Bethlehem"
  },
  "ytv:OIGTH63VPMg": {
   "first_seen": "2026-12-03T01:35:32+00:00",
@@ -34511,6 +34535,11 @@
   "source": "yt-transcripts",
   "title": "A Father's Love That Needed NO Words"
  },
+ "ytv:ghm5_YsQhpo": {
+  "first_seen": "2026-12-24T19:10:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Former Israeli PM Benjamin Netanyahu discusses his relationships with past U.S. Presidents. #news"
+ },
  "ytv:gioJQ6Mapx0": {
   "first_seen": "2026-12-16T17:46:07+00:00",
   "source": "yt-transcripts",
@@ -39775,6 +39804,11 @@
   "first_seen": "2026-12-16T15:15:48+00:00",
   "source": "yt-transcripts",
   "title": "Pentagon weighing plan to move troops to base near Cuba"
+ },
+ "ytv:rPhsD38KCJk": {
+  "first_seen": "2026-12-24T19:10:42+00:00",
+  "source": "yt-transcripts",
+  "title": "'MORE GAINS FROM HERE': Expert makes BULLISH market prediction"
  },
  "ytv:rR66UUUkhNY": {
   "first_seen": "2026-12-04T22:05:32+00:00",
