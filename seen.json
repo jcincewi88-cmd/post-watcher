@@ -1245,14 +1245,14 @@
    },
    "ug9wBNxTMe8": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-24T15:15:48+00:00",
+    "next": "2026-12-24T16:01:00+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=ug9wBNxTMe8"
    }
   },
   "yt_stats": {
-   "apify": 487,
+   "apify": 488,
    "direct": 1
   }
  },
@@ -34700,6 +34700,11 @@
   "first_seen": "2026-12-17T17:05:43+00:00",
   "source": "yt-transcripts",
   "title": "Warren HUMILIATES Lutnick in BRUTAL Grilling"
+ },
+ "ytv:hJZUAlwTyKM": {
+  "first_seen": "2026-12-24T15:21:00+00:00",
+  "source": "yt-transcripts",
+  "title": "Why I Want Businesses With Unlimited Upside"
  },
  "ytv:hKG-08KsSAE": {
   "first_seen": "2026-12-11T17:25:30+00:00",
