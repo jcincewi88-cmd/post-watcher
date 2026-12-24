@@ -1238,7 +1238,7 @@
    }
   },
   "yt_stats": {
-   "apify": 500,
+   "apify": 501,
    "direct": 1
   }
  },
@@ -19201,6 +19201,11 @@
   "first_seen": "2026-12-15T22:15:48+00:00",
   "source": "yt-transcripts",
   "title": "President Trump on the Strength of the G20 and the Historic Nature of the Florida Summit - 12/15/26"
+ },
+ "ytv:BWX3jQAiW7A": {
+  "first_seen": "2026-12-24T17:10:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Bevin Bells makes more than 500,000 #bells a year. How are they made? #manufacturing #holidays"
  },
  "ytv:BXDr1AhgGpY": {
   "first_seen": "2026-12-04T15:20:32+00:00",
