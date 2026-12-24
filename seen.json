@@ -1142,8 +1142,7 @@
    "yt-transcripts"
   ],
   "warned": [
-   "usmint",
-   "yt-transcripts"
+   "usmint"
   ],
   "yt_channels": [
    "UC0p5jTq6Xx_DosDFxVXnWaQ",
@@ -1239,7 +1238,7 @@
    }
   },
   "yt_stats": {
-   "apify": 465,
+   "apify": 466,
    "direct": 1
   }
  },
@@ -21372,6 +21371,11 @@
   "first_seen": "2026-12-02T23:10:30+00:00",
   "source": "yt-transcripts",
   "title": "Do people truly think he's reformed?"
+ },
+ "ytv:G9eh2mr27o8": {
+  "first_seen": "2026-12-24T08:01:11+00:00",
+  "source": "yt-transcripts",
+  "title": "'JUST GETTING STARTED': Basenese remains BULLISH on economic boom ahead"
  },
  "ytv:GAFeFJ__4T4": {
   "first_seen": "2026-12-04T22:35:39+00:00",
