@@ -1222,6 +1222,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=BKxIvv9rXOk"
    },
+   "UQRFl3oGm_M": {
+    "channel": "C-SPAN",
+    "next": "2026-12-24T00:45:39+00:00",
+    "title": "Washington Today (12-23-26): Def Sec serves border troops Xmas meals | Pres. Trump signs Farm Bill",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=UQRFl3oGm_M"
+   },
    "Y3kz6-JHUeY": {
     "channel": "The Daily Wire",
     "next": "2026-12-24T00:41:00+00:00",
@@ -1364,7 +1371,7 @@
    }
   },
   "yt_stats": {
-   "apify": 445,
+   "apify": 447,
    "direct": 1
   }
  },
@@ -19933,6 +19940,11 @@
   "source": "yt-transcripts",
   "title": "\"We Win... They Will Never Win\" President Trump Sends Message to America's Enemies - 12/04/26"
  },
+ "ytv:D-GyqNgdtSw": {
+  "first_seen": "2026-12-24T00:35:39+00:00",
+  "source": "yt-transcripts",
+  "title": "PM Burnham gives Christmas message"
+ },
  "ytv:D07IV30gVtE": {
   "first_seen": "2026-12-11T19:30:28+00:00",
   "source": "yt-transcripts",
@@ -28297,6 +28309,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Why Homeowners And Renters Feel Stuck"
+ },
+ "ytv:UQRFl3oGm_M": {
+  "first_seen": "2026-12-24T00:35:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Washington Today (12-23-26): Def Sec serves border troops Xmas meals | Pres. Trump signs Farm Bill"
  },
  "ytv:UQeH2tab_tw": {
   "first_seen": "2026-12-10T14:40:37+00:00",
@@ -42032,6 +42049,11 @@
   "first_seen": "2026-12-18T01:30:49+00:00",
   "source": "yt-transcripts",
   "title": "Sec. Duffy & Rachel Duffy Share Stories of Traveling with Their Many Children - 12/17/26"
+ },
+ "ytv:xBs0khQV1jA": {
+  "first_seen": "2026-12-24T00:35:39+00:00",
+  "source": "yt-transcripts",
+  "title": "British Prime Minister Christmas Message"
  },
  "ytv:xCStUUhLcVk": {
   "first_seen": "2026-11-29T18:50:22+00:00",
