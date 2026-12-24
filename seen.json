@@ -1273,7 +1273,7 @@
    }
   },
   "yt_stats": {
-   "apify": 536,
+   "apify": 537,
    "direct": 1
   }
  },
@@ -28836,6 +28836,11 @@
   "first_seen": "2026-12-22T17:30:41+00:00",
   "source": "yt-transcripts",
   "title": "AI is now auditing science itself, and it's turning up problems."
+ },
+ "ytv:VEdEwUmIFIc": {
+  "first_seen": "2026-12-24T20:45:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Perplexity's $1B Comeback"
  },
  "ytv:VEw5LfWtt2A": {
   "first_seen": "2026-12-15T02:05:37+00:00",
