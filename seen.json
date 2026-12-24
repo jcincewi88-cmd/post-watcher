@@ -1208,6 +1208,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=1ZYtaJu13-E"
    },
+   "fXuEiNwu23I": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-24T13:15:48+00:00",
+    "title": "LIVE NEWS: Tracking Santa, Holiday storms across the US, Trump-Iran latest & more",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=fXuEiNwu23I"
+   },
    "oiQDZ_k0xNw": {
     "channel": "The New York Times",
     "next": "2026-12-24T15:45:53+00:00",
@@ -33765,6 +33772,11 @@
   "first_seen": "2026-12-18T21:41:06+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Details Adding AI Guardrails Potentially With China - 12/18/26"
+ },
+ "ytv:fXuEiNwu23I": {
+  "first_seen": "2026-12-24T13:05:48+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE NEWS: Tracking Santa, Holiday storms across the US, Trump-Iran latest & more"
  },
  "ytv:fY34rwJ7qwU": {
   "first_seen": "2026-12-01T18:15:33+00:00",
