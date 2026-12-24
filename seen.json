@@ -1224,7 +1224,7 @@
    }
   },
   "yt_stats": {
-   "apify": 473,
+   "apify": 474,
    "direct": 1
   }
  },
@@ -29097,6 +29097,11 @@
   "first_seen": "2026-12-15T16:05:27+00:00",
   "source": "yt-transcripts",
   "title": "Trump participates in multilateral signing ceremony"
+ },
+ "ytv:WCQb6gdRYUc": {
+  "first_seen": "2026-12-24T11:20:48+00:00",
+  "source": "yt-transcripts",
+  "title": "The moments that changed the world in 2026 | The Economist"
  },
  "ytv:WD3tegSwSwg": {
   "first_seen": "2026-11-25T01:50:23+00:00",
