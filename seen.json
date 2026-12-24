@@ -1217,7 +1217,7 @@
    }
   },
   "yt_stats": {
-   "apify": 476,
+   "apify": 477,
    "direct": 1
   }
  },
@@ -40915,6 +40915,11 @@
   "first_seen": "2026-12-18T12:10:36+00:00",
   "source": "yt-transcripts",
   "title": "'REPREHENSIBLE': Supreme Court declines to hear female wrestler's controversial case"
+ },
+ "ytv:uecekSjjLC4": {
+  "first_seen": "2026-12-24T12:50:43+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018THEY HAVE NOTHING\u2019: Trump describes Iran\u2019s military and economic struggles"
  },
  "ytv:ufw4Vjqt5zY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
