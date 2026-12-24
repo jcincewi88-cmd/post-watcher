@@ -1238,7 +1238,7 @@
    }
   },
   "yt_stats": {
-   "apify": 493,
+   "apify": 494,
    "direct": 1
   }
  },
@@ -27256,6 +27256,11 @@
   "first_seen": "2026-11-29T01:15:28+00:00",
   "source": "yt-transcripts",
   "title": "The Women Who Made the JFK Assassination Our Most Enduring Mystery"
+ },
+ "ytv:SH-PtU9jIHc": {
+  "first_seen": "2026-12-24T16:30:41+00:00",
+  "source": "yt-transcripts",
+  "title": "The Mysterious Blue Goo Causing Planes to Fall Out of the Sky"
  },
  "ytv:SHdOObKdI8Y": {
   "first_seen": "2026-12-09T21:10:35+00:00",
