@@ -1224,7 +1224,7 @@
    }
   },
   "yt_stats": {
-   "apify": 474,
+   "apify": 475,
    "direct": 1
   }
  },
@@ -17242,6 +17242,11 @@
   "first_seen": "2026-12-20T22:20:31+00:00",
   "source": "yt-transcripts",
   "title": "Sen. John Kennedy says if Democrats don\u2019t talk to Trump, \u201cthen, you\u2019re wasting your time\u201d #shorts"
+ },
+ "ytv:7DdrDSsMK1Q": {
+  "first_seen": "2026-12-24T11:45:59+00:00",
+  "source": "yt-transcripts",
+  "title": "SpaceX\u2019s rocket victory stands in contrast to California\u2019s high-speed rail woes"
  },
  "ytv:7EL6lwBDmws": {
   "first_seen": "2026-12-02T22:20:32+00:00",
