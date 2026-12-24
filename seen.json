@@ -1238,7 +1238,7 @@
    }
   },
   "yt_stats": {
-   "apify": 466,
+   "apify": 467,
    "direct": 1
   }
  },
@@ -32386,6 +32386,11 @@
   "first_seen": "2026-12-18T02:15:25+00:00",
   "source": "yt-transcripts",
   "title": "\"They're Coming with a Communist Agenda\" Donald Trump Jr. on Democrat-Led Congress - 12/17/26"
+ },
+ "ytv:cZsGxbTu6cg": {
+  "first_seen": "2026-12-24T08:15:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Child Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy"
  },
  "ytv:c_jNjznqyxk": {
   "first_seen": "2026-11-24T15:50:37+00:00",
