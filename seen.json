@@ -1252,7 +1252,7 @@
    }
   },
   "yt_stats": {
-   "apify": 512,
+   "apify": 513,
    "direct": 1
   }
  },
@@ -34510,6 +34510,11 @@
   "first_seen": "2026-12-15T20:55:26+00:00",
   "source": "yt-transcripts",
   "title": "SC Kohl's shooting: new details revealed after 4 men shot"
+ },
+ "ytv:gocI1srVc04": {
+  "first_seen": "2026-12-24T18:10:56+00:00",
+  "source": "yt-transcripts",
+  "title": "Joe Rogan Experience #2601 - Brian Redban"
  },
  "ytv:gof1NS_jGUo": {
   "first_seen": "2026-11-23T22:30:30+00:00",
