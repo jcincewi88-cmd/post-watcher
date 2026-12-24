@@ -1299,6 +1299,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=kAfMxVhIDYU"
    },
+   "pccDsR82Ta0": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-24T01:41:03+00:00",
+    "title": "Sozzi Unleashed At The Close",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=pccDsR82Ta0"
+   },
    "plUxLhy1h4M": {
     "channel": "Saturday Night Live",
     "next": "2026-12-24T05:20:58+00:00",
@@ -38736,6 +38743,11 @@
   "first_seen": "2026-12-03T23:10:27+00:00",
   "source": "yt-transcripts",
   "title": "FAA bars Airbus A220 takeoffs during freezing fog"
+ },
+ "ytv:pccDsR82Ta0": {
+  "first_seen": "2026-12-24T01:31:03+00:00",
+  "source": "yt-transcripts",
+  "title": "Sozzi Unleashed At The Close"
  },
  "ytv:pceCbien_ac": {
   "first_seen": "2026-12-21T20:15:34+00:00",
