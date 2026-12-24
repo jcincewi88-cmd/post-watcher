@@ -1252,7 +1252,7 @@
    }
   },
   "yt_stats": {
-   "apify": 509,
+   "apify": 510,
    "direct": 1
   }
  },
@@ -31765,6 +31765,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Mike Rowe\u2019s Unexpected #1 Ranking Left Bill Maher Cracking Up"
+ },
+ "ytv:ajoqQ3-vllA": {
+  "first_seen": "2026-12-24T17:50:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Where should investors put their money? | FT #shorts"
  },
  "ytv:akKr9ovDn2s": {
   "first_seen": "2026-11-26T21:10:45+00:00",
