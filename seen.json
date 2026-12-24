@@ -1238,7 +1238,7 @@
    }
   },
   "yt_stats": {
-   "apify": 468,
+   "apify": 469,
    "direct": 1
   }
  },
@@ -15166,6 +15166,11 @@
   "first_seen": "2026-12-03T20:15:23+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang faced the Senate. Here is what we learned"
+ },
+ "ytv:2cnRWICigak": {
+  "first_seen": "2026-12-24T08:55:36+00:00",
+  "source": "yt-transcripts",
+  "title": "'DOOMSDAY SCENARIO': Asra Nomani on artificial intelligence cyberattacks"
  },
  "ytv:2cq4DHD4uk8": {
   "first_seen": "2026-12-09T23:50:27+00:00",
