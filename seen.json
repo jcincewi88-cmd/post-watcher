@@ -1364,7 +1364,7 @@
    }
   },
   "yt_stats": {
-   "apify": 443,
+   "apify": 445,
    "direct": 1
   }
  },
@@ -17273,6 +17273,11 @@
   "source": "yt-transcripts",
   "title": "'SUBSIDIZED': Private jets pay NOTHING for airport advancements #shorts"
  },
+ "ytv:73OnqbEU5IM": {
+  "first_seen": "2026-12-24T00:30:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Floyd Mayweather NEVER PAID Logan Paul \ud83d\udcb8"
+ },
  "ytv:73hHcN8a2-g": {
   "first_seen": "2026-12-12T00:10:30+00:00",
   "source": "yt-transcripts",
@@ -26287,6 +26292,11 @@
   "first_seen": "2026-12-18T15:15:41+00:00",
   "source": "yt-transcripts",
   "title": "\u2018Tax the rich is code\u2019 for THIS, GOP rep reveals"
+ },
+ "ytv:QDxL5b0__sg": {
+  "first_seen": "2026-12-24T00:30:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Are Malls Making a Comeback? Holiday Spending Data and Retail Nostalgia"
  },
  "ytv:QE8RUq-qiZI": {
   "first_seen": "2026-12-02T18:15:29+00:00",
