@@ -1259,7 +1259,7 @@
    }
   },
   "yt_stats": {
-   "apify": 464,
+   "apify": 465,
    "direct": 1
   }
  },
@@ -35492,6 +35492,11 @@
   "first_seen": "2026-12-16T18:10:24+00:00",
   "source": "yt-transcripts",
   "title": "We Have to Be Extra Careful With This"
+ },
+ "ytv:j7wnU8baEGE": {
+  "first_seen": "2026-12-24T06:50:44+00:00",
+  "source": "yt-transcripts",
+  "title": "The SpaceX moonshot | FT Film"
  },
  "ytv:j8AwEkTJXIQ": {
   "first_seen": "2026-12-18T22:55:24+00:00",
