@@ -1238,7 +1238,7 @@
    }
   },
   "yt_stats": {
-   "apify": 467,
+   "apify": 468,
    "direct": 1
   }
  },
@@ -33506,6 +33506,11 @@
   "first_seen": "2026-12-07T17:05:31+00:00",
   "source": "yt-transcripts",
   "title": "\"The U.S. Military Is Once Again the Strongest on Earth\" Sec. Hegseth Delivers Remarks - 12/05/26"
+ },
+ "ytv:eyHyA6mkHnw": {
+  "first_seen": "2026-12-24T08:20:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Are young people\u2019s financial desperation being exploited? | FT #shorts"
  },
  "ytv:eyj8FLk7b-0": {
   "first_seen": "2026-12-06T23:15:22+00:00",
