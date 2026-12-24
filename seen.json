@@ -1294,7 +1294,7 @@
    }
   },
   "yt_stats": {
-   "apify": 463,
+   "apify": 464,
    "direct": 1
   }
  },
@@ -16762,6 +16762,11 @@
   "first_seen": "2026-11-25T21:25:31+00:00",
   "source": "yt-transcripts",
   "title": "The Macy\u2019s Day parade just got postponed for the first time ever"
+ },
+ "ytv:61iqFvHAE2A": {
+  "first_seen": "2026-12-24T06:00:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep Claudia Tenney: They just want to PANDER"
  },
  "ytv:61p-hnLcT8I": {
   "first_seen": "2026-11-25T19:10:28+00:00",
