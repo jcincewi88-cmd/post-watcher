@@ -1252,7 +1252,7 @@
    }
   },
   "yt_stats": {
-   "apify": 513,
+   "apify": 516,
    "direct": 1
   }
  },
@@ -12356,6 +12356,11 @@
   "source": "cftc-press",
   "title": "CFTC Highlights 2026 Accomplishments"
  },
+ "https://www.cftc.gov/PressRoom/PressReleases/9999": {
+  "first_seen": "2026-12-24T18:20:38+00:00",
+  "source": "cftc-press",
+  "title": "Test"
+ },
  "https://www.cftc.gov/PressRoom/PressReleases/9999-99": {
   "first_seen": "2026-12-24T15:10:41+00:00",
   "source": "cftc-press",
@@ -18165,6 +18170,11 @@
   "first_seen": "2026-12-11T03:10:32+00:00",
   "source": "yt-transcripts",
   "title": "Honorary FBI Agent Trump Hosts a Hanukkah Party & Kosta Tackles Lobster Salad-Gate | The Daily Show"
+ },
+ "ytv:8y4iN0CFrHg": {
+  "first_seen": "2026-12-24T18:20:38+00:00",
+  "source": "yt-transcripts",
+  "title": "What REALLY went wrong with Crypto in 2026?"
  },
  "ytv:8z6vB0rbiPs": {
   "first_seen": "2026-12-05T17:10:26+00:00",
@@ -25315,6 +25325,11 @@
   "first_seen": "2026-12-21T23:10:33+00:00",
   "source": "yt-transcripts",
   "title": "SpaceX Launches 16th Starship Flight Test"
+ },
+ "ytv:O8EDYENGI-A": {
+  "first_seen": "2026-12-24T18:20:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Jordi Visser: Most of the S&P 500 Won't Survive"
  },
  "ytv:O8OMbLLOvyk": {
   "first_seen": "2026-12-04T14:25:36+00:00",
@@ -33610,6 +33625,11 @@
   "first_seen": "2026-12-18T22:05:54+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Greets the President of the Republic of Korea"
+ },
+ "ytv:emVrY-qfbAM": {
+  "first_seen": "2026-12-24T18:20:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Tesla\u2019s first Cybercab customer gives a first look."
  },
  "ytv:eo0CHvy974U": {
   "first_seen": "2026-12-01T23:10:26+00:00",
