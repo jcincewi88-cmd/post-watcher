@@ -1371,7 +1371,7 @@
    }
   },
   "yt_stats": {
-   "apify": 447,
+   "apify": 448,
    "direct": 1
   }
  },
@@ -29419,6 +29419,11 @@
   "first_seen": "2026-12-04T17:25:31+00:00",
   "source": "yt-transcripts",
   "title": "Bitcoin Live: Monday's Plan | VirtualBacon 9:00 AM ET"
+ },
+ "ytv:Wq-drYTzn8k": {
+  "first_seen": "2026-12-24T00:55:51+00:00",
+  "source": "yt-transcripts",
+  "title": "The Surprising Prices of Medical Procedures"
  },
  "ytv:WrA591fp7YA": {
   "first_seen": "2026-12-04T19:40:30+00:00",
