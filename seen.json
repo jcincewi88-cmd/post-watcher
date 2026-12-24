@@ -1243,18 +1243,11 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=YxGIvj1cxpI"
    },
-   "fXuEiNwu23I": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-24T23:51:13+00:00",
-    "title": "LIVE NEWS: Tracking Santa, Holiday storms across the US, Trump-Iran latest & more",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=fXuEiNwu23I"
-   },
    "g__p86JIDcM": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-24T23:55:39+00:00",
+    "next": "2026-12-25T02:35:52+00:00",
     "title": "random christmas duets \ud83c\udf84",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=g__p86JIDcM"
    },
    "pO6q7QHSJwQ": {
@@ -1273,14 +1266,14 @@
    },
    "w8oBuPo3Vmc": {
     "channel": "The White House",
-    "next": "2026-12-24T23:55:39+00:00",
+    "next": "2026-12-25T01:15:52+00:00",
     "title": "President Trump and the First Lady Participate in Calls to Service Members",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=w8oBuPo3Vmc"
    }
   },
   "yt_stats": {
-   "apify": 553,
+   "apify": 554,
    "direct": 1
   }
  },
@@ -29113,6 +29106,11 @@
   "first_seen": "2026-12-17T16:30:53+00:00",
   "source": "yt-transcripts",
   "title": "Nearly 150-year-old shipwreck found upright in Lake Superior"
+ },
+ "ytv:VmDgJwQ7zQI": {
+  "first_seen": "2026-12-24T23:55:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Washington Today (12-24-26): Pres. Trump says he'll sign AI chip bill | Lawmakers post Xmas videos"
  },
  "ytv:VmGL628AZVQ": {
   "first_seen": "2026-12-11T18:10:42+00:00",
