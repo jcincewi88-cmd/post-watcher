@@ -1224,7 +1224,7 @@
    }
   },
   "yt_stats": {
-   "apify": 472,
+   "apify": 473,
    "direct": 1
   }
  },
@@ -39692,6 +39692,11 @@
   "first_seen": "2026-11-25T17:30:35+00:00",
   "source": "yt-transcripts",
   "title": "Where Will Bitcoin Be in Two Years?"
+ },
+ "ytv:rxGHFWejlrY": {
+  "first_seen": "2026-12-24T10:50:37+00:00",
+  "source": "yt-transcripts",
+  "title": "One MILLION Trump accounts claimed in one day: Brad Gerstner"
  },
  "ytv:rxNtB-BZvJE": {
   "first_seen": "2026-12-17T10:20:27+00:00",
