@@ -1252,7 +1252,7 @@
    }
   },
   "yt_stats": {
-   "apify": 507,
+   "apify": 508,
    "direct": 1
   }
  },
@@ -38435,6 +38435,11 @@
   "first_seen": "2026-12-11T16:20:42+00:00",
   "source": "yt-transcripts",
   "title": "Virginia's AI agenda TRIGGERS unexpected debate over government power"
+ },
+ "ytv:okKtJb6QRoI": {
+  "first_seen": "2026-12-24T17:35:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Would I Buy Ethereum Under $1,000?"
  },
  "ytv:olhGXxckOC8": {
   "first_seen": "2026-12-05T20:40:21+00:00",
