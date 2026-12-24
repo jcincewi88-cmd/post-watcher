@@ -1266,7 +1266,7 @@
    }
   },
   "yt_stats": {
-   "apify": 532,
+   "apify": 533,
    "direct": 1
   }
  },
@@ -22429,6 +22429,11 @@
   "first_seen": "2026-12-22T23:05:45+00:00",
   "source": "yt-transcripts",
   "title": "WATCH: Starship returns to Earth as SpaceX achieves world-first 'double-catch'"
+ },
+ "ytv:Hr_pwAyuEa0": {
+  "first_seen": "2026-12-24T20:20:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Former CFTC chairman says nothing you do with money is private anymore"
  },
  "ytv:HrcT5tZyQ8E": {
   "first_seen": "2026-11-25T16:50:30+00:00",
