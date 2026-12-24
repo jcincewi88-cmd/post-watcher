@@ -1252,7 +1252,7 @@
    }
   },
   "yt_stats": {
-   "apify": 517,
+   "apify": 518,
    "direct": 1
   }
  },
@@ -43795,6 +43795,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Tucker on JD After Trump"
+ },
+ "ytv:zxxsBdAfL6I": {
+  "first_seen": "2026-12-24T18:40:39+00:00",
+  "source": "yt-transcripts",
+  "title": "'UTTER FAILURE': Newsom gets HAMMERED over California's $100 BILLION rail fail"
  },
  "ytv:zyBYDOj-y4c": {
   "first_seen": "2026-11-28T12:00:34+00:00",
