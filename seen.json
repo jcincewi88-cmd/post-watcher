@@ -1378,7 +1378,7 @@
    }
   },
   "yt_stats": {
-   "apify": 456,
+   "apify": 457,
    "direct": 1
   }
  },
@@ -15016,6 +15016,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "FULL EVENT: President Trump Delivers Remarks Following Gov. Newsom's Clemency Decisions - 11/23/26"
+ },
+ "ytv:22RCfIWi4-Y": {
+  "first_seen": "2026-12-24T01:50:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source"
  },
  "ytv:23OXcJKu754": {
   "first_seen": "2026-12-09T13:00:35+00:00",
