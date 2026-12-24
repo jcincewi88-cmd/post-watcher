@@ -1208,6 +1208,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=1ZYtaJu13-E"
    },
+   "EiD9ogS_11o": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-24T17:25:50+00:00",
+    "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=EiD9ogS_11o"
+   },
    "LQC4VoBSy4I": {
     "channel": "Yahoo Finance",
     "next": "2026-12-24T17:55:37+00:00",
@@ -1221,6 +1228,13 @@
     "title": "TRACKING SANTA LIVE: NORAD Santa tracker 2026",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=OjJpz9yA_58"
+   },
+   "YxGIvj1cxpI": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-24T17:25:50+00:00",
+    "title": "abba like never before",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=YxGIvj1cxpI"
    },
    "fXuEiNwu23I": {
     "channel": "LiveNOW from FOX",
@@ -1238,7 +1252,7 @@
    }
   },
   "yt_stats": {
-   "apify": 501,
+   "apify": 506,
    "direct": 1
   }
  },
@@ -13722,6 +13736,11 @@
   "source": "yt-transcripts",
   "title": "Nvidia CEO's contentious Senate hearing in three minutes"
  },
+ "ytv:-gOdR831X4E": {
+  "first_seen": "2026-12-24T17:15:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump Accounts reach $13B status after HUGE Elon Musk donation"
+ },
  "ytv:-hY_AIstsPc": {
   "first_seen": "2026-12-16T19:35:26+00:00",
   "source": "yt-transcripts",
@@ -17332,6 +17351,11 @@
   "source": "yt-transcripts",
   "title": "A government shutdown could impact U.S. military operations, Ukraine war aid"
  },
+ "ytv:7OVkkcB6LpU": {
+  "first_seen": "2026-12-24T17:15:50+00:00",
+  "source": "yt-transcripts",
+  "title": "The Scariest Moment of His Life"
+ },
  "ytv:7QahpcLV_LA": {
   "first_seen": "2026-12-11T11:05:31+00:00",
   "source": "yt-transcripts",
@@ -20751,6 +20775,11 @@
   "first_seen": "2026-12-01T14:15:22+00:00",
   "source": "yt-transcripts",
   "title": "Explosion interrupts court hearing in Kyiv during Russian attack"
+ },
+ "ytv:EiD9ogS_11o": {
+  "first_seen": "2026-12-24T17:15:50+00:00",
+  "source": "yt-transcripts",
+  "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
  },
  "ytv:Eikc6-ww2Dg": {
   "first_seen": "2026-11-25T07:15:29+00:00",
@@ -30477,6 +30506,11 @@
   "source": "yt-transcripts",
   "title": "Nvidia In Crisis: The Rise Of Jensen Huang\u2019s Empire At The Center Of The AI Boom"
  },
+ "ytv:YxGIvj1cxpI": {
+  "first_seen": "2026-12-24T17:15:50+00:00",
+  "source": "yt-transcripts",
+  "title": "abba like never before"
+ },
  "ytv:YyzofvWBNKM": {
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
@@ -32966,6 +33000,11 @@
   "first_seen": "2026-12-04T20:10:29+00:00",
   "source": "yt-transcripts",
   "title": "I Challenged Chase Rice to a Shooting Competition"
+ },
+ "ytv:dXMWPQdM7EA": {
+  "first_seen": "2026-12-24T17:15:50+00:00",
+  "source": "yt-transcripts",
+  "title": "EXCLUSIVE AMA w/TOP JFK Expert"
  },
  "ytv:dYBvKXrdjtk": {
   "first_seen": "2026-12-07T18:30:43+00:00",
@@ -41662,6 +41701,11 @@
   "source": "yt-transcripts",
   "title": "Bob Woodward Need for Reluctant Warrior in White House"
  },
+ "ytv:vxlhv0Y9NG8": {
+  "first_seen": "2026-12-24T17:15:50+00:00",
+  "source": "yt-transcripts",
+  "title": "DO PSYCHEDELICS IS THEY WORK TO MAKE OTHER THERAPIES MORE EFFECTIVE?"
+ },
  "ytv:vxu7Kbd4198": {
   "first_seen": "2026-12-12T04:40:37+00:00",
   "source": "yt-transcripts",
@@ -43006,6 +43050,11 @@
   "first_seen": "2026-12-18T22:10:41+00:00",
   "source": "yt-transcripts",
   "title": "#Spotify started a trend with its year-end #Wrapped. How should #brands approach their own #recaps?"
+ },
+ "ytv:yhS1Uavmw_s": {
+  "first_seen": "2026-12-24T17:15:50+00:00",
+  "source": "yt-transcripts",
+  "title": "'REAL WAVE': Trump Accounts chief says there's MORE to come"
  },
  "ytv:yiTGtLH9t3g": {
   "first_seen": "2026-11-25T23:45:31+00:00",
