@@ -1266,7 +1266,7 @@
    }
   },
   "yt_stats": {
-   "apify": 523,
+   "apify": 524,
    "direct": 1
   }
  },
@@ -35934,6 +35934,11 @@
   "first_seen": "2026-12-11T22:50:36+00:00",
   "source": "yt-transcripts",
   "title": "BREAKING: Officials give update on Milwaukee Islamic center shooting"
+ },
+ "ytv:jTJZg-NANLY": {
+  "first_seen": "2026-12-24T19:15:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Here are five finance #movies worth watching. Does your favorite make the list? #finance #films"
  },
  "ytv:jTtjyDddv-Y": {
   "first_seen": "2026-12-17T20:45:50+00:00",
