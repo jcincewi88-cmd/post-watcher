@@ -1224,7 +1224,7 @@
    }
   },
   "yt_stats": {
-   "apify": 469,
+   "apify": 471,
    "direct": 1
   }
  },
@@ -15782,6 +15782,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Why everyone got the election wrong (except Bill) #election #trending #shorts"
+ },
+ "ytv:3p3Ywe3OVp0": {
+  "first_seen": "2026-12-24T09:45:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Andy Burnham delivers Christmas message to the country"
  },
  "ytv:3rRolHF7QBI": {
   "first_seen": "2026-12-03T16:55:29+00:00",
@@ -37052,6 +37057,11 @@
   "first_seen": "2026-12-17T20:05:24+00:00",
   "source": "yt-transcripts",
   "title": "Warren MOCKS Lutnick's role as Senate hearing turns personal"
+ },
+ "ytv:mMcgQX66aIU": {
+  "first_seen": "2026-12-24T09:45:42+00:00",
+  "source": "yt-transcripts",
+  "title": "'RIDICULOUS IDEA': GOP lawmaker rejects Dems' bill to limit ICE operations at airports"
  },
  "ytv:mMhufpAQvfw": {
   "first_seen": "2026-12-02T17:50:31+00:00",
