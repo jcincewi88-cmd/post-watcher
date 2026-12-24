@@ -1250,6 +1250,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=fXuEiNwu23I"
    },
+   "tPnXaYXAo6U": {
+    "channel": "FULL SEND PODCAST",
+    "next": "2026-12-24T19:50:44+00:00",
+    "title": "Nelk Boys Reveal Their Plans For 2027 and Uncover Their Craziest Video Yet!",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=tPnXaYXAo6U"
+   },
    "ug9wBNxTMe8": {
     "channel": "Yahoo Finance",
     "next": "2026-12-24T20:10:59+00:00",
@@ -1259,7 +1266,7 @@
    }
   },
   "yt_stats": {
-   "apify": 526,
+   "apify": 527,
    "direct": 1
   }
  },
@@ -40678,6 +40685,11 @@
   "source": "yt-transcripts",
   "title": "Why Ether Beats Hyperliquid in 2027"
  },
+ "ytv:tPnXaYXAo6U": {
+  "first_seen": "2026-12-24T19:40:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Nelk Boys Reveal Their Plans For 2027 and Uncover Their Craziest Video Yet!"
+ },
  "ytv:tPoNKWxAUe0": {
   "first_seen": "2026-12-03T07:20:33+00:00",
   "source": "yt-transcripts",
@@ -41582,6 +41594,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Oh wait we\u2019re actually working this week?"
+ },
+ "ytv:vPRkchyaseM": {
+  "first_seen": "2026-12-24T19:40:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Police update: VA hospital shooting was targeted attack, suspect left \u201cmanifesto\u201d"
  },
  "ytv:vQ_GtPSUnQA": {
   "first_seen": "2026-12-22T21:55:35+00:00",
