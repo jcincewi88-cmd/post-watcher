@@ -1287,7 +1287,7 @@
    }
   },
   "yt_stats": {
-   "apify": 540,
+   "apify": 541,
    "direct": 1
   }
  },
@@ -43295,6 +43295,11 @@
   "first_seen": "2026-12-01T04:50:33+00:00",
   "source": "yt-transcripts",
   "title": "Jimmy Kimmel Wins Bigly in ABC Lawsuit Against FCC, Trump\u2019s Wild Thanksgiving Post & LA Earthquakes"
+ },
+ "ytv:yki9mVN9xSs": {
+  "first_seen": "2026-12-24T21:45:42+00:00",
+  "source": "yt-transcripts",
+  "title": "SK Hynix Commits $10 Billion to AI Fund as Questions Grow Over 2028"
  },
  "ytv:ykoTdoFVT9Q": {
   "first_seen": "2026-12-21T22:10:35+00:00",
