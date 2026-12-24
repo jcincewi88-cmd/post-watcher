@@ -1243,6 +1243,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=OjJpz9yA_58"
    },
+   "VIfOEl5xCKo": {
+    "channel": "The White House",
+    "next": "2026-12-24T22:40:42+00:00",
+    "title": "President Trump and the First Lady Participate in NORAD Santa Calls",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=VIfOEl5xCKo"
+   },
    "YxGIvj1cxpI": {
     "channel": "Saturday Night Live",
     "next": "2026-12-24T22:40:52+00:00",
@@ -28873,6 +28880,11 @@
   "first_seen": "2026-12-16T15:30:55+00:00",
   "source": "yt-transcripts",
   "title": "\"We Have Seen Increased Performance in Our Schools\" Gov. DeSantis on Education - 12/15/26"
+ },
+ "ytv:VIfOEl5xCKo": {
+  "first_seen": "2026-12-24T22:30:42+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump and the First Lady Participate in NORAD Santa Calls"
  },
  "ytv:VL7FjffcDC8": {
   "first_seen": "2026-12-10T12:35:22+00:00",
