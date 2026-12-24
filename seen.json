@@ -1208,12 +1208,26 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=1ZYtaJu13-E"
    },
+   "OMmmCr6GZZM": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-24T13:55:35+00:00",
+    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=OMmmCr6GZZM"
+   },
    "OjJpz9yA_58": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-24T14:00:51+00:00",
     "title": "TRACKING SANTA LIVE: NORAD Santa tracker 2026",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=OjJpz9yA_58"
+   },
+   "UsvT0YYizp8": {
+    "channel": "C-SPAN",
+    "next": "2026-12-24T13:55:35+00:00",
+    "title": "Extreme Mortman: Christmas Gift: Overlooked Political Trivia From Four Surprising 2026 Senate Races",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=UsvT0YYizp8"
    },
    "fXuEiNwu23I": {
     "channel": "LiveNOW from FOX",
@@ -25340,6 +25354,11 @@
   "source": "yt-transcripts",
   "title": "President Trump Participates in Signing Time, Dec. 23, 2026"
  },
+ "ytv:OMmmCr6GZZM": {
+  "first_seen": "2026-12-24T13:45:35+00:00",
+  "source": "yt-transcripts",
+  "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
+ },
  "ytv:ON9uO6eHhrE": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -28479,6 +28498,11 @@
   "first_seen": "2026-12-20T06:25:35+00:00",
   "source": "yt-transcripts",
   "title": "weekend update!"
+ },
+ "ytv:UsvT0YYizp8": {
+  "first_seen": "2026-12-24T13:45:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Extreme Mortman: Christmas Gift: Overlooked Political Trivia From Four Surprising 2026 Senate Races"
  },
  "ytv:UszyU_XrX9o": {
   "first_seen": "2026-11-23T22:30:30+00:00",
