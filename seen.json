@@ -1257,6 +1257,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=eBuouUGVqBM"
    },
+   "fnOMjtlMexU": {
+    "channel": "Washington Post",
+    "next": "2026-12-24T01:35:38+00:00",
+    "title": "Massive ancient Greek mosaic uncovered at site where Aristotle tutored Alexander the Great",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=fnOMjtlMexU"
+   },
    "gJFK_qD4_GE": {
     "channel": "Saturday Night Live",
     "next": "2026-12-24T04:00:44+00:00",
@@ -33954,6 +33961,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Proof AI is Already Conscious."
+ },
+ "ytv:fnOMjtlMexU": {
+  "first_seen": "2026-12-24T01:25:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Massive ancient Greek mosaic uncovered at site where Aristotle tutored Alexander the Great"
  },
  "ytv:fnhWDmfmHcg": {
   "first_seen": "2026-11-30T01:15:31+00:00",
