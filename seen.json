@@ -1245,7 +1245,7 @@
    }
   },
   "yt_stats": {
-   "apify": 484,
+   "apify": 485,
    "direct": 1
   }
  },
@@ -25023,6 +25023,11 @@
   "first_seen": "2026-12-03T15:00:34+00:00",
   "source": "yt-transcripts",
   "title": "you said 6!"
+ },
+ "ytv:NcjogL087yU": {
+  "first_seen": "2026-12-24T15:05:41+00:00",
+  "source": "yt-transcripts",
+  "title": "AI in 2027: faster than anyone expects | The Economist"
  },
  "ytv:NecT7a5Ao00": {
   "first_seen": "2026-12-03T14:55:30+00:00",
