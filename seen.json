@@ -1203,16 +1203,16 @@
   "yt_pending": {
    "1ZYtaJu13-E": {
     "channel": "Washington Post",
-    "next": "2026-12-24T17:25:46+00:00",
+    "next": "2026-12-24T22:50:59+00:00",
     "title": "Zoo animals celebrate their first Christmas",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=1ZYtaJu13-E"
    },
    "EiD9ogS_11o": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-24T17:25:50+00:00",
+    "next": "2026-12-24T17:50:59+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=EiD9ogS_11o"
    },
    "LQC4VoBSy4I": {
@@ -1231,9 +1231,9 @@
    },
    "YxGIvj1cxpI": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-24T17:25:50+00:00",
+    "next": "2026-12-24T17:50:59+00:00",
     "title": "abba like never before",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=YxGIvj1cxpI"
    },
    "fXuEiNwu23I": {
@@ -1245,14 +1245,14 @@
    },
    "ug9wBNxTMe8": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-24T17:25:40+00:00",
+    "next": "2026-12-24T20:10:59+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=ug9wBNxTMe8"
    }
   },
   "yt_stats": {
-   "apify": 506,
+   "apify": 507,
    "direct": 1
   }
  },
@@ -13690,6 +13690,11 @@
   "first_seen": "2026-12-10T15:25:30+00:00",
   "source": "yt-transcripts",
   "title": "INTELLIGENCE BOMBSHELL: CIA reportedly sharing CLASSIFIED information with Big Tech"
+ },
+ "ytv:-Z5NGRxA_Hs": {
+  "first_seen": "2026-12-24T17:30:59+00:00",
+  "source": "yt-transcripts",
+  "title": "1996 Throwback: Patti LaBelle sings at National Tree Lighting"
  },
  "ytv:-Z6ZoJ2Lshc": {
   "first_seen": "2026-12-01T01:10:31+00:00",
