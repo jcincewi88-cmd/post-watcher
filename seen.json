@@ -1273,7 +1273,7 @@
    }
   },
   "yt_stats": {
-   "apify": 534,
+   "apify": 536,
    "direct": 1
   }
  },
@@ -29347,6 +29347,11 @@
   "source": "yt-transcripts",
   "title": "How cheap drones make drug gangs more deadly | The Economist"
  },
+ "ytv:WIj96kJ0TUc": {
+  "first_seen": "2026-12-24T20:40:56+00:00",
+  "source": "yt-transcripts",
+  "title": "SpaceX's Secret Weapon: Orbital AI Data Centers & Starship's Future"
+ },
  "ytv:WJL2Ta9ZNDg": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -30651,6 +30656,11 @@
   "first_seen": "2026-12-08T02:20:28+00:00",
   "source": "yt-transcripts",
   "title": "Supreme Court weighing whether parents can challenge Washington laws on runaway youth"
+ },
+ "ytv:Z0D-MoXj0yA": {
+  "first_seen": "2026-12-24T20:40:56+00:00",
+  "source": "yt-transcripts",
+  "title": "A WARNING About America\u2019s 2028 Election #shorts"
  },
  "ytv:Z15ME5lKPkQ": {
   "first_seen": "2026-12-24T17:55:41+00:00",
