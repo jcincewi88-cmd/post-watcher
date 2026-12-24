@@ -1245,7 +1245,7 @@
    }
   },
   "yt_stats": {
-   "apify": 485,
+   "apify": 486,
    "direct": 1
   }
  },
@@ -12348,6 +12348,11 @@
   "first_seen": "2026-12-22T20:45:55+00:00",
   "source": "cftc-press",
   "title": "CFTC Highlights 2026 Accomplishments"
+ },
+ "https://www.cftc.gov/PressRoom/PressReleases/9999-99": {
+  "first_seen": "2026-12-24T15:10:41+00:00",
+  "source": "cftc-press",
+  "title": "Test please ignore"
  },
  "https://www.cftc.gov/PressRoom/PressReleases/9999-test": {
   "first_seen": "2026-12-23T01:11:14+00:00",
@@ -38098,6 +38103,11 @@
   "first_seen": "2026-11-24T14:50:31+00:00",
   "source": "yt-transcripts",
   "title": "how companies make $ selling your data"
+ },
+ "ytv:oGIHkJYju1A": {
+  "first_seen": "2026-12-24T15:10:41+00:00",
+  "source": "yt-transcripts",
+  "title": "The Rise, Fall and Return of Vending Machines in New York"
  },
  "ytv:oGoF7_hd8QQ": {
   "first_seen": "2026-12-11T17:20:24+00:00",
