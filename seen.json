@@ -1257,6 +1257,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=fXuEiNwu23I"
    },
+   "g__p86JIDcM": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-24T21:25:37+00:00",
+    "title": "random christmas duets \ud83c\udf84",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=g__p86JIDcM"
+   },
    "pO6q7QHSJwQ": {
     "channel": "Yahoo Finance",
     "next": "2026-12-24T21:35:48+00:00",
@@ -1280,7 +1287,7 @@
    }
   },
   "yt_stats": {
-   "apify": 537,
+   "apify": 538,
    "direct": 1
   }
  },
@@ -34539,6 +34546,11 @@
   "source": "yt-transcripts",
   "title": "Senate Democrats Had the Chance to Put American Lives First - Instead, They BLOCKED Dalilah's Law"
  },
+ "ytv:g__p86JIDcM": {
+  "first_seen": "2026-12-24T21:15:37+00:00",
+  "source": "yt-transcripts",
+  "title": "random christmas duets \ud83c\udf84"
+ },
  "ytv:gaHMN-g08PU": {
   "first_seen": "2026-12-17T20:25:41+00:00",
   "source": "yt-transcripts",
@@ -37313,6 +37325,11 @@
   "first_seen": "2026-11-25T18:45:24+00:00",
   "source": "yt-transcripts",
   "title": "XRP once went up 6.5x in just 75 days"
+ },
+ "ytv:m60By1AfxfI": {
+  "first_seen": "2026-12-24T21:15:37+00:00",
+  "source": "yt-transcripts",
+  "title": "'UNCHARTED TERRITORY': OpenAI CEO issues WARNING as AI advances"
  },
  "ytv:m9re5KUb7Cs": {
   "first_seen": "2026-11-28T22:30:28+00:00",
