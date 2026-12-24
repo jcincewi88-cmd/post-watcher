@@ -1208,13 +1208,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=1ZYtaJu13-E"
    },
-   "DbRfCJu3-nY": {
-    "channel": "Washington Post",
-    "next": "2026-12-24T19:20:42+00:00",
-    "title": "I think my dad is hiding either an affair or a secret child. What should I do?",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=DbRfCJu3-nY"
-   },
    "EiD9ogS_11o": {
     "channel": "Yahoo Finance",
     "next": "2026-12-24T19:55:58+00:00",
@@ -1231,9 +1224,9 @@
    },
    "OHb2YkPBeDw": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-24T19:20:42+00:00",
+    "next": "2026-12-24T19:40:55+00:00",
     "title": "Christmas Eve celebrations in Bethlehem",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=OHb2YkPBeDw"
    },
    "OjJpz9yA_58": {
@@ -1266,7 +1259,7 @@
    }
   },
   "yt_stats": {
-   "apify": 524,
+   "apify": 526,
    "direct": 1
   }
  },
@@ -16309,6 +16302,11 @@
   "first_seen": "2026-12-10T18:30:34+00:00",
   "source": "yt-transcripts",
   "title": "Dana White RETURNS To Piers Morgan Interview To Bash Eddie Hearn!"
+ },
+ "ytv:4wPP8rrDesE": {
+  "first_seen": "2026-12-24T19:20:55+00:00",
+  "source": "yt-transcripts",
+  "title": "The Pyramid Theory Nobody Wants to Hear \ud83d\ude33"
  },
  "ytv:4wutTZdXTaw": {
   "first_seen": "2026-12-16T21:55:33+00:00",
