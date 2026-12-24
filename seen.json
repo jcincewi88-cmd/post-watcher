@@ -1252,7 +1252,7 @@
    }
   },
   "yt_stats": {
-   "apify": 508,
+   "apify": 509,
    "direct": 1
   }
  },
@@ -35955,6 +35955,11 @@
   "first_seen": "2026-12-07T02:50:39+00:00",
   "source": "yt-transcripts",
   "title": "Israel\u2019s Eisenkot announces he can form government and oust Netanyahu"
+ },
+ "ytv:jgnnDCnZwZY": {
+  "first_seen": "2026-12-24T17:40:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Zelenskyy says Russia has violated fragile ceasefire"
  },
  "ytv:jhmPVc-Kb0w": {
   "first_seen": "2026-12-14T15:15:26+00:00",
