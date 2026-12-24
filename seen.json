@@ -1208,6 +1208,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=1ZYtaJu13-E"
    },
+   "AJFQ3GlSNEI": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-24T21:35:36+00:00",
+    "title": "Matty Roberts - Navy SEAL Recounts Operation Red Wings & Seeing Marcus Luttrell Alive | SRS #368",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=AJFQ3GlSNEI"
+   },
    "EiD9ogS_11o": {
     "channel": "Yahoo Finance",
     "next": "2026-12-24T22:40:52+00:00",
@@ -18733,6 +18740,11 @@
   "first_seen": "2026-12-15T21:10:34+00:00",
   "source": "yt-transcripts",
   "title": "Mandy Gunasekara Joins Matthew Alvarez for an Exclusive RSBN Interview - 12/15/26"
+ },
+ "ytv:AJFQ3GlSNEI": {
+  "first_seen": "2026-12-24T21:25:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Matty Roberts - Navy SEAL Recounts Operation Red Wings & Seeing Marcus Luttrell Alive | SRS #368"
  },
  "ytv:AKPhVPCIKw4": {
   "first_seen": "2026-12-12T20:15:24+00:00",
