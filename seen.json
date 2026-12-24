@@ -1259,9 +1259,9 @@
    },
    "g__p86JIDcM": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-24T21:25:37+00:00",
+    "next": "2026-12-24T21:50:46+00:00",
     "title": "random christmas duets \ud83c\udf84",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=g__p86JIDcM"
    },
    "pO6q7QHSJwQ": {
@@ -1287,7 +1287,7 @@
    }
   },
   "yt_stats": {
-   "apify": 539,
+   "apify": 540,
    "direct": 1
   }
  },
@@ -42450,6 +42450,11 @@
   "first_seen": "2026-12-12T15:10:29+00:00",
   "source": "yt-transcripts",
   "title": "How This Coat Transformed John Turturro into a Pickpocket"
+ },
+ "ytv:x8v33EAi2eI": {
+  "first_seen": "2026-12-24T21:30:46+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Signs the 2026 Farm Bill Into Law"
  },
  "ytv:x9D_UUavpEs": {
   "first_seen": "2026-12-17T17:40:52+00:00",
