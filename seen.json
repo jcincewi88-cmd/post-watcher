@@ -1280,7 +1280,7 @@
    }
   },
   "yt_stats": {
-   "apify": 549,
+   "apify": 551,
    "direct": 1
   }
  },
@@ -27789,6 +27789,11 @@
   "source": "yt-transcripts",
   "title": "At P. Terry's, the employees will eventually own everything"
  },
+ "ytv:T0AWDk8uA9o": {
+  "first_seen": "2026-12-24T23:10:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Holiday travel got you feeling anxious? The Gold Squad is here to lend a helpful paw."
+ },
  "ytv:T0sGfrwiOH0": {
   "first_seen": "2026-12-09T21:55:29+00:00",
   "source": "yt-transcripts",
@@ -42483,6 +42488,11 @@
   "first_seen": "2026-12-12T15:10:29+00:00",
   "source": "yt-transcripts",
   "title": "How This Coat Transformed John Turturro into a Pickpocket"
+ },
+ "ytv:x8dizJXQBlo": {
+  "first_seen": "2026-12-24T23:10:37+00:00",
+  "source": "yt-transcripts",
+  "title": "It\u2019s official! Santa has left the North Pole and is on his way to you!"
  },
  "ytv:x8v33EAi2eI": {
   "first_seen": "2026-12-24T21:30:46+00:00",
