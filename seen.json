@@ -1287,7 +1287,7 @@
    }
   },
   "yt_stats": {
-   "apify": 541,
+   "apify": 542,
    "direct": 1
   }
  },
@@ -27235,6 +27235,11 @@
   "first_seen": "2026-12-17T10:50:25+00:00",
   "source": "yt-transcripts",
   "title": "Lutnick takes the hot seat"
+ },
+ "ytv:Ro5PzADKM_M": {
+  "first_seen": "2026-12-24T21:50:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump admin will 'PREVAIL' in Somali refugee ultimatum, ex-ICE chief says"
  },
  "ytv:RoLGA6tC7OY": {
   "first_seen": "2026-12-06T19:05:37+00:00",
