@@ -1229,13 +1229,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=BKxIvv9rXOk"
    },
-   "UQRFl3oGm_M": {
-    "channel": "C-SPAN",
-    "next": "2026-12-24T01:05:51+00:00",
-    "title": "Washington Today (12-23-26): Def Sec serves border troops Xmas meals | Pres. Trump signs Farm Bill",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=UQRFl3oGm_M"
-   },
    "Y3kz6-JHUeY": {
     "channel": "The Daily Wire",
     "next": "2026-12-24T06:05:51+00:00",
@@ -1378,7 +1371,7 @@
    }
   },
   "yt_stats": {
-   "apify": 449,
+   "apify": 454,
    "direct": 1
   }
  },
@@ -14132,6 +14125,11 @@
   "source": "yt-transcripts",
   "title": "Meryl thought she was auditioning for Gollum\ud83d\udc80"
  },
+ "ytv:0Cokl6MdkEw": {
+  "first_seen": "2026-12-24T01:10:54+00:00",
+  "source": "yt-transcripts",
+  "title": "He Put Christmas Lights on a Bomb?"
+ },
  "ytv:0D25ukKGP-4": {
   "first_seen": "2026-12-18T21:10:34+00:00",
   "source": "yt-transcripts",
@@ -14681,6 +14679,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "A wild Biden has appeared"
+ },
+ "ytv:1ReDZ4NG6cY": {
+  "first_seen": "2026-12-24T01:10:54+00:00",
+  "source": "yt-transcripts",
+  "title": "US NEEDS to have 'strategic patience': Lt Gen Keith Kellogg"
  },
  "ytv:1Ri3zpi1koU": {
   "first_seen": "2026-11-24T20:10:28+00:00",
@@ -20931,6 +20934,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Are the rich taxed too much? | The Economist"
+ },
+ "ytv:F0QvXPBzRq0": {
+  "first_seen": "2026-12-24T01:10:54+00:00",
+  "source": "yt-transcripts",
+  "title": "Mother Agapia on Praying for Your Persecutors in the Middle of a Genocide"
  },
  "ytv:F1VE_j6KF3Y": {
   "first_seen": "2026-12-22T20:15:37+00:00",
@@ -41961,6 +41969,11 @@
   "first_seen": "2026-12-04T14:20:27+00:00",
   "source": "yt-transcripts",
   "title": "LIVE NEWS: Trump heads to PHX, US-Iran war, Tracking storms, Trump arch latest & more"
+ },
+ "ytv:wxualmBmAxY": {
+  "first_seen": "2026-12-24T01:10:54+00:00",
+  "source": "yt-transcripts",
+  "title": "This would totally DESTABILIZE the Middle East: Lt Gen Keith Kellogg"
  },
  "ytv:wyXPjcaIXjA": {
   "first_seen": "2026-12-10T23:15:41+00:00",
