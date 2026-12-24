@@ -1229,6 +1229,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=kAfMxVhIDYU"
    },
+   "oiQDZ_k0xNw": {
+    "channel": "The New York Times",
+    "next": "2026-12-24T05:20:54+00:00",
+    "title": "Lewandowski Flashes D.H.S. Badge Months After Leaving Government",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=oiQDZ_k0xNw"
+   },
    "pccDsR82Ta0": {
     "channel": "Yahoo Finance",
     "next": "2026-12-24T06:50:53+00:00",
@@ -1308,7 +1315,7 @@
    }
   },
   "yt_stats": {
-   "apify": 462,
+   "apify": 463,
    "direct": 1
   }
  },
@@ -28337,6 +28344,11 @@
   "source": "yt-transcripts",
   "title": "Ethan Klein\u2019s Piss Scandal \ud83d\ude33"
  },
+ "ytv:UXo2fj4s2UQ": {
+  "first_seen": "2026-12-24T05:10:54+00:00",
+  "source": "yt-transcripts",
+  "title": "Thousands of nurses strike over AI usage in hospitals"
+ },
  "ytv:UYaoDjH2_YA": {
   "first_seen": "2026-12-14T17:55:29+00:00",
   "source": "yt-transcripts",
@@ -38261,6 +38273,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Could Ro Khanna be America\u2019s next president?"
+ },
+ "ytv:oiQDZ_k0xNw": {
+  "first_seen": "2026-12-24T05:10:54+00:00",
+  "source": "yt-transcripts",
+  "title": "Lewandowski Flashes D.H.S. Badge Months After Leaving Government"
  },
  "ytv:ojlIHJSQYvw": {
   "first_seen": "2026-12-23T00:05:48+00:00",
