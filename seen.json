@@ -1238,7 +1238,7 @@
    }
   },
   "yt_stats": {
-   "apify": 481,
+   "apify": 483,
    "direct": 1
   }
  },
@@ -18217,6 +18217,11 @@
   "source": "yt-transcripts",
   "title": "President Trump weighs in on Jensen Huang's return to Nvidia."
  },
+ "ytv:9A4JZKW5UwI": {
+  "first_seen": "2026-12-24T14:20:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump's CRACKDOWN on Brazilian Cartels"
+ },
  "ytv:9AKWL5iHcSA": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -32771,6 +32776,11 @@
   "first_seen": "2026-12-22T00:45:46+00:00",
   "source": "yt-transcripts",
   "title": "Rep. Lauren Boebert (R-CO) Resigns from Congress"
+ },
+ "ytv:dDpOOchjigw": {
+  "first_seen": "2026-12-24T14:20:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump signs MASSIVE farm bill delaying major SNAP changes"
  },
  "ytv:dDuh5Ipzk5g": {
   "first_seen": "2026-12-10T18:50:38+00:00",
