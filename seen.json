@@ -1259,9 +1259,9 @@
    },
    "fnOMjtlMexU": {
     "channel": "Washington Post",
-    "next": "2026-12-24T02:40:44+00:00",
+    "next": "2026-12-24T04:05:48+00:00",
     "title": "Massive ancient Greek mosaic uncovered at site where Aristotle tutored Alexander the Great",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=fnOMjtlMexU"
    },
    "gJFK_qD4_GE": {
@@ -1326,6 +1326,13 @@
     "title": "TOP STORIES: Trump accounts update; Holiday travel concerns",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=rBDtR1zyvAA"
+   },
+   "tYAPeG7fRFI": {
+    "channel": "Fox Business",
+    "next": "2026-12-24T02:55:48+00:00",
+    "title": "Why cybersecurity could DOMINATE the 2027 market",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=tYAPeG7fRFI"
    },
    "t_nxyOBFxaw": {
     "channel": "Business Insider",
@@ -40486,6 +40493,11 @@
   "first_seen": "2026-12-10T18:05:28+00:00",
   "source": "yt-transcripts",
   "title": "Jamal Khashoggi shows how repressive states \u2018get away\u2019 with murder"
+ },
+ "ytv:tYAPeG7fRFI": {
+  "first_seen": "2026-12-24T02:45:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Why cybersecurity could DOMINATE the 2027 market"
  },
  "ytv:tYrSs4WtoFw": {
   "first_seen": "2026-12-16T14:50:25+00:00",
