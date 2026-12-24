@@ -1224,9 +1224,9 @@
    },
    "OjJpz9yA_58": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-24T18:50:52+00:00",
+    "next": "2026-12-25T00:11:00+00:00",
     "title": "TRACKING SANTA LIVE: NORAD Santa tracker 2026",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=OjJpz9yA_58"
    },
    "YxGIvj1cxpI": {
@@ -1252,7 +1252,7 @@
    }
   },
   "yt_stats": {
-   "apify": 518,
+   "apify": 520,
    "direct": 1
   }
  },
@@ -19460,6 +19460,11 @@
   "first_seen": "2026-12-15T12:45:30+00:00",
   "source": "yt-transcripts",
   "title": "President Trump and the First Lady Participate in a G20 Leaders and Spouses Family Photo"
+ },
+ "ytv:BxDgwyy7GmI": {
+  "first_seen": "2026-12-24T18:51:00+00:00",
+  "source": "yt-transcripts",
+  "title": "Would BlackRock Let Bitcoin Go to Zero?"
  },
  "ytv:Bxc0kAhILiA": {
   "first_seen": "2026-11-30T17:10:32+00:00",
@@ -39155,6 +39160,11 @@
   "first_seen": "2026-12-10T15:40:42+00:00",
   "source": "yt-transcripts",
   "title": "\"We should pay the lowest interest rate in the world.\""
+ },
+ "ytv:q3CWyy-khXk": {
+  "first_seen": "2026-12-24T18:51:00+00:00",
+  "source": "yt-transcripts",
+  "title": "Jeff Wittek Says Everyone Is 10% Gay \ud83c\udf08"
  },
  "ytv:q4ap8bpRZfE": {
   "first_seen": "2026-12-08T01:25:27+00:00",
