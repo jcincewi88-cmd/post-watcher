@@ -1280,7 +1280,7 @@
    }
   },
   "yt_stats": {
-   "apify": 552,
+   "apify": 553,
    "direct": 1
   }
  },
@@ -28318,6 +28318,11 @@
   "first_seen": "2026-12-14T22:00:50+00:00",
   "source": "yt-transcripts",
   "title": "Trump on ending Ukraine war: \"It takes two to tango\""
+ },
+ "ytv:U7FJUBGt2KM": {
+  "first_seen": "2026-12-24T23:25:54+00:00",
+  "source": "yt-transcripts",
+  "title": "Let's make some ground rules"
  },
  "ytv:U8hk-it4_l4": {
   "first_seen": "2026-12-12T14:50:33+00:00",
