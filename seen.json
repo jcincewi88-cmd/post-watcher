@@ -1238,9 +1238,9 @@
    },
    "fXuEiNwu23I": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-24T18:25:48+00:00",
+    "next": "2026-12-24T23:51:13+00:00",
     "title": "LIVE NEWS: Tracking Santa, Holiday storms across the US, Trump-Iran latest & more",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=fXuEiNwu23I"
    },
    "ug9wBNxTMe8": {
@@ -1252,7 +1252,7 @@
    }
   },
   "yt_stats": {
-   "apify": 516,
+   "apify": 517,
    "direct": 1
   }
  },
@@ -20655,6 +20655,11 @@
   "first_seen": "2026-12-18T17:05:44+00:00",
   "source": "yt-transcripts",
   "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
+ },
+ "ytv:ETRblNaWOts": {
+  "first_seen": "2026-12-24T18:31:13+00:00",
+  "source": "yt-transcripts",
+  "title": "Are A.I. Cameras the Future of Farming?"
  },
  "ytv:ETyrBOW9WMU": {
   "first_seen": "2026-11-24T05:15:23+00:00",
