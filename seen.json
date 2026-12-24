@@ -1238,7 +1238,7 @@
    }
   },
   "yt_stats": {
-   "apify": 494,
+   "apify": 496,
    "direct": 1
   }
  },
@@ -26822,6 +26822,11 @@
   "source": "yt-transcripts",
   "title": "This is the BIGGEST STORY since the BEGINNING of the internet, CEO says"
  },
+ "ytv:RLP_BuADg1Y": {
+  "first_seen": "2026-12-24T16:39:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Tesla delivers its first Cybercab to a private buyer."
+ },
  "ytv:RNWOhotYPmY": {
   "first_seen": "2026-11-26T17:45:41+00:00",
   "source": "yt-transcripts",
@@ -29911,6 +29916,11 @@
   "first_seen": "2026-12-17T00:30:44+00:00",
   "source": "yt-transcripts",
   "title": "A new OpenAI feature just controlled a robot it had never seen."
+ },
+ "ytv:XlU5-S_jVeo": {
+  "first_seen": "2026-12-24T16:39:37+00:00",
+  "source": "yt-transcripts",
+  "title": "SharpLink CEO Joe Chalom Sees 24/7 Markets for Stocks, Bonds and Real Estate Within Two Years"
  },
  "ytv:XlVsAT8fhf8": {
   "first_seen": "2026-12-11T00:10:38+00:00",
