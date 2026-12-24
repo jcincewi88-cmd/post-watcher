@@ -1222,13 +1222,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=BKxIvv9rXOk"
    },
-   "OM8uxnfCqwo": {
-    "channel": "The White House",
-    "next": "2026-12-24T00:00:44+00:00",
-    "title": "President Trump Participates in Signing Time, Dec. 23, 2026",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=OM8uxnfCqwo"
-   },
    "Y3kz6-JHUeY": {
     "channel": "The Daily Wire",
     "next": "2026-12-24T00:41:00+00:00",
@@ -1294,23 +1287,23 @@
    },
    "plUxLhy1h4M": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-23T23:56:18+00:00",
+    "next": "2026-12-24T05:20:58+00:00",
     "title": "get your silk on",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=plUxLhy1h4M"
    },
    "q1x2G3Tocp4": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-23T23:56:18+00:00",
+    "next": "2026-12-24T05:20:58+00:00",
     "title": "Weekend Update ft. Jeremy Culhane - SNL",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=q1x2G3Tocp4"
    },
    "rBDtR1zyvAA": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-23T23:56:18+00:00",
+    "next": "2026-12-24T05:20:58+00:00",
     "title": "TOP STORIES: Trump accounts update; Holiday travel concerns",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=rBDtR1zyvAA"
    },
    "t_nxyOBFxaw": {
@@ -1371,7 +1364,7 @@
    }
   },
   "yt_stats": {
-   "apify": 441,
+   "apify": 443,
    "direct": 1
   }
  },
@@ -40104,6 +40097,11 @@
   "first_seen": "2026-12-09T06:15:34+00:00",
   "source": "yt-transcripts",
   "title": "Nancy Pelosi signs off with emotional speech on House floor"
+ },
+ "ytv:stmkexMed0s": {
+  "first_seen": "2026-12-24T00:00:58+00:00",
+  "source": "yt-transcripts",
+  "title": "Nick Cannon\u2019s Love Life Is Giving Fyre Fest"
  },
  "ytv:su448OSyedE": {
   "first_seen": "2026-12-14T22:05:35+00:00",
