@@ -1236,13 +1236,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Y3kz6-JHUeY"
    },
-   "_ebehV8_EAw": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-24T03:05:37+00:00",
-    "title": "he has high standards",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=_ebehV8_EAw"
-   },
    "dFS9zcQ2Rv4": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-24T04:00:44+00:00",
@@ -1378,7 +1371,7 @@
    }
   },
   "yt_stats": {
-   "apify": 458,
+   "apify": 459,
    "direct": 1
   }
  },
@@ -31146,6 +31139,11 @@
   "first_seen": "2026-12-07T02:35:27+00:00",
   "source": "yt-transcripts",
   "title": "Bipartisan American Affordability and Jobs Act of 2026 \ud83c\uddfa\ud83c\uddf8"
+ },
+ "ytv:_AfjqaAAOy0": {
+  "first_seen": "2026-12-24T03:05:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Ari Fleischer: This is why SpaceX is revolutionary"
  },
  "ytv:_F2heycbLiA": {
   "first_seen": "2026-12-10T03:45:23+00:00",
