@@ -1210,9 +1210,9 @@
    },
    "LQC4VoBSy4I": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-24T15:50:41+00:00",
+    "next": "2026-12-24T16:30:42+00:00",
     "title": "LeBron James confirms he\u2019s still got a lifetime deal with Nike",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=LQC4VoBSy4I"
    },
    "OMmmCr6GZZM": {
@@ -1236,13 +1236,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=fXuEiNwu23I"
    },
-   "oiQDZ_k0xNw": {
-    "channel": "The New York Times",
-    "next": "2026-12-24T15:45:53+00:00",
-    "title": "Lewandowski Flashes D.H.S. Badge Months After Leaving Government",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=oiQDZ_k0xNw"
-   },
    "ug9wBNxTMe8": {
     "channel": "Yahoo Finance",
     "next": "2026-12-24T16:01:00+00:00",
@@ -1252,7 +1245,7 @@
    }
   },
   "yt_stats": {
-   "apify": 489,
+   "apify": 490,
    "direct": 1
   }
  },
@@ -33335,6 +33328,11 @@
   "first_seen": "2026-11-25T20:45:27+00:00",
   "source": "yt-transcripts",
   "title": "'TARIFF DADDY\u2019 returns after election slaughter with 'TONE DEAF' message"
+ },
+ "ytv:ePu2U3FlfHQ": {
+  "first_seen": "2026-12-24T15:50:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Logan Paul Calls Out WWE Fans \ud83d\udc11"
  },
  "ytv:eQ8uWh_tfxM": {
   "first_seen": "2026-11-23T22:30:30+00:00",
