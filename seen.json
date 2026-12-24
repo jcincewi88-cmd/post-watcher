@@ -1215,13 +1215,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=EiD9ogS_11o"
    },
-   "JerE_MTarUA": {
-    "channel": "Shawn Ryan Show",
-    "next": "2026-12-24T21:20:34+00:00",
-    "title": "How Cartels Really Make Their Money \ud83e\udd2f",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=JerE_MTarUA"
-   },
    "LQC4VoBSy4I": {
     "channel": "Yahoo Finance",
     "next": "2026-12-25T01:55:47+00:00",
@@ -1287,7 +1280,7 @@
    }
   },
   "yt_stats": {
-   "apify": 538,
+   "apify": 539,
    "direct": 1
   }
  },
