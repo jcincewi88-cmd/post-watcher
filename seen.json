@@ -1252,7 +1252,7 @@
    }
   },
   "yt_stats": {
-   "apify": 520,
+   "apify": 521,
    "direct": 1
   }
  },
@@ -25370,6 +25370,11 @@
   "first_seen": "2026-12-02T14:05:23+00:00",
   "source": "yt-transcripts",
   "title": "'War until victory' mindset preventing peace in Gaza, the Middle East"
+ },
+ "ytv:OCDDgAyPlJs": {
+  "first_seen": "2026-12-24T19:06:04+00:00",
+  "source": "yt-transcripts",
+  "title": "Jon Stewart just wants AI to shut the f**k up #DailyShow #JonStewart #AI"
  },
  "ytv:OCo_elgI0Og": {
   "first_seen": "2026-12-01T05:20:25+00:00",
