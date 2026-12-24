@@ -1280,7 +1280,7 @@
    }
   },
   "yt_stats": {
-   "apify": 544,
+   "apify": 545,
    "direct": 1
   }
  },
@@ -34473,6 +34473,11 @@
   "first_seen": "2026-12-20T20:10:27+00:00",
   "source": "yt-transcripts",
   "title": "Is This The Biggest Scam In History?"
+ },
+ "ytv:gOIwlmRIuNQ": {
+  "first_seen": "2026-12-24T22:25:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Marvel Just RUINED Iron Man's Death"
  },
  "ytv:gOYZ5j9NbGo": {
   "first_seen": "2026-12-19T00:50:32+00:00",
