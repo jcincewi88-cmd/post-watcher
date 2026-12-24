@@ -1142,8 +1142,7 @@
    "yt-transcripts"
   ],
   "warned": [
-   "usmint",
-   "yt-transcripts"
+   "usmint"
   ],
   "yt_channels": [
    "UC0p5jTq6Xx_DosDFxVXnWaQ",
@@ -1309,7 +1308,7 @@
    }
   },
   "yt_stats": {
-   "apify": 461,
+   "apify": 462,
    "direct": 1
   }
  },
@@ -19417,6 +19416,11 @@
   "first_seen": "2026-12-03T21:45:34+00:00",
   "source": "yt-transcripts",
   "title": "Episode 20: Blockchains Are Currently Worse for Privacy Than Your Bank | Privacy in Motion"
+ },
+ "ytv:BwWYjtLKrI0": {
+  "first_seen": "2026-12-24T04:35:38+00:00",
+  "source": "yt-transcripts",
+  "title": "MARKET BREAKDOWN: ETF strategist tackles the Fed, AI and chip stocks heading into 2027"
  },
  "ytv:Bwd3owCUnjI": {
   "first_seen": "2026-12-16T19:30:40+00:00",
