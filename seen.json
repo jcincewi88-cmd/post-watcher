@@ -1210,16 +1210,16 @@
    },
    "AJFQ3GlSNEI": {
     "channel": "Shawn Ryan Show",
-    "next": "2026-12-24T22:40:47+00:00",
+    "next": "2026-12-25T00:05:38+00:00",
     "title": "Matty Roberts - Navy SEAL Recounts Operation Red Wings & Seeing Marcus Luttrell Alive | SRS #368",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=AJFQ3GlSNEI"
    },
    "EiD9ogS_11o": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-24T22:40:52+00:00",
+    "next": "2026-12-25T04:05:38+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=EiD9ogS_11o"
    },
    "LQC4VoBSy4I": {
@@ -1243,18 +1243,11 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=OjJpz9yA_58"
    },
-   "VIfOEl5xCKo": {
-    "channel": "The White House",
-    "next": "2026-12-24T22:40:42+00:00",
-    "title": "President Trump and the First Lady Participate in NORAD Santa Calls",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=VIfOEl5xCKo"
-   },
    "YxGIvj1cxpI": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-24T22:40:52+00:00",
+    "next": "2026-12-25T04:05:38+00:00",
     "title": "abba like never before",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=YxGIvj1cxpI"
    },
    "fXuEiNwu23I": {
@@ -1294,7 +1287,7 @@
    }
   },
   "yt_stats": {
-   "apify": 545,
+   "apify": 546,
    "direct": 1
   }
  },
