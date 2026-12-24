@@ -1210,9 +1210,9 @@
    },
    "fXuEiNwu23I": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-24T13:15:48+00:00",
+    "next": "2026-12-24T13:35:49+00:00",
     "title": "LIVE NEWS: Tracking Santa, Holiday storms across the US, Trump-Iran latest & more",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=fXuEiNwu23I"
    },
    "oiQDZ_k0xNw": {
@@ -1224,7 +1224,7 @@
    }
   },
   "yt_stats": {
-   "apify": 477,
+   "apify": 479,
    "direct": 1
   }
  },
@@ -24448,6 +24448,11 @@
   "source": "yt-transcripts",
   "title": "Rep. Hakeem Jeffries (D-NY) to President Trump: \"We get the last word. Checkmate.\""
  },
+ "ytv:MOSVyWCCFnQ": {
+  "first_seen": "2026-12-24T13:15:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Essentials: Harnessing Passion, Drive & Persistence for Lifelong Success | Tony Hawk"
+ },
  "ytv:MOZ32TzIGJc": {
   "first_seen": "2026-12-16T14:05:40+00:00",
   "source": "yt-transcripts",
@@ -40142,6 +40147,11 @@
   "first_seen": "2026-12-14T22:05:35+00:00",
   "source": "yt-transcripts",
   "title": "John Turturro Explains the Moral Code of Pickpockets"
+ },
+ "ytv:sujzfNfEPEU": {
+  "first_seen": "2026-12-24T13:15:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Three ways to find meaning in Christmas if you don\u2019t believe in God"
  },
  "ytv:sveARX54HUw": {
   "first_seen": "2026-12-14T17:35:24+00:00",
