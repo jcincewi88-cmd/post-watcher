@@ -1273,14 +1273,14 @@
    },
    "w8oBuPo3Vmc": {
     "channel": "The White House",
-    "next": "2026-12-24T23:15:32+00:00",
+    "next": "2026-12-24T23:55:39+00:00",
     "title": "President Trump and the First Lady Participate in Calls to Service Members",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=w8oBuPo3Vmc"
    }
   },
   "yt_stats": {
-   "apify": 551,
+   "apify": 552,
    "direct": 1
   }
  },
@@ -22443,6 +22443,11 @@
   "first_seen": "2026-11-25T01:25:27+00:00",
   "source": "yt-transcripts",
   "title": "CIA suffers cyber breach, senior US official says"
+ },
+ "ytv:HomW_8IcC9Q": {
+  "first_seen": "2026-12-24T23:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "The Cheapest Shot in UFC Press Conference History \ud83d\ude02"
  },
  "ytv:HrOlfryxw8s": {
   "first_seen": "2026-12-22T23:05:45+00:00",
