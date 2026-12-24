@@ -1231,9 +1231,9 @@
    },
    "fXuEiNwu23I": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-24T15:45:34+00:00",
+    "next": "2026-12-24T18:25:48+00:00",
     "title": "LIVE NEWS: Tracking Santa, Holiday storms across the US, Trump-Iran latest & more",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=fXuEiNwu23I"
    },
    "oiQDZ_k0xNw": {
@@ -1252,7 +1252,7 @@
    }
   },
   "yt_stats": {
-   "apify": 488,
+   "apify": 489,
    "direct": 1
   }
  },
@@ -17380,6 +17380,11 @@
   "first_seen": "2026-11-25T13:35:24+00:00",
   "source": "yt-transcripts",
   "title": "BBQ: The official food of freedom"
+ },
+ "ytv:7V2iMyt-Mjo": {
+  "first_seen": "2026-12-24T15:45:48+00:00",
+  "source": "yt-transcripts",
+  "title": "'HELL OF AN ADMISSION': Musk's SpaceX confirms DELIBERATE military satellite restrictions"
  },
  "ytv:7VlyVHG1c-g": {
   "first_seen": "2026-12-01T21:10:24+00:00",
