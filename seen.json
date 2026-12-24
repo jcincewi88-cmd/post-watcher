@@ -1201,13 +1201,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "1ZYtaJu13-E": {
-    "channel": "Washington Post",
-    "next": "2026-12-24T22:50:59+00:00",
-    "title": "Zoo animals celebrate their first Christmas",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=1ZYtaJu13-E"
-   },
    "AJFQ3GlSNEI": {
     "channel": "Shawn Ryan Show",
     "next": "2026-12-25T00:05:38+00:00",
@@ -1280,14 +1273,14 @@
    },
    "w8oBuPo3Vmc": {
     "channel": "The White House",
-    "next": "2026-12-24T22:50:41+00:00",
+    "next": "2026-12-24T23:15:32+00:00",
     "title": "President Trump and the First Lady Participate in Calls to Service Members",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=w8oBuPo3Vmc"
    }
   },
   "yt_stats": {
-   "apify": 546,
+   "apify": 547,
    "direct": 1
   }
  },
@@ -41560,6 +41553,11 @@
   "first_seen": "2026-12-21T20:10:32+00:00",
   "source": "yt-transcripts",
   "title": "Stacy London wants you to sell what you don't wear"
+ },
+ "ytv:v-N1SMEyHZU": {
+  "first_seen": "2026-12-24T22:55:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Logan Paul Warns Ai Will Wipe Out Humans \ud83e\udd16"
  },
  "ytv:v-O3o6N1dzY": {
   "first_seen": "2026-12-05T01:10:28+00:00",
