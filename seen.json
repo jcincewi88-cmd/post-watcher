@@ -1215,40 +1215,12 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Y3kz6-JHUeY"
    },
-   "dFS9zcQ2Rv4": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-24T04:00:44+00:00",
-    "title": "TOP STORIES: Christmas week storm tracking, Iran war update, remembering Clint Eastwood",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=dFS9zcQ2Rv4"
-   },
-   "eBuouUGVqBM": {
-    "channel": "Guardian News",
-    "next": "2026-12-24T04:00:44+00:00",
-    "title": "'We are suffering': parts of south-west Brazil submerged by flooding",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=eBuouUGVqBM"
-   },
    "fnOMjtlMexU": {
     "channel": "Washington Post",
     "next": "2026-12-24T04:05:48+00:00",
     "title": "Massive ancient Greek mosaic uncovered at site where Aristotle tutored Alexander the Great",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=fnOMjtlMexU"
-   },
-   "gJFK_qD4_GE": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-24T04:00:44+00:00",
-    "title": "the face of dunkin\u2019",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=gJFK_qD4_GE"
-   },
-   "h7HVESwuzP0": {
-    "channel": "C-SPAN",
-    "next": "2026-12-24T04:00:44+00:00",
-    "title": "\"The holy grail!\"",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=h7HVESwuzP0"
    },
    "hV4U8pWp018": {
     "channel": "Guardian News",
@@ -1350,7 +1322,7 @@
    }
   },
   "yt_stats": {
-   "apify": 460,
+   "apify": 461,
    "direct": 1
   }
  },
@@ -20523,6 +20495,11 @@
   "first_seen": "2026-12-19T01:10:46+00:00",
   "source": "yt-transcripts",
   "title": "'MAYHEM\u2019: Sen Eric Schmitt WARNS college sports are in a chaotic state"
+ },
+ "ytv:EAP_1TZs8Es": {
+  "first_seen": "2026-12-24T04:00:46+00:00",
+  "source": "yt-transcripts",
+  "title": "US & China agree to extend trade truce"
  },
  "ytv:EBBvQd2ffi8": {
   "first_seen": "2026-12-23T17:05:54+00:00",
