@@ -1201,6 +1201,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "-ROfy5HSnfY": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-24T01:15:44+00:00",
+    "title": "Capitalism Is SUPERIOR To Communism In Every Way, DEBATE",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=-ROfy5HSnfY"
+   },
    "2l2iiFNXhdg": {
     "channel": "Guardian News",
     "next": "2026-12-24T03:21:00+00:00",
@@ -1329,9 +1336,9 @@
    },
    "veafhLvAf4k": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-24T01:05:40+00:00",
+    "next": "2026-12-24T06:25:44+00:00",
     "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=veafhLvAf4k"
    },
    "x-1nMigSPZQ": {
@@ -1371,7 +1378,7 @@
    }
   },
   "yt_stats": {
-   "apify": 448,
+   "apify": 449,
    "direct": 1
   }
  },
@@ -13739,6 +13746,11 @@
   "first_seen": "2026-12-10T18:20:24+00:00",
   "source": "yt-transcripts",
   "title": "Russia President Putin on the Potential for a Blossoming U.S.-Russian Relationship"
+ },
+ "ytv:-ROfy5HSnfY": {
+  "first_seen": "2026-12-24T01:05:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Capitalism Is SUPERIOR To Communism In Every Way, DEBATE"
  },
  "ytv:-RjozrD8Pbs": {
   "first_seen": "2026-11-25T01:50:23+00:00",
@@ -39674,6 +39686,11 @@
   "first_seen": "2026-12-05T19:10:43+00:00",
   "source": "yt-transcripts",
   "title": "China Tests New SATELLITE KILLER Weapon As Global Tensions Rise"
+ },
+ "ytv:rk-YkgjOBk8": {
+  "first_seen": "2026-12-24T01:05:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump signs $1.4 trillion farm bill"
  },
  "ytv:rkDiNKDv3Cg": {
   "first_seen": "2026-11-24T01:35:19+00:00",
