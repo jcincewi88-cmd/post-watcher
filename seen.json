@@ -1208,13 +1208,6 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=1ZYtaJu13-E"
    },
-   "fnOMjtlMexU": {
-    "channel": "Washington Post",
-    "next": "2026-12-24T12:06:04+00:00",
-    "title": "Massive ancient Greek mosaic uncovered at site where Aristotle tutored Alexander the Great",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=fnOMjtlMexU"
-   },
    "oiQDZ_k0xNw": {
     "channel": "The New York Times",
     "next": "2026-12-24T15:45:53+00:00",
@@ -1231,7 +1224,7 @@
    }
   },
   "yt_stats": {
-   "apify": 475,
+   "apify": 476,
    "direct": 1
   }
  },
@@ -39269,6 +39262,11 @@
   "first_seen": "2026-12-04T17:10:24+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang testified about his \u201cchips for ass\u201d policy with a Chinese spy, and IT. WENT. GREAT."
+ },
+ "ytv:qs5HNZgBojQ": {
+  "first_seen": "2026-12-24T12:10:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Dan Ives: When the AI Stock Crash Ends"
  },
  "ytv:qsCE4vPYBvo": {
   "first_seen": "2026-12-17T17:35:55+00:00",
