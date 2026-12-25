@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 612,
+   "apify": 614,
    "direct": 1
   }
  },
@@ -22798,6 +22798,11 @@
   "source": "yt-transcripts",
   "title": "Protesters host \u2018retirement party\u2019 for Chuck Schumer outside his Brooklyn home"
  },
+ "ytv:IaqzWK-SlW0": {
+  "first_seen": "2026-12-25T23:16:07+00:00",
+  "source": "yt-transcripts",
+  "title": "Florida family FIGHTS HOA over $60,000 holiday lights tradition"
+ },
  "ytv:Ib3yL0VwejU": {
   "first_seen": "2026-11-25T17:45:32+00:00",
   "source": "yt-transcripts",
@@ -31772,6 +31777,11 @@
   "first_seen": "2026-12-10T03:10:31+00:00",
   "source": "yt-transcripts",
   "title": "AOC says Senate campaign raised $2M overnight after announcement"
+ },
+ "ytv:_yodGlM5qjc": {
+  "first_seen": "2026-12-25T23:16:07+00:00",
+  "source": "yt-transcripts",
+  "title": "The Funniest Helicopter Exit in Military History \ud83d\ude02"
  },
  "ytv:a-IWXnHuxcI": {
   "first_seen": "2026-12-05T01:25:21+00:00",
