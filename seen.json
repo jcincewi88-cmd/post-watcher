@@ -1207,7 +1207,7 @@
   ],
   "yt_pending": {},
   "yt_stats": {
-   "apify": 576,
+   "apify": 577,
    "direct": 1
   }
  },
@@ -37615,6 +37615,11 @@
   "first_seen": "2026-12-01T21:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Macron says Trump should stay out of French elections"
+ },
+ "ytv:mb23G3W4_zI": {
+  "first_seen": "2026-12-25T13:25:38+00:00",
+  "source": "yt-transcripts",
+  "title": "'AIRLINES ARE SNEAKY': The hidden trap EVERY flyer should know"
  },
  "ytv:mc6khh1HRmE": {
   "first_seen": "2026-12-03T19:00:56+00:00",
