@@ -1206,6 +1206,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "ZF2TH2KJTwo": {
+    "channel": "Saturday Night Live",
+    "next": "2026-12-25T17:35:50+00:00",
+    "title": "the grinch really does have a heart after all",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ZF2TH2KJTwo"
+   },
    "udP-1ymodfI": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-25T17:45:43+00:00",
@@ -30858,6 +30865,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "How the U.S. Economy Is Tied to A.I."
+ },
+ "ytv:ZF2TH2KJTwo": {
+  "first_seen": "2026-12-25T17:25:50+00:00",
+  "source": "yt-transcripts",
+  "title": "the grinch really does have a heart after all"
  },
  "ytv:ZFVRt7neD8M": {
   "first_seen": "2026-12-15T19:10:38+00:00",
