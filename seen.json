@@ -1215,7 +1215,7 @@
    }
   },
   "yt_stats": {
-   "apify": 571,
+   "apify": 572,
    "direct": 1
   }
  },
@@ -42128,6 +42128,11 @@
   "first_seen": "2026-12-07T13:15:22+00:00",
   "source": "yt-transcripts",
   "title": "Can we pass the AI God Test? | The Gray Area"
+ },
+ "ytv:wFxwnIbK6z0": {
+  "first_seen": "2026-12-25T08:15:41+00:00",
+  "source": "yt-transcripts",
+  "title": "A Navy SEAL's Darkest Secret \ud83d\ude14"
  },
  "ytv:wHciOr9RfeM": {
   "first_seen": "2026-12-15T19:05:29+00:00",
