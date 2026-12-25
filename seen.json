@@ -1207,7 +1207,7 @@
   ],
   "yt_pending": {},
   "yt_stats": {
-   "apify": 578,
+   "apify": 579,
    "direct": 1
   }
  },
@@ -26185,6 +26185,11 @@
   "first_seen": "2026-12-16T15:45:26+00:00",
   "source": "yt-transcripts",
   "title": "Marco Rubio challenges reporter over Cuba\u2019s reported offer"
+ },
+ "ytv:PqusoB2BgIE": {
+  "first_seen": "2026-12-25T14:20:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Nigeria Is A POWDER KEG, Region Could EXPLODE With Violence"
  },
  "ytv:Pr8fe0fBR6k": {
   "first_seen": "2026-12-11T11:45:28+00:00",
