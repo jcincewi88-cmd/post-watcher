@@ -1215,7 +1215,7 @@
    }
   },
   "yt_stats": {
-   "apify": 572,
+   "apify": 573,
    "direct": 1
   }
  },
@@ -28533,6 +28533,11 @@
   "first_seen": "2026-12-09T15:01:00+00:00",
   "source": "yt-transcripts",
   "title": "Governor DeSantis Details Steps He Has Taken to Restore & Protect the Everglades - 12/08/26"
+ },
+ "ytv:Ug-74cDzfG4": {
+  "first_seen": "2026-12-25T08:20:44+00:00",
+  "source": "yt-transcripts",
+  "title": "The ultimate sour cocktail | FT #shorts"
  },
  "ytv:Ug4MG2AcPR8": {
   "first_seen": "2026-11-30T20:50:32+00:00",
