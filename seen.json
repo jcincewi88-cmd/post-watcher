@@ -1215,6 +1215,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=EiD9ogS_11o"
    },
+   "GlD2m7b3IU0": {
+    "channel": "The White House",
+    "next": "2026-12-25T01:45:33+00:00",
+    "title": "President Trump and the First Lady Participate in Calls to Service Members",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=GlD2m7b3IU0"
+   },
    "LQC4VoBSy4I": {
     "channel": "Yahoo Finance",
     "next": "2026-12-25T01:55:47+00:00",
@@ -21851,6 +21858,11 @@
   "first_seen": "2026-12-09T14:25:26+00:00",
   "source": "yt-transcripts",
   "title": "SPECIAL COVERAGE: Fed interest rate decision and Fed Chairman Kevin Warsh\u2019s press conference"
+ },
+ "ytv:GlD2m7b3IU0": {
+  "first_seen": "2026-12-25T01:35:33+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump and the First Lady Participate in Calls to Service Members"
  },
  "ytv:GlylPE1zI_I": {
   "first_seen": "2026-12-05T17:25:21+00:00",
