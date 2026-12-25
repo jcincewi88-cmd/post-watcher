@@ -1215,7 +1215,7 @@
    }
   },
   "yt_stats": {
-   "apify": 573,
+   "apify": 574,
    "direct": 1
   }
  },
@@ -36068,6 +36068,11 @@
   "first_seen": "2026-12-01T02:15:23+00:00",
   "source": "yt-transcripts",
   "title": "Washington Post reporter on how Iran may have been able to access Starlink"
+ },
+ "ytv:jU-vvJo3LWQ": {
+  "first_seen": "2026-12-25T10:20:39+00:00",
+  "source": "yt-transcripts",
+  "title": "The Promise This Navy SEAL Couldn't Keep \ud83d\ude14"
  },
  "ytv:jUiR0yvQyjA": {
   "first_seen": "2026-12-18T15:05:27+00:00",
