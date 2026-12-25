@@ -1207,7 +1207,7 @@
   ],
   "yt_pending": {},
   "yt_stats": {
-   "apify": 574,
+   "apify": 575,
    "direct": 1
   }
  },
@@ -34265,6 +34265,11 @@
   "first_seen": "2026-12-19T02:00:53+00:00",
   "source": "yt-transcripts",
   "title": "Left vs. Right Debate Heats Up as Each Speaker Trades Blows on Policies - 12/18/26"
+ },
+ "ytv:ftfKShZgCIo": {
+  "first_seen": "2026-12-25T11:40:37+00:00",
+  "source": "yt-transcripts",
+  "title": "The 6 Biggest Crypto Predictions for 2027"
  },
  "ytv:fvSLTBLXs5o": {
   "first_seen": "2026-11-23T22:30:30+00:00",
