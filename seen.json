@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 609,
+   "apify": 610,
    "direct": 1
   }
  },
@@ -22967,6 +22967,11 @@
   "first_seen": "2026-12-10T17:30:53+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Invites New Press Secretary Mike Waltz on Stage for Remarks - 12/09/26"
+ },
+ "ytv:J-PvQADYn0k": {
+  "first_seen": "2026-12-25T21:35:49+00:00",
+  "source": "yt-transcripts",
+  "title": "A pod of orcas greets boaters in shallow waters"
  },
  "ytv:J-tbShhTHk4": {
   "first_seen": "2026-11-25T18:15:30+00:00",
