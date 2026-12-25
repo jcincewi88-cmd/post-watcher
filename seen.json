@@ -1206,23 +1206,16 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "6fyUFY-xqdU": {
-    "channel": "Matt Walsh",
-    "next": "2026-12-25T16:20:35+00:00",
-    "title": "There's a reason this cartoon is still relevant",
-    "tries": 0,
-    "url": "https://www.youtube.com/watch?v=6fyUFY-xqdU"
-   },
    "udP-1ymodfI": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-25T16:15:49+00:00",
+    "next": "2026-12-25T17:45:43+00:00",
     "title": "LIVE: Holiday lights viewer takeover, Christmas celebrations from around the world, top stories",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=udP-1ymodfI"
    }
   },
   "yt_stats": {
-   "apify": 587,
+   "apify": 589,
    "direct": 1
   }
  },
@@ -30345,6 +30338,11 @@
   "first_seen": "2026-12-02T18:45:32+00:00",
   "source": "yt-transcripts",
   "title": "SHOCK POLL: MAJORITY Of Dems Prefer SOCIALISM Over Capitalism"
+ },
+ "ytv:YMWOZeU5Zxo": {
+  "first_seen": "2026-12-25T16:25:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Russia claims Ukraine violated ceasefire over 3,000 times"
  },
  "ytv:YNFmDAlNhKY": {
   "first_seen": "2026-11-24T01:35:19+00:00",
