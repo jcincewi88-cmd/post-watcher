@@ -1273,7 +1273,7 @@
    }
   },
   "yt_stats": {
-   "apify": 555,
+   "apify": 556,
    "direct": 1
   }
  },
@@ -41516,6 +41516,11 @@
   "first_seen": "2026-12-10T21:35:31+00:00",
   "source": "yt-transcripts",
   "title": "FULL EVENT: AG Uthmeier Delivers Remarks & Awards $680K for Human Trafficking Survivors - 12/10/26"
+ },
+ "ytv:usOvXvc87Lo": {
+  "first_seen": "2026-12-25T01:10:42+00:00",
+  "source": "yt-transcripts",
+  "title": "\"There'll Never Be Enough Time\" \ud83d\ude14"
  },
  "ytv:usPQflVSFwI": {
   "first_seen": "2026-12-10T03:20:41+00:00",
