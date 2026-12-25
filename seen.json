@@ -1215,7 +1215,7 @@
    }
   },
   "yt_stats": {
-   "apify": 586,
+   "apify": 587,
    "direct": 1
   }
  },
@@ -38858,6 +38858,11 @@
   "first_seen": "2026-12-20T17:25:50+00:00",
   "source": "yt-transcripts",
   "title": "Sen. Bernie Sanders says voters said they \"don't want to give Trump more money\" for Iran war"
+ },
+ "ytv:p2Vjk1QGl5c": {
+  "first_seen": "2026-12-25T16:15:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Desi and Jordan get caught in the crossfire of the \u201cWar on Christmas\u201d"
  },
  "ytv:p2fXI0uP10A": {
   "first_seen": "2026-12-09T20:25:33+00:00",
