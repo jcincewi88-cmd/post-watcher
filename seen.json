@@ -1259,7 +1259,7 @@
    }
   },
   "yt_stats": {
-   "apify": 563,
+   "apify": 564,
    "direct": 1
   }
  },
@@ -31802,6 +31802,11 @@
   "first_seen": "2026-12-18T18:50:43+00:00",
   "source": "yt-transcripts",
   "title": "Teen suspect in Jacky Liang case released from custody"
+ },
+ "ytv:aJyH1eEk4lM": {
+  "first_seen": "2026-12-25T02:20:40+00:00",
+  "source": "yt-transcripts",
+  "title": "EXPENSIVE MISTAKE: Trump flags TRADE WAR risks over chip export bill"
  },
  "ytv:aKvSHLM0IYM": {
   "first_seen": "2026-12-06T06:50:54+00:00",
