@@ -1238,7 +1238,7 @@
    }
   },
   "yt_stats": {
-   "apify": 569,
+   "apify": 570,
    "direct": 1
   }
  },
@@ -20296,6 +20296,11 @@
   "first_seen": "2026-12-23T06:25:54+00:00",
   "source": "yt-transcripts",
   "title": "The Unexpected Winner of the AI boom"
+ },
+ "ytv:DhcyUvFn9wg": {
+  "first_seen": "2026-12-25T05:31:13+00:00",
+  "source": "yt-transcripts",
+  "title": "The Scene Lone Survivor Never Showed \ud83d\ude14"
  },
  "ytv:DiIYy6mqX5k": {
   "first_seen": "2026-12-02T21:15:32+00:00",
