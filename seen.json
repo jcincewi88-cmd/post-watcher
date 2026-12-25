@@ -1259,7 +1259,7 @@
    }
   },
   "yt_stats": {
-   "apify": 564,
+   "apify": 565,
    "direct": 1
   }
  },
@@ -29167,6 +29167,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "she's got a point"
+ },
+ "ytv:VrNuUNkPrGc": {
+  "first_seen": "2026-12-25T02:25:43+00:00",
+  "source": "yt-transcripts",
+  "title": "One of the Most Heroic Acts in Navy SEAL History \ud83e\udd2f"
  },
  "ytv:VsOxcUvlYLA": {
   "first_seen": "2026-12-09T19:30:41+00:00",
