@@ -1229,13 +1229,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=OHb2YkPBeDw"
    },
-   "OjJpz9yA_58": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-25T00:11:00+00:00",
-    "title": "TRACKING SANTA LIVE: NORAD Santa tracker 2026",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=OjJpz9yA_58"
-   },
    "YxGIvj1cxpI": {
     "channel": "Saturday Night Live",
     "next": "2026-12-25T04:05:38+00:00",
@@ -1263,6 +1256,13 @@
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=ug9wBNxTMe8"
+   },
+   "w7GxZRQISds": {
+    "channel": "The White House",
+    "next": "2026-12-25T00:21:08+00:00",
+    "title": "Official White House Yule Log to Relax & Unwrap Gifts To",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=w7GxZRQISds"
    },
    "w8oBuPo3Vmc": {
     "channel": "The White House",
@@ -42041,6 +42041,11 @@
   "first_seen": "2026-12-01T18:40:26+00:00",
   "source": "yt-transcripts",
   "title": "President Trump is asked how to prevent another NVIDIA controversy. #news #trump"
+ },
+ "ytv:w7GxZRQISds": {
+  "first_seen": "2026-12-25T00:11:08+00:00",
+  "source": "yt-transcripts",
+  "title": "Official White House Yule Log to Relax & Unwrap Gifts To"
  },
  "ytv:w7Or5vP1XEo": {
   "first_seen": "2026-12-14T19:10:44+00:00",
