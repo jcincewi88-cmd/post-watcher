@@ -1236,6 +1236,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=YxGIvj1cxpI"
    },
+   "depVX1j_OzI": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-25T01:25:46+00:00",
+    "title": "The REAL Conspiracy Behind Stranger Things, Exposing Montauk",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=depVX1j_OzI"
+   },
    "g__p86JIDcM": {
     "channel": "Saturday Night Live",
     "next": "2026-12-25T02:35:52+00:00",
@@ -1273,7 +1280,7 @@
    }
   },
   "yt_stats": {
-   "apify": 556,
+   "apify": 557,
    "direct": 1
   }
  },
@@ -33222,6 +33229,11 @@
   "source": "yt-transcripts",
   "title": "Is the Jensen Huang Rally Already Fading?"
  },
+ "ytv:depVX1j_OzI": {
+  "first_seen": "2026-12-25T01:15:46+00:00",
+  "source": "yt-transcripts",
+  "title": "The REAL Conspiracy Behind Stranger Things, Exposing Montauk"
+ },
  "ytv:dfC0XN4Xdh4": {
   "first_seen": "2026-11-30T22:20:26+00:00",
   "source": "yt-transcripts",
@@ -34891,6 +34903,11 @@
   "first_seen": "2026-12-04T17:15:30+00:00",
   "source": "yt-transcripts",
   "title": "Trump predicts America will capture ALMOST 50% of chip manufacturing"
+ },
+ "ytv:hAg3eAQ_N0U": {
+  "first_seen": "2026-12-25T01:15:46+00:00",
+  "source": "yt-transcripts",
+  "title": "HO HO HELO RIDE: US Navy gives Santa Claus a lift"
  },
  "ytv:hAk_nj0EP0E": {
   "first_seen": "2026-12-16T19:00:46+00:00",
