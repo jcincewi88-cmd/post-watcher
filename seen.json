@@ -1205,7 +1205,15 @@
    "UCyCAbtIdEpDEBVdoPqWYOlg",
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
-  "yt_pending": {},
+  "yt_pending": {
+   "udP-1ymodfI": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-25T15:15:33+00:00",
+    "title": "LIVE: Holiday lights viewer takeover, Christmas celebrations from around the world, top stories",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=udP-1ymodfI"
+   }
+  },
   "yt_stats": {
    "apify": 580,
    "direct": 1
@@ -41395,6 +41403,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Hegseth's Doomsday Plan, Transgender Fascism, & why Taco Bell is America"
+ },
+ "ytv:udP-1ymodfI": {
+  "first_seen": "2026-12-25T15:05:33+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: Holiday lights viewer takeover, Christmas celebrations from around the world, top stories"
  },
  "ytv:uds_2FKIZ6U": {
   "first_seen": "2026-12-17T21:05:39+00:00",
