@@ -1215,7 +1215,7 @@
    }
   },
   "yt_stats": {
-   "apify": 590,
+   "apify": 592,
    "direct": 1
   }
  },
@@ -29194,6 +29194,11 @@
   "source": "yt-transcripts",
   "title": "Elizabeth Warren Gets Another Shot at Crypto"
  },
+ "ytv:VutuqzzF8xw": {
+  "first_seen": "2026-12-25T17:05:55+00:00",
+  "source": "yt-transcripts",
+  "title": "DECOR DRAWDOWN: CEO explains how consumers are scaling back on Christmas decorations"
+ },
  "ytv:VvF4Q6Jmsc4": {
   "first_seen": "2026-12-20T01:55:36+00:00",
   "source": "yt-transcripts",
@@ -38778,6 +38783,11 @@
   "first_seen": "2026-12-14T21:01:07+00:00",
   "source": "yt-transcripts",
   "title": "A true meeting of the minds"
+ },
+ "ytv:oonnZPPm9nc": {
+  "first_seen": "2026-12-25T17:05:55+00:00",
+  "source": "yt-transcripts",
+  "title": "FAA's new SMART system: Is AI landing planes?"
  },
  "ytv:opQGdqz9ZpI": {
   "first_seen": "2026-12-15T04:00:29+00:00",
