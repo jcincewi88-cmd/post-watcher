@@ -1215,7 +1215,7 @@
    }
   },
   "yt_stats": {
-   "apify": 580,
+   "apify": 581,
    "direct": 1
   }
  },
@@ -37703,6 +37703,11 @@
   "first_seen": "2026-12-18T20:12:53+00:00",
   "source": "yt-transcripts",
   "title": "Transportation secretary Duffy on nationwide ground stop"
+ },
+ "ytv:mjvjFkodyuw": {
+  "first_seen": "2026-12-25T15:10:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Brands want #ChatGPT to recommend their products. Here's why #GEO is gaining traction. #marketing"
  },
  "ytv:mkOKfTcjoa8": {
   "first_seen": "2026-11-26T12:35:20+00:00",
