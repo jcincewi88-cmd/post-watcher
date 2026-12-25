@@ -1205,15 +1205,7 @@
    "UCyCAbtIdEpDEBVdoPqWYOlg",
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
-  "yt_pending": {
-   "w7GxZRQISds": {
-    "channel": "The White House",
-    "next": "2026-12-25T10:55:44+00:00",
-    "title": "Official White House Yule Log to Relax & Unwrap Gifts To",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=w7GxZRQISds"
-   }
-  },
+  "yt_pending": {},
   "yt_stats": {
    "apify": 574,
    "direct": 1
