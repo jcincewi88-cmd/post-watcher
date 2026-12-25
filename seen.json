@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 600,
+   "apify": 601,
    "direct": 1
   }
  },
@@ -24995,6 +24995,11 @@
   "first_seen": "2026-12-06T21:15:22+00:00",
   "source": "yt-transcripts",
   "title": "Schumer announces he will not seek reelection in 2028"
+ },
+ "ytv:NAqYnXXQ1RA": {
+  "first_seen": "2026-12-25T18:50:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Jordi Visser: The Real Reason Bitcoin Crashed"
  },
  "ytv:NArlwJnxp_A": {
   "first_seen": "2026-12-10T23:10:26+00:00",
