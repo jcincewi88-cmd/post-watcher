@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 599,
+   "apify": 600,
    "direct": 1
   }
  },
@@ -21660,6 +21660,11 @@
   "first_seen": "2026-12-11T01:40:37+00:00",
   "source": "yt-transcripts",
   "title": "The secret lives of diplomatic canines: Meet the dogs of D.C.\u2019s Embassy Row"
+ },
+ "ytv:GPUy0PUTnYU": {
+  "first_seen": "2026-12-25T18:30:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Solana and TAO Need Bitcoin First"
  },
  "ytv:GPa6lh5bwQ8": {
   "first_seen": "2026-11-23T22:30:30+00:00",
