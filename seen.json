@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 610,
+   "apify": 611,
    "direct": 1
   }
  },
@@ -37047,6 +37047,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Why Workers In India Risk Their Lives To Recycle Your Old Clothes"
+ },
+ "ytv:l-uqb8k8iDo": {
+  "first_seen": "2026-12-25T22:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Baseball's Pride Hat Controversy Takes a TURN"
  },
  "ytv:l0Tj6Z8OgdY": {
   "first_seen": "2026-12-14T20:05:26+00:00",
