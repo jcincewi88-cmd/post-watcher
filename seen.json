@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 604,
+   "apify": 605,
    "direct": 1
   }
  },
@@ -19180,6 +19180,11 @@
   "first_seen": "2026-12-14T22:25:41+00:00",
   "source": "yt-transcripts",
   "title": "How I Make $150,000 From 9 Income Streams | The Pay Check"
+ },
+ "ytv:BIdVxOAfl4M": {
+  "first_seen": "2026-12-25T19:50:56+00:00",
+  "source": "yt-transcripts",
+  "title": "IShowSpeed\u2019s advice: You don\u2019t have to know what happens next to start."
  },
  "ytv:BIeLB5Xc61U": {
   "first_seen": "2026-12-01T01:20:31+00:00",
