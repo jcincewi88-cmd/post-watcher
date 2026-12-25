@@ -1208,14 +1208,14 @@
   "yt_pending": {
    "udP-1ymodfI": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-25T15:15:33+00:00",
+    "next": "2026-12-25T15:35:36+00:00",
     "title": "LIVE: Holiday lights viewer takeover, Christmas celebrations from around the world, top stories",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=udP-1ymodfI"
    }
   },
   "yt_stats": {
-   "apify": 581,
+   "apify": 583,
    "direct": 1
   }
  },
@@ -17354,6 +17354,11 @@
   "source": "yt-transcripts",
   "title": "Ava DuVernay Explains the 14th Amendment\u2019s Relevance Today | The Daily Show"
  },
+ "ytv:7R8LpNdJ7j0": {
+  "first_seen": "2026-12-25T15:15:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Diplo: 'There's a big generational shift' of young people prioritizing health"
+ },
  "ytv:7RFcpORS4GI": {
   "first_seen": "2026-11-28T14:10:25+00:00",
   "source": "yt-transcripts",
@@ -31788,6 +31793,11 @@
   "first_seen": "2026-12-18T18:50:43+00:00",
   "source": "yt-transcripts",
   "title": "Teen suspect in Jacky Liang case released from custody"
+ },
+ "ytv:aJPrpycgvvg": {
+  "first_seen": "2026-12-25T15:15:36+00:00",
+  "source": "yt-transcripts",
+  "title": "King Charles III Annual Christmas Message"
  },
  "ytv:aJyH1eEk4lM": {
   "first_seen": "2026-12-25T02:20:40+00:00",
