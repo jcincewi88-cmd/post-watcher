@@ -1270,17 +1270,10 @@
     "title": "Official White House Yule Log to Relax & Unwrap Gifts To",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=w7GxZRQISds"
-   },
-   "w8oBuPo3Vmc": {
-    "channel": "The White House",
-    "next": "2026-12-25T01:15:52+00:00",
-    "title": "President Trump and the First Lady Participate in Calls to Service Members",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=w8oBuPo3Vmc"
    }
   },
   "yt_stats": {
-   "apify": 557,
+   "apify": 559,
    "direct": 1
   }
  },
@@ -37338,6 +37331,11 @@
   "first_seen": "2026-12-15T03:35:26+00:00",
   "source": "yt-transcripts",
   "title": "WATCH: Trump addresses world leaders during G20 dinner in Florida"
+ },
+ "ytv:lxf8d4Pzq1A": {
+  "first_seen": "2026-12-25T01:20:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Why He Chose America Over Britain"
  },
  "ytv:lyjJOWjIcnw": {
   "first_seen": "2026-11-30T17:25:28+00:00",
