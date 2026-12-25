@@ -1207,7 +1207,7 @@
   ],
   "yt_pending": {},
   "yt_stats": {
-   "apify": 575,
+   "apify": 576,
    "direct": 1
   }
  },
@@ -21280,6 +21280,11 @@
   "first_seen": "2026-12-07T18:35:29+00:00",
   "source": "yt-transcripts",
   "title": "POLITICAL EARTHQUAKE: NYC billionaire eyes Senate opportunity amid Schumer retirement talk"
+ },
+ "ytv:FfYK_4W56Lk": {
+  "first_seen": "2026-12-25T12:25:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Why I'm the Luckiest Dude in the World"
  },
  "ytv:FgXtVJ4qRNQ": {
   "first_seen": "2026-12-16T20:50:50+00:00",
