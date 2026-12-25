@@ -1207,7 +1207,7 @@
   ],
   "yt_pending": {},
   "yt_stats": {
-   "apify": 579,
+   "apify": 580,
    "direct": 1
   }
  },
@@ -36035,6 +36035,11 @@
   "first_seen": "2026-12-05T02:05:28+00:00",
   "source": "yt-transcripts",
   "title": "Expert: This is the \u2018black box\u2019 of Chinese politics"
+ },
+ "ytv:jMiW08lC8nw": {
+  "first_seen": "2026-12-25T14:25:37+00:00",
+  "source": "yt-transcripts",
+  "title": "What Will Brazil Look Like in FOUR Years?"
  },
  "ytv:jO0QqI-PWFk": {
   "first_seen": "2026-12-19T17:25:25+00:00",
