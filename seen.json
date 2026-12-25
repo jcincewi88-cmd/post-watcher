@@ -1213,6 +1213,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=ZF2TH2KJTwo"
    },
+   "kt46GZ6WKQs": {
+    "channel": "The New York Times",
+    "next": "2026-12-25T20:10:44+00:00",
+    "title": "Pope Leo Warns of A.I. Risks in Christmas Message",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=kt46GZ6WKQs"
+   },
    "udP-1ymodfI": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-25T20:30:37+00:00",
@@ -36950,6 +36957,11 @@
   "first_seen": "2026-12-13T01:10:38+00:00",
   "source": "yt-transcripts",
   "title": "Lectures in History: World War II Aircraft Carrier Warfare"
+ },
+ "ytv:kt46GZ6WKQs": {
+  "first_seen": "2026-12-25T20:00:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Pope Leo Warns of A.I. Risks in Christmas Message"
  },
  "ytv:kt7Sut_2sko": {
   "first_seen": "2026-12-02T20:10:25+00:00",
