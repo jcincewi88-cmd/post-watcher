@@ -1259,17 +1259,10 @@
    },
    "pO6q7QHSJwQ": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-25T01:40:57+00:00",
+    "next": "2026-12-25T07:01:01+00:00",
     "title": "OpenAI says its AI agents held a virtual wedding. \ud83d\udc8d\ud83d\udc92",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=pO6q7QHSJwQ"
-   },
-   "ug9wBNxTMe8": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-25T01:35:36+00:00",
-    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
     "tries": 6,
-    "url": "https://www.youtube.com/watch?v=ug9wBNxTMe8"
+    "url": "https://www.youtube.com/watch?v=pO6q7QHSJwQ"
    },
    "w7GxZRQISds": {
     "channel": "The White House",
@@ -1280,7 +1273,7 @@
    }
   },
   "yt_stats": {
-   "apify": 559,
+   "apify": 560,
    "direct": 1
   }
  },
