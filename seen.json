@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 607,
+   "apify": 609,
    "direct": 1
   }
  },
@@ -25098,6 +25098,11 @@
   "source": "yt-transcripts",
   "title": "Trump's Treasury chief on prices, AI and Iran | The Axios Show"
  },
+ "ytv:NKXfq5kOQe0": {
+  "first_seen": "2026-12-25T21:25:35+00:00",
+  "source": "yt-transcripts",
+  "title": "California Pizza Kitchen founder's BLUNT reality check to entrepreneurs"
+ },
  "ytv:NLGkKRe_wpI": {
   "first_seen": "2026-12-05T07:05:19+00:00",
   "source": "yt-transcripts",
@@ -25387,6 +25392,11 @@
   "first_seen": "2026-12-05T15:05:22+00:00",
   "source": "yt-transcripts",
   "title": "Gavin Newsom reflects on his relationship with Warren Buffett"
+ },
+ "ytv:O1KwdgM56ww": {
+  "first_seen": "2026-12-25T21:25:35+00:00",
+  "source": "yt-transcripts",
+  "title": "California pizza mogul delivers BLUNT reality check to entrepreneurs"
  },
  "ytv:O1Y00FNbr2o": {
   "first_seen": "2026-12-01T01:15:29+00:00",
