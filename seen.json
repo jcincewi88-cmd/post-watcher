@@ -1208,9 +1208,9 @@
   "yt_pending": {
    "ZF2TH2KJTwo": {
     "channel": "Saturday Night Live",
-    "next": "2026-12-25T18:00:38+00:00",
+    "next": "2026-12-25T18:40:52+00:00",
     "title": "the grinch really does have a heart after all",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=ZF2TH2KJTwo"
    },
    "udP-1ymodfI": {
@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 596,
+   "apify": 597,
    "direct": 1
   }
  },
@@ -26885,6 +26885,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Who Really Owns the Land Kushner Got."
+ },
+ "ytv:RBZntSw3NpY": {
+  "first_seen": "2026-12-25T18:00:52+00:00",
+  "source": "yt-transcripts",
+  "title": "\"It's Patented\" DARPA Is Spying On the Future | Julia Mossbridge"
  },
  "ytv:RB_lL_CjjaQ": {
   "first_seen": "2026-12-15T00:25:29+00:00",
