@@ -1231,7 +1231,7 @@
    }
   },
   "yt_stats": {
-   "apify": 570,
+   "apify": 571,
    "direct": 1
   }
  },
@@ -32039,6 +32039,11 @@
   "first_seen": "2026-11-29T10:00:38+00:00",
   "source": "yt-transcripts",
   "title": "The Guardian speaks to voters as Spain heads to the polls"
+ },
+ "ytv:b-Tb1aoDwVI": {
+  "first_seen": "2026-12-25T06:30:58+00:00",
+  "source": "yt-transcripts",
+  "title": "This Navy SEAL Should Not Be Alive \ud83e\udd2f"
  },
  "ytv:b0IqOU2E9Dg": {
   "first_seen": "2026-12-10T17:10:33+00:00",
