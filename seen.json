@@ -1259,7 +1259,7 @@
    }
   },
   "yt_stats": {
-   "apify": 562,
+   "apify": 563,
    "direct": 1
   }
  },
@@ -38907,6 +38907,11 @@
   "first_seen": "2026-12-16T13:10:28+00:00",
   "source": "yt-transcripts",
   "title": "U.S. Special Envoys Jared Kushner, Steve Witkoff attend Ukraine-Russia POW swap"
+ },
+ "ytv:pJBCvMKATCU": {
+  "first_seen": "2026-12-25T02:15:59+00:00",
+  "source": "yt-transcripts",
+  "title": "Meat goes flying at this Christmas meat auction in London"
  },
  "ytv:pKJvAtvvxww": {
   "first_seen": "2026-12-23T22:50:41+00:00",
