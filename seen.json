@@ -1238,7 +1238,7 @@
    }
   },
   "yt_stats": {
-   "apify": 567,
+   "apify": 568,
    "direct": 1
   }
  },
@@ -37061,6 +37061,11 @@
   "first_seen": "2026-11-27T19:45:34+00:00",
   "source": "yt-transcripts",
   "title": "it\u2019s time to shop!"
+ },
+ "ytv:lRgLQnH-hck": {
+  "first_seen": "2026-12-25T04:30:54+00:00",
+  "source": "yt-transcripts",
+  "title": "'MAYOR GRINCH': Mamdani wants to JACK UP corporate taxes in NYC"
  },
  "ytv:lS6XHPqXGTo": {
   "first_seen": "2026-11-25T04:10:29+00:00",
