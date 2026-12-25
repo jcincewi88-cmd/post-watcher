@@ -1215,13 +1215,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=EiD9ogS_11o"
    },
-   "GlD2m7b3IU0": {
-    "channel": "The White House",
-    "next": "2026-12-25T02:05:36+00:00",
-    "title": "President Trump and the First Lady Participate in Calls to Service Members",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=GlD2m7b3IU0"
-   },
    "OHb2YkPBeDw": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-25T05:55:39+00:00",
@@ -1266,7 +1259,7 @@
    }
   },
   "yt_stats": {
-   "apify": 560,
+   "apify": 562,
    "direct": 1
   }
  },
@@ -22184,6 +22177,11 @@
   "first_seen": "2026-12-23T22:55:55+00:00",
   "source": "yt-transcripts",
   "title": "How \u2018The Nutcracker\u2019 Created the Sound of Christmas"
+ },
+ "ytv:HLq-oaFJxj8": {
+  "first_seen": "2026-12-25T02:06:02+00:00",
+  "source": "yt-transcripts",
+  "title": "Why These Former NASA Astronauts Have a New Mission on Earth | WSJ"
  },
  "ytv:HNAMjiEPWF4": {
   "first_seen": "2026-12-02T12:15:34+00:00",
