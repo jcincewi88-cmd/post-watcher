@@ -1215,7 +1215,7 @@
    }
   },
   "yt_stats": {
-   "apify": 583,
+   "apify": 584,
    "direct": 1
   }
  },
@@ -18583,6 +18583,11 @@
   "first_seen": "2026-12-17T20:40:29+00:00",
   "source": "yt-transcripts",
   "title": "PM Burnham: Replace House of Lords with senate"
+ },
+ "ytv:A0BEbchF7Lw": {
+  "first_seen": "2026-12-25T15:20:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Kodiak AI launches driverless semi-trucks on Texas highways"
  },
  "ytv:A0Ct1p7dv-I": {
   "first_seen": "2026-12-12T08:00:39+00:00",
