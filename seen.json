@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 597,
+   "apify": 598,
    "direct": 1
   }
  },
@@ -24000,6 +24000,11 @@
   "first_seen": "2026-12-09T21:05:27+00:00",
   "source": "yt-transcripts",
   "title": "Iran\u2019s Foreign Minister on JD Vance"
+ },
+ "ytv:LEkzFyLaEzY": {
+  "first_seen": "2026-12-25T18:10:41+00:00",
+  "source": "yt-transcripts",
+  "title": "The Corruption SCANDAL That Shook Brazil"
  },
  "ytv:LEq5eaL5SeI": {
   "first_seen": "2026-11-28T16:05:24+00:00",
