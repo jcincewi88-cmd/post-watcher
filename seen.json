@@ -1206,6 +1206,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "6fyUFY-xqdU": {
+    "channel": "Matt Walsh",
+    "next": "2026-12-25T16:20:35+00:00",
+    "title": "There's a reason this cartoon is still relevant",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=6fyUFY-xqdU"
+   },
    "udP-1ymodfI": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-25T16:15:49+00:00",
@@ -17073,6 +17080,11 @@
   "first_seen": "2026-12-09T22:10:33+00:00",
   "source": "yt-transcripts",
   "title": "This Is What GREAT Parenting Looks Like"
+ },
+ "ytv:6fyUFY-xqdU": {
+  "first_seen": "2026-12-25T16:20:35+00:00",
+  "source": "yt-transcripts",
+  "title": "There's a reason this cartoon is still relevant"
  },
  "ytv:6gJKyPYq448": {
   "first_seen": "2026-12-09T17:15:38+00:00",
