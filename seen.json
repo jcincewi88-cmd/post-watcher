@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 662,
+   "apify": 663,
    "direct": 1
   }
  },
@@ -23035,6 +23035,11 @@
   "first_seen": "2026-12-16T14:10:36+00:00",
   "source": "yt-transcripts",
   "title": "Agent CHARGED With Murder in Alex Pretti Killing, A SHOWDOWN Looms"
+ },
+ "ytv:IonF6JHJlBM": {
+  "first_seen": "2026-12-26T23:05:42+00:00",
+  "source": "yt-transcripts",
+  "title": "This EV drove the length of Britain powered by the wind"
  },
  "ytv:IpXzjIvCvQc": {
   "first_seen": "2026-12-13T06:50:26+00:00",
