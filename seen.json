@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 651,
+   "apify": 652,
    "direct": 1
   }
  },
@@ -39947,6 +39947,11 @@
   "first_seen": "2026-12-08T23:05:21+00:00",
   "source": "yt-transcripts",
   "title": "9 European bison trapped in muddy swamp rescued by conservationists, fire fighters"
+ },
+ "ytv:qXLWOM8GtrY": {
+  "first_seen": "2026-12-26T20:15:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Why was \u201cunder God\u201d added to the Pledge of Allegiance?"
  },
  "ytv:qXaP3Y64IGI": {
   "first_seen": "2026-12-23T22:01:00+00:00",
