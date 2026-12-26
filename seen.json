@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 640,
+   "apify": 641,
    "direct": 1
   }
  },
@@ -39592,6 +39592,11 @@
   "first_seen": "2026-11-30T23:25:23+00:00",
   "source": "yt-transcripts",
   "title": "Why is Pakistan supporting Saudi Arabia's fight against Yemen's Houti rebels? | FT #shorts"
+ },
+ "ytv:pvXUiTIfe_0": {
+  "first_seen": "2026-12-26T18:30:43+00:00",
+  "source": "yt-transcripts",
+  "title": "How \u2018East of Eden\u2019 Humanizes a Villain"
  },
  "ytv:pvt-U6NiI3c": {
   "first_seen": "2026-12-12T15:10:29+00:00",
