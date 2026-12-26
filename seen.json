@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 663,
+   "apify": 665,
    "direct": 1
   }
  },
@@ -32661,6 +32661,11 @@
   "source": "yt-transcripts",
   "title": "This war is so won #DailyShow #IranWar #Trump"
  },
+ "ytv:bp_Xkjyhupc": {
+  "first_seen": "2026-12-26T23:10:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Cyberattack triggers STATE OF EMERGENCY: Here's what happened in Kansas"
+ },
  "ytv:br7JGaJV9q0": {
   "first_seen": "2026-12-22T15:10:51+00:00",
   "source": "yt-transcripts",
@@ -42260,6 +42265,11 @@
   "first_seen": "2026-12-15T23:20:44+00:00",
   "source": "yt-transcripts",
   "title": "The Kidnapper's Bunker Had Only One Way In \ud83d\ude33"
+ },
+ "ytv:vXAv_pdls7I": {
+  "first_seen": "2026-12-26T23:10:44+00:00",
+  "source": "yt-transcripts",
+  "title": "BILLIONS UNPAID: Newsom touts fiscal health despite $20 BILLION covid debt"
  },
  "ytv:vYIpwhHv1Y4": {
   "first_seen": "2026-12-16T01:10:29+00:00",
