@@ -1208,9 +1208,9 @@
   "yt_pending": {
    "5zU8aVRdpcE": {
     "channel": "Guardian News",
-    "next": "2026-12-26T16:50:43+00:00",
+    "next": "2026-12-26T22:11:20+00:00",
     "title": "Pope warns against 'darkness of humanity' in Christmas address",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=5zU8aVRdpcE"
    },
    "QXNy8Xucel4": {
@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 631,
+   "apify": 632,
    "direct": 1
   }
  },
@@ -18597,6 +18597,11 @@
   "first_seen": "2026-12-04T16:35:29+00:00",
   "source": "yt-transcripts",
   "title": "'SHOWN THE DOOR IMMEDIATELY': China expert calls for Lutnick to be ousted as Commerce chief"
+ },
+ "ytv:9nRHopcHR04": {
+  "first_seen": "2026-12-26T16:51:20+00:00",
+  "source": "yt-transcripts",
+  "title": "Florida mass stabbing: 3 children among the dead in St. Petersburg apartment attack"
  },
  "ytv:9neMGjVX39E": {
   "first_seen": "2026-12-03T20:35:28+00:00",
