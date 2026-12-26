@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 625,
+   "apify": 626,
    "direct": 1
   }
  },
@@ -32835,6 +32835,11 @@
   "first_seen": "2026-12-23T20:45:51+00:00",
   "source": "yt-transcripts",
   "title": "How Jewish immigrants shaped Christmas music"
+ },
+ "ytv:cRimzPqeuIw": {
+  "first_seen": "2026-12-26T15:30:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Missile strike kills one, 13+ injured in Ukraine"
  },
  "ytv:cRjwDaQdAaM": {
   "first_seen": "2026-12-19T15:20:32+00:00",
