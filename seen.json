@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 619,
+   "apify": 620,
    "direct": 1
   }
  },
@@ -36940,6 +36940,11 @@
   "first_seen": "2026-12-06T01:05:22+00:00",
   "source": "yt-transcripts",
   "title": "Lectures in History: The United States' Origin Story"
+ },
+ "ytv:kg89oaCHs8M": {
+  "first_seen": "2026-12-26T13:05:34+00:00",
+  "source": "yt-transcripts",
+  "title": "This \u2018sofa surfer\u2019 drives through London in search of stories"
  },
  "ytv:kh2_z-gszBA": {
   "first_seen": "2026-12-04T10:40:25+00:00",
