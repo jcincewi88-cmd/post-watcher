@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 661,
+   "apify": 662,
    "direct": 1
   }
  },
@@ -26355,6 +26355,11 @@
   "first_seen": "2026-12-17T19:00:38+00:00",
   "source": "yt-transcripts",
   "title": "Massie: Trump terrified of what's in Epstein files"
+ },
+ "ytv:PeIdjJAdFDA": {
+  "first_seen": "2026-12-26T22:55:43+00:00",
+  "source": "yt-transcripts",
+  "title": "US warship spotted off Cuba's coast as tensions rise"
  },
  "ytv:PfnrRU_fg30": {
   "first_seen": "2026-12-14T19:01:01+00:00",
