@@ -1213,6 +1213,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=5zU8aVRdpcE"
    },
+   "QXNy8Xucel4": {
+    "channel": "The Tim Dillon Show",
+    "next": "2026-12-26T16:21:05+00:00",
+    "title": "Timoth\u00e9e Chalamet, Erika Kirk, & A Look Back From Outer Space | The Tim Dillon Show #527",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=QXNy8Xucel4"
+   },
    "wD1SgNMa0I4": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-26T16:20:57+00:00",
@@ -1222,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 628,
+   "apify": 630,
    "direct": 1
   }
  },
@@ -26736,6 +26743,11 @@
   "source": "yt-transcripts",
   "title": "Trump\u2019s Deep Ties to Nvidia Exposed, He Blames the Scandal on Biden & the MAGA-Verse's Newest Star"
  },
+ "ytv:QXNy8Xucel4": {
+  "first_seen": "2026-12-26T16:11:05+00:00",
+  "source": "yt-transcripts",
+  "title": "Timoth\u00e9e Chalamet, Erika Kirk, & A Look Back From Outer Space | The Tim Dillon Show #527"
+ },
  "ytv:QYKqZQXTaOA": {
   "first_seen": "2026-12-04T18:10:27+00:00",
   "source": "yt-transcripts",
@@ -33510,6 +33522,11 @@
   "first_seen": "2026-12-06T13:15:43+00:00",
   "source": "yt-transcripts",
   "title": "WATCH LIVE: Chuck Schumer announces retirement"
+ },
+ "ytv:ds2B5IgECWs": {
+  "first_seen": "2026-12-26T16:11:05+00:00",
+  "source": "yt-transcripts",
+  "title": "Liberal Says Trump DEMONIZES Immigrants, MAGA Says Illegal is ILLEGAL"
  },
  "ytv:ds9X_AGLE5I": {
   "first_seen": "2026-12-04T01:10:40+00:00",
@@ -40915,6 +40932,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Can Nvidia survive without Jensen Huang?"
+ },
+ "ytv:sy0ND8UVCb4": {
+  "first_seen": "2026-12-26T16:11:05+00:00",
+  "source": "yt-transcripts",
+  "title": "A real historic moment"
  },
  "ytv:syng-FF7KoU": {
   "first_seen": "2026-12-04T17:30:45+00:00",
