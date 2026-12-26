@@ -1215,14 +1215,14 @@
    },
    "wD1SgNMa0I4": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-26T15:10:45+00:00",
+    "next": "2026-12-26T15:35:38+00:00",
     "title": "LIVE: Holiday travel, Russia-Ukraine war, US-Cuba tensions, Iran war latest, more top stories",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=wD1SgNMa0I4"
    }
   },
   "yt_stats": {
-   "apify": 624,
+   "apify": 625,
    "direct": 1
   }
  },
@@ -39600,6 +39600,11 @@
   "first_seen": "2026-11-27T19:15:38+00:00",
   "source": "yt-transcripts",
   "title": "\"You're Full Of S***!\" Are Christians Like Russell Brand 'God Grifters'? | Feat. Professor Dave"
+ },
+ "ytv:q29BBWfOelU": {
+  "first_seen": "2026-12-26T15:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "How AI data centers are transforming the construction industry"
  },
  "ytv:q2O-Zd5LzCs": {
   "first_seen": "2026-12-12T19:05:31+00:00",
