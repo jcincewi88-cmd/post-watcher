@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 637,
+   "apify": 638,
    "direct": 1
   }
  },
@@ -25287,6 +25287,11 @@
   "first_seen": "2026-11-26T01:15:29+00:00",
   "source": "yt-transcripts",
   "title": "Raised by the Devil Himself \ud83d\ude14"
+ },
+ "ytv:Na7mk6liFg8": {
+  "first_seen": "2026-12-26T17:55:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Families Across America Thank President Trump For Trump Accounts"
  },
  "ytv:NaMYGrDR6fo": {
   "first_seen": "2026-12-14T19:20:34+00:00",
