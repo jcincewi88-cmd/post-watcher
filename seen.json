@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 632,
+   "apify": 636,
    "direct": 1
   }
  },
@@ -22578,6 +22578,11 @@
   "source": "yt-transcripts",
   "title": "THIS IS CRAZY"
  },
+ "ytv:HzLtZDWWeeA": {
+  "first_seen": "2026-12-26T17:10:59+00:00",
+  "source": "yt-transcripts",
+  "title": "OBAMACARE SUBSIDIES: Scrutiny over $21 BILLION in payments"
+ },
  "ytv:I0smKJWaq7I": {
   "first_seen": "2026-12-23T16:10:51+00:00",
   "source": "yt-transcripts",
@@ -22882,6 +22887,11 @@
   "first_seen": "2026-11-29T03:30:32+00:00",
   "source": "yt-transcripts",
   "title": "Can a Record Label Control an Artist?"
+ },
+ "ytv:Id7kR5nhXTQ": {
+  "first_seen": "2026-12-26T17:10:59+00:00",
+  "source": "yt-transcripts",
+  "title": "CASH LEFT BEHIND: Trump urges parents to sign up for FREE MONEY"
  },
  "ytv:Id87wHRcdGQ": {
   "first_seen": "2026-12-21T13:55:49+00:00",
@@ -43248,6 +43258,11 @@
   "source": "yt-transcripts",
   "title": "they all have work tomorrow"
  },
+ "ytv:xrdwAw8lbME": {
+  "first_seen": "2026-12-26T17:10:59+00:00",
+  "source": "yt-transcripts",
+  "title": "What happened to America's #bell industry? #manufacturing #smallbusiness"
+ },
  "ytv:xsJ0SOKS4pg": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -43497,6 +43512,11 @@
   "first_seen": "2026-12-16T16:05:24+00:00",
   "source": "yt-transcripts",
   "title": "GOP rep EXPOSES Republicans who blocked MASSIVE defense bill"
+ },
+ "ytv:yLHCaWTqpwI": {
+  "first_seen": "2026-12-26T17:10:59+00:00",
+  "source": "yt-transcripts",
+  "title": "How Robert Eggers Mixes Horror With History in \u2018Werwulf\u2019 | Anatomy of a Scene"
  },
  "ytv:yLeWDAiDX3U": {
   "first_seen": "2026-12-07T20:55:30+00:00",
