@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 653,
+   "apify": 654,
    "direct": 1
   }
  },
@@ -36082,6 +36082,11 @@
   "first_seen": "2026-12-01T15:20:40+00:00",
   "source": "yt-transcripts",
   "title": "BREAKING: Jensen Says He BROKE NO LAWS, Had No Idea Lover Was 'Spy'"
+ },
+ "ytv:isIL7Ay0WQs": {
+  "first_seen": "2026-12-26T20:51:00+00:00",
+  "source": "yt-transcripts",
+  "title": "King tides and large waves slam Northern California"
  },
  "ytv:itk7iDFNTkw": {
   "first_seen": "2026-12-17T03:15:33+00:00",
