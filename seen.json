@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 650,
+   "apify": 651,
    "direct": 1
   }
  },
@@ -43082,6 +43082,11 @@
   "first_seen": "2026-11-26T06:10:28+00:00",
   "source": "yt-transcripts",
   "title": "This is DECADES in the making: Allied Pilots Association spokesperson"
+ },
+ "ytv:xPfRLA1C_2M": {
+  "first_seen": "2026-12-26T20:00:47+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump issues stern warning to Iran"
  },
  "ytv:xPt0JYKeNPc": {
   "first_seen": "2026-12-07T18:15:39+00:00",
