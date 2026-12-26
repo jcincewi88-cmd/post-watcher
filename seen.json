@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 652,
+   "apify": 653,
    "direct": 1
   }
  },
@@ -18382,6 +18382,11 @@
   "first_seen": "2026-12-16T17:40:41+00:00",
   "source": "yt-transcripts",
   "title": "TRUMP G20 HUMILIATION: Falling Asleep, Iran \"On The Balls Of Their A**\"?"
+ },
+ "ytv:9GPRVMjZ66Q": {
+  "first_seen": "2026-12-26T20:20:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Navy SEAL\u2019s Emotional Account of Seeing Marcus Luttrell Alive After His Rescue"
  },
  "ytv:9H8grM4qiZU": {
   "first_seen": "2026-12-16T04:00:38+00:00",
