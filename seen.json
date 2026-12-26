@@ -1215,7 +1215,7 @@
    }
   },
   "yt_stats": {
-   "apify": 618,
+   "apify": 619,
    "direct": 1
   }
  },
@@ -13648,6 +13648,11 @@
   "first_seen": "2026-12-23T02:30:41+00:00",
   "source": "yt-transcripts",
   "title": "BREAKING: Hollywood legend Clint Eastwood dead at 96"
+ },
+ "ytv:-XP__XwGRVE": {
+  "first_seen": "2026-12-26T11:21:23+00:00",
+  "source": "yt-transcripts",
+  "title": "Why hangovers get worse as you get older | The Economist"
  },
  "ytv:-XSYXGVqKNk": {
   "first_seen": "2026-12-21T15:10:30+00:00",
