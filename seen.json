@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 647,
+   "apify": 649,
    "direct": 1
   }
  },
@@ -16117,6 +16117,11 @@
   "first_seen": "2026-12-03T19:55:34+00:00",
   "source": "yt-transcripts",
   "title": "Elon Musk raises RED FLAGS as tech rivals issue JOINT security warning"
+ },
+ "ytv:4TXow1-i_9E": {
+  "first_seen": "2026-12-26T19:30:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Alex Wang was worth the investment"
  },
  "ytv:4TkW96yJQi8": {
   "first_seen": "2026-12-09T21:55:29+00:00",
@@ -35037,6 +35042,11 @@
   "first_seen": "2026-12-02T16:35:29+00:00",
   "source": "yt-transcripts",
   "title": "Here's a BILLION-Dollar Idea #shorts"
+ },
+ "ytv:gsyjmJ8oWQ0": {
+  "first_seen": "2026-12-26T19:30:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump answers questions on Iran and Cuba"
  },
  "ytv:gtPgsfaon4I": {
   "first_seen": "2026-11-24T01:35:19+00:00",
