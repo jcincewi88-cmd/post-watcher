@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 657,
+   "apify": 658,
    "direct": 1
   }
  },
@@ -36812,6 +36812,11 @@
   "first_seen": "2026-12-10T16:05:26+00:00",
   "source": "yt-transcripts",
   "title": "Dana White RAGE QUITS Interview With Eddie Hearn!"
+ },
+ "ytv:kD6ztzgri6M": {
+  "first_seen": "2026-12-26T21:45:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Israeli military says it eliminated Hezbollah's top military commander"
  },
  "ytv:kDZMZVfGaEo": {
   "first_seen": "2026-12-23T22:25:40+00:00",
