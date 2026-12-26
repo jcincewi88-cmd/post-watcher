@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 654,
+   "apify": 656,
    "direct": 1
   }
  },
@@ -17272,6 +17272,11 @@
   "first_seen": "2026-12-01T23:30:40+00:00",
   "source": "yt-transcripts",
   "title": "Heavy storms bring dangerous flooding to California"
+ },
+ "ytv:7-aLyVNu1rM": {
+  "first_seen": "2026-12-26T21:05:56+00:00",
+  "source": "yt-transcripts",
+  "title": "This is the 'BIGGEST, QUICKEST' startup in American history: IRS CEO"
  },
  "ytv:70800-WgEOI": {
   "first_seen": "2026-12-03T19:05:28+00:00",
@@ -41727,6 +41732,11 @@
   "first_seen": "2026-12-01T18:20:33+00:00",
   "source": "yt-transcripts",
   "title": "Evan Thomas on \"Ability, desire, relentless curiosity\" to be a Writer"
+ },
+ "ytv:uUd6CFGg8go": {
+  "first_seen": "2026-12-26T21:05:56+00:00",
+  "source": "yt-transcripts",
+  "title": "'MONEY ON THE TABLE': Parents missing out as SpaceX shares reach Trump Accounts"
  },
  "ytv:uVrHQHq-B5g": {
   "first_seen": "2026-11-23T22:30:30+00:00",
