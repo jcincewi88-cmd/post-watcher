@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 614,
+   "apify": 615,
    "direct": 1
   }
  },
@@ -16347,6 +16347,11 @@
   "first_seen": "2026-12-16T15:30:55+00:00",
   "source": "yt-transcripts",
   "title": "Governor DeSantis Rattles Off Florida's Education Accomplishments Under His Leadership - 12/15/26"
+ },
+ "ytv:52Wrc5Kv7cI": {
+  "first_seen": "2026-12-26T01:15:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Hell Week on Two Fractured Legs \ud83e\udd2f"
  },
  "ytv:52czWV8ajro": {
   "first_seen": "2026-12-21T03:30:30+00:00",
