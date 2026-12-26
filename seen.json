@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 627,
+   "apify": 628,
    "direct": 1
   }
  },
@@ -18815,6 +18815,11 @@
   "first_seen": "2026-11-26T19:15:40+00:00",
   "source": "yt-transcripts",
   "title": "He made $100K weeks in his parents\u2019 house \u2014 then GAVE IT ALL AWAY to strangers #shorts"
+ },
+ "ytv:AQ7QziwLYDk": {
+  "first_seen": "2026-12-26T16:05:55+00:00",
+  "source": "yt-transcripts",
+  "title": "Lou Diamond Phillips explains how guardrails are already in place for AI performances #dailyshow"
  },
  "ytv:AQID04B9K74": {
   "first_seen": "2026-12-11T02:35:29+00:00",
