@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 636,
+   "apify": 637,
    "direct": 1
   }
  },
@@ -42992,6 +42992,11 @@
   "first_seen": "2026-12-18T01:15:28+00:00",
   "source": "yt-transcripts",
   "title": "Karoline Leavitt Delivers Message to the 2026 Amfest Crowd - 12/17/26"
+ },
+ "ytv:xNTTbKbaVCw": {
+  "first_seen": "2026-12-26T17:25:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Weekly Recap: I Shorted Zcash Twice, Plus Micron and Anthropic"
  },
  "ytv:xONHaGCn7gw": {
   "first_seen": "2026-12-06T13:10:35+00:00",
