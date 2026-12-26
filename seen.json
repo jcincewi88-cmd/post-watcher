@@ -1212,6 +1212,13 @@
     "title": "Pope warns against 'darkness of humanity' in Christmas address",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=5zU8aVRdpcE"
+   },
+   "wD1SgNMa0I4": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-26T15:10:45+00:00",
+    "title": "LIVE: Holiday travel, Russia-Ukraine war, US-Cuba tensions, Iran war latest, more top stories",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=wD1SgNMa0I4"
    }
   },
   "yt_stats": {
@@ -42358,6 +42365,11 @@
   "first_seen": "2026-12-04T10:20:29+00:00",
   "source": "yt-transcripts",
   "title": "OECD updates its global economic outlook \u2013 watch live"
+ },
+ "ytv:wD1SgNMa0I4": {
+  "first_seen": "2026-12-26T15:00:45+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: Holiday travel, Russia-Ukraine war, US-Cuba tensions, Iran war latest, more top stories"
  },
  "ytv:wDlLYcpjGZA": {
   "first_seen": "2026-12-04T16:50:28+00:00",
