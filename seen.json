@@ -1215,7 +1215,7 @@
    }
   },
   "yt_stats": {
-   "apify": 622,
+   "apify": 623,
    "direct": 1
   }
  },
@@ -16163,6 +16163,11 @@
   "first_seen": "2026-12-03T18:18:16+00:00",
   "source": "yt-transcripts",
   "title": "Bill Gates: \"I would definitely slow things down\" | The Economist"
+ },
+ "ytv:4bJYRxT2Pqw": {
+  "first_seen": "2026-12-26T14:15:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Why the World NEEDS Brazil"
  },
  "ytv:4bOSMlSRig8": {
   "first_seen": "2026-12-12T06:35:21+00:00",
