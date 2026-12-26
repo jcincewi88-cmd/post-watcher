@@ -1206,6 +1206,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "5zU8aVRdpcE": {
+    "channel": "Guardian News",
+    "next": "2026-12-26T11:45:43+00:00",
+    "title": "Pope warns against 'darkness of humanity' in Christmas address",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=5zU8aVRdpcE"
+   },
    "DWnX-eCNY_E": {
     "channel": "Saturday Night Live",
     "next": "2026-12-26T13:35:37+00:00",
@@ -16763,6 +16770,11 @@
   "first_seen": "2026-12-15T16:25:30+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Gaggles with Press During the 2026 G20 Summit"
+ },
+ "ytv:5zU8aVRdpcE": {
+  "first_seen": "2026-12-26T11:35:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Pope warns against 'darkness of humanity' in Christmas address"
  },
  "ytv:6-RMsjIJ6dc": {
   "first_seen": "2026-12-16T21:20:30+00:00",
