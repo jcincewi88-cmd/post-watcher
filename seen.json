@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 698,
+   "apify": 699,
    "direct": 1
   }
  },
@@ -29847,6 +29847,11 @@
   "first_seen": "2026-11-25T18:45:24+00:00",
   "source": "yt-transcripts",
   "title": "XRP could go PARABOLIC from 86 cents to $10!"
+ },
+ "ytv:WSLotUrr9bU": {
+  "first_seen": "2026-12-27T18:10:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Five stories to watch in 2027 | The Economist"
  },
  "ytv:WSpNcXHbKr0": {
   "first_seen": "2026-12-20T02:55:23+00:00",
