@@ -1243,7 +1243,7 @@
    }
   },
   "yt_stats": {
-   "apify": 704,
+   "apify": 706,
    "direct": 1
   }
  },
@@ -37342,6 +37342,11 @@
   "source": "yt-transcripts",
   "title": "There's a lot more history to cover"
  },
+ "ytv:kmBrQ-YxPaY": {
+  "first_seen": "2026-12-27T19:05:35+00:00",
+  "source": "yt-transcripts",
+  "title": "The Loudest Silence in Navy SEAL History \ud83d\ude14"
+ },
  "ytv:kmfaMnN2hiI": {
   "first_seen": "2026-12-11T12:40:41+00:00",
   "source": "yt-transcripts",
@@ -41556,6 +41561,11 @@
   "first_seen": "2026-12-24T02:45:48+00:00",
   "source": "yt-transcripts",
   "title": "Why cybersecurity could DOMINATE the 2027 market"
+ },
+ "ytv:tYDviF_BU5I": {
+  "first_seen": "2026-12-27T19:05:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Air Force tankers descend on Florida as Cuba tensions mount"
  },
  "ytv:tYrSs4WtoFw": {
   "first_seen": "2026-12-16T14:50:25+00:00",
