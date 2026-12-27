@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 684,
+   "apify": 685,
    "direct": 1
   }
  },
@@ -24890,6 +24890,11 @@
   "first_seen": "2026-12-19T23:30:40+00:00",
   "source": "yt-transcripts",
   "title": "Vice President JD Vance Delivers Remarks in Phoenix, AZ"
+ },
+ "ytv:MWGGTFzSiqo": {
+  "first_seen": "2026-12-27T15:35:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Avi Felman: SBF Called Me the Day FTX Went Down"
  },
  "ytv:MWZiVKE_AZA": {
   "first_seen": "2026-12-19T22:50:27+00:00",
