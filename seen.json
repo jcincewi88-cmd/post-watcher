@@ -1208,9 +1208,9 @@
   "yt_pending": {
    "JIBi35bt6c4": {
     "channel": "Face the Nation",
-    "next": "2026-12-27T18:40:42+00:00",
+    "next": "2026-12-27T19:05:41+00:00",
     "title": "CBS News correspondents share the biggest stories of 2026 and what's ahead for 2027",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=JIBi35bt6c4"
    },
    "Tb0zeodJ1zE": {
@@ -1222,9 +1222,9 @@
    },
    "ad0uP-nuQvU": {
     "channel": "Face the Nation",
-    "next": "2026-12-27T18:40:42+00:00",
+    "next": "2026-12-27T19:05:41+00:00",
     "title": "CBS News national security experts on the current state of the AI threat",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=ad0uP-nuQvU"
    },
    "shzHk3RKDpg": {
@@ -1243,7 +1243,7 @@
    }
   },
   "yt_stats": {
-   "apify": 701,
+   "apify": 704,
    "direct": 1
   }
  },
@@ -18502,6 +18502,11 @@
   "source": "yt-transcripts",
   "title": "Former Oakland Mayor Sheng Thao convicted in corruption trial"
  },
+ "ytv:9Lj0cBCkKyE": {
+  "first_seen": "2026-12-27T18:45:41+00:00",
+  "source": "yt-transcripts",
+  "title": "2 astronauts exited the International Space Station Sunday for the second in a series of spacewalks."
+ },
  "ytv:9M8Mz_45b1w": {
   "first_seen": "2026-12-01T19:30:28+00:00",
   "source": "yt-transcripts",
@@ -19741,6 +19746,11 @@
   "first_seen": "2026-11-25T15:57:06+00:00",
   "source": "yt-transcripts",
   "title": "Zohran Mamdani Traded 1,100 Officers for 30 Unarmed Civilians #shorts"
+ },
+ "ytv:CGew2EWbQyI": {
+  "first_seen": "2026-12-27T18:45:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Open: This is \"Face the Nation with Margaret Brennan,\" Dec. 27, 2026"
  },
  "ytv:CH8IhnmF764": {
   "first_seen": "2026-12-15T21:00:41+00:00",
@@ -41086,6 +41096,11 @@
   "first_seen": "2026-12-17T02:10:50+00:00",
   "source": "yt-transcripts",
   "title": "Boomers Don't Want Cheaper HOUSING"
+ },
+ "ytv:sYrfok5lqsg": {
+  "first_seen": "2026-12-27T18:45:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Ankur Nagpal: Why I Chose to Be American"
  },
  "ytv:sZHWjKvwsII": {
   "first_seen": "2026-12-03T16:20:42+00:00",
