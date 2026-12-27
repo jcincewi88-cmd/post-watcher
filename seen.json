@@ -1208,14 +1208,14 @@
   "yt_pending": {
    "shzHk3RKDpg": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-27T13:15:46+00:00",
+    "next": "2026-12-27T14:40:36+00:00",
     "title": "TOP STORIES: NASA spacewalk continues, Israel protest turns violent",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=shzHk3RKDpg"
    }
   },
   "yt_stats": {
-   "apify": 679,
+   "apify": 680,
    "direct": 1
   }
  },
@@ -28323,6 +28323,11 @@
   "first_seen": "2026-12-10T15:50:42+00:00",
   "source": "yt-transcripts",
   "title": "President Trump reacts to AOC\u2019s plan to run for Senate instead of the Presidency. #news #trump"
+ },
+ "ytv:TWdJ_EeB4s8": {
+  "first_seen": "2026-12-27T13:20:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Luxury RV demand SURGES as buyers invest in these mobile homes"
  },
  "ytv:TYLjMRDXn3A": {
   "first_seen": "2026-12-20T15:15:27+00:00",
