@@ -1206,12 +1206,26 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "JIBi35bt6c4": {
+    "channel": "Face the Nation",
+    "next": "2026-12-27T18:40:42+00:00",
+    "title": "CBS News correspondents share the biggest stories of 2026 and what's ahead for 2027",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=JIBi35bt6c4"
+   },
    "Tb0zeodJ1zE": {
     "channel": "Guardian News",
     "next": "2026-12-27T18:35:39+00:00",
     "title": "Demonstrators clash with police in violent Israel protests",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=Tb0zeodJ1zE"
+   },
+   "ad0uP-nuQvU": {
+    "channel": "Face the Nation",
+    "next": "2026-12-27T18:40:42+00:00",
+    "title": "CBS News national security experts on the current state of the AI threat",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ad0uP-nuQvU"
    },
    "shzHk3RKDpg": {
     "channel": "LiveNOW from FOX",
@@ -23323,6 +23337,11 @@
   "source": "yt-transcripts",
   "title": "How equations connect us to long-dead mathematicians"
  },
+ "ytv:JIBi35bt6c4": {
+  "first_seen": "2026-12-27T18:30:42+00:00",
+  "source": "yt-transcripts",
+  "title": "CBS News correspondents share the biggest stories of 2026 and what's ahead for 2027"
+ },
  "ytv:JKpwh_oWNpg": {
   "first_seen": "2026-12-19T15:15:32+00:00",
   "source": "yt-transcripts",
@@ -32327,6 +32346,11 @@
   "first_seen": "2026-12-04T19:20:29+00:00",
   "source": "yt-transcripts",
   "title": "REVEALED: Nvidia lawyer reportedly shared US security proposals with Chinese firms"
+ },
+ "ytv:ad0uP-nuQvU": {
+  "first_seen": "2026-12-27T18:30:42+00:00",
+  "source": "yt-transcripts",
+  "title": "CBS News national security experts on the current state of the AI threat"
  },
  "ytv:adP8QYrUZd4": {
   "first_seen": "2026-12-01T11:10:40+00:00",
