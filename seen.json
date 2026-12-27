@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 699,
+   "apify": 700,
    "direct": 1
   }
  },
@@ -34327,6 +34327,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Maybe take out the battery and put it in rice?"
+ },
+ "ytv:f-Q0rucnGuY": {
+  "first_seen": "2026-12-27T18:15:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Even the Biggest Empires FALL"
  },
  "ytv:f-bpwvi8R1A": {
   "first_seen": "2026-12-13T23:20:41+00:00",
