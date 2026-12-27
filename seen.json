@@ -1208,9 +1208,9 @@
   "yt_pending": {
    "Tb0zeodJ1zE": {
     "channel": "Guardian News",
-    "next": "2026-12-27T21:05:55+00:00",
+    "next": "2026-12-27T23:51:01+00:00",
     "title": "Demonstrators clash with police in violent Israel protests",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=Tb0zeodJ1zE"
    },
    "shzHk3RKDpg": {
@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 714,
+   "apify": 717,
    "direct": 1
   }
  },
@@ -22003,6 +22003,11 @@
   "source": "yt-transcripts",
   "title": "Market Talk - SNL"
  },
+ "ytv:GddrE41jXRI": {
+  "first_seen": "2026-12-27T21:11:01+00:00",
+  "source": "yt-transcripts",
+  "title": "Why South Florida\u2019s top luxury broker refuses to act like an influencer"
+ },
  "ytv:GfB3c7q0O2w": {
   "first_seen": "2026-12-17T21:20:45+00:00",
   "source": "yt-transcripts",
@@ -25627,6 +25632,11 @@
   "first_seen": "2026-12-22T18:15:36+00:00",
   "source": "yt-transcripts",
   "title": "Can Electronic Voting Be TRUSTED?"
+ },
+ "ytv:NucUykJj2GM": {
+  "first_seen": "2026-12-27T21:11:01+00:00",
+  "source": "yt-transcripts",
+  "title": "$265 BILLION BOMBSHELL: Trump administration reveals STAGGERING scale of uncovered fraud"
  },
  "ytv:NwaafFwvYYE": {
   "first_seen": "2026-12-10T01:15:30+00:00",
@@ -42882,6 +42892,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang is Out at Nvidia & Bitcoin is Crashing?!"
+ },
+ "ytv:wN6CsI5Z95s": {
+  "first_seen": "2026-12-27T21:11:01+00:00",
+  "source": "yt-transcripts",
+  "title": "\"No Sir, But I Respect You\" \ud83e\udd2f"
  },
  "ytv:wO4A4TR0dw0": {
   "first_seen": "2026-11-23T22:30:30+00:00",
