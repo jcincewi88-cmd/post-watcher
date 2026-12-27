@@ -1206,6 +1206,20 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "DziBGZafBf0": {
+    "channel": "Face the Nation",
+    "next": "2026-12-27T16:00:42+00:00",
+    "title": "CBS News annual correspondents panel",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=DziBGZafBf0"
+   },
+   "ZiuuHos7ub0": {
+    "channel": "Face the Nation",
+    "next": "2026-12-27T16:00:42+00:00",
+    "title": "National security experts look ahead to 2027",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=ZiuuHos7ub0"
+   },
    "shzHk3RKDpg": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-27T17:20:38+00:00",
@@ -20581,6 +20595,11 @@
   "source": "yt-transcripts",
   "title": "When Should Teens Be Held Accountable? #shorts"
  },
+ "ytv:DziBGZafBf0": {
+  "first_seen": "2026-12-27T15:50:42+00:00",
+  "source": "yt-transcripts",
+  "title": "CBS News annual correspondents panel"
+ },
  "ytv:E-9cAxTVjL0": {
   "first_seen": "2026-12-07T18:35:29+00:00",
   "source": "yt-transcripts",
@@ -31390,6 +31409,11 @@
   "first_seen": "2026-11-28T01:10:29+00:00",
   "source": "yt-transcripts",
   "title": "The UNTOLD STORY of Ian Crossland, From Ground Zero to the Super Bowl"
+ },
+ "ytv:ZiuuHos7ub0": {
+  "first_seen": "2026-12-27T15:50:42+00:00",
+  "source": "yt-transcripts",
+  "title": "National security experts look ahead to 2027"
  },
  "ytv:ZjBdLnQ78kI": {
   "first_seen": "2026-12-08T21:05:26+00:00",
