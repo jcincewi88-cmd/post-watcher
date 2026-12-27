@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 688,
+   "apify": 689,
    "direct": 1
   }
  },
@@ -14537,6 +14537,11 @@
   "first_seen": "2026-12-16T18:40:49+00:00",
   "source": "yt-transcripts",
   "title": "Author Michael Ashley Sheds Light on Recent Developments in AI/SI - 12/16/26"
+ },
+ "ytv:1Ia1S2zoxRI": {
+  "first_seen": "2026-12-27T16:16:04+00:00",
+  "source": "yt-transcripts",
+  "title": "It's happening very quick"
  },
  "ytv:1IxNj0HqNco": {
   "first_seen": "2026-12-03T16:35:36+00:00",
