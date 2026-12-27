@@ -1207,7 +1207,7 @@
   ],
   "yt_pending": {},
   "yt_stats": {
-   "apify": 677,
+   "apify": 678,
    "direct": 1
   }
  },
@@ -42440,6 +42440,11 @@
   "first_seen": "2026-12-16T18:45:57+00:00",
   "source": "yt-transcripts",
   "title": "Fire breaks out at petrochemical facility near Houston"
+ },
+ "ytv:vnqFkD_MbW4": {
+  "first_seen": "2026-12-27T08:00:48+00:00",
+  "source": "yt-transcripts",
+  "title": "AI expert warns of growing cybersecurity risks"
  },
  "ytv:vnsG_XMUwVE": {
   "first_seen": "2026-11-30T20:00:50+00:00",
