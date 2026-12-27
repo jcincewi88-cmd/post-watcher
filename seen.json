@@ -1206,18 +1206,11 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "DziBGZafBf0": {
-    "channel": "Face the Nation",
-    "next": "2026-12-27T16:00:42+00:00",
-    "title": "CBS News annual correspondents panel",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=DziBGZafBf0"
-   },
    "ZiuuHos7ub0": {
     "channel": "Face the Nation",
-    "next": "2026-12-27T16:00:42+00:00",
+    "next": "2026-12-27T16:21:01+00:00",
     "title": "National security experts look ahead to 2027",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=ZiuuHos7ub0"
    },
    "shzHk3RKDpg": {
@@ -1236,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 685,
+   "apify": 686,
    "direct": 1
   }
  },
