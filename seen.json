@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 691,
+   "apify": 692,
    "direct": 1
   }
  },
@@ -18105,6 +18105,11 @@
   "first_seen": "2026-12-01T23:05:29+00:00",
   "source": "yt-transcripts",
   "title": "\u2018MARK MY WORDS\u2019: Farage says things are \u2018changing\u2019 in Europe #shorts"
+ },
+ "ytv:8cujpoel6EU": {
+  "first_seen": "2026-12-27T16:45:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Do Altcoins Really Lose Less Than Bitcoin?"
  },
  "ytv:8dW4vNrxa_g": {
   "first_seen": "2026-12-02T17:40:38+00:00",
