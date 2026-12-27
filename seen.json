@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 668,
+   "apify": 669,
    "direct": 1
   }
  },
@@ -15180,6 +15180,11 @@
   "first_seen": "2026-12-19T01:20:34+00:00",
   "source": "yt-transcripts",
   "title": "FULL DEBATE: Who Is an American? A Debate Between Dinesh D'Souza & Auron MacIntyre - 12/18/26"
+ },
+ "ytv:2Yy3E9XZZSs": {
+  "first_seen": "2026-12-27T01:10:42+00:00",
+  "source": "yt-transcripts",
+  "title": "In a genre often defined by youth, Rapsody is embracing getting older"
  },
  "ytv:2Zq2VZlu9hk": {
   "first_seen": "2026-12-11T19:55:30+00:00",
