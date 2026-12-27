@@ -1215,7 +1215,7 @@
    }
   },
   "yt_stats": {
-   "apify": 680,
+   "apify": 682,
    "direct": 1
   }
  },
@@ -15548,6 +15548,11 @@
   "first_seen": "2026-12-01T01:30:35+00:00",
   "source": "yt-transcripts",
   "title": "Los Angeles Mayor gives update as city prepares for major storm, flash floods"
+ },
+ "ytv:3HmtzhpPoVM": {
+  "first_seen": "2026-12-27T14:10:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Communist Calls Gulag Prisoners \u2018TRAITORS,\u2019 He\u2019s Lost It"
  },
  "ytv:3I9ydirsFG0": {
   "first_seen": "2026-12-09T16:15:32+00:00",
@@ -37623,6 +37628,11 @@
   "first_seen": "2026-12-09T20:50:28+00:00",
   "source": "yt-transcripts",
   "title": "FULL EVENT: Press Conference for Massive Orlando Fentanyl Takedown Operation - 12/09/26"
+ },
+ "ytv:lh2XzBd4Q44": {
+  "first_seen": "2026-12-27T14:10:40+00:00",
+  "source": "yt-transcripts",
+  "title": "How you can incorporate more small acts of kindness into your life"
  },
  "ytv:lhIpqrZ51IM": {
   "first_seen": "2026-12-20T05:30:29+00:00",
