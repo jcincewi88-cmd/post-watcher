@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 719,
+   "apify": 720,
    "direct": 1
   }
  },
@@ -27737,6 +27737,11 @@
   "first_seen": "2026-11-24T22:50:25+00:00",
   "source": "yt-transcripts",
   "title": "Crypto Reckoning\ud83d\udcc9Coinbase INTERVIEW Kara Calvert\ud83d\udea8"
+ },
+ "ytv:SByUHiOlbho": {
+  "first_seen": "2026-12-27T22:35:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Waltz: Cuba \"most diplomatically isolated it's ever been\""
  },
  "ytv:SCu0tqKqshQ": {
   "first_seen": "2026-12-08T00:55:22+00:00",
