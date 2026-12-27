@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 667,
+   "apify": 668,
    "direct": 1
   }
  },
@@ -33585,6 +33585,11 @@
   "first_seen": "2026-12-02T13:35:25+00:00",
   "source": "yt-transcripts",
   "title": "WATCH LIVE: Sean Duffy faces lawmakers over nationwide ground stop"
+ },
+ "ytv:dlVn5yPn9I0": {
+  "first_seen": "2026-12-27T01:01:15+00:00",
+  "source": "yt-transcripts",
+  "title": "Is Beyonc\u00e9 joining Jay Z for the Super Bowl Halftime Show 2027?"
  },
  "ytv:dm4qd2z-1U4": {
   "first_seen": "2026-12-11T16:10:30+00:00",
