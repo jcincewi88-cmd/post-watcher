@@ -1206,26 +1206,12 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "JIBi35bt6c4": {
-    "channel": "Face the Nation",
-    "next": "2026-12-27T19:05:41+00:00",
-    "title": "CBS News correspondents share the biggest stories of 2026 and what's ahead for 2027",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=JIBi35bt6c4"
-   },
    "Tb0zeodJ1zE": {
     "channel": "Guardian News",
     "next": "2026-12-27T19:40:49+00:00",
     "title": "Demonstrators clash with police in violent Israel protests",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=Tb0zeodJ1zE"
-   },
-   "ad0uP-nuQvU": {
-    "channel": "Face the Nation",
-    "next": "2026-12-27T19:05:41+00:00",
-    "title": "CBS News national security experts on the current state of the AI threat",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=ad0uP-nuQvU"
    },
    "shzHk3RKDpg": {
     "channel": "LiveNOW from FOX",
@@ -1243,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 706,
+   "apify": 710,
    "direct": 1
   }
  },
@@ -27617,6 +27603,11 @@
   "source": "yt-transcripts",
   "title": "Jacky Liang subway attack: suspect pleads not guilty"
  },
+ "ytv:RvXKTxto4Zw": {
+  "first_seen": "2026-12-27T19:10:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Ken Jeong seized the chance to meet Director Park Chan-wook, even if it meant embarrassing Ronny"
+ },
  "ytv:Rw7y3hgSH50": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -44061,6 +44052,11 @@
   "first_seen": "2026-12-16T21:15:48+00:00",
   "source": "yt-transcripts",
   "title": "FBI Hostage Rescue Operator Gets a Brand New SIG MCX \ud83d\ude33"
+ },
+ "ytv:yapY5IdicBo": {
+  "first_seen": "2026-12-27T19:10:50+00:00",
+  "source": "yt-transcripts",
+  "title": "I suspect I was conceived via sperm donor. Do I tell my parents I want a DNA test?"
  },
  "ytv:yawHhhUA0Hk": {
   "first_seen": "2026-11-23T22:30:30+00:00",
