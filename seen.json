@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 723,
+   "apify": 724,
    "direct": 1
   }
  },
@@ -32135,6 +32135,11 @@
   "first_seen": "2026-12-16T22:10:29+00:00",
   "source": "yt-transcripts",
   "title": "Ron Perlman Responds To Being Compared To A Cat"
+ },
+ "ytv:a0NbhTd8Qeg": {
+  "first_seen": "2026-12-27T23:15:45+00:00",
+  "source": "yt-transcripts",
+  "title": "The First Person to Make This Navy SEAL Laugh Again \ud83e\udd79"
  },
  "ytv:a0vd7Dtx4XU": {
   "first_seen": "2026-12-06T01:05:22+00:00",
