@@ -1205,15 +1205,7 @@
    "UCyCAbtIdEpDEBVdoPqWYOlg",
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
-  "yt_pending": {
-   "6sulef1gEsg": {
-    "channel": "Saturday Night Live",
-    "next": "2026-12-27T05:35:39+00:00",
-    "title": "she saw some things last night",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=6sulef1gEsg"
-   }
-  },
+  "yt_pending": {},
   "yt_stats": {
    "apify": 677,
    "direct": 1
