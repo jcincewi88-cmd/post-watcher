@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 695,
+   "apify": 696,
    "direct": 1
   }
  },
@@ -42507,6 +42507,11 @@
   "first_seen": "2026-11-28T23:10:30+00:00",
   "source": "yt-transcripts",
   "title": "Couple gets married on top of cable car"
+ },
+ "ytv:vglXAiIZp3w": {
+  "first_seen": "2026-12-27T17:45:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Is Nobody Talking About Bitcoin Going Up?"
  },
  "ytv:vgyurl8gfso": {
   "first_seen": "2026-11-24T01:35:19+00:00",
