@@ -1212,6 +1212,13 @@
     "title": "TOP STORIES: NASA spacewalk continues, Israel protest turns violent",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=shzHk3RKDpg"
+   },
+   "uxWooo_jmck": {
+    "channel": "Guardian News",
+    "next": "2026-12-27T15:00:39+00:00",
+    "title": "Landslide in Indonesia causes hillside to collapse on Christmas Day",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=uxWooo_jmck"
    }
   },
   "yt_stats": {
@@ -42118,6 +42125,11 @@
   "first_seen": "2026-11-24T15:15:42+00:00",
   "source": "yt-transcripts",
   "title": "Should we ban teenagers from Vinted and eBay? | FT #shorts"
+ },
+ "ytv:uxWooo_jmck": {
+  "first_seen": "2026-12-27T14:50:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Landslide in Indonesia causes hillside to collapse on Christmas Day"
  },
  "ytv:uygbbGj5qnI": {
   "first_seen": "2026-12-21T10:50:34+00:00",
