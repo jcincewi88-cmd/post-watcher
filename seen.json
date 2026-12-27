@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 721,
+   "apify": 723,
    "direct": 1
   }
  },
@@ -21911,6 +21911,11 @@
   "source": "yt-transcripts",
   "title": "This island is home to just three people and dozens of cats. All are growing old."
  },
+ "ytv:GVM1ZJD3jVE": {
+  "first_seen": "2026-12-27T23:10:41+00:00",
+  "source": "yt-transcripts",
+  "title": "BILLIONAIRE PLAYBOOK: How a former cocktail waitress CONQUERED Miami luxury real estate"
+ },
  "ytv:GWbY1kW28EM": {
   "first_seen": "2026-12-06T19:10:37+00:00",
   "source": "yt-transcripts",
@@ -29430,6 +29435,11 @@
   "first_seen": "2026-12-20T16:35:34+00:00",
   "source": "yt-transcripts",
   "title": "FULL SPEECH: Jeremy Boreing Delivers Remarks at TPUSA's AmFest - 12/20/26"
+ },
+ "ytv:VZQIUcTN-5o": {
+  "first_seen": "2026-12-27T23:10:41+00:00",
+  "source": "yt-transcripts",
+  "title": "How Miami\u2019s top broker to the billionaires closes historic deals"
  },
  "ytv:VZzLqOx73Go": {
   "first_seen": "2026-11-25T04:45:27+00:00",
