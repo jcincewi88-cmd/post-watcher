@@ -1213,13 +1213,6 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=168mIu7-PCA"
    },
-   "OH_7KFMVeQ4": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-27T18:00:56+00:00",
-    "title": "Suspects sought after gunfire sparks chaos at New Jersey's American Dream Mall",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=OH_7KFMVeQ4"
-   },
    "shzHk3RKDpg": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-27T22:40:40+00:00",
@@ -1236,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 696,
+   "apify": 698,
    "direct": 1
   }
  },
@@ -20409,6 +20402,11 @@
   "first_seen": "2026-12-06T17:30:37+00:00",
   "source": "yt-transcripts",
   "title": "legos vs. dress pants"
+ },
+ "ytv:D_3uGRshi0I": {
+  "first_seen": "2026-12-27T18:00:57+00:00",
+  "source": "yt-transcripts",
+  "title": "Doge, SHIB, WIF or Pepe: Which Meme Coins Come Back First?"
  },
  "ytv:D_5wQO8KkT4": {
   "first_seen": "2026-11-26T03:15:23+00:00",
