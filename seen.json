@@ -1215,7 +1215,7 @@
    }
   },
   "yt_stats": {
-   "apify": 678,
+   "apify": 679,
    "direct": 1
   }
  },
@@ -40088,6 +40088,11 @@
   "first_seen": "2026-12-09T21:05:27+00:00",
   "source": "yt-transcripts",
   "title": "Ukraine faces a dire winter without new Patriot missiles for defense"
+ },
+ "ytv:qfaVP7-VTd0": {
+  "first_seen": "2026-12-27T12:20:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Dan Ives: Could Anthropic Stock Hit $1,000?"
  },
  "ytv:qhMrx65AHo0": {
   "first_seen": "2026-11-27T02:25:21+00:00",
