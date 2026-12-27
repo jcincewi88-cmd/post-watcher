@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 713,
+   "apify": 714,
    "direct": 1
   }
  },
@@ -43857,6 +43857,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "The only true way to travel"
+ },
+ "ytv:yDj0-t18suQ": {
+  "first_seen": "2026-12-27T19:50:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Suspect in custody after fatal shooting at Minnesota mall"
  },
  "ytv:yGg8N9jF9dU": {
   "first_seen": "2026-12-22T17:10:28+00:00",
