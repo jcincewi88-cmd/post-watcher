@@ -1205,7 +1205,15 @@
    "UCyCAbtIdEpDEBVdoPqWYOlg",
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
-  "yt_pending": {},
+  "yt_pending": {
+   "shzHk3RKDpg": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-27T12:15:45+00:00",
+    "title": "TOP STORIES: NASA spacewalk continues, Israel protest turns violent",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=shzHk3RKDpg"
+   }
+  },
   "yt_stats": {
    "apify": 678,
    "direct": 1
@@ -40990,6 +40998,11 @@
   "first_seen": "2026-12-22T01:05:28+00:00",
   "source": "yt-transcripts",
   "title": "\u201cGod's Gonna Find Out How Bad I Want It\u201d \ud83d\ude33"
+ },
+ "ytv:shzHk3RKDpg": {
+  "first_seen": "2026-12-27T12:05:45+00:00",
+  "source": "yt-transcripts",
+  "title": "TOP STORIES: NASA spacewalk continues, Israel protest turns violent"
  },
  "ytv:si9ZF3OdWEo": {
   "first_seen": "2026-12-01T18:15:33+00:00",
