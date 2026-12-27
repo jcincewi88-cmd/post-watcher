@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 673,
+   "apify": 674,
    "direct": 1
   }
  },
@@ -35740,6 +35740,11 @@
   "first_seen": "2026-12-10T21:55:27+00:00",
   "source": "yt-transcripts",
   "title": "My son wants to play sports. I worry about the toxic masculinity."
+ },
+ "ytv:i5Hr0zvK-0o": {
+  "first_seen": "2026-12-27T01:50:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Kwanzaa celebrations kick off in cities across US"
  },
  "ytv:i5jigKSrNAs": {
   "first_seen": "2026-12-03T20:25:21+00:00",
