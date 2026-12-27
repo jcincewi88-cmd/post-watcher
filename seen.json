@@ -1215,7 +1215,7 @@
    }
   },
   "yt_stats": {
-   "apify": 675,
+   "apify": 676,
    "direct": 1
   }
  },
@@ -17558,6 +17558,11 @@
   "first_seen": "2026-12-16T02:25:22+00:00",
   "source": "yt-transcripts",
   "title": "China's military sought Nvidia AI chips for over 300 projects, records show"
+ },
+ "ytv:7coVWM6JDk4": {
+  "first_seen": "2026-12-27T05:15:49+00:00",
+  "source": "yt-transcripts",
+  "title": "The Gift Shawn Ryan Saved for the Right Navy SEAL \ud83e\udd79"
  },
  "ytv:7cv6p-LplyU": {
   "first_seen": "2026-12-09T17:35:23+00:00",
