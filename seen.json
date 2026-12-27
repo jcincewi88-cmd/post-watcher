@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 669,
+   "apify": 673,
    "direct": 1
   }
  },
@@ -21076,6 +21076,11 @@
   "source": "yt-transcripts",
   "title": "Are the rich taxed too much? | The Economist"
  },
+ "ytv:F-J38Sse2G0": {
+  "first_seen": "2026-12-27T01:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "2028 AT STAKE: Democrats' BIG GOVERNMENT agenda takes shape"
+ },
  "ytv:F0QvXPBzRq0": {
   "first_seen": "2026-12-24T01:10:54+00:00",
   "source": "yt-transcripts",
@@ -24365,6 +24370,11 @@
   "first_seen": "2026-12-02T18:45:32+00:00",
   "source": "yt-transcripts",
   "title": "Governor DeSantis Clears Up Confusion on Amendment 3 Implementation - 12/2/26"
+ },
+ "ytv:LVF6OM8Tixc": {
+  "first_seen": "2026-12-27T01:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "GOP rep: This is the same old story proven over and over and over"
  },
  "ytv:LVja1L8W7WM": {
   "first_seen": "2026-11-26T21:20:32+00:00",
@@ -32131,6 +32141,11 @@
   "source": "yt-transcripts",
   "title": "Why The French Paid To Eat Mummies."
  },
+ "ytv:aRnxYKMnbrk": {
+  "first_seen": "2026-12-27T01:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Lectures in History Podcast: Christmas in the Army - 1968"
+ },
  "ytv:aS24M5Ll5cs": {
   "first_seen": "2026-12-11T07:15:31+00:00",
   "source": "yt-transcripts",
@@ -33690,6 +33705,11 @@
   "first_seen": "2026-12-14T21:21:02+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Gives PM Modi & Press an Exclusive Tour of Special Room in Doral - 12/14/26"
+ },
+ "ytv:dy_ZvUlNRf0": {
+  "first_seen": "2026-12-27T01:15:39+00:00",
+  "source": "yt-transcripts",
+  "title": "After Words: The Book of Valor with Martha MacCallum"
  },
  "ytv:dyx8HNyOvVU": {
   "first_seen": "2026-12-03T19:55:34+00:00",
