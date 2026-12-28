@@ -1306,14 +1306,14 @@
    },
    "zHW2g0CGvjk": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-28T14:15:44+00:00",
+    "next": "2026-12-28T14:40:42+00:00",
     "title": "WATCH LIVE: Florida police update on mass stabbing, children killed in St. Petersburg",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=zHW2g0CGvjk"
    }
   },
   "yt_stats": {
-   "apify": 755,
+   "apify": 756,
    "direct": 1
   }
  },
@@ -16791,6 +16791,11 @@
   "first_seen": "2026-12-08T15:25:28+00:00",
   "source": "yt-transcripts",
   "title": "Pentagon ready to pull troops, Ukraine aid if government shuts down, memo shows"
+ },
+ "ytv:5cE5ex7ZIxg": {
+  "first_seen": "2026-12-28T14:20:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Capitalist Says Communism Only Delivers EQUALITY of Poverty"
  },
  "ytv:5cHz80dhZgQ": {
   "first_seen": "2026-12-16T19:00:46+00:00",
