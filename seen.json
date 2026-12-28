@@ -1229,9 +1229,9 @@
    },
    "8URehB-vBss": {
     "channel": "Guardian News",
-    "next": "2026-12-28T19:15:47+00:00",
+    "next": "2026-12-28T20:00:37+00:00",
     "title": "Cuban Americans in Miami celebrate US strikes on Caribbean island",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=8URehB-vBss"
    },
    "91PKxXi-1m8": {
@@ -1257,9 +1257,9 @@
    },
    "DxycmkqxUyA": {
     "channel": "Guardian News",
-    "next": "2026-12-28T19:15:50+00:00",
+    "next": "2026-12-29T00:40:37+00:00",
     "title": "Blasts and smoke filmed in Havana during US strike on Cuba",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=DxycmkqxUyA"
    },
    "FkBE7rZD9G8": {
@@ -1320,9 +1320,9 @@
    },
    "m52JEHU94lo": {
     "channel": "Financial Times",
-    "next": "2026-12-28T19:15:47+00:00",
+    "next": "2026-12-28T20:00:37+00:00",
     "title": "Cuba denies possession of offensive weaponry to attack US territory | FT #shorts",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=m52JEHU94lo"
    },
    "qZ5fiwoz-qc": {
@@ -1348,7 +1348,7 @@
    }
   },
   "yt_stats": {
-   "apify": 839,
+   "apify": 841,
    "direct": 1
   }
  },
@@ -22457,6 +22457,11 @@
   "source": "yt-transcripts",
   "title": "Bitcoin Live: Tuesday's Plan | VirtualBacon 9:00 AM ET"
  },
+ "ytv:Gt1TMRergJY": {
+  "first_seen": "2026-12-28T19:20:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Sen. Tim Kaine (D-VA) responds to strike on Cuba"
+ },
  "ytv:Gta2f-eD6mc": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -36951,6 +36956,11 @@
   "first_seen": "2026-12-17T03:15:33+00:00",
   "source": "yt-transcripts",
   "title": "Kid Rock Reveals Why Eminem Made Him Emotional"
+ },
+ "ytv:iuKqi7Oye1s": {
+  "first_seen": "2026-12-28T19:20:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Klepper talks to Trumpers about the MVP of rallies: January 6th, apparently #DailyShow"
  },
  "ytv:iu_Nz0MceaA": {
   "first_seen": "2026-12-12T23:00:55+00:00",
