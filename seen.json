@@ -1313,7 +1313,7 @@
    }
   },
   "yt_stats": {
-   "apify": 868,
+   "apify": 871,
    "direct": 1
   }
  },
@@ -23127,6 +23127,11 @@
   "source": "yt-transcripts",
   "title": "Wall Street eyes 'Santa Claus\u2019 rally"
  },
+ "ytv:I5dzJzJ-jpU": {
+  "first_seen": "2026-12-28T21:10:45+00:00",
+  "source": "yt-transcripts",
+  "title": "#US airstrikes hit a #military facility in #Havana. Here's what officials say about the attack."
+ },
  "ytv:I5jCVBlRdjM": {
   "first_seen": "2026-12-09T12:10:43+00:00",
   "source": "yt-transcripts",
@@ -24246,6 +24251,11 @@
   "first_seen": "2026-12-16T16:45:28+00:00",
   "source": "yt-transcripts",
   "title": "Sen. Tommy Tuberville (R-AL) delivers farewell address"
+ },
+ "ytv:KLgcJoF3AlI": {
+  "first_seen": "2026-12-28T21:10:45+00:00",
+  "source": "yt-transcripts",
+  "title": "US-Cuba conflict: Rubio in talks with Havana"
  },
  "ytv:KLoKOHNrlv4": {
   "first_seen": "2026-11-24T01:35:19+00:00",
@@ -41256,6 +41266,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Everyone is obsessed with 'maxxing' \u2014 here's why"
+ },
+ "ytv:r7V0KrlsLfA": {
+  "first_seen": "2026-12-28T21:10:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Christian Zionism DEBUNKED"
  },
  "ytv:r7Vn17rFiK4": {
   "first_seen": "2026-12-01T19:20:33+00:00",
