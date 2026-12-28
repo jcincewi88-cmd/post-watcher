@@ -1222,9 +1222,9 @@
    },
    "7DPPeOwBPYk": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T22:50:51+00:00",
+    "next": "2026-12-29T00:10:58+00:00",
     "title": "Iconic French department store BHV closes after 170 years",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=7DPPeOwBPYk"
    },
    "81Ywn6_PPHs": {
@@ -1320,7 +1320,7 @@
    }
   },
   "yt_stats": {
-   "apify": 886,
+   "apify": 889,
    "direct": 1
   }
  },
@@ -15449,6 +15449,11 @@
   "source": "yt-transcripts",
   "title": "Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare | Lex Fridman Podcast #504"
  },
+ "ytv:2hatPX4f9sA": {
+  "first_seen": "2026-12-28T22:50:58+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump says source of Cuba\u2019s weapons is \u2018none of your business\u2019"
+ },
  "ytv:2icGFnmWx5I": {
   "first_seen": "2026-12-13T04:40:24+00:00",
   "source": "yt-transcripts",
@@ -23984,6 +23989,11 @@
   "source": "yt-transcripts",
   "title": "Trump accuses Cuba of \u2018trying to stir up trouble\u2019 by allegedly funding Black Lives Matter"
  },
+ "ytv:JhBCL2-zDtk": {
+  "first_seen": "2026-12-28T22:50:58+00:00",
+  "source": "yt-transcripts",
+  "title": "JUST IN: House Dems to hold EMERGENCY meeting over Cuba strikes"
+ },
  "ytv:JhO1n7RWigE": {
   "first_seen": "2026-12-02T15:50:28+00:00",
   "source": "yt-transcripts",
@@ -26278,6 +26288,11 @@
   "first_seen": "2026-12-24T19:10:42+00:00",
   "source": "yt-transcripts",
   "title": "Christmas Eve celebrations in Bethlehem"
+ },
+ "ytv:OIAnJF1IrNU": {
+  "first_seen": "2026-12-28T22:50:58+00:00",
+  "source": "yt-transcripts",
+  "title": "Hugging Face CEO: AI Companies Are Virtue Signaling About AI Safety"
  },
  "ytv:OIGTH63VPMg": {
   "first_seen": "2026-12-03T01:35:32+00:00",
