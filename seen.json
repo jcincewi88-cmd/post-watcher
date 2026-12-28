@@ -1353,6 +1353,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=tJXxh_lzGvs"
    },
+   "zDbv70qOWUU": {
+    "channel": "The White House",
+    "next": "2026-12-28T16:30:43+00:00",
+    "title": "President Trump Participates in a Bill Signing Ceremony",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=zDbv70qOWUU"
+   },
    "zHW2g0CGvjk": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-28T16:40:47+00:00",
@@ -45015,6 +45022,11 @@
   "first_seen": "2026-12-19T23:20:42+00:00",
   "source": "yt-transcripts",
   "title": "VP JD Vance on Anti-white Racism: \"This is insane...it is immoral.\""
+ },
+ "ytv:zDbv70qOWUU": {
+  "first_seen": "2026-12-28T16:20:43+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Participates in a Bill Signing Ceremony"
  },
  "ytv:zDj2S5p1Zdg": {
   "first_seen": "2026-12-16T14:05:40+00:00",
