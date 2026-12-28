@@ -1264,9 +1264,9 @@
    },
    "_pUXawZmqKA": {
     "channel": "C-SPAN",
-    "next": "2026-12-28T14:05:45+00:00",
+    "next": "2026-12-28T14:50:53+00:00",
     "title": "President Donald Trump on Strikes Against Cuba",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=_pUXawZmqKA"
    },
    "c4qgIj9ALLI": {
@@ -1303,6 +1303,13 @@
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=rDsoaIE9alI"
+   },
+   "tJXxh_lzGvs": {
+    "channel": "Business Insider",
+    "next": "2026-12-28T14:20:53+00:00",
+    "title": "Breaking Down My $39,000 Salary In Tokyo, Japan | The Pay Check",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=tJXxh_lzGvs"
    },
    "zHW2g0CGvjk": {
     "channel": "LiveNOW from FOX",
@@ -41816,6 +41823,11 @@
   "first_seen": "2026-12-23T11:15:45+00:00",
   "source": "yt-transcripts",
   "title": "SURPRISE ATTACK FEARS grow as US threats against Cuba escalate"
+ },
+ "ytv:tJXxh_lzGvs": {
+  "first_seen": "2026-12-28T14:10:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Breaking Down My $39,000 Salary In Tokyo, Japan | The Pay Check"
  },
  "ytv:tJ_0W0Zl5QY": {
   "first_seen": "2026-11-24T01:35:19+00:00",
