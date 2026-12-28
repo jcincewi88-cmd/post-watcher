@@ -1355,7 +1355,7 @@
    }
   },
   "yt_stats": {
-   "apify": 767,
+   "apify": 769,
    "direct": 1
   }
  },
@@ -31589,6 +31589,11 @@
   "source": "yt-transcripts",
   "title": "ISRAEL DERANGEMENT: Haley Stevens LOSES IT On Elissa Slotkin"
  },
+ "ytv:ZD63J3voEeY": {
+  "first_seen": "2026-12-28T15:40:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Rubio: Cuban threat \"needed to be addressed\""
+ },
  "ytv:ZDtq1u6aGIE": {
   "first_seen": "2026-11-30T19:05:30+00:00",
   "source": "yt-transcripts",
@@ -42248,6 +42253,11 @@
   "first_seen": "2026-12-09T05:30:33+00:00",
   "source": "yt-transcripts",
   "title": "Zelenskyy: U.S. doesn\u2019t want Ukraine to win the war"
+ },
+ "ytv:tzW43TutEOs": {
+  "first_seen": "2026-12-28T15:40:53+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump on America's successful strikes on Cuba's attack drones and missile program."
  },
  "ytv:u0rJoqmTXf4": {
   "first_seen": "2026-12-06T18:30:46+00:00",
