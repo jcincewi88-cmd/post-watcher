@@ -1220,6 +1220,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=3vkwOX6KO0w"
    },
+   "7DPPeOwBPYk": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-28T21:45:36+00:00",
+    "title": "Iconic French department store BHV closes after 170 years",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=7DPPeOwBPYk"
+   },
    "81Ywn6_PPHs": {
     "channel": "The New York Times",
     "next": "2026-12-28T21:55:44+00:00",
@@ -17626,6 +17633,11 @@
   "first_seen": "2026-12-28T15:25:36+00:00",
   "source": "yt-transcripts",
   "title": "Are Stock Exchanges Turning Into Sportsbooks?"
+ },
+ "ytv:7DPPeOwBPYk": {
+  "first_seen": "2026-12-28T21:35:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Iconic French department store BHV closes after 170 years"
  },
  "ytv:7DT6H3M0Olg": {
   "first_seen": "2026-12-20T22:20:31+00:00",
