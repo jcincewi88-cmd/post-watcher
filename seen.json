@@ -1332,6 +1332,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=qZ5fiwoz-qc"
    },
+   "z44Fd8XJEZY": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-28T19:20:44+00:00",
+    "title": "Is Bitcoin Still Cheap Once the Bull Run Is Confirmed?",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=z44Fd8XJEZY"
+   },
    "zHW2g0CGvjk": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-28T19:25:40+00:00",
@@ -1341,7 +1348,7 @@
    }
   },
   "yt_stats": {
-   "apify": 834,
+   "apify": 838,
    "direct": 1
   }
  },
@@ -14049,6 +14056,11 @@
   "first_seen": "2026-12-09T15:10:25+00:00",
   "source": "yt-transcripts",
   "title": "Is the AI trade running out of steam? | FT #shorts"
+ },
+ "ytv:03tPAwcnZuY": {
+  "first_seen": "2026-12-28T19:10:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump signs Veterans benefits package"
  },
  "ytv:042tkW4QRgc": {
   "first_seen": "2026-12-16T17:35:30+00:00",
@@ -35140,6 +35152,11 @@
   "source": "yt-transcripts",
   "title": "'PROTECT YOURSELF': Dem senator THREATENS Jensen Huang about future risks #shorts"
  },
+ "ytv:fQ_-8ebdyo8": {
+  "first_seen": "2026-12-28T19:10:44+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cIt\u2019s Become A BLOOD SPORT!\u201d Piers Morgan Looks Back At His Most Explosive Moments Of 2026"
+ },
  "ytv:fQfuAZCnQAQ": {
   "first_seen": "2026-12-15T16:40:39+00:00",
   "source": "yt-transcripts",
@@ -36920,6 +36937,11 @@
   "source": "yt-transcripts",
   "title": "BREAKING: Jensen Says He BROKE NO LAWS, Had No Idea Lover Was 'Spy'"
  },
+ "ytv:ir3wh3x4uLI": {
+  "first_seen": "2026-12-28T19:10:44+00:00",
+  "source": "yt-transcripts",
+  "title": "D\u00edaz-Canel calls attack on Cuba attempted \"genocide\""
+ },
  "ytv:isIL7Ay0WQs": {
   "first_seen": "2026-12-26T20:51:00+00:00",
   "source": "yt-transcripts",
@@ -38429,6 +38451,11 @@
   "first_seen": "2026-12-03T15:15:32+00:00",
   "source": "yt-transcripts",
   "title": "Gavin Newsom on Jensen Huang's return as Nvidia CEO: 'Doesn't look good'"
+ },
+ "ytv:liNT_1WFe7M": {
+  "first_seen": "2026-12-28T19:10:44+00:00",
+  "source": "yt-transcripts",
+  "title": "The Real-Life Star Wars Program Is Being Built Right Now \ud83e\udd2f"
  },
  "ytv:lj0qEK65w2k": {
   "first_seen": "2026-12-19T02:45:47+00:00",
@@ -45099,6 +45126,11 @@
   "first_seen": "2026-11-26T11:25:28+00:00",
   "source": "yt-transcripts",
   "title": "POLITICS MINISTERIAL STATEMENTS OFGEM & MANDELSON"
+ },
+ "ytv:z44Fd8XJEZY": {
+  "first_seen": "2026-12-28T19:10:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Is Bitcoin Still Cheap Once the Bull Run Is Confirmed?"
  },
  "ytv:z4Em-w1tNlQ": {
   "first_seen": "2026-12-14T18:25:30+00:00",
