@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 730,
+   "apify": 732,
    "direct": 1
   }
  },
@@ -14573,6 +14573,11 @@
   "source": "yt-transcripts",
   "title": "Biggest Mysteries in Physics: Antimatter, Dark Energy & ToE - Don Lincoln | Lex Fridman Podcast #497"
  },
+ "ytv:1MWvLw02EYc": {
+  "first_seen": "2026-12-28T01:10:44+00:00",
+  "source": "yt-transcripts",
+  "title": "It's Resolution Time - Tim Dillon"
+ },
  "ytv:1MyM4klkFzM": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -16992,6 +16997,11 @@
   "first_seen": "2026-12-05T21:10:22+00:00",
   "source": "yt-transcripts",
   "title": "BILLION-DOLLAR SLEEP: The SMART BED technology Elon Musk and Tom Brady love"
+ },
+ "ytv:6Hi78aAkwv0": {
+  "first_seen": "2026-12-28T01:10:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Bolsonaro's Former Officials Were JAILED"
  },
  "ytv:6HklKJT90bk": {
   "first_seen": "2026-11-30T18:10:33+00:00",
