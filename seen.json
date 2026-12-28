@@ -1318,6 +1318,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=qZ5fiwoz-qc"
    },
+   "r7wDMbiVzQI": {
+    "channel": "Guardian News",
+    "next": "2026-12-28T15:00:42+00:00",
+    "title": "Trump gives press conference after launching strikes on Cuba - watch live",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=r7wDMbiVzQI"
+   },
    "rDsoaIE9alI": {
     "channel": "Yahoo Finance",
     "next": "2026-12-28T15:11:00+00:00",
@@ -40834,6 +40841,11 @@
   "first_seen": "2026-12-01T19:20:33+00:00",
   "source": "yt-transcripts",
   "title": "CrowdStrike CEO: AI Agent Swarms Can Compromise a Company in Three Hours"
+ },
+ "ytv:r7wDMbiVzQI": {
+  "first_seen": "2026-12-28T14:50:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump gives press conference after launching strikes on Cuba - watch live"
  },
  "ytv:r8zFAZr1uKY": {
   "first_seen": "2026-11-24T01:35:19+00:00",
