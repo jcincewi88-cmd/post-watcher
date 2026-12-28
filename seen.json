@@ -1208,9 +1208,9 @@
   "yt_pending": {
    "91PKxXi-1m8": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T12:50:44+00:00",
+    "next": "2026-12-28T15:30:45+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=91PKxXi-1m8"
    },
    "BOPCeQZz-H8": {
@@ -1222,23 +1222,23 @@
    },
    "L4ASDxUD7VY": {
     "channel": "Fox Business",
-    "next": "2026-12-28T12:50:35+00:00",
+    "next": "2026-12-28T13:10:45+00:00",
     "title": "WATCH LIVE: President Trump delivers remarks after Cuba strikes",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=L4ASDxUD7VY"
    },
    "PBiKFZs3S7s": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-28T12:50:35+00:00",
+    "next": "2026-12-28T13:10:45+00:00",
     "title": "LIVE: Trump speaks after US launches airstrikes on Havana shipyard",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=PBiKFZs3S7s"
    },
    "c4qgIj9ALLI": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T12:50:44+00:00",
+    "next": "2026-12-28T15:30:45+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=c4qgIj9ALLI"
    },
    "cnHkblaYb48": {
