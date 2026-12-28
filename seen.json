@@ -1269,6 +1269,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=FkBE7rZD9G8"
    },
+   "LbPPQ0McImU": {
+    "channel": "CoinDesk",
+    "next": "2026-12-28T19:45:42+00:00",
+    "title": "Is This Bitcoin's Santa Claus Rally?",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=LbPPQ0McImU"
+   },
    "YkIdEEOzro4": {
     "channel": "Washington Post",
     "next": "2026-12-29T00:25:48+00:00",
@@ -1334,7 +1341,7 @@
    }
   },
   "yt_stats": {
-   "apify": 845,
+   "apify": 848,
    "direct": 1
   }
  },
@@ -14843,6 +14850,11 @@
   "source": "yt-transcripts",
   "title": "Zoo animals celebrate their first Christmas"
  },
+ "ytv:1ZqejFjbkPk": {
+  "first_seen": "2026-12-28T19:35:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Cuba Could Be a Tougher Test for U.S. Than Venezuela | WSJ"
+ },
  "ytv:1_pBSxM57es": {
   "first_seen": "2026-12-24T10:15:40+00:00",
   "source": "yt-transcripts",
@@ -24897,6 +24909,11 @@
   "first_seen": "2026-12-15T16:10:45+00:00",
   "source": "yt-transcripts",
   "title": "RECESSION ALARM: Could the Fed push America over the edge?"
+ },
+ "ytv:LbPPQ0McImU": {
+  "first_seen": "2026-12-28T19:35:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Is This Bitcoin's Santa Claus Rally?"
  },
  "ytv:LbZHGEJqLYU": {
   "first_seen": "2026-11-25T19:40:31+00:00",
@@ -41563,6 +41580,11 @@
   "source": "yt-transcripts",
   "title": "Coinbase just beat a three year lawsuit"
  },
+ "ytv:rtOd9rQ4ygE": {
+  "first_seen": "2026-12-28T19:35:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Dan Bongino Is Clearly Not Okay\u2026"
+ },
  "ytv:rv0w5sCEPkI": {
   "first_seen": "2026-12-28T15:20:47+00:00",
   "source": "yt-transcripts",
@@ -44582,6 +44604,11 @@
   "first_seen": "2026-12-08T11:55:23+00:00",
   "source": "yt-transcripts",
   "title": "Market Hang (12:30\u20131:30 p.m. ET)"
+ },
+ "ytv:xynYu6R35rc": {
+  "first_seen": "2026-12-28T19:35:42+00:00",
+  "source": "yt-transcripts",
+  "title": "When Does the Altcoin Bull Run Come Back?"
  },
  "ytv:xzjW7MZXacw": {
   "first_seen": "2026-11-30T23:05:20+00:00",
