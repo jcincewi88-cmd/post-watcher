@@ -1313,7 +1313,7 @@
    }
   },
   "yt_stats": {
-   "apify": 862,
+   "apify": 864,
    "direct": 1
   }
  },
@@ -17597,6 +17597,11 @@
   "source": "yt-transcripts",
   "title": "TONIGHT: Robert Gouveia | Timcast IRL"
  },
+ "ytv:7BJAMVrfg78": {
+  "first_seen": "2026-12-28T20:25:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Lamborghini CEO: Why My Customers DON'T Want Electric Cars"
+ },
  "ytv:7Bg41w7_c5k": {
   "first_seen": "2026-12-17T13:10:26+00:00",
   "source": "yt-transcripts",
@@ -18431,6 +18436,11 @@
   "first_seen": "2026-12-03T20:20:32+00:00",
   "source": "yt-transcripts",
   "title": "The \"People\" Cancelling John Wayne Should Be Stripped of Citizenship & Deported | Ep. 1884"
+ },
+ "ytv:8rKquqOLvWY": {
+  "first_seen": "2026-12-28T20:25:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Sam Altman is building a prepper's dream home"
  },
  "ytv:8rp9zvuMOeo": {
   "first_seen": "2026-12-02T20:10:25+00:00",
