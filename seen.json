@@ -1311,13 +1311,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=cnHkblaYb48"
    },
-   "fiIMe93rfb8": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-28T17:35:43+00:00",
-    "title": "WATCH: Presidnet Trump Signs The Major Richard Star Take Care of America\u2019s Veterans Act - 12/28/26",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=fiIMe93rfb8"
-   },
    "hGxPISMjbtc": {
     "channel": "Face the Nation",
     "next": "2026-12-28T18:41:05+00:00",
@@ -1334,9 +1327,9 @@
    },
    "mgsqdGowV6k": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-28T17:35:43+00:00",
+    "next": "2026-12-28T17:55:54+00:00",
     "title": "WATCH: Pres. Trump Holds Emergency Press Conference on U.S. Military Strikes Against Cuba - 12/28/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=mgsqdGowV6k"
    },
    "qZ5fiwoz-qc": {
@@ -1355,7 +1348,7 @@
    }
   },
   "yt_stats": {
-   "apify": 807,
+   "apify": 808,
    "direct": 1
   }
  },
