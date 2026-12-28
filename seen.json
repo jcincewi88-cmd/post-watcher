@@ -1227,18 +1227,11 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=6BZCIc-gX1c"
    },
-   "6_S_i2Er_H8": {
-    "channel": "Paul Barron Network",
-    "next": "2026-12-28T18:50:54+00:00",
-    "title": "Trump Strikes Cuba\ud83d\udea8Will China Hit Markets Next?",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=6_S_i2Er_H8"
-   },
    "8URehB-vBss": {
     "channel": "Guardian News",
-    "next": "2026-12-28T18:55:44+00:00",
+    "next": "2026-12-28T19:15:47+00:00",
     "title": "Cuban Americans in Miami celebrate US strikes on Caribbean island",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=8URehB-vBss"
    },
    "91PKxXi-1m8": {
@@ -1285,9 +1278,9 @@
    },
    "ZyJbuCxv4e4": {
     "channel": "The New York Times",
-    "next": "2026-12-28T18:50:58+00:00",
+    "next": "2026-12-28T21:35:47+00:00",
     "title": "U.S. Launches Military Strike on Cuban Base",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=ZyJbuCxv4e4"
    },
    "c4qgIj9ALLI": {
@@ -1327,9 +1320,9 @@
    },
    "m52JEHU94lo": {
     "channel": "Financial Times",
-    "next": "2026-12-28T18:55:44+00:00",
+    "next": "2026-12-28T19:15:47+00:00",
     "title": "Cuba denies possession of offensive weaponry to attack US territory | FT #shorts",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=m52JEHU94lo"
    },
    "qZ5fiwoz-qc": {
@@ -1338,6 +1331,13 @@
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=qZ5fiwoz-qc"
+   },
+   "wqk8SbcwVn4": {
+    "channel": "Paul Barron Network",
+    "next": "2026-12-28T19:05:47+00:00",
+    "title": "Bank Hacks Are Spreading\ud83d\udea8Payments Going Dark?",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=wqk8SbcwVn4"
    },
    "zHW2g0CGvjk": {
     "channel": "LiveNOW from FOX",
@@ -1348,7 +1348,7 @@
    }
   },
   "yt_stats": {
-   "apify": 831,
+   "apify": 832,
    "direct": 1
   }
  },
@@ -43891,6 +43891,11 @@
   "first_seen": "2026-12-08T21:50:28+00:00",
   "source": "yt-transcripts",
   "title": "Schumer tells Republicans to \"get their act together\" ahead of shutdown deadline"
+ },
+ "ytv:wqk8SbcwVn4": {
+  "first_seen": "2026-12-28T18:55:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Bank Hacks Are Spreading\ud83d\udea8Payments Going Dark?"
  },
  "ytv:wqloyeak-7U": {
   "first_seen": "2026-12-17T05:25:22+00:00",
