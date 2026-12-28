@@ -1250,7 +1250,7 @@
    }
   },
   "yt_stats": {
-   "apify": 744,
+   "apify": 745,
    "direct": 1
   }
  },
@@ -16778,6 +16778,11 @@
   "first_seen": "2026-11-25T00:05:28+00:00",
   "source": "yt-transcripts",
   "title": "Ilhan Omar investigation at NEW level of possible INDICTMENT"
+ },
+ "ytv:5kErRoWt6G0": {
+  "first_seen": "2026-12-28T11:45:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Can Ethereum Survive AI and Quantum Computers?"
  },
  "ytv:5kJclBq4prQ": {
   "first_seen": "2026-12-11T10:55:24+00:00",
