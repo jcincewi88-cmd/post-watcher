@@ -1250,9 +1250,9 @@
    },
    "DxycmkqxUyA": {
     "channel": "Guardian News",
-    "next": "2026-12-28T16:35:46+00:00",
+    "next": "2026-12-28T19:15:50+00:00",
     "title": "Blasts and smoke filmed in Havana during US strike on Cuba",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=DxycmkqxUyA"
    },
    "FkBE7rZD9G8": {
@@ -1339,12 +1339,12 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=r7wDMbiVzQI"
    },
-   "rDsoaIE9alI": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-28T16:35:46+00:00",
-    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=rDsoaIE9alI"
+   "s0V-VEDHG38": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-28T16:45:50+00:00",
+    "title": "Cuba attack: Trump details strikes, threatens further action",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=s0V-VEDHG38"
    },
    "tJXxh_lzGvs": {
     "channel": "Business Insider",
@@ -1369,7 +1369,7 @@
    }
   },
   "yt_stats": {
-   "apify": 785,
+   "apify": 788,
    "direct": 1
   }
  },
@@ -32383,6 +32383,11 @@
   "source": "yt-transcripts",
   "title": "he has high standards"
  },
+ "ytv:_edEWD2ytkk": {
+  "first_seen": "2026-12-28T16:35:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Congressman makes ALARMING claim about Cuba's drone capabilities"
+ },
  "ytv:_fHvQIpGvF4": {
   "first_seen": "2026-11-29T19:05:27+00:00",
   "source": "yt-transcripts",
@@ -34977,6 +34982,11 @@
   "first_seen": "2026-12-05T04:50:36+00:00",
   "source": "yt-transcripts",
   "title": "BREAKING: Trump names Michael Waltz as White House press secretary"
+ },
+ "ytv:fKLGTF3dcmU": {
+  "first_seen": "2026-12-28T16:35:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Will Trump slow-walk the new chip curbs on China? | The 8:30"
  },
  "ytv:fKVF63y6-sE": {
   "first_seen": "2026-12-02T11:55:22+00:00",
@@ -41432,6 +41442,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Here are 4 tips from Brooks Running's CEO to help you get promoted. #careeradvice #careergrowth"
+ },
+ "ytv:s0V-VEDHG38": {
+  "first_seen": "2026-12-28T16:35:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Cuba attack: Trump details strikes, threatens further action"
  },
  "ytv:s1Tna40nXuY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
