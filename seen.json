@@ -1264,9 +1264,9 @@
    },
    "VzDdExxUouE": {
     "channel": "Washington Post",
-    "next": "2026-12-28T21:35:44+00:00",
+    "next": "2026-12-28T22:21:04+00:00",
     "title": "Some Miami Cubans take to the streets to celebrate U.S. strike on the island",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=VzDdExxUouE"
    },
    "YkIdEEOzro4": {
@@ -1278,9 +1278,9 @@
    },
    "ZyJbuCxv4e4": {
     "channel": "The New York Times",
-    "next": "2026-12-28T21:35:47+00:00",
+    "next": "2026-12-29T03:01:04+00:00",
     "title": "U.S. Launches Military Strike on Cuban Base",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=ZyJbuCxv4e4"
    },
    "cDk0eRVz8i8": {
@@ -1304,13 +1304,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=hGxPISMjbtc"
    },
-   "jVOYcLhyvII": {
-    "channel": "VirtualBacon",
-    "next": "2026-12-28T21:36:05+00:00",
-    "title": "Bitcoin Live: Monday's Plan | VirtualBacon 9:30 AM ET",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=jVOYcLhyvII"
-   },
    "m52JEHU94lo": {
     "channel": "Financial Times",
     "next": "2026-12-29T00:00:53+00:00",
@@ -1320,7 +1313,7 @@
    }
   },
   "yt_stats": {
-   "apify": 878,
+   "apify": 879,
    "direct": 1
   }
  },
