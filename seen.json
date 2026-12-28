@@ -1220,6 +1220,20 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=BOPCeQZz-H8"
    },
+   "L4ASDxUD7VY": {
+    "channel": "Fox Business",
+    "next": "2026-12-28T12:50:35+00:00",
+    "title": "WATCH LIVE: President Trump delivers remarks after Cuba strikes",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=L4ASDxUD7VY"
+   },
+   "PBiKFZs3S7s": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-28T12:50:35+00:00",
+    "title": "LIVE: Trump speaks after US launches airstrikes on Havana shipyard",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=PBiKFZs3S7s"
+   },
    "c4qgIj9ALLI": {
     "channel": "Yahoo Finance",
     "next": "2026-12-28T12:50:44+00:00",
@@ -24302,6 +24316,11 @@
   "source": "yt-transcripts",
   "title": "TOP STORIES: \u201cProtect College Sports Act\u201d passed, Epstein Files latest, holiday travel weather"
  },
+ "ytv:L4ASDxUD7VY": {
+  "first_seen": "2026-12-28T12:40:35+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: President Trump delivers remarks after Cuba strikes"
+ },
  "ytv:L4HXhlVf3-4": {
   "first_seen": "2026-12-03T12:15:25+00:00",
   "source": "yt-transcripts",
@@ -26406,6 +26425,11 @@
   "first_seen": "2026-12-08T22:25:30+00:00",
   "source": "yt-transcripts",
   "title": "Hugging Face CEO Clem Delangue on Nvidia acquiring his company amid probes #shorts"
+ },
+ "ytv:PBiKFZs3S7s": {
+  "first_seen": "2026-12-28T12:40:35+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: Trump speaks after US launches airstrikes on Havana shipyard"
  },
  "ytv:PCK0RtYpuKs": {
   "first_seen": "2026-11-30T16:20:32+00:00",
