@@ -1234,6 +1234,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=PBiKFZs3S7s"
    },
+   "_pUXawZmqKA": {
+    "channel": "C-SPAN",
+    "next": "2026-12-28T13:40:46+00:00",
+    "title": "President Donald Trump on Strikes Against Cuba",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=_pUXawZmqKA"
+   },
    "c4qgIj9ALLI": {
     "channel": "Yahoo Finance",
     "next": "2026-12-28T15:30:45+00:00",
@@ -1250,9 +1257,9 @@
    },
    "hGxPISMjbtc": {
     "channel": "Face the Nation",
-    "next": "2026-12-28T13:30:45+00:00",
+    "next": "2026-12-28T13:50:46+00:00",
     "title": "Watch Live: Trump speaks after U.S. launches military strikes on Cuba",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=hGxPISMjbtc"
    },
    "jVOYcLhyvII": {
@@ -1264,7 +1271,7 @@
    }
   },
   "yt_stats": {
-   "apify": 751,
+   "apify": 752,
    "direct": 1
   }
  },
@@ -32193,6 +32200,11 @@
   "source": "yt-transcripts",
   "title": "Trump ABANDONS Americans To West Bank Terror"
  },
+ "ytv:_pUXawZmqKA": {
+  "first_seen": "2026-12-28T13:30:46+00:00",
+  "source": "yt-transcripts",
+  "title": "President Donald Trump on Strikes Against Cuba"
+ },
  "ytv:_pggpbFGutc": {
   "first_seen": "2026-12-19T21:05:24+00:00",
   "source": "yt-transcripts",
@@ -33847,6 +33859,11 @@
   "first_seen": "2026-12-24T17:15:50+00:00",
   "source": "yt-transcripts",
   "title": "EXCLUSIVE AMA w/TOP JFK Expert"
+ },
+ "ytv:dXc9hZ5hryY": {
+  "first_seen": "2026-12-28T13:30:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Donald Trump 1999 Speech on Cuba"
  },
  "ytv:dYBvKXrdjtk": {
   "first_seen": "2026-12-07T18:30:43+00:00",
