@@ -1215,9 +1215,9 @@
    },
    "91PKxXi-1m8": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T15:30:45+00:00",
+    "next": "2026-12-28T20:51:39+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=91PKxXi-1m8"
    },
    "BOPCeQZz-H8": {
@@ -1226,6 +1226,13 @@
     "title": "Women hold cycling event to promote empowerment in Pakistan",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=BOPCeQZz-H8"
+   },
+   "BUv8VrYiXkA": {
+    "channel": "The Daily Wire",
+    "next": "2026-12-28T15:41:39+00:00",
+    "title": "Chants of \"Cuba Libre!\" rang out in Little Havana",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=BUv8VrYiXkA"
    },
    "BjIU-mOiVSg": {
     "channel": "Yahoo Finance",
@@ -1278,9 +1285,9 @@
    },
    "c4qgIj9ALLI": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T15:30:45+00:00",
+    "next": "2026-12-28T20:51:39+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=c4qgIj9ALLI"
    },
    "cnHkblaYb48": {
@@ -1334,9 +1341,9 @@
    },
    "tJXxh_lzGvs": {
     "channel": "Business Insider",
-    "next": "2026-12-28T15:25:48+00:00",
+    "next": "2026-12-28T16:51:39+00:00",
     "title": "Breaking Down My $39,000 Salary In Tokyo, Japan | The Pay Check",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=tJXxh_lzGvs"
    },
    "zHW2g0CGvjk": {
@@ -1348,7 +1355,7 @@
    }
   },
   "yt_stats": {
-   "apify": 765,
+   "apify": 767,
    "direct": 1
   }
  },
@@ -19632,6 +19639,11 @@
   "source": "yt-transcripts",
   "title": "President Trump on the Strength of the G20 and the Historic Nature of the Florida Summit - 12/15/26"
  },
+ "ytv:BUv8VrYiXkA": {
+  "first_seen": "2026-12-28T15:31:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Chants of \"Cuba Libre!\" rang out in Little Havana"
+ },
  "ytv:BWX3jQAiW7A": {
   "first_seen": "2026-12-24T17:10:43+00:00",
   "source": "yt-transcripts",
@@ -27011,6 +27023,11 @@
   "first_seen": "2026-12-18T18:25:53+00:00",
   "source": "yt-transcripts",
   "title": "Crowd Erupts into \"USA\" Chants as Secretary Hegseth Speaks at AmFest - 12/18/26"
+ },
+ "ytv:Q7QdJGbK3_k": {
+  "first_seen": "2026-12-28T15:31:39+00:00",
+  "source": "yt-transcripts",
+  "title": "December 28, 2026"
  },
  "ytv:Q7mJw9ZUxfY": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -38426,6 +38443,11 @@
   "first_seen": "2026-12-18T15:15:41+00:00",
   "source": "yt-transcripts",
   "title": "Why Big Tech Layoffs Are Only Going to Accelerate"
+ },
+ "ytv:mEWnfuNKenI": {
+  "first_seen": "2026-12-28T15:31:39+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump warns Cuba not to retaliate. #news #trump #cuba"
  },
  "ytv:mF2dHCkkGRs": {
   "first_seen": "2026-12-04T14:25:36+00:00",
