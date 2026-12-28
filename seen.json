@@ -1341,7 +1341,7 @@
    }
   },
   "yt_stats": {
-   "apify": 825,
+   "apify": 826,
    "direct": 1
   }
  },
@@ -15319,6 +15319,11 @@
   "first_seen": "2026-11-26T01:35:27+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Awards Rudy Giuliani the Medal of Freedom"
+ },
+ "ytv:2TheQ-BT_Tw": {
+  "first_seen": "2026-12-28T18:40:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Can NEAR Protocol Make a New All-Time High This Bull Run?"
  },
  "ytv:2V2HCpoFcVE": {
   "first_seen": "2026-12-16T18:15:33+00:00",
