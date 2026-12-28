@@ -1255,6 +1255,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=DxycmkqxUyA"
    },
+   "FfMo7127Ows": {
+    "channel": "C-SPAN",
+    "next": "2026-12-28T18:15:50+00:00",
+    "title": "General Caine outlines strikes on Cuba",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=FfMo7127Ows"
+   },
    "FkBE7rZD9G8": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-28T19:10:56+00:00",
@@ -1268,20 +1275,6 @@
     "title": "INTERVIEW - Carla Sands Joins Matthew Alvarez for an Interview - 12/28/25",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=HHWLFQMukmA"
-   },
-   "L4ASDxUD7VY": {
-    "channel": "Fox Business",
-    "next": "2026-12-28T18:05:36+00:00",
-    "title": "WATCH LIVE: President Trump delivers remarks after Cuba strikes",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=L4ASDxUD7VY"
-   },
-   "PBiKFZs3S7s": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-28T18:05:36+00:00",
-    "title": "LIVE: Trump speaks after US launches airstrikes on Havana shipyard",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=PBiKFZs3S7s"
    },
    "YkIdEEOzro4": {
     "channel": "Washington Post",
@@ -1362,7 +1355,7 @@
    }
   },
   "yt_stats": {
-   "apify": 812,
+   "apify": 815,
    "direct": 1
   }
  },
@@ -21826,6 +21819,11 @@
   "source": "yt-transcripts",
   "title": "POLITICAL EARTHQUAKE: NYC billionaire eyes Senate opportunity amid Schumer retirement talk"
  },
+ "ytv:FfMo7127Ows": {
+  "first_seen": "2026-12-28T18:05:50+00:00",
+  "source": "yt-transcripts",
+  "title": "General Caine outlines strikes on Cuba"
+ },
  "ytv:FfYK_4W56Lk": {
   "first_seen": "2026-12-25T12:25:46+00:00",
   "source": "yt-transcripts",
@@ -40910,6 +40908,11 @@
   "first_seen": "2026-12-09T21:05:27+00:00",
   "source": "yt-transcripts",
   "title": "Ukraine faces a dire winter without new Patriot missiles for defense"
+ },
+ "ytv:qfPmfFQisBk": {
+  "first_seen": "2026-12-28T18:05:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Is OpenAI ready to go public? | The 8:30"
  },
  "ytv:qfaVP7-VTd0": {
   "first_seen": "2026-12-27T12:20:40+00:00",
