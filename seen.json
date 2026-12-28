@@ -1278,10 +1278,17 @@
    },
    "hGxPISMjbtc": {
     "channel": "Face the Nation",
-    "next": "2026-12-28T14:31:07+00:00",
+    "next": "2026-12-28T15:55:47+00:00",
     "title": "Watch Live: Trump speaks after U.S. launches military strikes on Cuba",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=hGxPISMjbtc"
+   },
+   "hi01ITCt71A": {
+    "channel": "The White House",
+    "next": "2026-12-28T14:45:47+00:00",
+    "title": "President Trump Hosts a Press Conference, Dec. 28, 2026",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=hi01ITCt71A"
    },
    "jVOYcLhyvII": {
     "channel": "VirtualBacon",
@@ -36031,6 +36038,11 @@
   "first_seen": "2026-12-02T17:10:38+00:00",
   "source": "yt-transcripts",
   "title": "Why are protests against #AI data centers helping #BigTech? #datacenters #tech #aiinsider"
+ },
+ "ytv:hi01ITCt71A": {
+  "first_seen": "2026-12-28T14:35:47+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Hosts a Press Conference, Dec. 28, 2026"
  },
  "ytv:hiO4a3fv_Dc": {
   "first_seen": "2026-12-04T14:50:31+00:00",
