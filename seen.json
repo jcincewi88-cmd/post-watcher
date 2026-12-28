@@ -1331,17 +1331,10 @@
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=qZ5fiwoz-qc"
-   },
-   "zHW2g0CGvjk": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-28T19:25:40+00:00",
-    "title": "WATCH LIVE: Florida police update on mass stabbing, children killed in St. Petersburg",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=zHW2g0CGvjk"
    }
   },
   "yt_stats": {
-   "apify": 843,
+   "apify": 845,
    "direct": 1
   }
  },
@@ -40249,6 +40242,11 @@
   "first_seen": "2026-12-16T06:15:26+00:00",
   "source": "yt-transcripts",
   "title": "Infant dies after raccoon attack at unregistered Florida daycare"
+ },
+ "ytv:pJ84zP6bS3U": {
+  "first_seen": "2026-12-28T19:30:52+00:00",
+  "source": "yt-transcripts",
+  "title": "2027 or 2028: Which Year Is Better for Bitcoin?"
  },
  "ytv:pJ8wpYVw1Ko": {
   "first_seen": "2026-12-16T13:10:28+00:00",
