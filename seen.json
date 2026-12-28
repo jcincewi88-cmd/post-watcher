@@ -1234,13 +1234,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=BOPCeQZz-H8"
    },
-   "BUv8VrYiXkA": {
-    "channel": "The Daily Wire",
-    "next": "2026-12-28T16:45:46+00:00",
-    "title": "Chants of \"Cuba Libre!\" rang out in Little Havana",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=BUv8VrYiXkA"
-   },
    "BjIU-mOiVSg": {
     "channel": "Yahoo Finance",
     "next": "2026-12-28T17:25:46+00:00",
@@ -1285,9 +1278,9 @@
    },
    "ZyJbuCxv4e4": {
     "channel": "The New York Times",
-    "next": "2026-12-28T16:50:56+00:00",
+    "next": "2026-12-28T17:30:57+00:00",
     "title": "U.S. Launches Military Strike on Cuban Base",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=ZyJbuCxv4e4"
    },
    "c4qgIj9ALLI": {
@@ -1339,13 +1332,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=r7wDMbiVzQI"
    },
-   "s0V-VEDHG38": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-28T16:45:50+00:00",
-    "title": "Cuba attack: Trump details strikes, threatens further action",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=s0V-VEDHG38"
-   },
    "tJXxh_lzGvs": {
     "channel": "Business Insider",
     "next": "2026-12-28T16:51:39+00:00",
@@ -1355,9 +1341,9 @@
    },
    "zDbv70qOWUU": {
     "channel": "The White House",
-    "next": "2026-12-28T16:50:56+00:00",
+    "next": "2026-12-28T17:30:57+00:00",
     "title": "President Trump Participates in a Bill Signing Ceremony",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=zDbv70qOWUU"
    },
    "zHW2g0CGvjk": {
@@ -1369,7 +1355,7 @@
    }
   },
   "yt_stats": {
-   "apify": 788,
+   "apify": 793,
    "direct": 1
   }
  },
@@ -19273,6 +19259,11 @@
   "source": "yt-transcripts",
   "title": "\u2018They can\u2019t make you STAY\u2019: Rick Scott on Mamdani\u2019s tax push"
  },
+ "ytv:AgoOVvSF2R8": {
+  "first_seen": "2026-12-28T16:50:57+00:00",
+  "source": "yt-transcripts",
+  "title": "Rubio: Process of changing Cuba's government must begin"
+ },
  "ytv:AgozWaHyEYQ": {
   "first_seen": "2026-12-15T05:01:12+00:00",
   "source": "yt-transcripts",
@@ -25537,6 +25528,11 @@
   "first_seen": "2026-11-25T15:15:27+00:00",
   "source": "yt-transcripts",
   "title": "Why AI Agents Could Make the iPhone Duo Worth It"
+ },
+ "ytv:N1g_fLEgG14": {
+  "first_seen": "2026-12-28T16:50:57+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump warns against Cuban retaliation"
  },
  "ytv:N2MGd0Fc96I": {
   "first_seen": "2026-12-02T20:20:42+00:00",
@@ -43882,6 +43878,11 @@
   "first_seen": "2026-12-24T21:30:46+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Signs the 2026 Farm Bill Into Law"
+ },
+ "ytv:x93RFiYlogk": {
+  "first_seen": "2026-12-28T16:50:57+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump claims Cuba posed 'direct threat' to US to justify attacks"
  },
  "ytv:x9D_UUavpEs": {
   "first_seen": "2026-12-17T17:40:52+00:00",
