@@ -1222,16 +1222,16 @@
    },
    "L4ASDxUD7VY": {
     "channel": "Fox Business",
-    "next": "2026-12-28T13:10:45+00:00",
+    "next": "2026-12-28T13:55:47+00:00",
     "title": "WATCH LIVE: President Trump delivers remarks after Cuba strikes",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=L4ASDxUD7VY"
    },
    "PBiKFZs3S7s": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-28T13:10:45+00:00",
+    "next": "2026-12-28T13:55:47+00:00",
     "title": "LIVE: Trump speaks after US launches airstrikes on Havana shipyard",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=PBiKFZs3S7s"
    },
    "c4qgIj9ALLI": {
@@ -1257,7 +1257,7 @@
    }
   },
   "yt_stats": {
-   "apify": 749,
+   "apify": 751,
    "direct": 1
   }
  },
@@ -19321,6 +19321,11 @@
   "source": "yt-transcripts",
   "title": "Celo's Markus Franke Unveils the Onchain FX Alliance on CoinDesk Live"
  },
+ "ytv:B4dLttZy77I": {
+  "first_seen": "2026-12-28T13:15:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Improve Fascia for Health, Mobility & Pain Relief"
+ },
  "ytv:B6-poym6-Q0": {
   "first_seen": "2026-11-25T10:15:24+00:00",
   "source": "yt-transcripts",
@@ -25540,6 +25545,11 @@
   "first_seen": "2026-12-12T01:15:29+00:00",
   "source": "yt-transcripts",
   "title": "CIA Contractor Went on a Hunger Strike Over This \ud83d\ude02"
+ },
+ "ytv:NVqDAbT_H2g": {
+  "first_seen": "2026-12-28T13:15:47+00:00",
+  "source": "yt-transcripts",
+  "title": "BREAKING: TRUMP BOMBS CUBA"
  },
  "ytv:NW4BzwAOJQI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
