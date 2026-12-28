@@ -1269,6 +1269,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=FkBE7rZD9G8"
    },
+   "Oq2FVy8ttL4": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-28T23:25:44+00:00",
+    "title": "Banks Put a Missile Company in This Category \ud83d\ude02",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Oq2FVy8ttL4"
+   },
    "VzDdExxUouE": {
     "channel": "Washington Post",
     "next": "2026-12-28T23:45:41+00:00",
@@ -26605,6 +26612,11 @@
   "first_seen": "2026-12-04T04:40:30+00:00",
   "source": "yt-transcripts",
   "title": "Robert Greene Taught Us Power, Seduction, & War. Now He\u2019s Onto the Sublime | The Daily Show"
+ },
+ "ytv:Oq2FVy8ttL4": {
+  "first_seen": "2026-12-28T23:15:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Banks Put a Missile Company in This Category \ud83d\ude02"
  },
  "ytv:Oq_AXa7g-1w": {
   "first_seen": "2026-12-28T00:45:38+00:00",
