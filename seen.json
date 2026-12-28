@@ -1208,9 +1208,9 @@
   "yt_pending": {
    "8-4jBITII3s": {
     "channel": "Washington Post",
-    "next": "2026-12-28T00:45:38+00:00",
+    "next": "2026-12-28T01:25:38+00:00",
     "title": "Petros the Pelican and hairs celebrate seven decades as Mykonos\u2019s most famous residents",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=8-4jBITII3s"
    },
    "Tb0zeodJ1zE": {
@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 725,
+   "apify": 729,
    "direct": 1
   }
  },
@@ -19608,6 +19608,11 @@
   "source": "yt-transcripts",
   "title": "TAX REVERSAL: Hochul campaigned on no new taxes, now demands $3B hike"
  },
+ "ytv:BuMa7fNwZpg": {
+  "first_seen": "2026-12-28T00:45:38+00:00",
+  "source": "yt-transcripts",
+  "title": "CBS News\u2019 Caitlin Huey-Burns says reporters should further vet new Congress members in 2027 #shorts"
+ },
  "ytv:BudmXKQnZE0": {
   "first_seen": "2026-12-20T07:40:45+00:00",
   "source": "yt-transcripts",
@@ -26097,6 +26102,11 @@
   "first_seen": "2026-12-04T04:40:30+00:00",
   "source": "yt-transcripts",
   "title": "Robert Greene Taught Us Power, Seduction, & War. Now He\u2019s Onto the Sublime | The Daily Show"
+ },
+ "ytv:Oq_AXa7g-1w": {
+  "first_seen": "2026-12-28T00:45:38+00:00",
+  "source": "yt-transcripts",
+  "title": "CBS News\u2019 Weijia Jiang says the measles resurgence is an underreported story from 2026 #shorts"
  },
  "ytv:OrKVJX0DhWk": {
   "first_seen": "2026-11-23T22:30:30+00:00",
@@ -33653,6 +33663,11 @@
   "source": "yt-transcripts",
   "title": "It needs to work"
  },
+ "ytv:dOs1x-egwFs": {
+  "first_seen": "2026-12-28T00:45:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Former DHS official expects Democratic-led states to probe immigration enforcement efforts #shorts"
+ },
  "ytv:dPlvxziQafU": {
   "first_seen": "2026-12-17T07:45:31+00:00",
   "source": "yt-transcripts",
@@ -37177,6 +37192,11 @@
   "first_seen": "2026-12-08T17:35:30+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang's Lawyer EXPOSES Nvidia's 'Secret' China Deal"
+ },
+ "ytv:kNCJIPZIOXQ": {
+  "first_seen": "2026-12-28T00:45:38+00:00",
+  "source": "yt-transcripts",
+  "title": "CBS News\u2019 Nikole Killion on one of the most overlooked political stories of 2026 #shorts"
  },
  "ytv:kPMXtUMcpRA": {
   "first_seen": "2026-12-08T15:15:40+00:00",
