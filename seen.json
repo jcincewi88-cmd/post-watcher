@@ -1213,12 +1213,26 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=8-4jBITII3s"
    },
+   "91PKxXi-1m8": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-28T10:25:40+00:00",
+    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=91PKxXi-1m8"
+   },
    "BOPCeQZz-H8": {
     "channel": "Guardian News",
     "next": "2026-12-28T10:35:41+00:00",
     "title": "Women hold cycling event to promote empowerment in Pakistan",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=BOPCeQZz-H8"
+   },
+   "c4qgIj9ALLI": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-28T10:25:40+00:00",
+    "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=c4qgIj9ALLI"
    },
    "eIWMSIQhe9M": {
     "channel": "PBD Podcast",
@@ -18373,6 +18387,11 @@
   "source": "yt-transcripts",
   "title": "It must be difficult to be this dumb"
  },
+ "ytv:91PKxXi-1m8": {
+  "first_seen": "2026-12-28T10:15:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Market Hang (12:30\u20131:30 p.m. ET)"
+ },
  "ytv:923f_aqyWXc": {
   "first_seen": "2026-12-03T18:35:21+00:00",
   "source": "yt-transcripts",
@@ -33067,6 +33086,11 @@
   "first_seen": "2026-12-04T18:25:20+00:00",
   "source": "yt-transcripts",
   "title": "Update on suspect after Elko New Market police chief killed in Minneapolis"
+ },
+ "ytv:c4qgIj9ALLI": {
+  "first_seen": "2026-12-28T10:15:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)"
  },
  "ytv:c56sbKRdt8A": {
   "first_seen": "2026-11-23T22:30:30+00:00",
