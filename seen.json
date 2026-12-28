@@ -1206,6 +1206,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "8-4jBITII3s": {
+    "channel": "Washington Post",
+    "next": "2026-12-28T00:25:37+00:00",
+    "title": "Petros the Pelican and hairs celebrate seven decades as Mykonos\u2019s most famous residents",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=8-4jBITII3s"
+   },
    "Tb0zeodJ1zE": {
     "channel": "Guardian News",
     "next": "2026-12-28T05:15:58+00:00",
@@ -1222,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 724,
+   "apify": 725,
    "direct": 1
   }
  },
@@ -17810,6 +17817,11 @@
   "first_seen": "2026-12-02T14:20:35+00:00",
   "source": "yt-transcripts",
   "title": "THURSDAY: Nvidia CEO Jensen Huang testifies before Senate committee"
+ },
+ "ytv:8-4jBITII3s": {
+  "first_seen": "2026-12-28T00:15:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Petros the Pelican and hairs celebrate seven decades as Mykonos\u2019s most famous residents"
  },
  "ytv:80F1lmAhyYg": {
   "first_seen": "2026-12-09T19:05:39+00:00",
@@ -40045,6 +40057,11 @@
   "first_seen": "2026-12-09T18:55:28+00:00",
   "source": "yt-transcripts",
   "title": "Thanks for pointing this out. Crazy"
+ },
+ "ytv:q7uKbXZ6jM4": {
+  "first_seen": "2026-12-28T00:15:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Who Hijacked Woke? Bill Maher and Nick Cannon Weigh In"
  },
  "ytv:q8BAMTShr0w": {
   "first_seen": "2026-12-13T23:40:28+00:00",
