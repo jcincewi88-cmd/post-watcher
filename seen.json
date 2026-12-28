@@ -1220,12 +1220,12 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Tb0zeodJ1zE"
    },
-   "uxWooo_jmck": {
-    "channel": "Guardian News",
-    "next": "2026-12-28T01:31:06+00:00",
-    "title": "Landslide in Indonesia causes hillside to collapse on Christmas Day",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=uxWooo_jmck"
+   "eIWMSIQhe9M": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-28T01:45:41+00:00",
+    "title": "Cuba Braces for US Strike, China Warns Trump & Elon Musk's $250B Nvidia Connection | PBD #913",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=eIWMSIQhe9M"
    }
   },
   "yt_stats": {
@@ -34037,6 +34037,11 @@
   "first_seen": "2026-12-15T18:10:32+00:00",
   "source": "yt-transcripts",
   "title": "Bitcoin fell to $43,658 while America was asleep"
+ },
+ "ytv:eIWMSIQhe9M": {
+  "first_seen": "2026-12-28T01:35:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Cuba Braces for US Strike, China Warns Trump & Elon Musk's $250B Nvidia Connection | PBD #913"
  },
  "ytv:eIgQMVtjCO0": {
   "first_seen": "2026-11-24T01:35:19+00:00",
