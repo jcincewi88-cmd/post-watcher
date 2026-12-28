@@ -1243,7 +1243,7 @@
    }
   },
   "yt_stats": {
-   "apify": 746,
+   "apify": 747,
    "direct": 1
   }
  },
@@ -20546,6 +20546,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Chloe Radcliffe on her stand-up journey from a Minneapolis open mic to a Comedy Central special"
+ },
+ "ytv:Df2OTbKkkPY": {
+  "first_seen": "2026-12-28T12:35:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Why I Avoid Mid-Sized Companies When Investing"
  },
  "ytv:DgNRusub0AY": {
   "first_seen": "2026-12-05T17:10:26+00:00",
