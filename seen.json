@@ -1257,7 +1257,7 @@
    }
   },
   "yt_stats": {
-   "apify": 748,
+   "apify": 749,
    "direct": 1
   }
  },
@@ -41365,6 +41365,11 @@
   "first_seen": "2026-12-12T15:05:21+00:00",
   "source": "yt-transcripts",
   "title": "Migrant caravans DISPERSE after Trump weilds TARIFF THREAT | Recap"
+ },
+ "ytv:saMGDhpylaE": {
+  "first_seen": "2026-12-28T13:10:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Yale vs HBCU\u2019s"
  },
  "ytv:sawhBGIdtfs": {
   "first_seen": "2026-12-16T21:50:51+00:00",
