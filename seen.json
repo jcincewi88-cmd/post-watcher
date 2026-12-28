@@ -1327,7 +1327,7 @@
    }
   },
   "yt_stats": {
-   "apify": 889,
+   "apify": 890,
    "direct": 1
   }
  },
@@ -23330,6 +23330,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Who\u2019s behind this?"
+ },
+ "ytv:IPMzGJToVH4": {
+  "first_seen": "2026-12-28T23:10:44+00:00",
+  "source": "yt-transcripts",
+  "title": "'PRETTY PATHETIC': Forbes lambasts DSA over Cuba post"
  },
  "ytv:ISBy9x0B7mc": {
   "first_seen": "2026-12-12T16:05:26+00:00",
