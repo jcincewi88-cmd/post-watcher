@@ -1206,6 +1206,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "1Qn6HiQc9Sw": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-28T16:01:10+00:00",
+    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=1Qn6HiQc9Sw"
+   },
    "6BZCIc-gX1c": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-28T15:55:46+00:00",
@@ -1306,9 +1313,9 @@
    },
    "hi01ITCt71A": {
     "channel": "The White House",
-    "next": "2026-12-28T15:50:41+00:00",
+    "next": "2026-12-28T17:11:10+00:00",
     "title": "President Trump Hosts a Press Conference, Dec. 28, 2026",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=hi01ITCt71A"
    },
    "jVOYcLhyvII": {
@@ -1355,7 +1362,7 @@
    }
   },
   "yt_stats": {
-   "apify": 770,
+   "apify": 772,
    "direct": 1
   }
  },
@@ -14734,6 +14741,11 @@
   "source": "yt-transcripts",
   "title": "Holiday travel rush kicks into high gear"
  },
+ "ytv:1Qn6HiQc9Sw": {
+  "first_seen": "2026-12-28T15:51:10+00:00",
+  "source": "yt-transcripts",
+  "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)"
+ },
  "ytv:1R5pLNPP1lQ": {
   "first_seen": "2026-11-26T17:25:27+00:00",
   "source": "yt-transcripts",
@@ -27154,6 +27166,11 @@
   "source": "yt-transcripts",
   "title": "LESS THAN 1% OF POLYMARKET ACCOUNTS MADE 70% OF THE MONEY"
  },
+ "ytv:QMelRE5NHg0": {
+  "first_seen": "2026-12-28T15:51:10+00:00",
+  "source": "yt-transcripts",
+  "title": "These days are coming to an END, Power the Future founder says"
+ },
  "ytv:QMuLPXRDOdg": {
   "first_seen": "2026-12-21T21:40:26+00:00",
   "source": "yt-transcripts",
@@ -34038,6 +34055,11 @@
   "first_seen": "2026-12-04T20:10:29+00:00",
   "source": "yt-transcripts",
   "title": "I Challenged Chase Rice to a Shooting Competition"
+ },
+ "ytv:dWYckJzukp8": {
+  "first_seen": "2026-12-28T15:51:10+00:00",
+  "source": "yt-transcripts",
+  "title": "What does the US strike in Cuba mean for markets? | The 8:30"
  },
  "ytv:dXMWPQdM7EA": {
   "first_seen": "2026-12-24T17:15:50+00:00",
