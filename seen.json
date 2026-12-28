@@ -1313,7 +1313,7 @@
    }
   },
   "yt_stats": {
-   "apify": 864,
+   "apify": 866,
    "direct": 1
   }
  },
@@ -23302,6 +23302,11 @@
   "source": "yt-transcripts",
   "title": "Trump Transforms G20 Into North Korean HUMILIATION Of US"
  },
+ "ytv:IXCM1fOQ4nE": {
+  "first_seen": "2026-12-28T20:30:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump calls congressman who praised Cuba strikes Carlos instead of Mario"
+ },
  "ytv:IXLNkUHGe1c": {
   "first_seen": "2026-12-13T19:00:34+00:00",
   "source": "yt-transcripts",
@@ -34591,6 +34596,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "The truth about AI at work"
+ },
+ "ytv:eJTmMTMSsEE": {
+  "first_seen": "2026-12-28T20:30:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Here are twelve stories Business Insider covered in 2026. Which caught your eye? #bestof2026"
  },
  "ytv:eJi4d7nJSOk": {
   "first_seen": "2026-12-11T22:50:36+00:00",
