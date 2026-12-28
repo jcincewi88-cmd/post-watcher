@@ -1271,9 +1271,9 @@
    },
    "YkIdEEOzro4": {
     "channel": "Washington Post",
-    "next": "2026-12-28T19:05:40+00:00",
+    "next": "2026-12-29T00:25:48+00:00",
     "title": "98-year-old sets world record with 25 consecutive push-ups",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=YkIdEEOzro4"
    },
    "ZyJbuCxv4e4": {
@@ -1332,13 +1332,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=qZ5fiwoz-qc"
    },
-   "wqk8SbcwVn4": {
-    "channel": "Paul Barron Network",
-    "next": "2026-12-28T19:05:47+00:00",
-    "title": "Bank Hacks Are Spreading\ud83d\udea8Payments Going Dark?",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=wqk8SbcwVn4"
-   },
    "zHW2g0CGvjk": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-28T19:25:40+00:00",
@@ -1348,7 +1341,7 @@
    }
   },
   "yt_stats": {
-   "apify": 833,
+   "apify": 834,
    "direct": 1
   }
  },
