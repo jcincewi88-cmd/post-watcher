@@ -1250,9 +1250,9 @@
    },
    "BvGHZybZZr8": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T23:35:48+00:00",
+    "next": "2026-12-29T00:55:51+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=BvGHZybZZr8"
    },
    "DxycmkqxUyA": {
@@ -1325,11 +1325,18 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=m52JEHU94lo"
    },
+   "v0PLeZCqvf0": {
+    "channel": "C-SPAN",
+    "next": "2026-12-28T23:45:51+00:00",
+    "title": "Havana opposes strikes, Miami celebrates",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=v0PLeZCqvf0"
+   },
    "w4T7gwJWXS0": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T23:35:48+00:00",
+    "next": "2026-12-29T00:55:51+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=w4T7gwJWXS0"
    }
   },
@@ -43372,6 +43379,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Does Silicon Valley have a 'bro culture' problem? | FT #shorts"
+ },
+ "ytv:v0PLeZCqvf0": {
+  "first_seen": "2026-12-28T23:35:51+00:00",
+  "source": "yt-transcripts",
+  "title": "Havana opposes strikes, Miami celebrates"
  },
  "ytv:v0qQ62lSWsI": {
   "first_seen": "2026-12-09T11:10:24+00:00",
