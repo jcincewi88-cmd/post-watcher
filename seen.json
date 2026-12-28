@@ -1313,7 +1313,7 @@
    }
   },
   "yt_stats": {
-   "apify": 879,
+   "apify": 880,
    "direct": 1
   }
  },
@@ -32991,6 +32991,11 @@
   "first_seen": "2026-12-01T11:10:40+00:00",
   "source": "yt-transcripts",
   "title": "In Pursuit \u2013 America 250: Sean Wilentz on Bill Clinton"
+ },
+ "ytv:agwmAi3W3cM": {
+  "first_seen": "2026-12-28T21:55:39+00:00",
+  "source": "yt-transcripts",
+  "title": "FREEDOM CRY: Cuban Americans ERUPT in celebration after Trump strike"
  },
  "ytv:aiGXgqoDtoI": {
   "first_seen": "2026-11-25T01:50:23+00:00",
