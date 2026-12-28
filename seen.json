@@ -1206,6 +1206,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "6BZCIc-gX1c": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-28T14:50:44+00:00",
+    "title": "LIVE: Pres. Trump Holds Emergency Press Conference on U.S. Military Strikes Against Cuba - 12/28/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=6BZCIc-gX1c"
+   },
    "91PKxXi-1m8": {
     "channel": "Yahoo Finance",
     "next": "2026-12-28T15:30:45+00:00",
@@ -1313,9 +1320,9 @@
    },
    "zHW2g0CGvjk": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-28T14:40:42+00:00",
+    "next": "2026-12-28T15:20:44+00:00",
     "title": "WATCH LIVE: Florida police update on mass stabbing, children killed in St. Petersburg",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=zHW2g0CGvjk"
    }
   },
@@ -17063,6 +17070,11 @@
   "first_seen": "2026-12-17T16:30:53+00:00",
   "source": "yt-transcripts",
   "title": "Sen. Lummis grills Lutnick on Commerce's handling of U.S.-China affairs"
+ },
+ "ytv:6BZCIc-gX1c": {
+  "first_seen": "2026-12-28T14:40:44+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: Pres. Trump Holds Emergency Press Conference on U.S. Military Strikes Against Cuba - 12/28/26"
  },
  "ytv:6C7NqhVRL3A": {
   "first_seen": "2026-12-18T23:17:40+00:00",
