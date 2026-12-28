@@ -1213,6 +1213,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=1Qn6HiQc9Sw"
    },
+   "3vkwOX6KO0w": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-28T17:30:41+00:00",
+    "title": "Bitcoin Live: Tuesday's Plan | VirtualBacon 9:30 AM ET",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=3vkwOX6KO0w"
+   },
    "6BZCIc-gX1c": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-28T17:21:05+00:00",
@@ -1299,9 +1306,9 @@
    },
    "cDk0eRVz8i8": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-28T17:15:53+00:00",
+    "next": "2026-12-28T17:40:41+00:00",
     "title": "\u201cMarco Rubio, the next president!\u201d: Crowd chants in Miami\u2019s Little Havana",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=cDk0eRVz8i8"
    },
    "cnHkblaYb48": {
@@ -1324,6 +1331,13 @@
     "title": "Bitcoin Live: Monday's Plan | VirtualBacon 9:30 AM ET",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=jVOYcLhyvII"
+   },
+   "loX9Fx2HYbE": {
+    "channel": "C-SPAN",
+    "next": "2026-12-28T17:30:41+00:00",
+    "title": "Guzm\u00e1n condemns U.S. attacks on Cuba",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=loX9Fx2HYbE"
    },
    "qZ5fiwoz-qc": {
     "channel": "Yahoo Finance",
@@ -1355,7 +1369,7 @@
    }
   },
   "yt_stats": {
-   "apify": 801,
+   "apify": 803,
    "direct": 1
   }
  },
@@ -14729,6 +14743,11 @@
   "source": "yt-transcripts",
   "title": "US banks are LINING UP for XRP. $3.65 is back in PLAY!"
  },
+ "ytv:1PUvsf8XJXk": {
+  "first_seen": "2026-12-28T17:20:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Cuba's UN Ambassador speaks after U.S. strikes Cuba"
+ },
  "ytv:1Q_3RV_VHAE": {
   "first_seen": "2026-12-20T03:20:30+00:00",
   "source": "yt-transcripts",
@@ -16098,6 +16117,11 @@
   "first_seen": "2026-12-15T16:45:42+00:00",
   "source": "yt-transcripts",
   "title": "\"Alaska Is Becoming More Relevant\" President Trump on Increased U.S. Oil Production - 12/15/26"
+ },
+ "ytv:3vkwOX6KO0w": {
+  "first_seen": "2026-12-28T17:20:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin Live: Tuesday's Plan | VirtualBacon 9:30 AM ET"
  },
  "ytv:3wmxJgIHV10": {
   "first_seen": "2026-12-19T19:20:32+00:00",
@@ -38399,6 +38423,11 @@
   "source": "yt-transcripts",
   "title": "\u2018Release everything\u2019: Senate passes bill on access to Epstein files, Trump signature uncertain"
  },
+ "ytv:loX9Fx2HYbE": {
+  "first_seen": "2026-12-28T17:20:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Guzm\u00e1n condemns U.S. attacks on Cuba"
+ },
  "ytv:lokdVtbDgL4": {
   "first_seen": "2026-12-03T21:05:35+00:00",
   "source": "yt-transcripts",
@@ -44308,6 +44337,11 @@
   "first_seen": "2026-12-02T03:15:26+00:00",
   "source": "yt-transcripts",
   "title": "Indiana Jones Finally Gets a Sidearm Upgrade \ud83d\ude02"
+ },
+ "ytv:xnLaiql-OEY": {
+  "first_seen": "2026-12-28T17:20:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Hegseth: This President means business"
  },
  "ytv:xp2aWSfS_qo": {
   "first_seen": "2026-11-30T16:35:30+00:00",
