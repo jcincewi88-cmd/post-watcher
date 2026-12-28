@@ -1348,7 +1348,7 @@
    }
   },
   "yt_stats": {
-   "apify": 832,
+   "apify": 833,
    "direct": 1
   }
  },
@@ -27196,6 +27196,11 @@
   "first_seen": "2026-12-21T13:05:44+00:00",
   "source": "yt-transcripts",
   "title": "DEADLY EXPLOSION: US suspects Russia's GRU behind MAJOR BLAST"
+ },
+ "ytv:QCGLeg_zGaE": {
+  "first_seen": "2026-12-28T19:01:02+00:00",
+  "source": "yt-transcripts",
+  "title": "Communist DENIES Tiananmen Square Massacre, LAUGHS and Calls It a 'Joke'"
  },
  "ytv:QCvXY5L2ZhY": {
   "first_seen": "2026-12-09T23:05:25+00:00",
