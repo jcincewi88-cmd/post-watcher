@@ -1290,11 +1290,18 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=c4qgIj9ALLI"
    },
+   "cDk0eRVz8i8": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-28T17:15:53+00:00",
+    "title": "\u201cMarco Rubio, the next president!\u201d: Crowd chants in Miami\u2019s Little Havana",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=cDk0eRVz8i8"
+   },
    "cnHkblaYb48": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-28T17:05:40+00:00",
+    "next": "2026-12-28T22:25:53+00:00",
     "title": "LIVE NEWS: US strikes Cuba, Trump to speak",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=cnHkblaYb48"
    },
    "hGxPISMjbtc": {
@@ -1348,7 +1355,7 @@
    }
   },
   "yt_stats": {
-   "apify": 795,
+   "apify": 797,
    "direct": 1
   }
  },
@@ -32437,6 +32444,11 @@
   "source": "yt-transcripts",
   "title": "Warren Buffett Played the LONG Game"
  },
+ "ytv:_lJCejRdmvo": {
+  "first_seen": "2026-12-28T17:05:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Outgoing U.N. Secretary-General Ant\u00f3nio Guterres condemns U.S. strikes on Cuba"
+ },
  "ytv:_lJR2QxHQQs": {
   "first_seen": "2026-12-14T22:25:41+00:00",
   "source": "yt-transcripts",
@@ -33482,6 +33494,11 @@
   "source": "yt-transcripts",
   "title": "Hackers Have a MAJOR Advantage With AI Agents: Databricks CEO"
  },
+ "ytv:cDk0eRVz8i8": {
+  "first_seen": "2026-12-28T17:05:53+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cMarco Rubio, the next president!\u201d: Crowd chants in Miami\u2019s Little Havana"
+ },
  "ytv:cFGsdyUkuio": {
   "first_seen": "2026-12-01T18:10:30+00:00",
   "source": "yt-transcripts",
@@ -34356,6 +34373,11 @@
   "first_seen": "2026-12-22T17:35:29+00:00",
   "source": "yt-transcripts",
   "title": "Talent agent reacts after Protect College Sports Act passed"
+ },
+ "ytv:e-y3Ar1OVfo": {
+  "first_seen": "2026-12-28T17:05:53+00:00",
+  "source": "yt-transcripts",
+  "title": "'SERIOUS DAMAGE': Trump issues warning over China relations"
  },
  "ytv:e045uE-QFUo": {
   "first_seen": "2026-12-15T11:25:32+00:00",
