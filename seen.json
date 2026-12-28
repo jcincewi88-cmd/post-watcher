@@ -1262,6 +1262,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=FkBE7rZD9G8"
    },
+   "HHWLFQMukmA": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-28T17:55:55+00:00",
+    "title": "INTERVIEW - Carla Sands Joins Matthew Alvarez for an Interview - 12/28/25",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=HHWLFQMukmA"
+   },
    "L4ASDxUD7VY": {
     "channel": "Fox Business",
     "next": "2026-12-28T18:05:36+00:00",
@@ -1299,9 +1306,9 @@
    },
    "cDk0eRVz8i8": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-28T17:40:41+00:00",
+    "next": "2026-12-28T18:25:55+00:00",
     "title": "\u201cMarco Rubio, the next president!\u201d: Crowd chants in Miami\u2019s Little Havana",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=cDk0eRVz8i8"
    },
    "cnHkblaYb48": {
@@ -1348,7 +1355,7 @@
    }
   },
   "yt_stats": {
-   "apify": 809,
+   "apify": 811,
    "direct": 1
   }
  },
@@ -22662,6 +22669,11 @@
   "source": "yt-transcripts",
   "title": "Why a Perfectly Correct Smart Contract Can Still Process Stolen Crypto"
  },
+ "ytv:HHWLFQMukmA": {
+  "first_seen": "2026-12-28T17:45:55+00:00",
+  "source": "yt-transcripts",
+  "title": "INTERVIEW - Carla Sands Joins Matthew Alvarez for an Interview - 12/28/25"
+ },
  "ytv:HHeKcI2p9aY": {
   "first_seen": "2026-12-08T22:40:30+00:00",
   "source": "yt-transcripts",
@@ -33987,6 +33999,11 @@
   "source": "yt-transcripts",
   "title": "Trump welcomes new Israeli PM Eisenkot to Mar-A-Lago"
  },
+ "ytv:d8AvDJNfGVg": {
+  "first_seen": "2026-12-28T17:45:55+00:00",
+  "source": "yt-transcripts",
+  "title": "INTERVIEW - Ivan Blanco Joins Matthew Alvarez for an Interview - 12/28/25"
+ },
  "ytv:d9ZDZURQrZA": {
   "first_seen": "2026-12-13T07:40:25+00:00",
   "source": "yt-transcripts",
@@ -39541,6 +39558,11 @@
   "first_seen": "2026-12-20T01:05:55+00:00",
   "source": "yt-transcripts",
   "title": "Deaf cat sets Guinness World Record for loudest meow"
+ },
+ "ytv:nzAlKBnnqiY": {
+  "first_seen": "2026-12-28T17:45:55+00:00",
+  "source": "yt-transcripts",
+  "title": "INTERVIEW - Admiral Peter Brown Joins Matthew Alvarez for an Interview - 12/28/25"
  },
  "ytv:nzRvjzsckLM": {
   "first_seen": "2026-12-13T16:10:28+00:00",
