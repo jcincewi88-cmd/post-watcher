@@ -1320,7 +1320,7 @@
    }
   },
   "yt_stats": {
-   "apify": 876,
+   "apify": 877,
    "direct": 1
   }
  },
@@ -14523,6 +14523,11 @@
   "first_seen": "2026-12-15T06:40:28+00:00",
   "source": "yt-transcripts",
   "title": "Your insurance and grocery bills are skyrocketing. It\u2019s not just inflation."
+ },
+ "ytv:0v7LO3NXSKY": {
+  "first_seen": "2026-12-28T21:25:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Megyn Kelly Saw the Cuba Strike Coming Months Ago \ud83d\ude33"
  },
  "ytv:0vwFkI17-_Y": {
   "first_seen": "2026-12-07T16:35:31+00:00",
