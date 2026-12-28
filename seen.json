@@ -1227,6 +1227,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=c4qgIj9ALLI"
    },
+   "cnHkblaYb48": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-28T11:50:52+00:00",
+    "title": "LIVE NEWS: US strikes Cuba, Trump to speak",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=cnHkblaYb48"
+   },
    "eIWMSIQhe9M": {
     "channel": "PBD Podcast",
     "next": "2026-12-28T12:20:50+00:00",
@@ -33441,6 +33448,11 @@
   "first_seen": "2026-12-15T22:05:34+00:00",
   "source": "yt-transcripts",
   "title": "How Investment in A.I. Is Driving Up Costs"
+ },
+ "ytv:cnHkblaYb48": {
+  "first_seen": "2026-12-28T11:40:52+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE NEWS: US strikes Cuba, Trump to speak"
  },
  "ytv:cnILwywWwxQ": {
   "first_seen": "2026-12-22T16:05:39+00:00",
