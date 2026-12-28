@@ -1334,7 +1334,7 @@
    }
   },
   "yt_stats": {
-   "apify": 854,
+   "apify": 856,
    "direct": 1
   }
  },
@@ -16537,6 +16537,11 @@
   "first_seen": "2026-12-16T21:55:33+00:00",
   "source": "yt-transcripts",
   "title": "LIVE: Lutnick testifies amid NVIDIA scandal following Senate GOP's subpoena threat"
+ },
+ "ytv:4xOS2FVdSa4": {
+  "first_seen": "2026-12-28T20:05:38+00:00",
+  "source": "yt-transcripts",
+  "title": "And he's proud of it"
  },
  "ytv:4xnZS1FQfRY": {
   "first_seen": "2026-11-24T13:15:25+00:00",
@@ -37847,6 +37852,11 @@
   "first_seen": "2026-12-09T14:20:32+00:00",
   "source": "yt-transcripts",
   "title": "Zelenskyy Couldn't Believe This"
+ },
+ "ytv:kS4k-pjo0NM": {
+  "first_seen": "2026-12-28T20:05:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Four Things That Got More Expensive in 2026"
  },
  "ytv:kS5zc_ySyuw": {
   "first_seen": "2026-11-26T07:25:32+00:00",
