@@ -1341,7 +1341,7 @@
    }
   },
   "yt_stats": {
-   "apify": 848,
+   "apify": 849,
    "direct": 1
   }
  },
@@ -14499,6 +14499,11 @@
   "first_seen": "2026-11-24T07:50:37+00:00",
   "source": "yt-transcripts",
   "title": "Nvidia SKYROCKETS after worst week since 2008"
+ },
+ "ytv:0rbhzenGkhg": {
+  "first_seen": "2026-12-28T19:45:38+00:00",
+  "source": "yt-transcripts",
+  "title": "'FOOLISH': Trump sends CHILLING message to Cuban leaders"
  },
  "ytv:0rmhTO25U9U": {
   "first_seen": "2026-12-05T16:05:24+00:00",
