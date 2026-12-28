@@ -1215,9 +1215,9 @@
    },
    "91PKxXi-1m8": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T10:45:40+00:00",
+    "next": "2026-12-28T11:30:41+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=91PKxXi-1m8"
    },
    "BOPCeQZz-H8": {
@@ -1229,9 +1229,9 @@
    },
    "c4qgIj9ALLI": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T10:45:40+00:00",
+    "next": "2026-12-28T11:30:41+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=c4qgIj9ALLI"
    },
    "eIWMSIQhe9M": {
@@ -1243,7 +1243,7 @@
    }
   },
   "yt_stats": {
-   "apify": 742,
+   "apify": 743,
    "direct": 1
   }
  },
@@ -14111,6 +14111,11 @@
   "first_seen": "2026-12-09T04:50:24+00:00",
   "source": "yt-transcripts",
   "title": "Trump\u2019s Desperate to Put His Name on Kennedy Center, New Trump Tower in Vietnam & RFK's Measles Mess"
+ },
+ "ytv:0MLzTcEm9KE": {
+  "first_seen": "2026-12-28T10:50:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Meet the 2028 holiday power brokers"
  },
  "ytv:0MZWhEmu4nA": {
   "first_seen": "2026-12-14T20:15:50+00:00",
