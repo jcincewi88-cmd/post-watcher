@@ -1327,9 +1327,9 @@
    },
    "v0PLeZCqvf0": {
     "channel": "C-SPAN",
-    "next": "2026-12-28T23:45:51+00:00",
+    "next": "2026-12-29T00:10:43+00:00",
     "title": "Havana opposes strikes, Miami celebrates",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=v0PLeZCqvf0"
    },
    "w4T7gwJWXS0": {
@@ -1341,7 +1341,7 @@
    }
   },
   "yt_stats": {
-   "apify": 892,
+   "apify": 893,
    "direct": 1
   }
  },
@@ -17369,6 +17369,11 @@
   "first_seen": "2026-12-16T23:15:48+00:00",
   "source": "yt-transcripts",
   "title": "The Internet Is Protected by Lava Lamps?! \ud83e\udd2f"
+ },
+ "ytv:6ZJzwcJzs5E": {
+  "first_seen": "2026-12-28T23:50:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Why is housing so expensive?"
  },
  "ytv:6_S_i2Er_H8": {
   "first_seen": "2026-12-28T18:15:52+00:00",
