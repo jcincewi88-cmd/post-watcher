@@ -1318,13 +1318,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=hGxPISMjbtc"
    },
-   "hi01ITCt71A": {
-    "channel": "The White House",
-    "next": "2026-12-28T17:11:10+00:00",
-    "title": "President Trump Hosts a Press Conference, Dec. 28, 2026",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=hi01ITCt71A"
-   },
    "jVOYcLhyvII": {
     "channel": "VirtualBacon",
     "next": "2026-12-28T21:36:05+00:00",
@@ -1362,7 +1355,7 @@
    }
   },
   "yt_stats": {
-   "apify": 797,
+   "apify": 801,
    "direct": 1
   }
  },
@@ -29131,6 +29124,11 @@
   "source": "yt-transcripts",
   "title": "Soul food is not black cuisine"
  },
+ "ytv:UB0pFT0uaV0": {
+  "first_seen": "2026-12-28T17:15:42+00:00",
+  "source": "yt-transcripts",
+  "title": "How did this NYC #entrepreneur pay off her #studentloans while building a #business? #finances"
+ },
  "ytv:UBt3FATxak4": {
   "first_seen": "2026-11-24T17:00:48+00:00",
   "source": "yt-transcripts",
@@ -39446,6 +39444,11 @@
   "source": "yt-transcripts",
   "title": "Trump goes on another crazy rant about not winning the Nobel Peace Prize..."
  },
+ "ytv:npv27gmufNQ": {
+  "first_seen": "2026-12-28T17:15:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump claims Cuba has \u2018unbelievably sophisticated\u2019 weapons | FT #shorts"
+ },
  "ytv:npxMS1KYNIc": {
   "first_seen": "2026-12-21T19:05:47+00:00",
   "source": "yt-transcripts",
@@ -43845,6 +43848,11 @@
   "first_seen": "2026-12-10T17:50:42+00:00",
   "source": "yt-transcripts",
   "title": "Patel names Trump honorary FBI special agent"
+ },
+ "ytv:wyz0cH2_YGA": {
+  "first_seen": "2026-12-28T17:15:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Russia BLASTS the Cuba Strike"
  },
  "ytv:wz1dibeO-Ng": {
   "first_seen": "2026-12-21T23:43:49+00:00",
