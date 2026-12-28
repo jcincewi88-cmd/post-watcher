@@ -1243,7 +1243,7 @@
    }
   },
   "yt_stats": {
-   "apify": 743,
+   "apify": 744,
    "direct": 1
   }
  },
@@ -38406,6 +38406,11 @@
   "first_seen": "2026-12-23T18:05:43+00:00",
   "source": "yt-transcripts",
   "title": "Breaking Down Upcoming UFC Fights and Potential Matchups"
+ },
+ "ytv:mepW4p3bgxg": {
+  "first_seen": "2026-12-28T11:10:56+00:00",
+  "source": "yt-transcripts",
+  "title": "Chevy Chase | Club Random Classics with Bill Maher"
  },
  "ytv:mfLfu-p7Ybo": {
   "first_seen": "2026-11-25T18:45:24+00:00",
