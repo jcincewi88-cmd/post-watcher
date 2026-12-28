@@ -1213,6 +1213,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=1Qn6HiQc9Sw"
    },
+   "1_jrAXqYuTs": {
+    "channel": "C-SPAN",
+    "next": "2026-12-28T21:30:53+00:00",
+    "title": "Cuban President Full Remarks at Demonstration Against U.S. Attacks.",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=1_jrAXqYuTs"
+   },
    "3vkwOX6KO0w": {
     "channel": "VirtualBacon",
     "next": "2026-12-28T22:35:39+00:00",
@@ -1229,9 +1236,9 @@
    },
    "8URehB-vBss": {
     "channel": "Guardian News",
-    "next": "2026-12-28T21:20:45+00:00",
+    "next": "2026-12-29T00:00:53+00:00",
     "title": "Cuban Americans in Miami celebrate US strikes on Caribbean island",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=8URehB-vBss"
    },
    "BjIU-mOiVSg": {
@@ -1306,14 +1313,14 @@
    },
    "m52JEHU94lo": {
     "channel": "Financial Times",
-    "next": "2026-12-28T21:20:45+00:00",
+    "next": "2026-12-29T00:00:53+00:00",
     "title": "Cuba denies possession of offensive weaponry to attack US territory | FT #shorts",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=m52JEHU94lo"
    }
   },
   "yt_stats": {
-   "apify": 875,
+   "apify": 876,
    "direct": 1
   }
  },
@@ -14837,6 +14844,11 @@
   "source": "yt-transcripts",
   "title": "Why Cuba Could Be a Tougher Test for U.S. Than Venezuela | WSJ"
  },
+ "ytv:1_jrAXqYuTs": {
+  "first_seen": "2026-12-28T21:20:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Cuban President Full Remarks at Demonstration Against U.S. Attacks."
+ },
  "ytv:1_pBSxM57es": {
   "first_seen": "2026-12-24T10:15:40+00:00",
   "source": "yt-transcripts",
@@ -23946,6 +23958,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Joe Rogan Experience #2573 - Legion of Skanks"
+ },
+ "ytv:Jh5E1dYfPm8": {
+  "first_seen": "2026-12-28T21:20:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump accuses Cuba of \u2018trying to stir up trouble\u2019 by allegedly funding Black Lives Matter"
  },
  "ytv:JhO1n7RWigE": {
   "first_seen": "2026-12-02T15:50:28+00:00",
