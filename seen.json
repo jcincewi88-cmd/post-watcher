@@ -1215,9 +1215,9 @@
    },
    "3vkwOX6KO0w": {
     "channel": "VirtualBacon",
-    "next": "2026-12-28T17:30:41+00:00",
+    "next": "2026-12-28T17:50:58+00:00",
     "title": "Bitcoin Live: Tuesday's Plan | VirtualBacon 9:30 AM ET",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=3vkwOX6KO0w"
    },
    "6BZCIc-gX1c": {
@@ -1243,9 +1243,9 @@
    },
    "BjIU-mOiVSg": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T17:25:46+00:00",
+    "next": "2026-12-28T20:10:58+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=BjIU-mOiVSg"
    },
    "DxycmkqxUyA": {
@@ -1285,9 +1285,9 @@
    },
    "ZyJbuCxv4e4": {
     "channel": "The New York Times",
-    "next": "2026-12-28T17:30:57+00:00",
+    "next": "2026-12-28T18:50:58+00:00",
     "title": "U.S. Launches Military Strike on Cuban Base",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=ZyJbuCxv4e4"
    },
    "c4qgIj9ALLI": {
@@ -1332,13 +1332,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=jVOYcLhyvII"
    },
-   "loX9Fx2HYbE": {
-    "channel": "C-SPAN",
-    "next": "2026-12-28T17:30:41+00:00",
-    "title": "Guzm\u00e1n condemns U.S. attacks on Cuba",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=loX9Fx2HYbE"
-   },
    "mgsqdGowV6k": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-28T17:35:43+00:00",
@@ -1348,24 +1341,10 @@
    },
    "qZ5fiwoz-qc": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T17:25:46+00:00",
+    "next": "2026-12-28T20:10:58+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=qZ5fiwoz-qc"
-   },
-   "r7wDMbiVzQI": {
-    "channel": "Guardian News",
-    "next": "2026-12-28T17:25:46+00:00",
-    "title": "Trump gives press conference after launching strikes on Cuba - watch live",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=r7wDMbiVzQI"
-   },
-   "zDbv70qOWUU": {
-    "channel": "The White House",
-    "next": "2026-12-28T17:30:57+00:00",
-    "title": "President Trump Participates in a Bill Signing Ceremony",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=zDbv70qOWUU"
    },
    "zHW2g0CGvjk": {
     "channel": "LiveNOW from FOX",
@@ -1376,7 +1355,7 @@
    }
   },
   "yt_stats": {
-   "apify": 804,
+   "apify": 807,
    "direct": 1
   }
  },
