@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 738,
+   "apify": 739,
    "direct": 1
   }
  },
@@ -23210,6 +23210,11 @@
   "first_seen": "2026-12-22T03:20:38+00:00",
   "source": "yt-transcripts",
   "title": "'COOKED': NYC is NOT a business-friendly city anymore, political analyst says"
+ },
+ "ytv:IxI3B_XdulQ": {
+  "first_seen": "2026-12-28T08:15:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Dopamine Expert's Warning: Doing This For 30 Days Fixes Your Dopamine In 2027! | Dr Anna Lembke"
  },
  "ytv:IyKsaKicxHE": {
   "first_seen": "2026-12-02T18:15:29+00:00",
