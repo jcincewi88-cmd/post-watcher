@@ -1213,6 +1213,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=8-4jBITII3s"
    },
+   "BOPCeQZz-H8": {
+    "channel": "Guardian News",
+    "next": "2026-12-28T09:30:43+00:00",
+    "title": "Women hold cycling event to promote empowerment in Pakistan",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=BOPCeQZz-H8"
+   },
    "eIWMSIQhe9M": {
     "channel": "PBD Podcast",
     "next": "2026-12-28T12:20:50+00:00",
@@ -19405,6 +19412,11 @@
   "first_seen": "2026-12-12T20:05:26+00:00",
   "source": "yt-transcripts",
   "title": "he\u2019s not impressed"
+ },
+ "ytv:BOPCeQZz-H8": {
+  "first_seen": "2026-12-28T09:20:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Women hold cycling event to promote empowerment in Pakistan"
  },
  "ytv:BOc_o2m2xE4": {
   "first_seen": "2026-11-25T18:15:30+00:00",
