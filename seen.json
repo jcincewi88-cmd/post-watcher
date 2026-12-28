@@ -1229,9 +1229,9 @@
    },
    "81Ywn6_PPHs": {
     "channel": "The New York Times",
-    "next": "2026-12-28T21:55:44+00:00",
+    "next": "2026-12-28T23:21:32+00:00",
     "title": "Serbia Elects New President in Apparent Landslide",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=81Ywn6_PPHs"
    },
    "8URehB-vBss": {
@@ -1313,7 +1313,7 @@
    }
   },
   "yt_stats": {
-   "apify": 880,
+   "apify": 881,
    "direct": 1
   }
  },
@@ -41566,6 +41566,11 @@
   "first_seen": "2026-12-08T11:10:25+00:00",
   "source": "yt-transcripts",
   "title": "I racked up $50K in debt trying to be a good dad"
+ },
+ "ytv:rYCkG5ObAtE": {
+  "first_seen": "2026-12-28T22:01:32+00:00",
+  "source": "yt-transcripts",
+  "title": "Cuban Americans celebrate in Miami after U.S. strikes on Cuba"
  },
  "ytv:rZCzqB-wlUI": {
   "first_seen": "2026-12-10T17:40:25+00:00",
