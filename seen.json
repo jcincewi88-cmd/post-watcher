@@ -1269,13 +1269,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=FkBE7rZD9G8"
    },
-   "Oq2FVy8ttL4": {
-    "channel": "Shawn Ryan Show",
-    "next": "2026-12-28T23:25:44+00:00",
-    "title": "Banks Put a Missile Company in This Category \ud83d\ude02",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=Oq2FVy8ttL4"
-   },
    "VzDdExxUouE": {
     "channel": "Washington Post",
     "next": "2026-12-28T23:45:41+00:00",
@@ -1320,9 +1313,9 @@
    },
    "lncqLorG5cA": {
     "channel": "Timcast IRL",
-    "next": "2026-12-28T23:30:43+00:00",
+    "next": "2026-12-28T23:51:09+00:00",
     "title": "US Launches STRIKES On Cuba, Trump Says \"We May Go All The Way\"",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=lncqLorG5cA"
    },
    "m52JEHU94lo": {
@@ -1341,7 +1334,7 @@
    }
   },
   "yt_stats": {
-   "apify": 891,
+   "apify": 892,
    "direct": 1
   }
  },
