@@ -1341,14 +1341,14 @@
    },
    "zHW2g0CGvjk": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-28T15:20:44+00:00",
+    "next": "2026-12-28T16:40:47+00:00",
     "title": "WATCH LIVE: Florida police update on mass stabbing, children killed in St. Petersburg",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=zHW2g0CGvjk"
    }
   },
   "yt_stats": {
-   "apify": 762,
+   "apify": 764,
    "direct": 1
   }
  },
@@ -19711,6 +19711,11 @@
   "first_seen": "2026-12-01T15:00:43+00:00",
   "source": "yt-transcripts",
   "title": "Watch Live: FAA chief testifies at House hearing as questions remain after rare round stop"
+ },
+ "ytv:BiGSJmEzfSc": {
+  "first_seen": "2026-12-28T15:20:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump reaction to attack on Cuba"
  },
  "ytv:Biv75pTjKVg": {
   "first_seen": "2026-11-25T01:05:28+00:00",
@@ -41231,6 +41236,11 @@
   "first_seen": "2026-12-11T18:25:29+00:00",
   "source": "yt-transcripts",
   "title": "Coinbase just beat a three year lawsuit"
+ },
+ "ytv:rv0w5sCEPkI": {
+  "first_seen": "2026-12-28T15:20:47+00:00",
+  "source": "yt-transcripts",
+  "title": "Biggest Acquisition of 2027 | Will IPO Floodgates Open | Which Major Tech CEO Will Lose Their Job"
  },
  "ytv:rvJtfzieNAw": {
   "first_seen": "2026-11-25T16:10:33+00:00",
