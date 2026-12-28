@@ -1250,9 +1250,9 @@
    },
    "BvGHZybZZr8": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T22:25:54+00:00",
+    "next": "2026-12-28T22:51:17+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=BvGHZybZZr8"
    },
    "DxycmkqxUyA": {
@@ -1292,17 +1292,10 @@
    },
    "cDk0eRVz8i8": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-28T22:30:57+00:00",
+    "next": "2026-12-29T03:51:17+00:00",
     "title": "\u201cMarco Rubio, the next president!\u201d: Crowd chants in Miami\u2019s Little Havana",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=cDk0eRVz8i8"
-   },
-   "cnHkblaYb48": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-28T22:25:53+00:00",
-    "title": "LIVE NEWS: US strikes Cuba, Trump to speak",
     "tries": 6,
-    "url": "https://www.youtube.com/watch?v=cnHkblaYb48"
+    "url": "https://www.youtube.com/watch?v=cDk0eRVz8i8"
    },
    "hGxPISMjbtc": {
     "channel": "Face the Nation",
@@ -1320,9 +1313,9 @@
    },
    "w4T7gwJWXS0": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T22:25:54+00:00",
+    "next": "2026-12-28T22:51:17+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=w4T7gwJWXS0"
    }
   },
