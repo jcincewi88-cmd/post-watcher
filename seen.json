@@ -1227,6 +1227,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=6BZCIc-gX1c"
    },
+   "6_S_i2Er_H8": {
+    "channel": "Paul Barron Network",
+    "next": "2026-12-28T18:25:52+00:00",
+    "title": "Trump Strikes Cuba\ud83d\udea8Will China Hit Markets Next?",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=6_S_i2Er_H8"
+   },
    "91PKxXi-1m8": {
     "channel": "Yahoo Finance",
     "next": "2026-12-28T20:51:39+00:00",
@@ -1254,13 +1261,6 @@
     "title": "Blasts and smoke filmed in Havana during US strike on Cuba",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=DxycmkqxUyA"
-   },
-   "FfMo7127Ows": {
-    "channel": "C-SPAN",
-    "next": "2026-12-28T18:15:50+00:00",
-    "title": "General Caine outlines strikes on Cuba",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=FfMo7127Ows"
    },
    "FkBE7rZD9G8": {
     "channel": "Right Side Broadcasting Network",
@@ -1332,13 +1332,6 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=mgsqdGowV6k"
    },
-   "o1iqyDGI358": {
-    "channel": "Face the Nation",
-    "next": "2026-12-28T18:11:16+00:00",
-    "title": "Trump justifies strikes on Cuba, says country's accumulation of weapons was \"surprising\"",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=o1iqyDGI358"
-   },
    "qZ5fiwoz-qc": {
     "channel": "Yahoo Finance",
     "next": "2026-12-28T20:10:58+00:00",
@@ -1355,7 +1348,7 @@
    }
   },
   "yt_stats": {
-   "apify": 815,
+   "apify": 822,
    "direct": 1
   }
  },
@@ -17324,6 +17317,11 @@
   "source": "yt-transcripts",
   "title": "The Internet Is Protected by Lava Lamps?! \ud83e\udd2f"
  },
+ "ytv:6_S_i2Er_H8": {
+  "first_seen": "2026-12-28T18:15:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump Strikes Cuba\ud83d\udea8Will China Hit Markets Next?"
+ },
  "ytv:6_ZOefbp9F4": {
   "first_seen": "2026-12-03T19:50:25+00:00",
   "source": "yt-transcripts",
@@ -18813,6 +18811,11 @@
   "first_seen": "2026-12-16T15:15:48+00:00",
   "source": "yt-transcripts",
   "title": "Jake Paul: Why He Could Never Be Bigger Than MrBeast"
+ },
+ "ytv:9cUyfI_C_wc": {
+  "first_seen": "2026-12-28T18:15:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Bioweapons, the Lies of WWII, US Weapons Sold to Hamas, and the Next Global Mind Virus"
  },
  "ytv:9d3utlOyYPU": {
   "first_seen": "2026-12-07T18:25:25+00:00",
@@ -24728,6 +24731,11 @@
   "first_seen": "2026-12-08T21:35:41+00:00",
   "source": "yt-transcripts",
   "title": "IRGC WARNING: Trump STRANGLES Iran's economy with new sanctions"
+ },
+ "ytv:LKoVApqbj54": {
+  "first_seen": "2026-12-28T18:15:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Gen. Dan Caine shares details of Cuba strikes"
  },
  "ytv:LL0BCn7iyb4": {
   "first_seen": "2026-12-08T14:20:40+00:00",
@@ -33559,6 +33567,11 @@
   "source": "yt-transcripts",
   "title": "Awards Are Officially Presented to Organizations to Support Human Trafficking Survivors - 12/10/26"
  },
+ "ytv:cH7PSyEXCl0": {
+  "first_seen": "2026-12-28T18:15:52+00:00",
+  "source": "yt-transcripts",
+  "title": "It\u2019s a sin to be rich?"
+ },
  "ytv:cHkVk4y0kR8": {
   "first_seen": "2026-12-03T03:15:30+00:00",
   "source": "yt-transcripts",
@@ -38599,6 +38612,11 @@
   "source": "yt-transcripts",
   "title": "Words can't describe"
  },
+ "ytv:mBPKZ6-1iPs": {
+  "first_seen": "2026-12-28T18:15:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Firing One Hypersonic Missile Costs America This Much!? \ud83e\udd2f"
+ },
  "ytv:mBjpyDnbM_g": {
   "first_seen": "2026-12-16T15:35:45+00:00",
   "source": "yt-transcripts",
@@ -42213,6 +42231,11 @@
   "first_seen": "2026-12-03T07:20:33+00:00",
   "source": "yt-transcripts",
   "title": "Yahya Abdul-Mateen II on Spending Thanksgiving Alone & Working with David Fincher on New Film"
+ },
+ "ytv:tQ5V7siyGGw": {
+  "first_seen": "2026-12-28T18:15:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Why this is a dangerous moment for Cuba and Trump | The Economist"
  },
  "ytv:tTV9J8Zk8zo": {
   "first_seen": "2026-11-24T10:10:35+00:00",
