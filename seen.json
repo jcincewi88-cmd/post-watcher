@@ -1229,9 +1229,9 @@
    },
    "cnHkblaYb48": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-28T11:50:52+00:00",
+    "next": "2026-12-28T12:15:42+00:00",
     "title": "LIVE NEWS: US strikes Cuba, Trump to speak",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=cnHkblaYb48"
    },
    "eIWMSIQhe9M": {
@@ -1250,7 +1250,7 @@
    }
   },
   "yt_stats": {
-   "apify": 745,
+   "apify": 746,
    "direct": 1
   }
  },
@@ -18858,6 +18858,11 @@
   "first_seen": "2026-11-30T12:05:21+00:00",
   "source": "yt-transcripts",
   "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)"
+ },
+ "ytv:A34QGlATS_M": {
+  "first_seen": "2026-12-28T11:55:42+00:00",
+  "source": "yt-transcripts",
+  "title": "BREAKING: Trump strikes Cuba in STUNNING overnight military operation"
  },
  "ytv:A7QqUh0TKpM": {
   "first_seen": "2026-12-10T21:45:40+00:00",
