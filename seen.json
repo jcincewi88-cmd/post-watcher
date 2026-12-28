@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 736,
+   "apify": 737,
    "direct": 1
   }
  },
@@ -42490,6 +42490,11 @@
   "first_seen": "2026-11-30T15:25:20+00:00",
   "source": "yt-transcripts",
   "title": "Michael Kuenzler Highlights Massive All Family Pharmacy BOGO Sale Ending Today - 11/30/26"
+ },
+ "ytv:v9ZbkicplsE": {
+  "first_seen": "2026-12-28T05:25:33+00:00",
+  "source": "yt-transcripts",
+  "title": "BREAKING: 6 wounded in shooting at California Sikh temple"
  },
  "ytv:v9aEaQ74x50": {
   "first_seen": "2026-12-13T19:25:31+00:00",
