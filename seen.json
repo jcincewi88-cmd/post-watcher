@@ -1234,6 +1234,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=6_S_i2Er_H8"
    },
+   "8URehB-vBss": {
+    "channel": "Guardian News",
+    "next": "2026-12-28T18:55:44+00:00",
+    "title": "Cuban Americans in Miami celebrate US strikes on Caribbean island",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=8URehB-vBss"
+   },
    "91PKxXi-1m8": {
     "channel": "Yahoo Finance",
     "next": "2026-12-28T20:51:39+00:00",
@@ -1306,9 +1313,9 @@
    },
    "hGxPISMjbtc": {
     "channel": "Face the Nation",
-    "next": "2026-12-28T18:41:05+00:00",
+    "next": "2026-12-29T00:05:44+00:00",
     "title": "Watch Live: Trump speaks after U.S. launches military strikes on Cuba",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=hGxPISMjbtc"
    },
    "jVOYcLhyvII": {
@@ -1318,12 +1325,12 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=jVOYcLhyvII"
    },
-   "mgsqdGowV6k": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-28T18:41:16+00:00",
-    "title": "WATCH: Pres. Trump Holds Emergency Press Conference on U.S. Military Strikes Against Cuba - 12/28/26",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=mgsqdGowV6k"
+   "m52JEHU94lo": {
+    "channel": "Financial Times",
+    "next": "2026-12-28T18:55:44+00:00",
+    "title": "Cuba denies possession of offensive weaponry to attack US territory | FT #shorts",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=m52JEHU94lo"
    },
    "qZ5fiwoz-qc": {
     "channel": "Yahoo Finance",
@@ -1341,7 +1348,7 @@
    }
   },
   "yt_stats": {
-   "apify": 826,
+   "apify": 829,
    "direct": 1
   }
  },
@@ -15830,6 +15837,11 @@
   "source": "yt-transcripts",
   "title": "The Car That SHOOK the Supercar World"
  },
+ "ytv:3SbfGHycjY4": {
+  "first_seen": "2026-12-28T18:45:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Bryon Hargis - Former SpaceX Exec: \u201cWe\u2019ve Lost the World War II Mentality\u201d | SRS #369"
+ },
  "ytv:3SgEFvDzIxs": {
   "first_seen": "2026-12-10T18:15:47+00:00",
   "source": "yt-transcripts",
@@ -18224,6 +18236,11 @@
   "first_seen": "2026-12-03T18:50:40+00:00",
   "source": "yt-transcripts",
   "title": "Asst. AG Duva Clarifies Details of Historic Indictment of LMF Gang - 12/03/26"
+ },
+ "ytv:8URehB-vBss": {
+  "first_seen": "2026-12-28T18:45:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Cuban Americans in Miami celebrate US strikes on Caribbean island"
  },
  "ytv:8UZlgso7P-I": {
   "first_seen": "2026-12-19T04:30:34+00:00",
@@ -38595,6 +38612,11 @@
   "source": "yt-transcripts",
   "title": "XRP once went up 6.5x in just 75 days"
  },
+ "ytv:m52JEHU94lo": {
+  "first_seen": "2026-12-28T18:45:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Cuba denies possession of offensive weaponry to attack US territory | FT #shorts"
+ },
  "ytv:m60By1AfxfI": {
   "first_seen": "2026-12-24T21:15:37+00:00",
   "source": "yt-transcripts",
@@ -43019,6 +43041,11 @@
   "first_seen": "2026-12-27T14:50:39+00:00",
   "source": "yt-transcripts",
   "title": "Landslide in Indonesia causes hillside to collapse on Christmas Day"
+ },
+ "ytv:uyQHidHXrKs": {
+  "first_seen": "2026-12-28T18:45:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Diaz-Canal calls U.S. strikes on Cuba \"genocide\""
  },
  "ytv:uygbbGj5qnI": {
   "first_seen": "2026-12-21T10:50:34+00:00",
