@@ -1306,9 +1306,9 @@
    },
    "gPw_ScrreGA": {
     "channel": "Washington Post",
-    "next": "2026-12-28T23:15:46+00:00",
+    "next": "2026-12-28T23:40:43+00:00",
     "title": "\u2018It\u2019s an unjust aggression\u2019: Havana residents react to U.S. strike",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=gPw_ScrreGA"
    },
    "hGxPISMjbtc": {
@@ -1317,6 +1317,13 @@
     "title": "Watch Live: Trump speaks after U.S. launches military strikes on Cuba",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=hGxPISMjbtc"
+   },
+   "lncqLorG5cA": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-28T23:30:43+00:00",
+    "title": "US Launches STRIKES On Cuba, Trump Says \"We May Go All The Way\"",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=lncqLorG5cA"
    },
    "m52JEHU94lo": {
     "channel": "Financial Times",
@@ -38677,6 +38684,11 @@
   "first_seen": "2026-12-21T19:15:48+00:00",
   "source": "yt-transcripts",
   "title": "INTERVIEW - Doug Mastriano Joins Matthew Alvarez for an Interview - 12/21/26"
+ },
+ "ytv:lncqLorG5cA": {
+  "first_seen": "2026-12-28T23:20:43+00:00",
+  "source": "yt-transcripts",
+  "title": "US Launches STRIKES On Cuba, Trump Says \"We May Go All The Way\""
  },
  "ytv:loIhgU3_USI": {
   "first_seen": "2026-12-10T18:50:38+00:00",
