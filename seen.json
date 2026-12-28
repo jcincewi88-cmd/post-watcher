@@ -1348,7 +1348,7 @@
    }
   },
   "yt_stats": {
-   "apify": 808,
+   "apify": 809,
    "direct": 1
   }
  },
@@ -29056,6 +29056,11 @@
   "first_seen": "2026-12-28T15:00:52+00:00",
   "source": "yt-transcripts",
   "title": "C-SPAN: In Memory of Those We Lost in 2026"
+ },
+ "ytv:U1kQ9pBg9NI": {
+  "first_seen": "2026-12-28T17:40:39+00:00",
+  "source": "yt-transcripts",
+  "title": "'OBJECTIVES WERE MET': Trump signals SUCCESS after Cuba strikes"
  },
  "ytv:U1mH5TvJCYc": {
   "first_seen": "2026-12-17T13:16:02+00:00",
