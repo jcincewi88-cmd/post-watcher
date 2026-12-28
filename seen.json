@@ -1332,13 +1332,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=qZ5fiwoz-qc"
    },
-   "z44Fd8XJEZY": {
-    "channel": "VirtualBacon",
-    "next": "2026-12-28T19:20:44+00:00",
-    "title": "Is Bitcoin Still Cheap Once the Bull Run Is Confirmed?",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=z44Fd8XJEZY"
-   },
    "zHW2g0CGvjk": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-28T19:25:40+00:00",
@@ -1348,7 +1341,7 @@
    }
   },
   "yt_stats": {
-   "apify": 841,
+   "apify": 843,
    "direct": 1
   }
  },
@@ -36526,6 +36519,11 @@
   "first_seen": "2026-12-08T21:55:28+00:00",
   "source": "yt-transcripts",
   "title": "\"They Use Murder... As a Way of Doing Business\" Attorney Pirro on the Danger of Cartels - 12/08/26"
+ },
+ "ytv:i3qKrH3WtVg": {
+  "first_seen": "2026-12-28T19:25:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Is the Fed a bigger problem than China, as Trump says? | The 8:30"
  },
  "ytv:i4QCGrLy2vY": {
   "first_seen": "2026-12-03T19:10:30+00:00",
