@@ -1332,13 +1332,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=r7wDMbiVzQI"
    },
-   "tJXxh_lzGvs": {
-    "channel": "Business Insider",
-    "next": "2026-12-28T16:51:39+00:00",
-    "title": "Breaking Down My $39,000 Salary In Tokyo, Japan | The Pay Check",
-    "tries": 4,
-    "url": "https://www.youtube.com/watch?v=tJXxh_lzGvs"
-   },
    "zDbv70qOWUU": {
     "channel": "The White House",
     "next": "2026-12-28T17:30:57+00:00",
@@ -1355,7 +1348,7 @@
    }
   },
   "yt_stats": {
-   "apify": 793,
+   "apify": 794,
    "direct": 1
   }
  },
