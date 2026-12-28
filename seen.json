@@ -1208,9 +1208,9 @@
   "yt_pending": {
    "1Qn6HiQc9Sw": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T16:01:10+00:00",
+    "next": "2026-12-28T16:25:46+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=1Qn6HiQc9Sw"
    },
    "6BZCIc-gX1c": {
@@ -1236,16 +1236,16 @@
    },
    "BUv8VrYiXkA": {
     "channel": "The Daily Wire",
-    "next": "2026-12-28T16:05:42+00:00",
+    "next": "2026-12-28T16:45:46+00:00",
     "title": "Chants of \"Cuba Libre!\" rang out in Little Havana",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=BUv8VrYiXkA"
    },
    "BjIU-mOiVSg": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T16:05:36+00:00",
+    "next": "2026-12-28T17:25:46+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=BjIU-mOiVSg"
    },
    "DxycmkqxUyA": {
@@ -1275,6 +1275,13 @@
     "title": "LIVE: Trump speaks after US launches airstrikes on Havana shipyard",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=PBiKFZs3S7s"
+   },
+   "WLpgGIgwxZ0": {
+    "channel": "C-SPAN",
+    "next": "2026-12-28T16:15:46+00:00",
+    "title": "\"These strikes were a complete success.\"",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=WLpgGIgwxZ0"
    },
    "YkIdEEOzro4": {
     "channel": "Washington Post",
@@ -1327,16 +1334,16 @@
    },
    "qZ5fiwoz-qc": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T16:05:36+00:00",
+    "next": "2026-12-28T17:25:46+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=qZ5fiwoz-qc"
    },
    "r7wDMbiVzQI": {
     "channel": "Guardian News",
-    "next": "2026-12-28T16:05:36+00:00",
+    "next": "2026-12-28T17:25:46+00:00",
     "title": "Trump gives press conference after launching strikes on Cuba - watch live",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=r7wDMbiVzQI"
    },
    "rDsoaIE9alI": {
@@ -1362,7 +1369,7 @@
    }
   },
   "yt_stats": {
-   "apify": 775,
+   "apify": 780,
    "direct": 1
   }
  },
@@ -17206,6 +17213,11 @@
   "source": "yt-transcripts",
   "title": "The First Thing That Kills You in a Blackout \ud83d\ude28"
  },
+ "ytv:6M58OV4LSec": {
+  "first_seen": "2026-12-28T16:05:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump announces strikes on Cuba"
+ },
  "ytv:6MRHar2hUw4": {
   "first_seen": "2026-12-11T19:45:30+00:00",
   "source": "yt-transcripts",
@@ -19005,6 +19017,11 @@
   "first_seen": "2026-12-28T11:55:42+00:00",
   "source": "yt-transcripts",
   "title": "BREAKING: Trump strikes Cuba in STUNNING overnight military operation"
+ },
+ "ytv:A7Q-z3PjkeE": {
+  "first_seen": "2026-12-28T16:05:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Jane Fonda on \u201cchanging the zeitgeist\u201d and animating the fight to protect the First Amendment"
  },
  "ytv:A7QqUh0TKpM": {
   "first_seen": "2026-12-10T21:45:40+00:00",
@@ -21120,6 +21137,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "The Research Firm That Covered the Anthropic S1 in Real Time Using AI Agents"
+ },
+ "ytv:EQ9YkXfTKuU": {
+  "first_seen": "2026-12-28T16:05:46+00:00",
+  "source": "yt-transcripts",
+  "title": "\"I urge the Cuban military not to further escalate.\""
  },
  "ytv:EQS5qdah_II": {
   "first_seen": "2026-12-11T00:05:30+00:00",
@@ -26361,6 +26383,11 @@
   "source": "yt-transcripts",
   "title": "Lava spews from Hawaii's K\u012blauea volcano during eruption"
  },
+ "ytv:OkzoO9B4Scc": {
+  "first_seen": "2026-12-28T16:05:46+00:00",
+  "source": "yt-transcripts",
+  "title": "\"Something would have happened at some point.\""
+ },
  "ytv:OlKiTZ7MECU": {
   "first_seen": "2026-12-02T19:50:30+00:00",
   "source": "yt-transcripts",
@@ -27535,6 +27562,11 @@
   "first_seen": "2026-12-02T16:10:35+00:00",
   "source": "yt-transcripts",
   "title": "Why WorldHotels Is Betting Big On The Future Of Travel"
+ },
+ "ytv:R7Qlx-FhaJs": {
+  "first_seen": "2026-12-28T16:05:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Secretary Rubio on Cuba Strikes"
  },
  "ytv:R7Zaki8a7f4": {
   "first_seen": "2026-12-13T06:50:26+00:00",
@@ -30190,6 +30222,11 @@
   "first_seen": "2026-11-25T21:45:22+00:00",
   "source": "yt-transcripts",
   "title": "If you prefer cake over pie, you're wrong"
+ },
+ "ytv:WLpgGIgwxZ0": {
+  "first_seen": "2026-12-28T16:05:46+00:00",
+  "source": "yt-transcripts",
+  "title": "\"These strikes were a complete success.\""
  },
  "ytv:WMD5MZKv2qY": {
   "first_seen": "2026-12-07T14:40:29+00:00",
