@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 737,
+   "apify": 738,
    "direct": 1
   }
  },
@@ -43725,6 +43725,11 @@
   "first_seen": "2026-12-25T17:35:46+00:00",
   "source": "yt-transcripts",
   "title": "Landslide shuts down portion of Pacific Coast Highway in Malibu, CA"
+ },
+ "ytv:xkZeTDYm3yU": {
+  "first_seen": "2026-12-28T07:35:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Deaths in ICE custody spark oversight concerns"
  },
  "ytv:xk_rxvGBHew": {
   "first_seen": "2026-12-17T07:15:34+00:00",
