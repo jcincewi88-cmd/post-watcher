@@ -1313,7 +1313,7 @@
    }
   },
   "yt_stats": {
-   "apify": 866,
+   "apify": 867,
    "direct": 1
   }
  },
@@ -42691,6 +42691,11 @@
   "first_seen": "2026-12-16T02:05:37+00:00",
   "source": "yt-transcripts",
   "title": "\ud83d\udc15Always Remember Freddy \ud83e\udee1 \ud83d\udc3e"
+ },
+ "ytv:u6D8n3Zop5I": {
+  "first_seen": "2026-12-28T20:35:42+00:00",
+  "source": "yt-transcripts",
+  "title": "MAJOR chip bill update: It won't need Trump's signature"
  },
  "ytv:u6hEbMlAEZU": {
   "first_seen": "2026-11-24T01:35:19+00:00",
