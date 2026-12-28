@@ -1206,6 +1206,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "3d_UwL1WZaU": {
+    "channel": "Face the Nation",
+    "next": "2026-12-28T13:50:44+00:00",
+    "title": "Correspondents panel, national security panel | Face the Nation Full Broadcast - Dec. 27, 2026",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=3d_UwL1WZaU"
+   },
    "91PKxXi-1m8": {
     "channel": "Yahoo Finance",
     "next": "2026-12-28T15:30:45+00:00",
@@ -1233,6 +1240,13 @@
     "title": "LIVE: Trump speaks after US launches airstrikes on Havana shipyard",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=PBiKFZs3S7s"
+   },
+   "YkIdEEOzro4": {
+    "channel": "Washington Post",
+    "next": "2026-12-28T13:50:44+00:00",
+    "title": "98-year-old sets world record with 25 consecutive push-ups",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=YkIdEEOzro4"
    },
    "_pUXawZmqKA": {
     "channel": "C-SPAN",
@@ -15859,6 +15873,11 @@
   "first_seen": "2026-12-09T20:40:43+00:00",
   "source": "yt-transcripts",
   "title": "AG Uthmeier & Sheriff Blackmon Announce 35 Arrests in Fentanyl Takedown - 12/09/26"
+ },
+ "ytv:3d_UwL1WZaU": {
+  "first_seen": "2026-12-28T13:40:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Correspondents panel, national security panel | Face the Nation Full Broadcast - Dec. 27, 2026"
  },
  "ytv:3eRgxZvrOI4": {
   "first_seen": "2026-12-18T00:41:03+00:00",
@@ -31124,6 +31143,11 @@
   "first_seen": "2026-12-01T15:35:30+00:00",
   "source": "yt-transcripts",
   "title": "We're NOT Getting Rid of Thanksgiving #shorts"
+ },
+ "ytv:YkIdEEOzro4": {
+  "first_seen": "2026-12-28T13:40:44+00:00",
+  "source": "yt-transcripts",
+  "title": "98-year-old sets world record with 25 consecutive push-ups"
  },
  "ytv:YkKy8zZQmLY": {
   "first_seen": "2026-11-24T01:35:19+00:00",
