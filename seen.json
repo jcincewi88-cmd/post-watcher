@@ -1297,6 +1297,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=cDk0eRVz8i8"
    },
+   "gPw_ScrreGA": {
+    "channel": "Washington Post",
+    "next": "2026-12-28T23:15:46+00:00",
+    "title": "\u2018It\u2019s an unjust aggression\u2019: Havana residents react to U.S. strike",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=gPw_ScrreGA"
+   },
    "hGxPISMjbtc": {
     "channel": "Face the Nation",
     "next": "2026-12-29T00:05:44+00:00",
@@ -35793,6 +35800,11 @@
   "first_seen": "2026-12-03T04:10:40+00:00",
   "source": "yt-transcripts",
   "title": "Trump clears Syria to receive US military assistance"
+ },
+ "ytv:gPw_ScrreGA": {
+  "first_seen": "2026-12-28T23:05:46+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018It\u2019s an unjust aggression\u2019: Havana residents react to U.S. strike"
  },
  "ytv:gQTzNywnjrE": {
   "first_seen": "2026-12-09T22:45:30+00:00",
