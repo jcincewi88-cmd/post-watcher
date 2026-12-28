@@ -1208,9 +1208,9 @@
   "yt_pending": {
    "1Qn6HiQc9Sw": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T21:15:38+00:00",
+    "next": "2026-12-29T02:35:44+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=1Qn6HiQc9Sw"
    },
    "3vkwOX6KO0w": {
@@ -1222,9 +1222,9 @@
    },
    "81Ywn6_PPHs": {
     "channel": "The New York Times",
-    "next": "2026-12-28T21:11:01+00:00",
+    "next": "2026-12-28T21:55:44+00:00",
     "title": "Serbia Elects New President in Apparent Landslide",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=81Ywn6_PPHs"
    },
    "8URehB-vBss": {
@@ -1257,9 +1257,9 @@
    },
    "VzDdExxUouE": {
     "channel": "Washington Post",
-    "next": "2026-12-28T21:15:42+00:00",
+    "next": "2026-12-28T21:35:44+00:00",
     "title": "Some Miami Cubans take to the streets to celebrate U.S. strike on the island",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=VzDdExxUouE"
    },
    "YkIdEEOzro4": {
@@ -1313,7 +1313,7 @@
    }
   },
   "yt_stats": {
-   "apify": 871,
+   "apify": 875,
    "direct": 1
   }
  },
@@ -13467,6 +13467,11 @@
   "source": "yt-transcripts",
   "title": "CRYPTO CRASH: Bitcoin TANKS as Google raises major security question"
  },
+ "ytv:-0cSUc3sDok": {
+  "first_seen": "2026-12-28T21:15:44+00:00",
+  "source": "yt-transcripts",
+  "title": "The Real Reason Elon Musk Wouldn't Build Hypersonic Missiles \ud83e\udd2f"
+ },
  "ytv:-1Gz5XJP-wc": {
   "first_seen": "2026-12-13T17:35:32+00:00",
   "source": "yt-transcripts",
@@ -18241,6 +18246,11 @@
   "first_seen": "2026-11-25T18:45:24+00:00",
   "source": "yt-transcripts",
   "title": "XRP trades level with Ether in Turkey"
+ },
+ "ytv:8Tu8rV1YXdU": {
+  "first_seen": "2026-12-28T21:15:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Bernie Sanders Sees Doomsday Prep in Sam Altman\u2019s Ranch Upgrades"
  },
  "ytv:8U37EThZZlY": {
   "first_seen": "2026-12-03T18:50:40+00:00",
@@ -25271,6 +25281,11 @@
   "first_seen": "2026-11-29T23:05:23+00:00",
   "source": "yt-transcripts",
   "title": "Senate democrats hold leadership vote Tuesday"
+ },
+ "ytv:MJqYRXQMjro": {
+  "first_seen": "2026-12-28T21:15:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Disney is cutting some spousal health coverage"
  },
  "ytv:MKaSrNYKFLI": {
   "first_seen": "2026-12-04T15:10:26+00:00",
@@ -43321,6 +43336,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Why American AI Labs Can\u2019t Access Their Own Compute | Anjney Midha"
+ },
+ "ytv:vH1v0Zcx5bo": {
+  "first_seen": "2026-12-28T21:15:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump looks to BAN money transfers to Somalia"
  },
  "ytv:vJ2T-5jv5bI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
