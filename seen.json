@@ -1234,13 +1234,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=8URehB-vBss"
    },
-   "91PKxXi-1m8": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-28T20:51:39+00:00",
-    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=91PKxXi-1m8"
-   },
    "BjIU-mOiVSg": {
     "channel": "Yahoo Finance",
     "next": "2026-12-29T01:35:56+00:00",
@@ -1275,13 +1268,6 @@
     "title": "U.S. Launches Military Strike on Cuban Base",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=ZyJbuCxv4e4"
-   },
-   "c4qgIj9ALLI": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-28T20:51:39+00:00",
-    "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=c4qgIj9ALLI"
    },
    "cDk0eRVz8i8": {
     "channel": "LiveNOW from FOX",
@@ -1320,7 +1306,7 @@
    }
   },
   "yt_stats": {
-   "apify": 867,
+   "apify": 868,
    "direct": 1
   }
  },
@@ -36008,6 +35994,11 @@
   "first_seen": "2026-12-04T20:00:50+00:00",
   "source": "yt-transcripts",
   "title": "Sens. Merkley & Daines on Nvidia Hearing"
+ },
+ "ytv:h36zUrD-ca4": {
+  "first_seen": "2026-12-28T20:55:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Rep. Hakeem Jeffries (D-NY) condemns U.S. military action in Cuba"
  },
  "ytv:h3WDlxS2-fw": {
   "first_seen": "2026-12-21T20:21:01+00:00",
