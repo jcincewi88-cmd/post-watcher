@@ -1220,13 +1220,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=3vkwOX6KO0w"
    },
-   "6BZCIc-gX1c": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-28T20:05:43+00:00",
-    "title": "LIVE: Pres. Trump Holds Emergency Press Conference on U.S. Military Strikes Against Cuba - 12/28/26",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=6BZCIc-gX1c"
-   },
    "8URehB-vBss": {
     "channel": "Guardian News",
     "next": "2026-12-28T21:20:45+00:00",
@@ -1240,13 +1233,6 @@
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=91PKxXi-1m8"
-   },
-   "BOPCeQZz-H8": {
-    "channel": "Guardian News",
-    "next": "2026-12-28T20:05:48+00:00",
-    "title": "Women hold cycling event to promote empowerment in Pakistan",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=BOPCeQZz-H8"
    },
    "BjIU-mOiVSg": {
     "channel": "Yahoo Finance",
@@ -1334,7 +1320,7 @@
    }
   },
   "yt_stats": {
-   "apify": 856,
+   "apify": 860,
    "direct": 1
   }
  },
@@ -17682,6 +17668,11 @@
   "first_seen": "2026-12-14T11:15:30+00:00",
   "source": "yt-transcripts",
   "title": "Interactive Brokers founder discusses the race for OVERNIGHT trading"
+ },
+ "ytv:7L98xK18t0s": {
+  "first_seen": "2026-12-28T20:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Trump\u2019s attack on Cuba could embolden Russia and China"
  },
  "ytv:7LyHfJNp0GM": {
   "first_seen": "2026-12-02T19:30:32+00:00",
@@ -44753,6 +44744,11 @@
   "source": "yt-transcripts",
   "title": "Why Wall Street is watching the bond market"
  },
+ "ytv:yAAkFPqT_vo": {
+  "first_seen": "2026-12-28T20:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Cuban U.N. Ambassador addresses U.S. strikes"
+ },
  "ytv:yANGMVhNiRc": {
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
@@ -45617,6 +45613,11 @@
   "first_seen": "2026-11-25T20:15:35+00:00",
   "source": "yt-transcripts",
   "title": "Why are so many Border Patrol agents Latino?"
+ },
+ "ytv:zk6Wftiikpk": {
+  "first_seen": "2026-12-28T20:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Kaine: Strike on Cuba is illegal \"VANITY WAR\""
  },
  "ytv:zk9TxW5gVcA": {
   "first_seen": "2026-12-03T16:45:33+00:00",
