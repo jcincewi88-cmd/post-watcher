@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 732,
+   "apify": 734,
    "direct": 1
   }
  },
@@ -16738,6 +16738,11 @@
   "source": "yt-transcripts",
   "title": "Top Iran Chief TRASHES JD Vance: Says WAR Will Continue"
  },
+ "ytv:5hzO_uL_21g": {
+  "first_seen": "2026-12-28T01:15:43+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018CALL ME SUNDAY AT 10\u2019: Inside the real hours behind Miami\u2019s $5B real estate empire"
+ },
  "ytv:5iSYPTFOeiU": {
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
@@ -18217,6 +18222,11 @@
   "first_seen": "2026-12-03T16:25:35+00:00",
   "source": "yt-transcripts",
   "title": "\"We Need to Understand the Imminent Threat Right Now\" Sen. Tillis at Export Hearing - 12/03/26"
+ },
+ "ytv:8oOX9jH1abw": {
+  "first_seen": "2026-12-28T01:15:43+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCHING WALL STREET: Experts detail game-changing stock picks"
  },
  "ytv:8qPQvsNaX3c": {
   "first_seen": "2026-12-10T13:45:24+00:00",
