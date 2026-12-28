@@ -1229,9 +1229,9 @@
    },
    "BjIU-mOiVSg": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T14:55:48+00:00",
+    "next": "2026-12-28T15:20:52+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=BjIU-mOiVSg"
    },
    "DxycmkqxUyA": {
@@ -1262,11 +1262,18 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=PBiKFZs3S7s"
    },
+   "U0w4XN5A2_E": {
+    "channel": "C-SPAN",
+    "next": "2026-12-28T15:10:52+00:00",
+    "title": "C-SPAN: In Memory of Those We Lost in 2026",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=U0w4XN5A2_E"
+   },
    "YkIdEEOzro4": {
     "channel": "Washington Post",
-    "next": "2026-12-28T14:55:41+00:00",
+    "next": "2026-12-28T16:20:52+00:00",
     "title": "98-year-old sets world record with 25 consecutive push-ups",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=YkIdEEOzro4"
    },
    "_pUXawZmqKA": {
@@ -1313,16 +1320,16 @@
    },
    "qZ5fiwoz-qc": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T14:55:48+00:00",
+    "next": "2026-12-28T15:20:52+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=qZ5fiwoz-qc"
    },
    "r7wDMbiVzQI": {
     "channel": "Guardian News",
-    "next": "2026-12-28T15:00:42+00:00",
+    "next": "2026-12-28T15:20:52+00:00",
     "title": "Trump gives press conference after launching strikes on Cuba - watch live",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=r7wDMbiVzQI"
    },
    "rDsoaIE9alI": {
@@ -28941,6 +28948,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Purpose = Uniqueness"
+ },
+ "ytv:U0w4XN5A2_E": {
+  "first_seen": "2026-12-28T15:00:52+00:00",
+  "source": "yt-transcripts",
+  "title": "C-SPAN: In Memory of Those We Lost in 2026"
  },
  "ytv:U1mH5TvJCYc": {
   "first_seen": "2026-12-17T13:16:02+00:00",
