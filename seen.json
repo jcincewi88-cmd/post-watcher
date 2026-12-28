@@ -1229,7 +1229,7 @@
    }
   },
   "yt_stats": {
-   "apify": 729,
+   "apify": 730,
    "direct": 1
   }
  },
@@ -41242,6 +41242,11 @@
   "first_seen": "2026-12-17T11:40:28+00:00",
   "source": "yt-transcripts",
   "title": "Fire and thick smoke burst out from Houston industrial plant"
+ },
+ "ytv:seuATwbgycY": {
+  "first_seen": "2026-12-28T00:55:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Nor\u2019easter threatens tri-state area with heavy rain"
  },
  "ytv:sfS6KdZaHDk": {
   "first_seen": "2026-12-08T02:40:38+00:00",
