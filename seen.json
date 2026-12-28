@@ -1243,9 +1243,9 @@
    },
    "FkBE7rZD9G8": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-28T15:05:40+00:00",
+    "next": "2026-12-28T16:25:41+00:00",
     "title": "LIVE: President Trump Participates in a Bill-Signing Ceremony - 12/28/26",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=FkBE7rZD9G8"
    },
    "L4ASDxUD7VY": {
@@ -1355,7 +1355,7 @@
    }
   },
   "yt_stats": {
-   "apify": 757,
+   "apify": 758,
    "direct": 1
   }
  },
@@ -31588,6 +31588,11 @@
   "first_seen": "2026-12-03T16:10:23+00:00",
   "source": "yt-transcripts",
   "title": "Florida AG on Epstein, Andrew Tate and the Fight Against Big Tech | PBD Podcast #900"
+ },
+ "ytv:ZIaza23oxh0": {
+  "first_seen": "2026-12-28T15:05:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Donald Trump has conducted military strikes on Cuba. Why now? | FT #shorts"
  },
  "ytv:ZKIjhIKcceg": {
   "first_seen": "2026-11-24T01:35:19+00:00",
