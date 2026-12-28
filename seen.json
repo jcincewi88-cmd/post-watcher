@@ -1320,7 +1320,7 @@
    }
   },
   "yt_stats": {
-   "apify": 884,
+   "apify": 886,
    "direct": 1
   }
  },
@@ -14508,6 +14508,11 @@
   "first_seen": "2026-12-08T16:50:24+00:00",
   "source": "yt-transcripts",
   "title": "'ILLEGAL OIL TRADE': Bessent says CLOCK IS TICKING on Iran"
+ },
+ "ytv:0sxkeN4T4sI": {
+  "first_seen": "2026-12-28T22:45:43+00:00",
+  "source": "yt-transcripts",
+  "title": "The Family Story Behind Rubio\u2019s Push for a Free Cuba"
  },
  "ytv:0tN6ZrXKe6Q": {
   "first_seen": "2026-12-20T19:20:29+00:00",
@@ -40623,6 +40628,11 @@
   "first_seen": "2026-12-11T23:05:31+00:00",
   "source": "yt-transcripts",
   "title": "Are Christians in Israel Equal to Jews?"
+ },
+ "ytv:peqCC3Kq4Pg": {
+  "first_seen": "2026-12-28T22:45:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Tucker Destroys Rabbi Shmuley"
  },
  "ytv:pfhqtZvvaeI": {
   "first_seen": "2026-12-11T21:10:41+00:00",
