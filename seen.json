@@ -1264,9 +1264,9 @@
    },
    "HHWLFQMukmA": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-28T17:55:55+00:00",
+    "next": "2026-12-28T18:21:16+00:00",
     "title": "INTERVIEW - Carla Sands Joins Matthew Alvarez for an Interview - 12/28/25",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=HHWLFQMukmA"
    },
    "L4ASDxUD7VY": {
@@ -1334,10 +1334,17 @@
    },
    "mgsqdGowV6k": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-28T17:55:54+00:00",
+    "next": "2026-12-28T18:41:16+00:00",
     "title": "WATCH: Pres. Trump Holds Emergency Press Conference on U.S. Military Strikes Against Cuba - 12/28/26",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=mgsqdGowV6k"
+   },
+   "o1iqyDGI358": {
+    "channel": "Face the Nation",
+    "next": "2026-12-28T18:11:16+00:00",
+    "title": "Trump justifies strikes on Cuba, says country's accumulation of weapons was \"surprising\"",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=o1iqyDGI358"
    },
    "qZ5fiwoz-qc": {
     "channel": "Yahoo Finance",
@@ -1355,7 +1362,7 @@
    }
   },
   "yt_stats": {
-   "apify": 811,
+   "apify": 812,
    "direct": 1
   }
  },
@@ -39579,6 +39586,11 @@
   "source": "yt-transcripts",
   "title": "Have America's Pastors LOST Their Voice?"
  },
+ "ytv:o1iqyDGI358": {
+  "first_seen": "2026-12-28T18:01:16+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump justifies strikes on Cuba, says country's accumulation of weapons was \"surprising\""
+ },
  "ytv:o2uM7BbxUQA": {
   "first_seen": "2026-12-11T12:05:28+00:00",
   "source": "yt-transcripts",
@@ -42448,6 +42460,11 @@
   "first_seen": "2026-12-28T15:40:53+00:00",
   "source": "yt-transcripts",
   "title": "President Trump on America's successful strikes on Cuba's attack drones and missile program."
+ },
+ "ytv:u0oDGkdKyHA": {
+  "first_seen": "2026-12-28T18:01:16+00:00",
+  "source": "yt-transcripts",
+  "title": "INTERVIEW - Lt. Steven Rogers Joins Matthew Alvarez for an Interview - 12/28/25"
  },
  "ytv:u0rJoqmTXf4": {
   "first_seen": "2026-12-06T18:30:46+00:00",
