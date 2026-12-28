@@ -1222,9 +1222,9 @@
    },
    "7DPPeOwBPYk": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T22:06:01+00:00",
+    "next": "2026-12-28T22:50:51+00:00",
     "title": "Iconic French department store BHV closes after 170 years",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=7DPPeOwBPYk"
    },
    "81Ywn6_PPHs": {
@@ -1313,7 +1313,7 @@
    }
   },
   "yt_stats": {
-   "apify": 881,
+   "apify": 882,
    "direct": 1
   }
  },
@@ -36421,6 +36421,11 @@
   "first_seen": "2026-12-22T20:15:37+00:00",
   "source": "yt-transcripts",
   "title": "What's actually hiding at the bottom of the ocean?"
+ },
+ "ytv:heSVC6x-2JI": {
+  "first_seen": "2026-12-28T22:10:51+00:00",
+  "source": "yt-transcripts",
+  "title": "Why 2027 Is The Year The Bull Market Gets Unleashed"
  },
  "ytv:heV0nTYJCKw": {
   "first_seen": "2026-12-15T19:05:29+00:00",
