@@ -1227,6 +1227,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=BOPCeQZz-H8"
    },
+   "FkBE7rZD9G8": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-28T13:55:45+00:00",
+    "title": "LIVE: President Trump Participates in a Bill-Signing Ceremony - 12/28/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=FkBE7rZD9G8"
+   },
    "L4ASDxUD7VY": {
     "channel": "Fox Business",
     "next": "2026-12-28T13:55:47+00:00",
@@ -1250,9 +1257,9 @@
    },
    "_pUXawZmqKA": {
     "channel": "C-SPAN",
-    "next": "2026-12-28T13:40:46+00:00",
+    "next": "2026-12-28T14:05:45+00:00",
     "title": "President Donald Trump on Strikes Against Cuba",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=_pUXawZmqKA"
    },
    "c4qgIj9ALLI": {
@@ -1285,7 +1292,7 @@
    }
   },
   "yt_stats": {
-   "apify": 752,
+   "apify": 753,
    "direct": 1
   }
  },
@@ -21694,6 +21701,11 @@
   "source": "yt-transcripts",
   "title": "Anthony Kim on Hustling Golf at 8 Years Old and What Drove Him to Succeed"
  },
+ "ytv:FkBE7rZD9G8": {
+  "first_seen": "2026-12-28T13:45:45+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: President Trump Participates in a Bill-Signing Ceremony - 12/28/26"
+ },
  "ytv:Fkb1EQhPdPU": {
   "first_seen": "2026-12-15T07:35:26+00:00",
   "source": "yt-transcripts",
@@ -34078,6 +34090,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "\u201cThe Week After I Got Fired From Fox\u2026\u201d"
+ },
+ "ytv:dvY7LVA1NMU": {
+  "first_seen": "2026-12-28T13:45:45+00:00",
+  "source": "yt-transcripts",
+  "title": "'BEGINNING OF THE END': Rep. Carlos Gim\u00e9nez reacts to overnight strike in Havana"
  },
  "ytv:dvijKFFQpXQ": {
   "first_seen": "2026-12-11T18:10:42+00:00",
