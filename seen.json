@@ -1236,9 +1236,9 @@
    },
    "BjIU-mOiVSg": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T20:10:58+00:00",
+    "next": "2026-12-29T01:35:56+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=BjIU-mOiVSg"
    },
    "DxycmkqxUyA": {
@@ -1310,17 +1310,10 @@
     "title": "Cuba denies possession of offensive weaponry to attack US territory | FT #shorts",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=m52JEHU94lo"
-   },
-   "qZ5fiwoz-qc": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-28T20:10:58+00:00",
-    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=qZ5fiwoz-qc"
    }
   },
   "yt_stats": {
-   "apify": 860,
+   "apify": 862,
    "direct": 1
   }
  },
@@ -38138,6 +38131,11 @@
   "first_seen": "2026-12-10T23:05:30+00:00",
   "source": "yt-transcripts",
   "title": "What's Really Behind the Tech Selloff?"
+ },
+ "ytv:ky9js9YJq44": {
+  "first_seen": "2026-12-28T20:15:56+00:00",
+  "source": "yt-transcripts",
+  "title": "Kaine on Cuba: Trump \"trying to change the subject\""
  },
  "ytv:kyNupwRvHOE": {
   "first_seen": "2026-11-23T22:30:30+00:00",
