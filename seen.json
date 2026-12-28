@@ -1208,9 +1208,9 @@
   "yt_pending": {
    "91PKxXi-1m8": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T11:30:41+00:00",
+    "next": "2026-12-28T12:50:44+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=91PKxXi-1m8"
    },
    "BOPCeQZz-H8": {
@@ -1222,9 +1222,9 @@
    },
    "c4qgIj9ALLI": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-28T11:30:41+00:00",
+    "next": "2026-12-28T12:50:44+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=c4qgIj9ALLI"
    },
    "eIWMSIQhe9M": {
