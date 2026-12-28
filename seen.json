@@ -1222,7 +1222,7 @@
    }
   },
   "yt_stats": {
-   "apify": 739,
+   "apify": 740,
    "direct": 1
   }
  },
@@ -22710,6 +22710,11 @@
   "first_seen": "2026-11-25T16:50:30+00:00",
   "source": "yt-transcripts",
   "title": "Thank You! To everyone who has read or listened to my recently released book Protocols"
+ },
+ "ytv:Hs3PqTH_Q_g": {
+  "first_seen": "2026-12-28T08:20:58+00:00",
+  "source": "yt-transcripts",
+  "title": "The SpaceX moonshot | FT #shorts"
  },
  "ytv:Hsm1L85k3lI": {
   "first_seen": "2026-11-25T18:40:25+00:00",
