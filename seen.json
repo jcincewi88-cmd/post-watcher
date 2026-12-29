@@ -1211,13 +1211,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "SDGfFnTNKoM": {
-    "channel": "Face the Nation",
-    "next": "2026-12-29T16:11:11+00:00",
-    "title": "U.S. strikes against Cuba draw bipartisan rebuke as lawmakers demand answers",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=SDGfFnTNKoM"
-   },
    "Xo34hSx9QYM": {
     "channel": "Guardian News",
     "next": "2026-12-29T17:16:00+00:00",
@@ -1269,7 +1262,7 @@
    }
   },
   "yt_stats": {
-   "apify": 950,
+   "apify": 952,
    "direct": 1
   }
  },
@@ -14982,6 +14975,11 @@
   "first_seen": "2026-12-22T20:25:37+00:00",
   "source": "yt-transcripts",
   "title": "Mohamed El-Erian: Where to put your money before 2027"
+ },
+ "ytv:1sztRPLcuYc": {
+  "first_seen": "2026-12-29T16:15:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Why markets barely moved after the Cuba strike"
  },
  "ytv:1ubBPc-CYUM": {
   "first_seen": "2026-11-28T22:30:28+00:00",
