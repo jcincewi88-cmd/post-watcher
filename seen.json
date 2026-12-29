@@ -1292,7 +1292,7 @@
    }
   },
   "yt_stats": {
-   "apify": 912,
+   "apify": 913,
    "direct": 1
   }
  },
@@ -32975,6 +32975,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Why The French Paid To Eat Mummies."
+ },
+ "ytv:aRcOp2j4eTw": {
+  "first_seen": "2026-12-29T04:10:58+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump may not be finished with Cuba, former Navy captain WARNS"
  },
  "ytv:aRnxYKMnbrk": {
   "first_seen": "2026-12-27T01:15:39+00:00",
