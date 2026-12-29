@@ -1283,7 +1283,7 @@
    }
   },
   "yt_stats": {
-   "apify": 959,
+   "apify": 961,
    "direct": 1
   }
  },
@@ -26397,6 +26397,11 @@
   "source": "yt-transcripts",
   "title": "Warsh didn't get an email from Trump"
  },
+ "ytv:OG1l0HSzSlI": {
+  "first_seen": "2026-12-29T17:00:49+00:00",
+  "source": "yt-transcripts",
+  "title": "Ambassador Walz defends Trump's strikes on Cuba \"He was damn right\""
+ },
  "ytv:OHZKE2rAvVE": {
   "first_seen": "2026-12-02T15:15:33+00:00",
   "source": "yt-transcripts",
@@ -31306,6 +31311,11 @@
   "first_seen": "2026-12-11T11:25:20+00:00",
   "source": "yt-transcripts",
   "title": "Nicole Parker: There is no accountability for crimes in NYC"
+ },
+ "ytv:XmZA88dLYz0": {
+  "first_seen": "2026-12-29T17:00:49+00:00",
+  "source": "yt-transcripts",
+  "title": "This couple bought and renovated a $1.5M brownstone while dating"
  },
  "ytv:XmeVwaOQxNU": {
   "first_seen": "2026-11-24T22:50:25+00:00",
