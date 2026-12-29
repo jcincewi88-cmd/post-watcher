@@ -1213,16 +1213,16 @@
   "yt_pending": {
    "36YEoFi8Nbc": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-29T19:20:48+00:00",
+    "next": "2026-12-29T20:05:40+00:00",
     "title": "The Stock Market Carnage Hiding Beneath the Surface | Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=36YEoFi8Nbc"
    },
    "AamSRnA2riU": {
     "channel": "PBD Podcast",
-    "next": "2026-12-29T19:20:59+00:00",
+    "next": "2026-12-29T20:45:40+00:00",
     "title": "Jorge Masvidal Jr. & Sr. - Escaping Castro\u2019s Cuba, Survival & UFC Comeback | PBD \ud83d\udd34 LIVE | #914",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=AamSRnA2riU"
    },
    "Hf-gzE6ctvE": {
@@ -1311,7 +1311,7 @@
    }
   },
   "yt_stats": {
-   "apify": 1000,
+   "apify": 1001,
    "direct": 1
   }
  },
@@ -15709,6 +15709,11 @@
   "first_seen": "2026-12-23T21:16:18+00:00",
   "source": "yt-transcripts",
   "title": "'WAY OFF BASE': Marcus Lemonis QUESTIONS California Democrats' latest move"
+ },
+ "ytv:39Co7ouimMQ": {
+  "first_seen": "2026-12-29T19:25:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Can a 50-50 Ethereum Short Still Be a Good Trade?"
  },
  "ytv:39Zy-2ybsaw": {
   "first_seen": "2026-12-09T21:15:22+00:00",
