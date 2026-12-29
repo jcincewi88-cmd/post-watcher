@@ -1246,13 +1246,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=KKZfGSqIwS4"
    },
-   "Vp6o8j5xCHU": {
-    "channel": "Matt Walsh",
-    "next": "2026-12-29T20:51:09+00:00",
-    "title": "Walsh & Knowles REACT To Leftist New Year's Resolutions",
-    "tries": 3,
-    "url": "https://www.youtube.com/watch?v=Vp6o8j5xCHU"
-   },
    "YbWyC2BHti0": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-29T22:30:41+00:00",
@@ -1318,7 +1311,7 @@
    }
   },
   "yt_stats": {
-   "apify": 1011,
+   "apify": 1012,
    "direct": 1
   }
  },
