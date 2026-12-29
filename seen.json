@@ -1234,7 +1234,7 @@
    }
   },
   "yt_stats": {
-   "apify": 934,
+   "apify": 936,
    "direct": 1
   }
  },
@@ -26913,6 +26913,11 @@
   "source": "yt-transcripts",
   "title": "Thanksgiving turkeys unveiled ahead of White House pardon"
  },
+ "ytv:PK1go2Gg8ak": {
+  "first_seen": "2026-12-29T14:10:45+00:00",
+  "source": "yt-transcripts",
+  "title": "GLOBAL ALARM: Expert warns Cuba could gain GREAT leverage over the world economy"
+ },
  "ytv:PKikBY9h5JA": {
   "first_seen": "2026-12-07T17:30:45+00:00",
   "source": "yt-transcripts",
@@ -29202,6 +29207,11 @@
   "first_seen": "2026-12-13T17:45:34+00:00",
   "source": "yt-transcripts",
   "title": "this week on update"
+ },
+ "ytv:TtZiI3-aYcw": {
+  "first_seen": "2026-12-29T14:10:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Do Israel\u2019s Harshest Critics Overestimate Its Power?"
  },
  "ytv:TtaDChv0PCc": {
   "first_seen": "2026-12-19T17:05:37+00:00",
