@@ -1311,7 +1311,7 @@
    }
   },
   "yt_stats": {
-   "apify": 1024,
+   "apify": 1026,
    "direct": 1
   }
  },
@@ -19495,6 +19495,11 @@
   "source": "yt-transcripts",
   "title": "Crypto is quantum proofing itself in five weeks"
  },
+ "ytv:Ai0wcWvE5NQ": {
+  "first_seen": "2026-12-29T22:15:48+00:00",
+  "source": "yt-transcripts",
+  "title": "How did a teen pastry chef open a booming bakery with little more than a credit card? #smallbusiness"
+ },
  "ytv:Ai307DLL4rY": {
   "first_seen": "2026-12-12T15:15:37+00:00",
   "source": "yt-transcripts",
@@ -36254,6 +36259,11 @@
   "first_seen": "2026-12-22T17:10:28+00:00",
   "source": "yt-transcripts",
   "title": "the face of dunkin\u2019"
+ },
+ "ytv:gJt0LpI29II": {
+  "first_seen": "2026-12-29T22:15:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Chicago Mayor speaks as city avoids first-ever government shutdown"
  },
  "ytv:gKjII2rHGvI": {
   "first_seen": "2026-12-17T22:50:29+00:00",
