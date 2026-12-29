@@ -1320,7 +1320,7 @@
    }
   },
   "yt_stats": {
-   "apify": 903,
+   "apify": 904,
    "direct": 1
   }
  },
@@ -30778,6 +30778,11 @@
   "first_seen": "2026-12-13T01:10:38+00:00",
   "source": "yt-transcripts",
   "title": "After Words: How the Telephone Reshaped Culture, Business, and Government"
+ },
+ "ytv:X72oNFN1WjE": {
+  "first_seen": "2026-12-29T01:40:39+00:00",
+  "source": "yt-transcripts",
+  "title": "A Message to Anyone Overwhelmed Right Now"
  },
  "ytv:X7HaegPAusg": {
   "first_seen": "2026-11-24T17:35:23+00:00",
