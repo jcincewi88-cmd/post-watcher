@@ -1302,6 +1302,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=njXyyEsFsbU"
    },
+   "oX0dV33N6hs": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-29T21:15:37+00:00",
+    "title": "Every Homeowner Needs to Hear This \ud83d\ude33",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=oX0dV33N6hs"
+   },
    "rbLX1QwsNnk": {
     "channel": "Yahoo Finance",
     "next": "2026-12-30T01:45:53+00:00",
@@ -1311,7 +1318,7 @@
    }
   },
   "yt_stats": {
-   "apify": 1012,
+   "apify": 1013,
    "direct": 1
   }
  },
@@ -31745,6 +31752,11 @@
   "source": "yt-transcripts",
   "title": "Why I Shorted Zcash at 807 on Anthropic News"
  },
+ "ytv:YIyQunYR4V0": {
+  "first_seen": "2026-12-29T21:05:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Kai Trump's Secret Service NEVER Leaves Her Side \ud83d\ude33"
+ },
  "ytv:YKtcqJjjz90": {
   "first_seen": "2026-12-11T16:05:33+00:00",
   "source": "yt-transcripts",
@@ -40639,6 +40651,11 @@
   "first_seen": "2026-12-04T20:45:31+00:00",
   "source": "yt-transcripts",
   "title": "Evan Thomas on writing: 'If you've got the gifts, do it'"
+ },
+ "ytv:oX0dV33N6hs": {
+  "first_seen": "2026-12-29T21:05:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Every Homeowner Needs to Hear This \ud83d\ude33"
  },
  "ytv:oZG62t5Fj9A": {
   "first_seen": "2026-12-23T18:55:53+00:00",
