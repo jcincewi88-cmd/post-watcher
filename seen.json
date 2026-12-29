@@ -1211,18 +1211,11 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "BvGHZybZZr8": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-29T09:10:42+00:00",
-    "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=BvGHZybZZr8"
-   },
    "Xo34hSx9QYM": {
     "channel": "Guardian News",
-    "next": "2026-12-29T09:11:00+00:00",
+    "next": "2026-12-29T11:55:40+00:00",
     "title": "The world reacts to US strikes on Cuba",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=Xo34hSx9QYM"
    },
    "hDueK3IgsBk": {
@@ -1252,17 +1245,10 @@
     "title": "Havana opposes strikes, Miami celebrates",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=v0PLeZCqvf0"
-   },
-   "w4T7gwJWXS0": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-29T09:10:42+00:00",
-    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=w4T7gwJWXS0"
    }
   },
   "yt_stats": {
-   "apify": 920,
+   "apify": 921,
    "direct": 1
   }
  },
@@ -43515,6 +43501,11 @@
   "first_seen": "2026-12-28T21:15:44+00:00",
   "source": "yt-transcripts",
   "title": "Trump looks to BAN money transfers to Somalia"
+ },
+ "ytv:vHY3QmuZ5s8": {
+  "first_seen": "2026-12-29T09:15:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Booknotes+ Podcast: Robert Kurson, \"Shadow Divers\""
  },
  "ytv:vJ2T-5jv5bI": {
   "first_seen": "2026-11-24T01:35:19+00:00",
