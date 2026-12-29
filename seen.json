@@ -1247,6 +1247,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=JeZ9xx5EQcI"
    },
+   "O-q21nONALA": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-29T23:46:06+00:00",
+    "title": "UPDATE: Diddy's release date moves up again to early January 2028",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=O-q21nONALA"
+   },
    "Z-tcFxXCPns": {
     "channel": "Yahoo Finance",
     "next": "2026-12-30T01:36:31+00:00",
@@ -26540,6 +26547,11 @@
   "first_seen": "2026-12-02T21:55:30+00:00",
   "source": "yt-transcripts",
   "title": "A true masterpiece of our age"
+ },
+ "ytv:O-q21nONALA": {
+  "first_seen": "2026-12-29T23:46:06+00:00",
+  "source": "yt-transcripts",
+  "title": "UPDATE: Diddy's release date moves up again to early January 2028"
  },
  "ytv:O0-xEbUOoiY": {
   "first_seen": "2026-12-05T15:05:22+00:00",
