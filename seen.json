@@ -1211,6 +1211,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "AamSRnA2riU": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-29T18:20:44+00:00",
+    "title": "Jorge Masvidal Jr. & Sr. - Escaping Castro\u2019s Cuba, Survival & UFC Comeback | PBD \ud83d\udd34 LIVE | #914",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=AamSRnA2riU"
+   },
    "Hf-gzE6ctvE": {
     "channel": "C-SPAN",
     "next": "2026-12-29T18:20:59+00:00",
@@ -1304,7 +1311,7 @@
    }
   },
   "yt_stats": {
-   "apify": 979,
+   "apify": 980,
    "direct": 1
   }
  },
@@ -19348,6 +19355,11 @@
   "source": "yt-transcripts",
   "title": "This 19-year-old started his business in his parents' basement"
  },
+ "ytv:AamSRnA2riU": {
+  "first_seen": "2026-12-29T18:10:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Jorge Masvidal Jr. & Sr. - Escaping Castro\u2019s Cuba, Survival & UFC Comeback | PBD \ud83d\udd34 LIVE | #914"
+ },
  "ytv:Ab_E-Gp_rIQ": {
   "first_seen": "2026-12-11T22:00:39+00:00",
   "source": "yt-transcripts",
@@ -36297,6 +36309,11 @@
   "first_seen": "2026-11-24T18:15:37+00:00",
   "source": "yt-transcripts",
   "title": "Eddie Bravo Questions AI, The Space Station, and The Moon Landing"
+ },
+ "ytv:gkJM4dHATmQ": {
+  "first_seen": "2026-12-29T18:10:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Joe Rogan Experience #2602 - Brian Cory Dobbs"
  },
  "ytv:glAF60UDVhc": {
   "first_seen": "2026-12-17T15:05:39+00:00",
