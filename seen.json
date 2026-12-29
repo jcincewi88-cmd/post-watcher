@@ -1267,6 +1267,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=rbLX1QwsNnk"
    },
+   "vshLZf03X1U": {
+    "channel": "C-SPAN",
+    "next": "2026-12-29T16:50:40+00:00",
+    "title": "Russian Ambassador: \"Brotherly Cuba has now become the target.\"",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=vshLZf03X1U"
+   },
    "yja2cLdbEDA": {
     "channel": "Guardian News",
     "next": "2026-12-29T20:25:56+00:00",
@@ -1276,7 +1283,7 @@
    }
   },
   "yt_stats": {
-   "apify": 955,
+   "apify": 957,
    "direct": 1
   }
  },
@@ -27015,6 +27022,11 @@
   "source": "yt-transcripts",
   "title": "Jason Calacanis: The \u201cBank of Jensen\u201d Is Back in Business"
  },
+ "ytv:PKxQWxxIgLM": {
+  "first_seen": "2026-12-29T16:40:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Cuban Opposition Leader Statement to U.N. Security Council"
+ },
  "ytv:PNP7aSuGnac": {
   "first_seen": "2026-12-29T16:10:50+00:00",
   "source": "yt-transcripts",
@@ -28309,6 +28321,11 @@
   "first_seen": "2026-12-22T19:15:38+00:00",
   "source": "yt-transcripts",
   "title": "Mamdani's political predicament gets BRUTALLY laid out"
+ },
+ "ytv:RxxWcqWp3xM": {
+  "first_seen": "2026-12-29T16:40:40+00:00",
+  "source": "yt-transcripts",
+  "title": "A \u2018free Cuba\u2019 would be an enormous economic build up for wold: Art Laffer"
  },
  "ytv:RzTfDVIFE10": {
   "first_seen": "2026-12-12T21:15:28+00:00",
@@ -44009,6 +44026,11 @@
   "first_seen": "2026-12-03T16:15:30+00:00",
   "source": "yt-transcripts",
   "title": "CCTV shows the moment Russia strikes shopping centre in Ukraine"
+ },
+ "ytv:vshLZf03X1U": {
+  "first_seen": "2026-12-29T16:40:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Russian Ambassador: \"Brotherly Cuba has now become the target.\""
  },
  "ytv:vuBqQP5PeEk": {
   "first_seen": "2026-12-01T09:45:28+00:00",
