@@ -1241,13 +1241,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=VzDdExxUouE"
    },
-   "gPw_ScrreGA": {
-    "channel": "Washington Post",
-    "next": "2026-12-29T04:30:52+00:00",
-    "title": "\u2018It\u2019s an unjust aggression\u2019: Havana residents react to U.S. strike",
-    "tries": 5,
-    "url": "https://www.youtube.com/watch?v=gPw_ScrreGA"
-   },
    "hDueK3IgsBk": {
     "channel": "Guardian News",
     "next": "2026-12-29T05:46:02+00:00",
@@ -1292,7 +1285,7 @@
    }
   },
   "yt_stats": {
-   "apify": 913,
+   "apify": 914,
    "direct": 1
   }
  },
