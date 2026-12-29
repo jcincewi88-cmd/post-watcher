@@ -1241,7 +1241,7 @@
    }
   },
   "yt_stats": {
-   "apify": 925,
+   "apify": 926,
    "direct": 1
   }
  },
@@ -16394,6 +16394,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Bitcoin BLOODBATH... So What Happens Now??"
+ },
+ "ytv:4hSEdTTmKQM": {
+  "first_seen": "2026-12-29T10:55:40+00:00",
+  "source": "yt-transcripts",
+  "title": "What\u2019s next after the Cuba strikes"
  },
  "ytv:4iaBQMeL9rk": {
   "first_seen": "2026-12-03T15:45:30+00:00",
