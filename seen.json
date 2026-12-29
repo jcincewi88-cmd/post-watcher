@@ -1211,6 +1211,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "SDGfFnTNKoM": {
+    "channel": "Face the Nation",
+    "next": "2026-12-29T16:11:11+00:00",
+    "title": "U.S. strikes against Cuba draw bipartisan rebuke as lawmakers demand answers",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=SDGfFnTNKoM"
+   },
    "Xo34hSx9QYM": {
     "channel": "Guardian News",
     "next": "2026-12-29T17:16:00+00:00",
@@ -1241,9 +1248,9 @@
    },
    "njXyyEsFsbU": {
     "channel": "Guardian News",
-    "next": "2026-12-29T16:00:46+00:00",
+    "next": "2026-12-29T17:21:11+00:00",
     "title": "UN security council holds stakeout on Cuba strikes ahead of emergency meeting - watch live",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=njXyyEsFsbU"
    },
    "rbLX1QwsNnk": {
@@ -28370,6 +28377,11 @@
   "first_seen": "2026-11-26T13:40:35+00:00",
   "source": "yt-transcripts",
   "title": "45% of data center capacity could be at risk next year. \ud83d\udc40"
+ },
+ "ytv:SDGfFnTNKoM": {
+  "first_seen": "2026-12-29T16:01:11+00:00",
+  "source": "yt-transcripts",
+  "title": "U.S. strikes against Cuba draw bipartisan rebuke as lawmakers demand answers"
  },
  "ytv:SDZlo1zeM2c": {
   "first_seen": "2026-12-02T22:45:30+00:00",
