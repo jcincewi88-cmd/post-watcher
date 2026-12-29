@@ -1234,7 +1234,7 @@
    }
   },
   "yt_stats": {
-   "apify": 936,
+   "apify": 937,
    "direct": 1
   }
  },
@@ -39787,6 +39787,11 @@
   "first_seen": "2026-12-04T02:30:26+00:00",
   "source": "yt-transcripts",
   "title": "WATCH: Trump rings in holiday season at National Christmas Tree lighting"
+ },
+ "ytv:nfjoNnf5-CA": {
+  "first_seen": "2026-12-29T14:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump not ruling out additional strikes on Cuba, UN holds emergency meeting"
  },
  "ytv:ngknTtr2toc": {
   "first_seen": "2026-11-24T17:15:28+00:00",
