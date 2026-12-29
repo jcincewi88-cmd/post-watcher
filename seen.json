@@ -1211,6 +1211,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "--ZCslQ1QYE": {
+    "channel": "Financial Times",
+    "next": "2026-12-29T16:30:57+00:00",
+    "title": "What can we expect in 2027? | FT #shorts",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=--ZCslQ1QYE"
+   },
    "Xo34hSx9QYM": {
     "channel": "Guardian News",
     "next": "2026-12-29T17:16:00+00:00",
@@ -13405,6 +13412,11 @@
   "first_seen": "2026-11-21T00:05:17+00:00",
   "source": "xai",
   "title": "xAI joins SpaceX SpaceX announced today that it has acquired xAI. Feb 2, 2026"
+ },
+ "ytv:--ZCslQ1QYE": {
+  "first_seen": "2026-12-29T16:20:57+00:00",
+  "source": "yt-transcripts",
+  "title": "What can we expect in 2027? | FT #shorts"
  },
  "ytv:--tsgoM5tng": {
   "first_seen": "2026-12-21T14:15:33+00:00",
