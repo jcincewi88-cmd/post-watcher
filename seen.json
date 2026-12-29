@@ -1239,13 +1239,6 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=KKZfGSqIwS4"
    },
-   "NiJBCw0_noQ": {
-    "channel": "C-SPAN",
-    "next": "2026-12-29T17:25:41+00:00",
-    "title": "Mike Waltz Speaks Before UN Following Cuba Strikes",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=NiJBCw0_noQ"
-   },
    "YbWyC2BHti0": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-29T22:30:41+00:00",
@@ -1269,16 +1262,16 @@
    },
    "f0zw64fP124": {
     "channel": "C-SPAN",
-    "next": "2026-12-29T17:25:41+00:00",
+    "next": "2026-12-29T17:50:47+00:00",
     "title": "House Ceremonial Swearing-In",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=f0zw64fP124"
    },
    "fHpAfceJz-Q": {
     "channel": "C-SPAN",
-    "next": "2026-12-29T17:25:41+00:00",
+    "next": "2026-12-29T17:50:47+00:00",
     "title": "Senate Ceremonial Swearing-in",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=fHpAfceJz-Q"
    },
    "iPKwMSLPJb8": {
@@ -1318,7 +1311,7 @@
    }
   },
   "yt_stats": {
-   "apify": 968,
+   "apify": 970,
    "direct": 1
   }
  },
@@ -40161,6 +40154,11 @@
   "first_seen": "2026-12-02T17:10:38+00:00",
   "source": "yt-transcripts",
   "title": "\"Ethically GROTESQUE!\" Piers Morgan vs Sam Harris On Israel-Gaza, Joe Rogan, AI & More"
+ },
+ "ytv:nt5beg2AUqI": {
+  "first_seen": "2026-12-29T17:30:47+00:00",
+  "source": "yt-transcripts",
+  "title": "The \u2018no kings\u2019 crowd loves their dictators\u2764\ufe0f"
  },
  "ytv:ntk6gDdExxg": {
   "first_seen": "2026-11-23T22:30:30+00:00",
