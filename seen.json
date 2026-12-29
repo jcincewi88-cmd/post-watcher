@@ -1227,16 +1227,16 @@
    },
    "YbWyC2BHti0": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-29T12:20:49+00:00",
+    "next": "2026-12-29T13:05:35+00:00",
     "title": "LIVE UPDATES: US strikes Cuba, UN emergency meeting on Cuba 10AM ET, Trump-Cuba officials to meet",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=YbWyC2BHti0"
    },
    "yja2cLdbEDA": {
     "channel": "Guardian News",
-    "next": "2026-12-29T12:20:52+00:00",
+    "next": "2026-12-29T15:05:35+00:00",
     "title": "CCTV captures moment of US strike on Cuban shipyard",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=yja2cLdbEDA"
    }
   },
