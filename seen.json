@@ -1234,7 +1234,7 @@
    }
   },
   "yt_stats": {
-   "apify": 933,
+   "apify": 934,
    "direct": 1
   }
  },
@@ -45267,6 +45267,11 @@
   "first_seen": "2026-12-03T01:50:33+00:00",
   "source": "yt-transcripts",
   "title": "\u2018LONG-TERM HOLDINGS\u2019: Strategist revisits Buffett\u2019s investing playbook"
+ },
+ "ytv:yZkC22r-6N0": {
+  "first_seen": "2026-12-29T14:05:40+00:00",
+  "source": "yt-transcripts",
+  "title": "The Best of Jordan Klepper at the Desk in 2026 | The Daily Show"
  },
  "ytv:y_bbX9zQR64": {
   "first_seen": "2026-12-16T21:15:48+00:00",
