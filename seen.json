@@ -1285,7 +1285,7 @@
    }
   },
   "yt_stats": {
-   "apify": 915,
+   "apify": 916,
    "direct": 1
   }
  },
@@ -19458,6 +19458,11 @@
   "first_seen": "2026-11-25T10:15:24+00:00",
   "source": "yt-transcripts",
   "title": "Can Congress regulate AI before it\u2019s too late? | Alex Bores"
+ },
+ "ytv:Awteu4rJh_k": {
+  "first_seen": "2026-12-29T05:20:47+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018The emperor is naked in Cuba\u2019: Venezuelan exile says US strikes sent a message"
  },
  "ytv:Awx-DQHsBac": {
   "first_seen": "2026-11-23T22:30:30+00:00",
