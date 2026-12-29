@@ -1226,6 +1226,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=36YEoFi8Nbc"
    },
+   "AYc907EpX9g": {
+    "channel": "The Daily Wire",
+    "next": "2026-12-29T23:55:41+00:00",
+    "title": "Time for their annual flag in bio update!",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=AYc907EpX9g"
+   },
    "HVOt3F62Hps": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-30T00:01:00+00:00",
@@ -19442,6 +19449,11 @@
   "first_seen": "2026-12-21T18:01:05+00:00",
   "source": "yt-transcripts",
   "title": "Christmas Eve - America's Holiday Concerts Marathon"
+ },
+ "ytv:AYc907EpX9g": {
+  "first_seen": "2026-12-29T23:55:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Time for their annual flag in bio update!"
  },
  "ytv:AYj4tmMHtXc": {
   "first_seen": "2026-12-17T16:25:27+00:00",
