@@ -1306,7 +1306,7 @@
    }
   },
   "yt_stats": {
-   "apify": 910,
+   "apify": 911,
    "direct": 1
   }
  },
@@ -33434,6 +33434,11 @@
   "first_seen": "2026-12-18T07:05:31+00:00",
   "source": "yt-transcripts",
   "title": "Viola Davis on Avengers: Doomsday Premiere with Daughter, Going on Safari & Children Of Blood & Bone"
+ },
+ "ytv:bXjEwLRwYEs": {
+  "first_seen": "2026-12-29T03:10:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump says Cuba posed \u2018direct threat\u2019 after U.S. military hits island"
  },
  "ytv:bYd-Bn2ZvK4": {
   "first_seen": "2026-12-17T00:30:44+00:00",
