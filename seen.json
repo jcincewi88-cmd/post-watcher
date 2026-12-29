@@ -1211,13 +1211,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "G0IlJEnfguA": {
-    "channel": "PBD Podcast",
-    "next": "2026-12-29T17:30:51+00:00",
-    "title": "Is Rubio Letting His Rivals Fight Before He Makes a Move?",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=G0IlJEnfguA"
-   },
    "Hf-gzE6ctvE": {
     "channel": "C-SPAN",
     "next": "2026-12-29T17:40:51+00:00",
@@ -1239,6 +1232,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=KKZfGSqIwS4"
    },
+   "VGUJXu_SAFg": {
+    "channel": "Fox Business",
+    "next": "2026-12-29T17:45:53+00:00",
+    "title": "'IMMINENT THREAT': Ex-official says White House has work to do justifying Cuba strikes",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=VGUJXu_SAFg"
+   },
    "YbWyC2BHti0": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-29T22:30:41+00:00",
@@ -1248,16 +1248,16 @@
    },
    "Z-tcFxXCPns": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-29T17:30:50+00:00",
+    "next": "2026-12-29T20:15:53+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=Z-tcFxXCPns"
    },
    "d75ORkJ_i8I": {
     "channel": "C-SPAN",
-    "next": "2026-12-29T17:35:41+00:00",
+    "next": "2026-12-29T18:15:53+00:00",
     "title": "Opening Day of 120th Congress - House of Representatives",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=d75ORkJ_i8I"
    },
    "f0zw64fP124": {
@@ -1311,7 +1311,7 @@
    }
   },
   "yt_stats": {
-   "apify": 970,
+   "apify": 974,
    "direct": 1
   }
  },
@@ -17185,6 +17185,11 @@
   "source": "yt-transcripts",
   "title": "Sen. Lummis grills Lutnick on Commerce's handling of U.S.-China affairs"
  },
+ "ytv:6BRhE_r_RAU": {
+  "first_seen": "2026-12-29T17:35:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Cuban Ambassador Says Cuba \"Does not pose any type of threat whatsoever\""
+ },
  "ytv:6BZCIc-gX1c": {
   "first_seen": "2026-12-28T14:40:44+00:00",
   "source": "yt-transcripts",
@@ -22539,6 +22544,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "the top regret of dying people"
+ },
+ "ytv:GjhVzg3pQgE": {
+  "first_seen": "2026-12-29T17:35:53+00:00",
+  "source": "yt-transcripts",
+  "title": "U.S. Response to Cuba: \"The truth hurts.\""
  },
  "ytv:GlCDNEO4MYw": {
   "first_seen": "2026-12-09T14:25:26+00:00",
@@ -30080,6 +30090,11 @@
   "source": "yt-transcripts",
   "title": "President Xi Is Greeted by President Trump & First Lady Melania at G20 Banquet - 12/14/26"
  },
+ "ytv:VGUJXu_SAFg": {
+  "first_seen": "2026-12-29T17:35:53+00:00",
+  "source": "yt-transcripts",
+  "title": "'IMMINENT THREAT': Ex-official says White House has work to do justifying Cuba strikes"
+ },
  "ytv:VILi8VOmXbw": {
   "first_seen": "2026-12-16T15:30:55+00:00",
   "source": "yt-transcripts",
@@ -34384,6 +34399,11 @@
   "first_seen": "2026-12-17T01:15:50+00:00",
   "source": "yt-transcripts",
   "title": "'QUITE VOLATILE': GPU supplier says the AI chip market is in for a bumpy six months"
+ },
+ "ytv:cx8w29Fneyw": {
+  "first_seen": "2026-12-29T17:35:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Cuba - and Trump\u2019s craving to appear strong | FT #shorts"
  },
  "ytv:cyU87h48gcI": {
   "first_seen": "2026-12-18T02:00:32+00:00",
