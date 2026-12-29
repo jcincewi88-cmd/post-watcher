@@ -1225,6 +1225,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=YbWyC2BHti0"
    },
+   "njXyyEsFsbU": {
+    "channel": "Guardian News",
+    "next": "2026-12-29T14:51:04+00:00",
+    "title": "UN security council holds stakeout on Cuba strikes ahead of emergency meeting - watch live",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=njXyyEsFsbU"
+   },
    "yja2cLdbEDA": {
     "channel": "Guardian News",
     "next": "2026-12-29T15:05:35+00:00",
@@ -39807,6 +39814,11 @@
   "first_seen": "2026-12-09T12:22:54+00:00",
   "source": "yt-transcripts",
   "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)"
+ },
+ "ytv:njXyyEsFsbU": {
+  "first_seen": "2026-12-29T14:41:04+00:00",
+  "source": "yt-transcripts",
+  "title": "UN security council holds stakeout on Cuba strikes ahead of emergency meeting - watch live"
  },
  "ytv:njkVoLo2Bvs": {
   "first_seen": "2026-11-24T01:35:19+00:00",
