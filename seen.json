@@ -1226,6 +1226,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=36YEoFi8Nbc"
    },
+   "HVOt3F62Hps": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-29T23:40:54+00:00",
+    "title": "INTERVIEW - Andrew McCarthy Joins Matthew Alvarez for an Interview - 12/29/25",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=HVOt3F62Hps"
+   },
    "Hf-gzE6ctvE": {
     "channel": "C-SPAN",
     "next": "2026-12-30T03:50:42+00:00",
@@ -23143,6 +23150,11 @@
   "first_seen": "2026-12-11T16:15:36+00:00",
   "source": "yt-transcripts",
   "title": "This #Army #veteran started making #soap to help combat her #PTSD. Now her hobby is a #business."
+ },
+ "ytv:HVOt3F62Hps": {
+  "first_seen": "2026-12-29T23:40:54+00:00",
+  "source": "yt-transcripts",
+  "title": "INTERVIEW - Andrew McCarthy Joins Matthew Alvarez for an Interview - 12/29/25"
  },
  "ytv:HVteZDOSHZM": {
   "first_seen": "2026-11-30T02:05:28+00:00",
