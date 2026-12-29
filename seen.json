@@ -1269,13 +1269,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=DxycmkqxUyA"
    },
-   "FkBE7rZD9G8": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-29T00:35:41+00:00",
-    "title": "LIVE: President Trump Participates in a Bill-Signing Ceremony - 12/28/26",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=FkBE7rZD9G8"
-   },
    "VzDdExxUouE": {
     "channel": "Washington Post",
     "next": "2026-12-29T02:25:43+00:00",
@@ -1306,16 +1299,16 @@
    },
    "hDueK3IgsBk": {
     "channel": "Guardian News",
-    "next": "2026-12-29T00:35:34+00:00",
+    "next": "2026-12-29T00:55:41+00:00",
     "title": "Cuban president says country won\u2019t be intimidated into talks with US",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=hDueK3IgsBk"
    },
    "lncqLorG5cA": {
     "channel": "Timcast IRL",
-    "next": "2026-12-29T00:35:33+00:00",
+    "next": "2026-12-29T01:55:41+00:00",
     "title": "US Launches STRIKES On Cuba, Trump Says \"We May Go All The Way\"",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=lncqLorG5cA"
    },
    "m52JEHU94lo": {
@@ -1348,7 +1341,7 @@
    }
   },
   "yt_stats": {
-   "apify": 896,
+   "apify": 897,
    "direct": 1
   }
  },
@@ -24951,6 +24944,11 @@
   "first_seen": "2026-12-13T18:20:29+00:00",
   "source": "yt-transcripts",
   "title": "robert de niro\u2019s photoshoot bts \ud83d\udcf8"
+ },
+ "ytv:LRYsGi1WNaw": {
+  "first_seen": "2026-12-29T00:35:41+00:00",
+  "source": "yt-transcripts",
+  "title": "DeepSeek Found 3x More Security Flaws Than Frontier Models on the Same Budget"
  },
  "ytv:LSO2b-kaj6w": {
   "first_seen": "2026-12-13T17:15:25+00:00",
