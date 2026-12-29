@@ -1227,9 +1227,9 @@
    },
    "Hf-gzE6ctvE": {
     "channel": "C-SPAN",
-    "next": "2026-12-29T19:45:40+00:00",
+    "next": "2026-12-29T22:25:49+00:00",
     "title": "Opening Day of 120th Congress - U.S. Senate",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=Hf-gzE6ctvE"
    },
    "JeZ9xx5EQcI": {
@@ -1248,9 +1248,9 @@
    },
    "Vp6o8j5xCHU": {
     "channel": "Matt Walsh",
-    "next": "2026-12-29T19:40:48+00:00",
+    "next": "2026-12-29T20:05:49+00:00",
     "title": "Walsh & Knowles REACT To Leftist New Year's Resolutions",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Vp6o8j5xCHU"
    },
    "YbWyC2BHti0": {
@@ -1269,9 +1269,9 @@
    },
    "d75ORkJ_i8I": {
     "channel": "C-SPAN",
-    "next": "2026-12-29T19:40:47+00:00",
+    "next": "2026-12-29T22:25:49+00:00",
     "title": "Opening Day of 120th Congress - House of Representatives",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=d75ORkJ_i8I"
    },
    "f0zw64fP124": {
@@ -1318,7 +1318,7 @@
    }
   },
   "yt_stats": {
-   "apify": 1001,
+   "apify": 1002,
    "direct": 1
   }
  },
@@ -22096,6 +22096,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "AI won\u2019t take ur job but Robert will"
+ },
+ "ytv:FlxcUWk_qvM": {
+  "first_seen": "2026-12-29T19:45:49+00:00",
+  "source": "yt-transcripts",
+  "title": "'PHASE ONE IS NOT THE END': Trump signals MORE military action against Cuba"
  },
  "ytv:FmhBrjX5S6I": {
   "first_seen": "2026-12-19T00:15:42+00:00",
