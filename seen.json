@@ -1346,7 +1346,7 @@
    }
   },
   "yt_stats": {
-   "apify": 1037,
+   "apify": 1038,
    "direct": 1
   }
  },
@@ -25974,6 +25974,11 @@
   "first_seen": "2026-12-09T22:10:33+00:00",
   "source": "yt-transcripts",
   "title": "Warsh says he\u2019s proud of the Fed\u2019s culture and strategy."
+ },
+ "ytv:MqdERoVz3rc": {
+  "first_seen": "2026-12-29T23:15:38+00:00",
+  "source": "yt-transcripts",
+  "title": "BREAKING: F-16 crash on Arizona runway forces pilots to eject"
  },
  "ytv:MsRlITVbE80": {
   "first_seen": "2026-11-29T16:05:27+00:00",
