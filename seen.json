@@ -1234,7 +1234,7 @@
    }
   },
   "yt_stats": {
-   "apify": 930,
+   "apify": 932,
    "direct": 1
   }
  },
@@ -21883,6 +21883,11 @@
   "source": "yt-transcripts",
   "title": "Trump comforts MBS over video call at the G20 as Houthi attacks on Saudi Arabia escalate"
  },
+ "ytv:Fh0qSPPr3g4": {
+  "first_seen": "2026-12-29T13:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "Here's how you can help your elderly relatives with their finances | FT #shorts"
+ },
  "ytv:FhXYFBB0vmQ": {
   "first_seen": "2026-12-05T20:05:37+00:00",
   "source": "yt-transcripts",
@@ -36107,6 +36112,11 @@
   "first_seen": "2026-11-24T02:30:41+00:00",
   "source": "yt-transcripts",
   "title": "'BAIT AND SWITCH': Mamdani faces backlash over proposed delivery bill"
+ },
+ "ytv:gy1w-EawGyQ": {
+  "first_seen": "2026-12-29T13:10:38+00:00",
+  "source": "yt-transcripts",
+  "title": "How big is #Meta's #datacenter in Louisiana? #hyperion #AIserverfarms #hollyridge #viewfromabove"
  },
  "ytv:gy4YHWDAxPY": {
   "first_seen": "2026-12-23T20:20:47+00:00",
