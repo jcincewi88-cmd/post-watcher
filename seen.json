@@ -1318,7 +1318,7 @@
    }
   },
   "yt_stats": {
-   "apify": 1002,
+   "apify": 1003,
    "direct": 1
   }
  },
@@ -20311,6 +20311,11 @@
   "first_seen": "2026-12-12T01:25:24+00:00",
   "source": "yt-transcripts",
   "title": "US soldier faces trial over Polymarket bets on Maduro raid"
+ },
+ "ytv:CVwGA_9_Ves": {
+  "first_seen": "2026-12-29T20:00:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Will Bitcoin Hit Both 42K and 52K?"
  },
  "ytv:CWK5KXhdbc4": {
   "first_seen": "2026-11-25T20:45:27+00:00",
