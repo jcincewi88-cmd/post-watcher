@@ -1234,9 +1234,9 @@
    },
    "lIUCX9DgHMQ": {
     "channel": "Guardian News",
-    "next": "2026-12-29T15:25:43+00:00",
+    "next": "2026-12-29T15:45:43+00:00",
     "title": "UN security council holds emergency meeting on strikes in Cuba - watch live",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=lIUCX9DgHMQ"
    },
    "njXyyEsFsbU": {
@@ -1262,7 +1262,7 @@
    }
   },
   "yt_stats": {
-   "apify": 944,
+   "apify": 945,
    "direct": 1
   }
  },
@@ -33995,6 +33995,11 @@
   "first_seen": "2026-12-09T16:25:29+00:00",
   "source": "yt-transcripts",
   "title": "What Zelenskyy says he wants to see from a new Dem Congress"
+ },
+ "ytv:caBnqEEB7vI": {
+  "first_seen": "2026-12-29T15:25:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Mike Gonzalez slams Mamdani's move as an 'ACT OF TREASON' amid US strikes on Cuba"
  },
  "ytv:caYStwh0JiM": {
   "first_seen": "2026-12-09T02:55:34+00:00",
