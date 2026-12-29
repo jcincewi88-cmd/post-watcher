@@ -1218,6 +1218,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=--ZCslQ1QYE"
    },
+   "JeZ9xx5EQcI": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-29T16:40:53+00:00",
+    "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:30 AM ET",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=JeZ9xx5EQcI"
+   },
    "KKZfGSqIwS4": {
     "channel": "Fox Business",
     "next": "2026-12-29T16:35:36+00:00",
@@ -1248,9 +1255,9 @@
    },
    "lIUCX9DgHMQ": {
     "channel": "Guardian News",
-    "next": "2026-12-29T16:30:39+00:00",
+    "next": "2026-12-29T17:50:53+00:00",
     "title": "UN security council holds emergency meeting on strikes in Cuba - watch live",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=lIUCX9DgHMQ"
    },
    "njXyyEsFsbU": {
@@ -24034,6 +24041,11 @@
   "first_seen": "2026-12-12T16:20:33+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang is just a simple guy, making simple, deadly AI computers #DailyShow #JensenHuang"
+ },
+ "ytv:JeZ9xx5EQcI": {
+  "first_seen": "2026-12-29T16:30:53+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:30 AM ET"
  },
  "ytv:JerE_MTarUA": {
   "first_seen": "2026-12-24T21:10:34+00:00",
