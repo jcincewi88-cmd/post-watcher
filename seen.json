@@ -1234,9 +1234,9 @@
    },
    "lIUCX9DgHMQ": {
     "channel": "Guardian News",
-    "next": "2026-12-29T15:45:43+00:00",
+    "next": "2026-12-29T16:30:39+00:00",
     "title": "UN security council holds emergency meeting on strikes in Cuba - watch live",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=lIUCX9DgHMQ"
    },
    "njXyyEsFsbU": {
@@ -1262,7 +1262,7 @@
    }
   },
   "yt_stats": {
-   "apify": 946,
+   "apify": 948,
    "direct": 1
   }
  },
@@ -22221,6 +22221,11 @@
   "source": "yt-transcripts",
   "title": "He wanted the first thing he heard with his cochlear implant to be"
  },
+ "ytv:GMBOYRjRo3Y": {
+  "first_seen": "2026-12-29T15:50:39+00:00",
+  "source": "yt-transcripts",
+  "title": "UN holds emergency meeting after U.S. strikes Cuba"
+ },
  "ytv:GMElpANYYyA": {
   "first_seen": "2026-12-04T07:20:39+00:00",
   "source": "yt-transcripts",
@@ -32455,6 +32460,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang resigns as Nvidia CEO: what it means for the \u201cAI bubble\u201d | The Economist"
+ },
+ "ytv:_660b01BX2s": {
+  "first_seen": "2026-12-29T15:50:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Bitcoin Went Nowhere in 5 Years. Gold Doubled."
  },
  "ytv:_6KDyh2q47w": {
   "first_seen": "2026-12-09T23:10:23+00:00",
