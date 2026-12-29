@@ -1264,7 +1264,7 @@
    }
   },
   "yt_stats": {
-   "apify": 918,
+   "apify": 919,
    "direct": 1
   }
  },
@@ -16687,6 +16687,11 @@
   "first_seen": "2026-11-25T21:05:19+00:00",
   "source": "yt-transcripts",
   "title": "\u201cThis Could NUKE Trump\u201d Huang National Security Scandal AI Debate | With Daniel Kokotajlo"
+ },
+ "ytv:5HqnGF6YST4": {
+  "first_seen": "2026-12-29T08:00:51+00:00",
+  "source": "yt-transcripts",
+  "title": "Democrats promise motion to block military action against Cuba | FT #shorts"
  },
  "ytv:5IPauGMp_hw": {
   "first_seen": "2026-12-16T23:05:27+00:00",
