@@ -1218,6 +1218,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=Xo34hSx9QYM"
    },
+   "YbWyC2BHti0": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-29T12:00:43+00:00",
+    "title": "LIVE UPDATES: US strikes Cuba, UN emergency meeting on Cuba 10AM ET, Trump-Cuba officials to meet",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=YbWyC2BHti0"
+   },
    "yja2cLdbEDA": {
     "channel": "Guardian News",
     "next": "2026-12-29T12:20:52+00:00",
@@ -31505,6 +31512,11 @@
   "first_seen": "2026-12-16T02:35:37+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Greets the President of the People's Republic of China"
+ },
+ "ytv:YbWyC2BHti0": {
+  "first_seen": "2026-12-29T11:50:43+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE UPDATES: US strikes Cuba, UN emergency meeting on Cuba 10AM ET, Trump-Cuba officials to meet"
  },
  "ytv:YbgLIGf4lQQ": {
   "first_seen": "2026-12-10T18:15:47+00:00",
