@@ -1241,16 +1241,16 @@
    },
    "njXyyEsFsbU": {
     "channel": "Guardian News",
-    "next": "2026-12-29T15:15:50+00:00",
+    "next": "2026-12-29T16:00:46+00:00",
     "title": "UN security council holds stakeout on Cuba strikes ahead of emergency meeting - watch live",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=njXyyEsFsbU"
    },
    "rbLX1QwsNnk": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-29T15:20:43+00:00",
+    "next": "2026-12-29T15:40:46+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=rbLX1QwsNnk"
    },
    "yja2cLdbEDA": {
@@ -1262,7 +1262,7 @@
    }
   },
   "yt_stats": {
-   "apify": 942,
+   "apify": 944,
    "direct": 1
   }
  },
@@ -17361,6 +17361,11 @@
   "source": "yt-transcripts",
   "title": "Getting a fair price shouldn't be a full-time job"
  },
+ "ytv:6dPihZQUpXM": {
+  "first_seen": "2026-12-29T15:20:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Cuba Strikes: Castro orders family to kill him to avoid US capture"
+ },
  "ytv:6d_JO9A9-A8": {
   "first_seen": "2026-11-26T01:40:25+00:00",
   "source": "yt-transcripts",
@@ -21695,6 +21700,11 @@
   "first_seen": "2026-12-17T18:20:28+00:00",
   "source": "yt-transcripts",
   "title": "MACE ON TRUMP EPSTEIN VETO: \"F**K ALL THAT NOISE\""
+ },
+ "ytv:FO15hcKu7wY": {
+  "first_seen": "2026-12-29T15:20:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump raises ALARM over threats on America's doorstep"
  },
  "ytv:FO54szc3oEw": {
   "first_seen": "2026-12-05T20:15:24+00:00",
