@@ -1257,9 +1257,9 @@
    },
    "C73AbqGAe58": {
     "channel": "C-SPAN",
-    "next": "2026-12-29T00:30:39+00:00",
+    "next": "2026-12-29T00:50:44+00:00",
     "title": "Washington Today (12-28-26): Pres. Trump: U.S. hit Cuban missiles, drones that were 'direct threat'",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=C73AbqGAe58"
    },
    "DxycmkqxUyA": {
@@ -1283,13 +1283,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=VzDdExxUouE"
    },
-   "YkIdEEOzro4": {
-    "channel": "Washington Post",
-    "next": "2026-12-29T00:25:48+00:00",
-    "title": "98-year-old sets world record with 25 consecutive push-ups",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=YkIdEEOzro4"
-   },
    "ZyJbuCxv4e4": {
     "channel": "The New York Times",
     "next": "2026-12-29T03:01:04+00:00",
@@ -1306,9 +1299,9 @@
    },
    "gPw_ScrreGA": {
     "channel": "Washington Post",
-    "next": "2026-12-29T00:25:43+00:00",
+    "next": "2026-12-29T01:50:44+00:00",
     "title": "\u2018It\u2019s an unjust aggression\u2019: Havana residents react to U.S. strike",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=gPw_ScrreGA"
    },
    "hDueK3IgsBk": {
@@ -1331,6 +1324,13 @@
     "title": "Cuba denies possession of offensive weaponry to attack US territory | FT #shorts",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=m52JEHU94lo"
+   },
+   "t53YyTMgMaI": {
+    "channel": "Face the Nation",
+    "next": "2026-12-29T00:40:44+00:00",
+    "title": "Latest on U.S. strikes against Cuba as Trump claims \"new and deadly threat\" led to attack",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=t53YyTMgMaI"
    },
    "v0PLeZCqvf0": {
     "channel": "C-SPAN",
@@ -42426,6 +42426,11 @@
   "first_seen": "2026-12-26T22:40:39+00:00",
   "source": "yt-transcripts",
   "title": "How Pedro Pascal Got Cello Playing Right"
+ },
+ "ytv:t53YyTMgMaI": {
+  "first_seen": "2026-12-29T00:30:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Latest on U.S. strikes against Cuba as Trump claims \"new and deadly threat\" led to attack"
  },
  "ytv:t6M0EBZSqi8": {
   "first_seen": "2026-12-07T12:40:25+00:00",
