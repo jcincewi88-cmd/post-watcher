@@ -1220,9 +1220,9 @@
    },
    "JeZ9xx5EQcI": {
     "channel": "VirtualBacon",
-    "next": "2026-12-29T17:50:41+00:00",
+    "next": "2026-12-29T19:10:44+00:00",
     "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:30 AM ET",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=JeZ9xx5EQcI"
    },
    "KKZfGSqIwS4": {
@@ -1231,13 +1231,6 @@
     "title": "WATCH LIVE: US addresses UN security council following strikes on Cuba",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=KKZfGSqIwS4"
-   },
-   "VGUJXu_SAFg": {
-    "channel": "Fox Business",
-    "next": "2026-12-29T17:45:53+00:00",
-    "title": "'IMMINENT THREAT': Ex-official says White House has work to do justifying Cuba strikes",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=VGUJXu_SAFg"
    },
    "YbWyC2BHti0": {
     "channel": "LiveNOW from FOX",
@@ -1304,7 +1297,7 @@
    }
   },
   "yt_stats": {
-   "apify": 975,
+   "apify": 977,
    "direct": 1
   }
  },
@@ -24972,6 +24965,11 @@
   "first_seen": "2026-12-01T01:20:31+00:00",
   "source": "yt-transcripts",
   "title": "Shawn Ryan vs a Military AI Drone Swarm"
+ },
+ "ytv:LIvSa7hJR_I": {
+  "first_seen": "2026-12-29T17:50:44+00:00",
+  "source": "yt-transcripts",
+  "title": "Tim Dillon Predicts Beyond 2026"
  },
  "ytv:LKDKReGdDeo": {
   "first_seen": "2026-12-20T18:10:36+00:00",
