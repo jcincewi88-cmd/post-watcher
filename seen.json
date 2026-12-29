@@ -1218,13 +1218,6 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=36YEoFi8Nbc"
    },
-   "6WSTz0bqf4w": {
-    "channel": "VirtualBacon",
-    "next": "2026-12-29T19:10:48+00:00",
-    "title": "Is Bitcoin's 40K to 50K Range a Wyckoff Accumulation?",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=6WSTz0bqf4w"
-   },
    "AamSRnA2riU": {
     "channel": "PBD Podcast",
     "next": "2026-12-29T19:20:59+00:00",
@@ -1241,17 +1234,10 @@
    },
    "JeZ9xx5EQcI": {
     "channel": "VirtualBacon",
-    "next": "2026-12-29T19:10:44+00:00",
+    "next": "2026-12-29T21:51:03+00:00",
     "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:30 AM ET",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=JeZ9xx5EQcI"
-   },
-   "K0e3PrlgzL0": {
-    "channel": "VirtualBacon",
-    "next": "2026-12-29T19:10:51+00:00",
-    "title": "Would I Sell My Bitcoin If It Drops to 40K?",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=K0e3PrlgzL0"
    },
    "KKZfGSqIwS4": {
     "channel": "Fox Business",
@@ -1259,13 +1245,6 @@
     "title": "WATCH LIVE: US addresses UN security council following strikes on Cuba",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=KKZfGSqIwS4"
-   },
-   "NFgwu3O7OVc": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-29T19:10:48+00:00",
-    "title": "SpaceX wants high-speed internet on the Moon",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=NFgwu3O7OVc"
    },
    "YbWyC2BHti0": {
     "channel": "LiveNOW from FOX",
@@ -1332,7 +1311,7 @@
    }
   },
   "yt_stats": {
-   "apify": 993,
+   "apify": 997,
    "direct": 1
   }
  },
@@ -39710,6 +39689,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Paleontologist Kenneth Lacovara Explains How Dinosaurs Are Real"
+ },
+ "ytv:mobbg-W4jM4": {
+  "first_seen": "2026-12-29T19:11:03+00:00",
+  "source": "yt-transcripts",
+  "title": "How cheap drones could give Cuba LEVERAGE over America"
  },
  "ytv:mpBU-L0zZCo": {
   "first_seen": "2026-12-15T19:05:29+00:00",
