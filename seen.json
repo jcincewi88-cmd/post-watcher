@@ -1213,9 +1213,9 @@
   "yt_pending": {
    "AamSRnA2riU": {
     "channel": "PBD Podcast",
-    "next": "2026-12-29T18:20:44+00:00",
+    "next": "2026-12-29T18:40:47+00:00",
     "title": "Jorge Masvidal Jr. & Sr. - Escaping Castro\u2019s Cuba, Survival & UFC Comeback | PBD \ud83d\udd34 LIVE | #914",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=AamSRnA2riU"
    },
    "Hf-gzE6ctvE": {
@@ -1255,9 +1255,9 @@
    },
    "d75ORkJ_i8I": {
     "channel": "C-SPAN",
-    "next": "2026-12-29T18:15:53+00:00",
+    "next": "2026-12-29T19:40:47+00:00",
     "title": "Opening Day of 120th Congress - House of Representatives",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=d75ORkJ_i8I"
    },
    "f0zw64fP124": {
@@ -1304,7 +1304,7 @@
    }
   },
   "yt_stats": {
-   "apify": 982,
+   "apify": 983,
    "direct": 1
   }
  },
@@ -24017,6 +24017,11 @@
   "first_seen": "2026-12-10T23:05:30+00:00",
   "source": "yt-transcripts",
   "title": "KRYSTAL X ZOHRAN: AOC, 2028, Tax The Rich, Jacky Liang"
+ },
+ "ytv:JUIyUzwLTCM": {
+  "first_seen": "2026-12-29T18:20:47+00:00",
+  "source": "yt-transcripts",
+  "title": "FBI Documents Show Israel Was Trying to Influence the US"
  },
  "ytv:JULsZNKYDfc": {
   "first_seen": "2026-12-26T21:10:47+00:00",
