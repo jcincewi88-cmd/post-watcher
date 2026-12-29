@@ -1311,7 +1311,7 @@
    }
   },
   "yt_stats": {
-   "apify": 1023,
+   "apify": 1024,
    "direct": 1
   }
  },
@@ -26584,6 +26584,11 @@
   "first_seen": "2026-12-11T21:15:26+00:00",
   "source": "yt-transcripts",
   "title": "Landsman on Trump's threat to withhold Ukraine aid"
+ },
+ "ytv:OEHuadAZ_OM": {
+  "first_seen": "2026-12-29T22:00:55+00:00",
+  "source": "yt-transcripts",
+  "title": "Waltz: Cuba \"a serial human rights abuser\""
  },
  "ytv:OEILRtTu50Q": {
   "first_seen": "2026-12-09T20:50:28+00:00",
