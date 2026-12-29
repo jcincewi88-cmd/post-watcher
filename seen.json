@@ -1311,6 +1311,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=m52JEHU94lo"
    },
+   "pq0XWTGpytk": {
+    "channel": "The Daily Wire",
+    "next": "2026-12-29T00:55:58+00:00",
+    "title": "They have no clue how good they have it",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=pq0XWTGpytk"
+   },
    "v0PLeZCqvf0": {
     "channel": "C-SPAN",
     "next": "2026-12-29T00:50:43+00:00",
@@ -40805,6 +40812,11 @@
   "first_seen": "2026-12-04T15:30:28+00:00",
   "source": "yt-transcripts",
   "title": "Officer shot in Minneapolis after suspected car break-in, manhunt for shooter underway"
+ },
+ "ytv:pq0XWTGpytk": {
+  "first_seen": "2026-12-29T00:45:58+00:00",
+  "source": "yt-transcripts",
+  "title": "They have no clue how good they have it"
  },
  "ytv:ps4IvvFRHsg": {
   "first_seen": "2026-12-05T02:10:22+00:00",
