@@ -1211,13 +1211,6 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
-   "Ic0Cg-NfruQ": {
-    "channel": "Anthony Pompliano",
-    "next": "2026-12-29T12:30:38+00:00",
-    "title": "Chris Williamson on What Women Aren't Told About Birth Control",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=Ic0Cg-NfruQ"
-   },
    "Xo34hSx9QYM": {
     "channel": "Guardian News",
     "next": "2026-12-29T17:16:00+00:00",
@@ -1241,7 +1234,7 @@
    }
   },
   "yt_stats": {
-   "apify": 927,
+   "apify": 928,
    "direct": 1
   }
  },
