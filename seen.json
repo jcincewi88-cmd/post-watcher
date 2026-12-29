@@ -1267,6 +1267,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=Z-tcFxXCPns"
    },
+   "aflUnGlkKhI": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-29T20:15:38+00:00",
+    "title": "LIVE: President Trump Holds a Meeting With Leaders of the Shield of the Americas - 12/29/26",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=aflUnGlkKhI"
+   },
    "d75ORkJ_i8I": {
     "channel": "C-SPAN",
     "next": "2026-12-29T22:25:49+00:00",
@@ -1297,9 +1304,9 @@
    },
    "njXyyEsFsbU": {
     "channel": "Guardian News",
-    "next": "2026-12-29T20:05:37+00:00",
+    "next": "2026-12-30T01:25:38+00:00",
     "title": "UN security council holds stakeout on Cuba strikes ahead of emergency meeting - watch live",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=njXyyEsFsbU"
    },
    "rbLX1QwsNnk": {
@@ -1318,7 +1325,7 @@
    }
   },
   "yt_stats": {
-   "apify": 1003,
+   "apify": 1004,
    "direct": 1
   }
  },
@@ -21452,6 +21459,11 @@
   "source": "yt-transcripts",
   "title": "Sec. Mullin & AG Blanche on Illegal Immigrants, Cartel Operations, & Drug Trafficking - 12/08/26"
  },
+ "ytv:E_pLMtnciK4": {
+  "first_seen": "2026-12-29T20:05:38+00:00",
+  "source": "yt-transcripts",
+  "title": "IMPAULSIVE's Top 20 Moments of 2026 (Ray, Kai Trump, Ali G, Mike Snaps)"
+ },
  "ytv:Ea6cQEWQS2I": {
   "first_seen": "2026-12-18T19:31:10+00:00",
   "source": "yt-transcripts",
@@ -33436,6 +33448,11 @@
   "first_seen": "2026-12-01T11:10:40+00:00",
   "source": "yt-transcripts",
   "title": "In Pursuit \u2013 America 250: Sean Wilentz on Bill Clinton"
+ },
+ "ytv:aflUnGlkKhI": {
+  "first_seen": "2026-12-29T20:05:38+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: President Trump Holds a Meeting With Leaders of the Shield of the Americas - 12/29/26"
  },
  "ytv:agwmAi3W3cM": {
   "first_seen": "2026-12-28T21:55:39+00:00",
