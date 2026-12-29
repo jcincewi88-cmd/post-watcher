@@ -1232,6 +1232,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=KKZfGSqIwS4"
    },
+   "NiJBCw0_noQ": {
+    "channel": "C-SPAN",
+    "next": "2026-12-29T17:25:41+00:00",
+    "title": "Mike Waltz Speaks Before UN Following Cuba Strikes",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=NiJBCw0_noQ"
+   },
    "Xo34hSx9QYM": {
     "channel": "Guardian News",
     "next": "2026-12-29T17:16:00+00:00",
@@ -1255,10 +1262,24 @@
    },
    "d75ORkJ_i8I": {
     "channel": "C-SPAN",
-    "next": "2026-12-29T17:15:35+00:00",
+    "next": "2026-12-29T17:35:41+00:00",
     "title": "Opening Day of 120th Congress - House of Representatives",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=d75ORkJ_i8I"
+   },
+   "f0zw64fP124": {
+    "channel": "C-SPAN",
+    "next": "2026-12-29T17:25:41+00:00",
+    "title": "House Ceremonial Swearing-In",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=f0zw64fP124"
+   },
+   "fHpAfceJz-Q": {
+    "channel": "C-SPAN",
+    "next": "2026-12-29T17:25:41+00:00",
+    "title": "Senate Ceremonial Swearing-in",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=fHpAfceJz-Q"
    },
    "iPKwMSLPJb8": {
     "channel": "Washington Post",
@@ -1288,13 +1309,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=rbLX1QwsNnk"
    },
-   "vshLZf03X1U": {
-    "channel": "C-SPAN",
-    "next": "2026-12-29T17:10:42+00:00",
-    "title": "Russian Ambassador: \"Brotherly Cuba has now become the target.\"",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=vshLZf03X1U"
-   },
    "yja2cLdbEDA": {
     "channel": "Guardian News",
     "next": "2026-12-29T20:25:56+00:00",
@@ -1304,7 +1318,7 @@
    }
   },
   "yt_stats": {
-   "apify": 964,
+   "apify": 967,
    "direct": 1
   }
  },
@@ -26163,6 +26177,11 @@
   "source": "yt-transcripts",
   "title": "Defending Aden, Yemen\u2019s Holdout Against the Houthis"
  },
+ "ytv:NiJBCw0_noQ": {
+  "first_seen": "2026-12-29T17:15:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Mike Waltz Speaks Before UN Following Cuba Strikes"
+ },
  "ytv:NiO1zRF9Ql0": {
   "first_seen": "2026-12-03T01:05:29+00:00",
   "source": "yt-transcripts",
@@ -29143,6 +29162,11 @@
   "source": "yt-transcripts",
   "title": "XRP is 4x from its record. A SUPERCYCLE goes MUCH further!"
  },
+ "ytv:TQMGZmOMuac": {
+  "first_seen": "2026-12-29T17:15:41+00:00",
+  "source": "yt-transcripts",
+  "title": "What Anthropic\u2019s privacy backlash means for AI"
+ },
  "ytv:TQszUX30r3A": {
   "first_seen": "2026-12-01T18:45:31+00:00",
   "source": "yt-transcripts",
@@ -29502,6 +29526,11 @@
   "first_seen": "2026-12-28T17:15:42+00:00",
   "source": "yt-transcripts",
   "title": "How did this NYC #entrepreneur pay off her #studentloans while building a #business? #finances"
+ },
+ "ytv:UB8MlnSKXR8": {
+  "first_seen": "2026-12-29T17:15:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Mike Waltz's message to the Cuban people"
  },
  "ytv:UBt3FATxak4": {
   "first_seen": "2026-11-24T17:00:48+00:00",
@@ -35408,6 +35437,11 @@
   "source": "yt-transcripts",
   "title": "'UNSTOPPABLE': Trump signs TRILLION dollar farm bill"
  },
+ "ytv:f0zw64fP124": {
+  "first_seen": "2026-12-29T17:15:41+00:00",
+  "source": "yt-transcripts",
+  "title": "House Ceremonial Swearing-In"
+ },
  "ytv:f1H4iMIosOc": {
   "first_seen": "2026-12-02T19:10:55+00:00",
   "source": "yt-transcripts",
@@ -35492,6 +35526,11 @@
   "first_seen": "2026-12-22T20:01:06+00:00",
   "source": "yt-transcripts",
   "title": "My mother-in-law calls my gifts \u2018garbage.\u2019 Should I stop trying?"
+ },
+ "ytv:fHpAfceJz-Q": {
+  "first_seen": "2026-12-29T17:15:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Senate Ceremonial Swearing-in"
  },
  "ytv:fIAJauzFP5M": {
   "first_seen": "2026-11-25T01:50:23+00:00",
