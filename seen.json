@@ -1246,6 +1246,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=Z-tcFxXCPns"
    },
+   "d75ORkJ_i8I": {
+    "channel": "C-SPAN",
+    "next": "2026-12-29T17:15:35+00:00",
+    "title": "Opening Day of 120th Congress - House of Representatives",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=d75ORkJ_i8I"
+   },
    "lIUCX9DgHMQ": {
     "channel": "Guardian News",
     "next": "2026-12-29T17:50:53+00:00",
@@ -1283,7 +1290,7 @@
    }
   },
   "yt_stats": {
-   "apify": 961,
+   "apify": 963,
    "direct": 1
   }
  },
@@ -17147,6 +17154,11 @@
   "source": "yt-transcripts",
   "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506"
  },
+ "ytv:6AcbKhz2k7Y": {
+  "first_seen": "2026-12-29T17:05:35+00:00",
+  "source": "yt-transcripts",
+  "title": "This #poet makes up to $90,000 a year writing publicly on a typewriter in #NYC. Here's how. #poetry"
+ },
  "ytv:6AtyWWewDSA": {
   "first_seen": "2026-12-17T16:30:53+00:00",
   "source": "yt-transcripts",
@@ -20691,6 +20703,11 @@
   "first_seen": "2026-11-29T05:25:26+00:00",
   "source": "yt-transcripts",
   "title": "Mike Love on the Enviornment"
+ },
+ "ytv:DR3u1Om_b2o": {
+  "first_seen": "2026-12-29T17:05:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Political strategists on Cuba strikes, potential Vance and Rubio 2028 presidential bids"
  },
  "ytv:DREGmxEsLcM": {
   "first_seen": "2026-12-17T17:35:55+00:00",
@@ -34416,6 +34433,11 @@
   "first_seen": "2026-12-07T15:45:22+00:00",
   "source": "yt-transcripts",
   "title": "The Second Amendment Exists to Make Oppressing the People Too Costly for the Government #shorts"
+ },
+ "ytv:d75ORkJ_i8I": {
+  "first_seen": "2026-12-29T17:05:35+00:00",
+  "source": "yt-transcripts",
+  "title": "Opening Day of 120th Congress - House of Representatives"
  },
  "ytv:d7IKsNPRoF4": {
   "first_seen": "2026-12-22T23:15:46+00:00",
