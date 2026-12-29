@@ -1320,7 +1320,7 @@
    }
   },
   "yt_stats": {
-   "apify": 906,
+   "apify": 907,
    "direct": 1
   }
  },
@@ -36273,6 +36273,11 @@
   "first_seen": "2026-12-18T22:15:39+00:00",
   "source": "yt-transcripts",
   "title": "Schumer lays out Democrats' first 100 days agenda"
+ },
+ "ytv:hDPS_ALUVG0": {
+  "first_seen": "2026-12-29T02:10:37+00:00",
+  "source": "yt-transcripts",
+  "title": "This Should Not Be Medically Possible \ud83e\udd2f"
  },
  "ytv:hDqYNXV19q0": {
   "first_seen": "2026-12-22T14:05:31+00:00",
