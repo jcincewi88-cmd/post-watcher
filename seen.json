@@ -1152,6 +1152,7 @@
    "yt-transcripts"
   ],
   "warned": [
+   "apify",
    "usmint"
   ],
   "yt_channels": [
@@ -1213,9 +1214,9 @@
   "yt_pending": {
    "0-SlN9heBag": {
     "channel": "Timcast IRL",
-    "next": "2026-12-29T23:30:46+00:00",
+    "next": "2026-12-30T00:15:33+00:00",
     "title": "TONIGHT: Myron Gaines | Timcast IRL",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=0-SlN9heBag"
    },
    "36YEoFi8Nbc": {
@@ -1294,6 +1295,13 @@
     "title": "everyone had the week off except Marco",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=hexg3jRmLZQ"
+   },
+   "i5P4T2bgXwI": {
+    "channel": "The White House",
+    "next": "2026-12-29T23:35:33+00:00",
+    "title": "President Trump Signs the Historic Take Care of America\u2019s Veterans Act Into Law",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=i5P4T2bgXwI"
    },
    "lIUCX9DgHMQ": {
     "channel": "Guardian News",
@@ -37345,6 +37353,11 @@
   "first_seen": "2026-12-27T01:50:49+00:00",
   "source": "yt-transcripts",
   "title": "Kwanzaa celebrations kick off in cities across US"
+ },
+ "ytv:i5P4T2bgXwI": {
+  "first_seen": "2026-12-29T23:35:33+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Signs the Historic Take Care of America\u2019s Veterans Act Into Law"
  },
  "ytv:i5jigKSrNAs": {
   "first_seen": "2026-12-03T20:25:21+00:00",
