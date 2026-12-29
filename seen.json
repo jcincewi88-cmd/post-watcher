@@ -1147,7 +1147,8 @@
    "yt-transcripts"
   ],
   "warned": [
-   "usmint"
+   "usmint",
+   "yt-transcripts"
   ],
   "yt_channels": [
    "UC0p5jTq6Xx_DosDFxVXnWaQ",
@@ -1236,9 +1237,9 @@
    },
    "Xo34hSx9QYM": {
     "channel": "Guardian News",
-    "next": "2026-12-29T06:45:34+00:00",
+    "next": "2026-12-29T07:05:49+00:00",
     "title": "The world reacts to US strikes on Cuba",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Xo34hSx9QYM"
    },
    "hDueK3IgsBk": {
