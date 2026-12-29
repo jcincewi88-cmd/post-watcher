@@ -1318,7 +1318,7 @@
    }
   },
   "yt_stats": {
-   "apify": 1013,
+   "apify": 1014,
    "direct": 1
   }
  },
@@ -26721,6 +26721,11 @@
   "first_seen": "2026-12-17T22:50:29+00:00",
   "source": "yt-transcripts",
   "title": "BREAKING: NYC Council passes delivery bill targeting Amazon"
+ },
+ "ytv:ORS5jgPIuPU": {
+  "first_seen": "2026-12-29T21:10:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Colombia's UN Ambassador tells Cuba the regime is about to disappear"
  },
  "ytv:ORkAxtrEmT0": {
   "first_seen": "2026-12-14T00:50:24+00:00",
