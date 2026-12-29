@@ -1248,9 +1248,9 @@
    },
    "aflUnGlkKhI": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-29T22:40:44+00:00",
+    "next": "2026-12-30T01:20:48+00:00",
     "title": "LIVE: President Trump Holds a Meeting With Leaders of the Shield of the Americas - 12/29/26",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=aflUnGlkKhI"
    },
    "d75ORkJ_i8I": {
@@ -1262,24 +1262,17 @@
    },
    "f0zw64fP124": {
     "channel": "C-SPAN",
-    "next": "2026-12-29T22:35:49+00:00",
+    "next": "2026-12-30T04:00:48+00:00",
     "title": "House Ceremonial Swearing-In",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=f0zw64fP124"
    },
    "fHpAfceJz-Q": {
     "channel": "C-SPAN",
-    "next": "2026-12-29T22:35:49+00:00",
+    "next": "2026-12-30T04:00:48+00:00",
     "title": "Senate Ceremonial Swearing-in",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=fHpAfceJz-Q"
-   },
-   "jKFhipVpVvw": {
-    "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-29T22:40:42+00:00",
-    "title": "INTERVIEW - Jaime Florez Joins Matthew Alvarez for an Interview - 12/29/25",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=jKFhipVpVvw"
    },
    "lIUCX9DgHMQ": {
     "channel": "Guardian News",
@@ -1308,10 +1301,17 @@
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=rbLX1QwsNnk"
+   },
+   "vvGAtaS_GTo": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-29T22:50:48+00:00",
+    "title": "INTERVIEW - Mark Geist Joins Matthew Alvarez for an Interview - 12/29/25",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=vvGAtaS_GTo"
    }
   },
   "yt_stats": {
-   "apify": 1028,
+   "apify": 1029,
    "direct": 1
   }
  },
@@ -44439,6 +44439,11 @@
   "first_seen": "2026-12-01T09:45:28+00:00",
   "source": "yt-transcripts",
   "title": "Booknotes+ Podcast: Chelsea Follett, \"The Grim Old Days\""
+ },
+ "ytv:vvGAtaS_GTo": {
+  "first_seen": "2026-12-29T22:40:48+00:00",
+  "source": "yt-transcripts",
+  "title": "INTERVIEW - Mark Geist Joins Matthew Alvarez for an Interview - 12/29/25"
  },
  "ytv:vvuQqGprMRY": {
   "first_seen": "2026-12-15T13:10:31+00:00",
