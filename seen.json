@@ -1304,7 +1304,7 @@
    }
   },
   "yt_stats": {
-   "apify": 984,
+   "apify": 985,
    "direct": 1
   }
  },
@@ -41697,6 +41697,11 @@
   "first_seen": "2026-11-27T15:50:29+00:00",
   "source": "yt-transcripts",
   "title": "NATO\u2019s Uneasy Line Between War and Peace #shorts"
+ },
+ "ytv:qn0-o1VLjPA": {
+  "first_seen": "2026-12-29T18:30:54+00:00",
+  "source": "yt-transcripts",
+  "title": "Is Cuba an actual threat to the US?"
  },
  "ytv:qoStmKPR09s": {
   "first_seen": "2026-12-17T15:16:04+00:00",
