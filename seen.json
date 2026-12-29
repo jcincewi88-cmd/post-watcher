@@ -1285,9 +1285,9 @@
    },
    "pq0XWTGpytk": {
     "channel": "The Daily Wire",
-    "next": "2026-12-29T03:26:04+00:00",
+    "next": "2026-12-29T06:10:48+00:00",
     "title": "They have no clue how good they have it",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=pq0XWTGpytk"
    },
    "v0PLeZCqvf0": {
@@ -1306,7 +1306,7 @@
    }
   },
   "yt_stats": {
-   "apify": 911,
+   "apify": 912,
    "direct": 1
   }
  },
@@ -16964,6 +16964,11 @@
   "first_seen": "2026-12-05T19:40:32+00:00",
   "source": "yt-transcripts",
   "title": "Man Is Pulled From Train Tracks Moments Before Train Crosses"
+ },
+ "ytv:5qsQFUy-mrs": {
+  "first_seen": "2026-12-29T03:30:48+00:00",
+  "source": "yt-transcripts",
+  "title": "'THE END OF ITS ROPE': Former Navy captain assesses Cuban leadership"
  },
  "ytv:5qybYDwD5_Y": {
   "first_seen": "2026-12-05T16:05:24+00:00",
