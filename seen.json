@@ -1320,7 +1320,7 @@
    }
   },
   "yt_stats": {
-   "apify": 907,
+   "apify": 908,
    "direct": 1
   }
  },
@@ -31983,6 +31983,11 @@
   "first_seen": "2026-11-26T17:25:27+00:00",
   "source": "yt-transcripts",
   "title": "The GOP has so much to be thankful for this year"
+ },
+ "ytv:ZMFVS9AbCI8": {
+  "first_seen": "2026-12-29T02:30:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump says \u2018phase one is not the end\u2019 when discussing U.S. strikes on Cuba"
  },
  "ytv:ZN5F_OZCQD0": {
   "first_seen": "2026-11-24T01:35:19+00:00",
