@@ -1220,18 +1220,11 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=BvGHZybZZr8"
    },
-   "VzDdExxUouE": {
-    "channel": "Washington Post",
-    "next": "2026-12-29T07:45:48+00:00",
-    "title": "Some Miami Cubans take to the streets to celebrate U.S. strike on the island",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=VzDdExxUouE"
-   },
    "Xo34hSx9QYM": {
     "channel": "Guardian News",
-    "next": "2026-12-29T07:50:41+00:00",
+    "next": "2026-12-29T09:11:00+00:00",
     "title": "The world reacts to US strikes on Cuba",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=Xo34hSx9QYM"
    },
    "hDueK3IgsBk": {
@@ -1271,7 +1264,7 @@
    }
   },
   "yt_stats": {
-   "apify": 917,
+   "apify": 918,
    "direct": 1
   }
  },
@@ -25924,6 +25917,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Can Republicans move on from Trump?"
+ },
+ "ytv:NXya3sy8dsE": {
+  "first_seen": "2026-12-29T07:51:00+00:00",
+  "source": "yt-transcripts",
+  "title": "OpenAI Must IPO in 2027"
  },
  "ytv:NXzkC3jQjeE": {
   "first_seen": "2026-12-19T23:10:55+00:00",
