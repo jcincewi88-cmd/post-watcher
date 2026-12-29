@@ -1318,7 +1318,7 @@
    }
   },
   "yt_stats": {
-   "apify": 1017,
+   "apify": 1020,
    "direct": 1
   }
  },
@@ -17547,6 +17547,11 @@
   "source": "yt-transcripts",
   "title": "Do big investors need quantum fixes before they buy Bitcoin | Sozzi Unleashed"
  },
+ "ytv:6m51EPmMpdw": {
+  "first_seen": "2026-12-29T21:30:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Starbucks is betting on pizza and pancakes in 2027"
+ },
  "ytv:6q6ca41xMfY": {
   "first_seen": "2026-12-02T23:40:30+00:00",
   "source": "yt-transcripts",
@@ -33442,6 +33447,11 @@
   "source": "yt-transcripts",
   "title": "How Ron DeSantis Gained the Leadership Skills to Lead the State of Florida - 12/09/26"
  },
+ "ytv:aY4U1xV-EqI": {
+  "first_seen": "2026-12-29T21:30:52+00:00",
+  "source": "yt-transcripts",
+  "title": "I Cover Wall Street. Here\u2019s Why I Can\u2019t Trade Stocks."
+ },
  "ytv:aYtJSSnCwNE": {
   "first_seen": "2026-12-15T15:50:31+00:00",
   "source": "yt-transcripts",
@@ -33981,6 +33991,11 @@
   "first_seen": "2026-12-28T13:01:10+00:00",
   "source": "yt-transcripts",
   "title": "Trump: US fighter jets drop 32 bombs on Cuba"
+ },
+ "ytv:bqdooz7my8I": {
+  "first_seen": "2026-12-29T21:30:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Things are about to change... or not"
  },
  "ytv:br7JGaJV9q0": {
   "first_seen": "2026-12-22T15:10:51+00:00",
