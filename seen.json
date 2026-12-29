@@ -1285,7 +1285,7 @@
    }
   },
   "yt_stats": {
-   "apify": 914,
+   "apify": 915,
    "direct": 1
   }
  },
@@ -45933,6 +45933,11 @@
   "first_seen": "2026-12-10T15:00:55+00:00",
   "source": "yt-transcripts",
   "title": "LAW & ORDER IS BACK"
+ },
+ "ytv:zqEPRoM2HBU": {
+  "first_seen": "2026-12-29T05:10:42+00:00",
+  "source": "yt-transcripts",
+  "title": "House Democrats to advance Cuba war powers measure, Jeffries says"
  },
  "ytv:zqP1zhT3vZM": {
   "first_seen": "2026-12-15T15:45:47+00:00",
