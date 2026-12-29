@@ -1255,17 +1255,10 @@
    },
    "_RtrTVkwv_E": {
     "channel": "Shawn Ryan Show",
-    "next": "2026-12-29T23:20:46+00:00",
+    "next": "2026-12-29T23:41:01+00:00",
     "title": "The Navy SEAL Who Refused to Die \ud83d\ude33",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=_RtrTVkwv_E"
-   },
-   "_Ts1n8xPcXI": {
-    "channel": "Face the Nation",
-    "next": "2026-12-29T23:20:46+00:00",
-    "title": "U.N. Security Council holds emergency meeting on U.S. strikes against Cuba",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=_Ts1n8xPcXI"
    },
    "aflUnGlkKhI": {
     "channel": "Right Side Broadcasting Network",
@@ -1276,9 +1269,9 @@
    },
    "cpSsBftzKZo": {
     "channel": "Financial Times",
-    "next": "2026-12-29T23:20:46+00:00",
+    "next": "2026-12-29T23:41:01+00:00",
     "title": "China and Russia condemn US strikes on Cuba at UN Security Council meeting | FT #shorts",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=cpSsBftzKZo"
    },
    "d75ORkJ_i8I": {
@@ -1304,9 +1297,9 @@
    },
    "hexg3jRmLZQ": {
     "channel": "The Daily Wire",
-    "next": "2026-12-29T23:20:45+00:00",
+    "next": "2026-12-30T00:01:01+00:00",
     "title": "everyone had the week off except Marco",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=hexg3jRmLZQ"
    },
    "lIUCX9DgHMQ": {
@@ -1339,14 +1332,14 @@
    },
    "xrXVAbb7Zrc": {
     "channel": "Fox Business",
-    "next": "2026-12-29T23:15:41+00:00",
+    "next": "2026-12-29T23:41:01+00:00",
     "title": "WATCH LIVE: President Trump meets with leaders of the Shield of the Americas coalition",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=xrXVAbb7Zrc"
    }
   },
   "yt_stats": {
-   "apify": 1038,
+   "apify": 1039,
    "direct": 1
   }
  },
