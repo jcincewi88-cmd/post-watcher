@@ -1281,6 +1281,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=njXyyEsFsbU"
    },
+   "pgoTvyjiMhU": {
+    "channel": "JRE Clips",
+    "next": "2026-12-29T18:15:41+00:00",
+    "title": "Evidence of Pyramids on Mars?",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=pgoTvyjiMhU"
+   },
    "rbLX1QwsNnk": {
     "channel": "Yahoo Finance",
     "next": "2026-12-29T20:25:45+00:00",
@@ -1297,7 +1304,7 @@
    }
   },
   "yt_stats": {
-   "apify": 977,
+   "apify": 979,
    "direct": 1
   }
  },
@@ -33521,6 +33528,11 @@
   "source": "yt-transcripts",
   "title": "They Tried To Sue Me For $5 Million."
  },
+ "ytv:bAQQK3qehIo": {
+  "first_seen": "2026-12-29T18:05:41+00:00",
+  "source": "yt-transcripts",
+  "title": "The Deadly Consequences of Trump\u2019s New Federal Policing Strategy | WSJ"
+ },
  "ytv:bAsHnLgHtxU": {
   "first_seen": "2026-12-03T22:50:32+00:00",
   "source": "yt-transcripts",
@@ -41076,6 +41088,11 @@
   "source": "yt-transcripts",
   "title": "Watch Live: Commerce Secretary Howard Lutnick testifies before Senate Banking Committee"
  },
+ "ytv:pgoTvyjiMhU": {
+  "first_seen": "2026-12-29T18:05:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Evidence of Pyramids on Mars?"
+ },
  "ytv:phI2FkUC8Ag": {
   "first_seen": "2026-12-10T07:45:27+00:00",
   "source": "yt-transcripts",
@@ -44550,6 +44567,11 @@
   "first_seen": "2026-11-30T21:15:39+00:00",
   "source": "yt-transcripts",
   "title": "Mossad, NSA\u2026 and Claude?"
+ },
+ "ytv:wke8czYmmdk": {
+  "first_seen": "2026-12-29T18:05:41+00:00",
+  "source": "yt-transcripts",
+  "title": "The Last Time Cuba Almost Started World War 3 \ud83d\ude33"
  },
  "ytv:wkvvOQofdhk": {
   "first_seen": "2026-12-17T14:50:44+00:00",
