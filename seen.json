@@ -1306,9 +1306,9 @@
    },
    "pq0XWTGpytk": {
     "channel": "The Daily Wire",
-    "next": "2026-12-29T01:20:49+00:00",
+    "next": "2026-12-29T02:05:43+00:00",
     "title": "They have no clue how good they have it",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=pq0XWTGpytk"
    },
    "v0PLeZCqvf0": {
@@ -1327,7 +1327,7 @@
    }
   },
   "yt_stats": {
-   "apify": 902,
+   "apify": 903,
    "direct": 1
   }
  },
@@ -18815,6 +18815,11 @@
   "first_seen": "2026-11-28T13:20:25+00:00",
   "source": "yt-transcripts",
   "title": "DEGREE DISASTER: Half of new grads face a HARSH job reality"
+ },
+ "ytv:9OxcgsVoBkU": {
+  "first_seen": "2026-12-29T01:25:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Strikes on Cuba are 'EXACTLY IN LINE' with Trump's agenda: Israeli special ops veteran"
  },
  "ytv:9PS46_FZu1E": {
   "first_seen": "2026-12-19T17:05:37+00:00",
