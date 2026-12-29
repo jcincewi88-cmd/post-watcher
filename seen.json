@@ -1255,7 +1255,7 @@
    }
   },
   "yt_stats": {
-   "apify": 921,
+   "apify": 922,
    "direct": 1
   }
  },
@@ -22438,6 +22438,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Did bad intelligence play a role in Jensen Huang's #Nvidia exit? #tech #AIinsider #JensenHuang"
+ },
+ "ytv:GoF5sXqhq3A": {
+  "first_seen": "2026-12-29T09:50:37+00:00",
+  "source": "yt-transcripts",
+  "title": "'FREE THE WORLD': Experts EXPOSE socialism following Cuban strikes"
  },
  "ytv:GoLvEp9zEpg": {
   "first_seen": "2026-12-04T18:20:30+00:00",
