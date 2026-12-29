@@ -1213,9 +1213,9 @@
   "yt_pending": {
    "Hf-gzE6ctvE": {
     "channel": "C-SPAN",
-    "next": "2026-12-29T17:40:51+00:00",
+    "next": "2026-12-29T18:20:59+00:00",
     "title": "Opening Day of 120th Congress - U.S. Senate",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=Hf-gzE6ctvE"
    },
    "JeZ9xx5EQcI": {
@@ -1227,9 +1227,9 @@
    },
    "KKZfGSqIwS4": {
     "channel": "Fox Business",
-    "next": "2026-12-29T17:36:08+00:00",
+    "next": "2026-12-29T19:00:59+00:00",
     "title": "WATCH LIVE: US addresses UN security council following strikes on Cuba",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=KKZfGSqIwS4"
    },
    "VGUJXu_SAFg": {
@@ -1274,13 +1274,6 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=fHpAfceJz-Q"
    },
-   "iPKwMSLPJb8": {
-    "channel": "Washington Post",
-    "next": "2026-12-29T17:40:51+00:00",
-    "title": "3 restaurant trends that need to be left behind in 2026",
-    "tries": 2,
-    "url": "https://www.youtube.com/watch?v=iPKwMSLPJb8"
-   },
    "lIUCX9DgHMQ": {
     "channel": "Guardian News",
     "next": "2026-12-29T17:50:53+00:00",
@@ -1311,7 +1304,7 @@
    }
   },
   "yt_stats": {
-   "apify": 974,
+   "apify": 975,
    "direct": 1
   }
  },
