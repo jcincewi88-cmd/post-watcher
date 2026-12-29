@@ -1262,13 +1262,6 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=C73AbqGAe58"
    },
-   "DxycmkqxUyA": {
-    "channel": "Guardian News",
-    "next": "2026-12-29T00:40:37+00:00",
-    "title": "Blasts and smoke filmed in Havana during US strike on Cuba",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=DxycmkqxUyA"
-   },
    "VzDdExxUouE": {
     "channel": "Washington Post",
     "next": "2026-12-29T02:25:43+00:00",
@@ -1318,13 +1311,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=m52JEHU94lo"
    },
-   "t53YyTMgMaI": {
-    "channel": "Face the Nation",
-    "next": "2026-12-29T00:40:44+00:00",
-    "title": "Latest on U.S. strikes against Cuba as Trump claims \"new and deadly threat\" led to attack",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=t53YyTMgMaI"
-   },
    "v0PLeZCqvf0": {
     "channel": "C-SPAN",
     "next": "2026-12-29T00:50:43+00:00",
@@ -1341,7 +1327,7 @@
    }
   },
   "yt_stats": {
-   "apify": 897,
+   "apify": 898,
    "direct": 1
   }
  },
