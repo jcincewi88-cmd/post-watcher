@@ -1225,11 +1225,18 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=YbWyC2BHti0"
    },
+   "Z-tcFxXCPns": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-29T15:05:50+00:00",
+    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Z-tcFxXCPns"
+   },
    "njXyyEsFsbU": {
     "channel": "Guardian News",
-    "next": "2026-12-29T14:51:04+00:00",
+    "next": "2026-12-29T15:15:50+00:00",
     "title": "UN security council holds stakeout on Cuba strikes ahead of emergency meeting - watch live",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=njXyyEsFsbU"
    },
    "yja2cLdbEDA": {
@@ -31789,6 +31796,11 @@
   "first_seen": "2026-11-25T18:10:23+00:00",
   "source": "yt-transcripts",
   "title": "'Keep that car until you're on a first-name basis with the tow truck drivers.'"
+ },
+ "ytv:Z-tcFxXCPns": {
+  "first_seen": "2026-12-29T14:55:50+00:00",
+  "source": "yt-transcripts",
+  "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
  },
  "ytv:Z-yhdDKAb00": {
   "first_seen": "2026-12-02T19:25:22+00:00",
