@@ -1218,6 +1218,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=--ZCslQ1QYE"
    },
+   "KKZfGSqIwS4": {
+    "channel": "Fox Business",
+    "next": "2026-12-29T16:35:36+00:00",
+    "title": "WATCH LIVE: US addresses UN security council following strikes on Cuba",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=KKZfGSqIwS4"
+   },
    "Xo34hSx9QYM": {
     "channel": "Guardian News",
     "next": "2026-12-29T17:16:00+00:00",
@@ -1255,9 +1262,9 @@
    },
    "rbLX1QwsNnk": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-29T16:21:02+00:00",
+    "next": "2026-12-29T17:45:36+00:00",
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=rbLX1QwsNnk"
    },
    "yja2cLdbEDA": {
@@ -1269,7 +1276,7 @@
    }
   },
   "yt_stats": {
-   "apify": 952,
+   "apify": 953,
    "direct": 1
   }
  },
@@ -22788,6 +22795,11 @@
   "source": "yt-transcripts",
   "title": "Nick Offerman Says Consumerism Sold Us a Lie About Work"
  },
+ "ytv:HELWE7cMjqk": {
+  "first_seen": "2026-12-29T16:25:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Is hitman-turned-politician John Alite simpatico with Trump? Josh Johnson finds out #dailyshow"
+ },
  "ytv:HFy5cRHa3Pg": {
   "first_seen": "2026-12-22T16:35:37+00:00",
   "source": "yt-transcripts",
@@ -24367,6 +24379,11 @@
   "first_seen": "2026-12-16T16:45:28+00:00",
   "source": "yt-transcripts",
   "title": "Sen. Tommy Tuberville (R-AL) delivers farewell address"
+ },
+ "ytv:KKZfGSqIwS4": {
+  "first_seen": "2026-12-29T16:25:36+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: US addresses UN security council following strikes on Cuba"
  },
  "ytv:KLgcJoF3AlI": {
   "first_seen": "2026-12-28T21:10:45+00:00",
