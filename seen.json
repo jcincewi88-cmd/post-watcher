@@ -1213,9 +1213,9 @@
   "yt_pending": {
    "0-SlN9heBag": {
     "channel": "Timcast IRL",
-    "next": "2026-12-29T23:10:45+00:00",
+    "next": "2026-12-29T23:30:46+00:00",
     "title": "TONIGHT: Myron Gaines | Timcast IRL",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=0-SlN9heBag"
    },
    "36YEoFi8Nbc": {
@@ -1253,12 +1253,33 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Z-tcFxXCPns"
    },
+   "_RtrTVkwv_E": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-29T23:20:46+00:00",
+    "title": "The Navy SEAL Who Refused to Die \ud83d\ude33",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=_RtrTVkwv_E"
+   },
+   "_Ts1n8xPcXI": {
+    "channel": "Face the Nation",
+    "next": "2026-12-29T23:20:46+00:00",
+    "title": "U.N. Security Council holds emergency meeting on U.S. strikes against Cuba",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=_Ts1n8xPcXI"
+   },
    "aflUnGlkKhI": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-30T01:20:48+00:00",
     "title": "LIVE: President Trump Holds a Meeting With Leaders of the Shield of the Americas - 12/29/26",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=aflUnGlkKhI"
+   },
+   "cpSsBftzKZo": {
+    "channel": "Financial Times",
+    "next": "2026-12-29T23:20:46+00:00",
+    "title": "China and Russia condemn US strikes on Cuba at UN Security Council meeting | FT #shorts",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=cpSsBftzKZo"
    },
    "d75ORkJ_i8I": {
     "channel": "C-SPAN",
@@ -1325,7 +1346,7 @@
    }
   },
   "yt_stats": {
-   "apify": 1033,
+   "apify": 1037,
    "direct": 1
   }
  },
@@ -15129,6 +15150,11 @@
   "source": "yt-transcripts",
   "title": "How an alleged Russian spy created a wild goose chase over a stolen NATO laptop"
  },
+ "ytv:21OH9H58yrc": {
+  "first_seen": "2026-12-29T23:10:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Major blue city on brink of first-ever government shutdown"
+ },
  "ytv:21fkXxET3kI": {
   "first_seen": "2026-12-23T16:10:51+00:00",
   "source": "yt-transcripts",
@@ -15368,6 +15394,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Zohran SHOCKS: RIKERS TO CLOSE"
+ },
+ "ytv:2TXstqZRpig": {
+  "first_seen": "2026-12-29T23:10:46+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018Imperialism will not pass\u2019: Global protests condemn U.S. attacks on Cuba"
  },
  "ytv:2Tg22b9n32k": {
   "first_seen": "2026-11-26T01:35:27+00:00",
@@ -26739,6 +26770,11 @@
   "source": "yt-transcripts",
   "title": "FULL EVENT: President Trump & First Lady Call U.S. Service Members on Thanksgiving - 11/26/26"
  },
+ "ytv:ONsG_WETncw": {
+  "first_seen": "2026-12-29T23:10:46+00:00",
+  "source": "yt-transcripts",
+  "title": "We have good news!"
+ },
  "ytv:OO9KcRSA54k": {
   "first_seen": "2026-12-08T20:15:48+00:00",
   "source": "yt-transcripts",
@@ -33009,6 +33045,11 @@
   "source": "yt-transcripts",
   "title": "The Exact Moment This Soldier Heard God's Voice \ud83d\ude33"
  },
+ "ytv:_RtrTVkwv_E": {
+  "first_seen": "2026-12-29T23:10:46+00:00",
+  "source": "yt-transcripts",
+  "title": "The Navy SEAL Who Refused to Die \ud83d\ude33"
+ },
  "ytv:_RyrCKIPZLc": {
   "first_seen": "2026-11-27T17:50:26+00:00",
   "source": "yt-transcripts",
@@ -33023,6 +33064,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Paddy Pimblett on His Feud with Ilia Topuria and How It Started"
+ },
+ "ytv:_Ts1n8xPcXI": {
+  "first_seen": "2026-12-29T23:10:46+00:00",
+  "source": "yt-transcripts",
+  "title": "U.N. Security Council holds emergency meeting on U.S. strikes against Cuba"
  },
  "ytv:_UcdWivgz8U": {
   "first_seen": "2026-12-15T20:20:37+00:00",
@@ -34563,6 +34609,11 @@
   "first_seen": "2026-12-03T22:00:32+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang says Alice Huang approached him with her ideas for Nvidia after affair"
+ },
+ "ytv:cpSsBftzKZo": {
+  "first_seen": "2026-12-29T23:10:46+00:00",
+  "source": "yt-transcripts",
+  "title": "China and Russia condemn US strikes on Cuba at UN Security Council meeting | FT #shorts"
  },
  "ytv:cqRapqMOXsI": {
   "first_seen": "2026-12-16T11:50:22+00:00",
@@ -46043,6 +46094,11 @@
   "first_seen": "2026-12-01T16:30:50+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Participates in a Bilateral Meeting with the President of Azerbaijan"
+ },
+ "ytv:ym5OA_HtIcc": {
+  "first_seen": "2026-12-29T23:10:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Why the Best New Weapons Never Get Funded \ud83d\ude21"
  },
  "ytv:ynDRPMXSb8I": {
   "first_seen": "2026-12-11T18:05:27+00:00",
