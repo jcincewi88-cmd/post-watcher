@@ -1245,6 +1245,13 @@
     "title": "Havana opposes strikes, Miami celebrates",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=v0PLeZCqvf0"
+   },
+   "yja2cLdbEDA": {
+    "channel": "Guardian News",
+    "next": "2026-12-29T09:50:57+00:00",
+    "title": "CCTV captures moment of US strike on Cuban shipyard",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=yja2cLdbEDA"
    }
   },
   "yt_stats": {
@@ -45291,6 +45298,11 @@
   "first_seen": "2026-11-25T23:45:31+00:00",
   "source": "yt-transcripts",
   "title": "The Moment the Army Detonated Toxic Lead Azide at an Iowa Ammunition Plant"
+ },
+ "ytv:yja2cLdbEDA": {
+  "first_seen": "2026-12-29T09:40:57+00:00",
+  "source": "yt-transcripts",
+  "title": "CCTV captures moment of US strike on Cuban shipyard"
  },
  "ytv:ykcEX0Bz49A": {
   "first_seen": "2026-12-01T04:50:33+00:00",
