@@ -1225,13 +1225,6 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=AamSRnA2riU"
    },
-   "DeZIOXyBanA": {
-    "channel": "Paul Barron Network",
-    "next": "2026-12-29T20:26:31+00:00",
-    "title": "2027 Crypto Catalysts\ud83d\ude80What Sends Crypto Back?",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=DeZIOXyBanA"
-   },
    "Hf-gzE6ctvE": {
     "channel": "C-SPAN",
     "next": "2026-12-29T22:25:49+00:00",
@@ -1322,17 +1315,10 @@
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=rbLX1QwsNnk"
-   },
-   "yja2cLdbEDA": {
-    "channel": "Guardian News",
-    "next": "2026-12-29T20:25:56+00:00",
-    "title": "CCTV captures moment of US strike on Cuban shipyard",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=yja2cLdbEDA"
    }
   },
   "yt_stats": {
-   "apify": 1008,
+   "apify": 1009,
    "direct": 1
   }
  },
