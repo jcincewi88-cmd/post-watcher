@@ -1147,6 +1147,7 @@
    "yt-transcripts"
   ],
   "warned": [
+   "gh-xai-org",
    "usmint"
   ],
   "yt_channels": [
@@ -1222,9 +1223,9 @@
    },
    "7DPPeOwBPYk": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-29T00:10:58+00:00",
+    "next": "2026-12-29T02:56:04+00:00",
     "title": "Iconic French department store BHV closes after 170 years",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=7DPPeOwBPYk"
    },
    "81Ywn6_PPHs": {
@@ -1334,7 +1335,7 @@
    }
   },
   "yt_stats": {
-   "apify": 895,
+   "apify": 896,
    "direct": 1
   }
  },
@@ -38632,6 +38633,11 @@
   "first_seen": "2026-12-17T19:15:23+00:00",
   "source": "yt-transcripts",
   "title": "DOJ Says Big Banks DEBANKED Trump, But It Was Totally LEGAL"
+ },
+ "ytv:lfp4YC8ucIA": {
+  "first_seen": "2026-12-29T00:16:04+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump warns strikes on Cuba may only be 'PHASE ONE'"
  },
  "ytv:lgWqntBm70M": {
   "first_seen": "2026-12-04T11:15:39+00:00",
