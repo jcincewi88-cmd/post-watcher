@@ -1236,9 +1236,9 @@
    },
    "8URehB-vBss": {
     "channel": "Guardian News",
-    "next": "2026-12-29T00:00:53+00:00",
+    "next": "2026-12-29T05:21:10+00:00",
     "title": "Cuban Americans in Miami celebrate US strikes on Caribbean island",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=8URehB-vBss"
    },
    "BjIU-mOiVSg": {
@@ -1320,9 +1320,9 @@
    },
    "m52JEHU94lo": {
     "channel": "Financial Times",
-    "next": "2026-12-29T00:00:53+00:00",
+    "next": "2026-12-29T05:21:10+00:00",
     "title": "Cuba denies possession of offensive weaponry to attack US territory | FT #shorts",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=m52JEHU94lo"
    },
    "v0PLeZCqvf0": {
@@ -1341,7 +1341,7 @@
    }
   },
   "yt_stats": {
-   "apify": 893,
+   "apify": 894,
    "direct": 1
   }
  },
@@ -43674,6 +43674,11 @@
   "first_seen": "2026-12-14T22:40:25+00:00",
   "source": "yt-transcripts",
   "title": "Foxx delivers farewell address"
+ },
+ "ytv:viLhnwmszPo": {
+  "first_seen": "2026-12-29T00:01:10+00:00",
+  "source": "yt-transcripts",
+  "title": "The history of U.S. tensions with Cuba"
  },
  "ytv:vif8NQcjVf0": {
   "first_seen": "2026-11-23T22:30:30+00:00",
