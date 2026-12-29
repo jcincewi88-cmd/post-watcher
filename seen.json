@@ -1211,6 +1211,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "Bl_qflQ8OAw": {
+    "channel": "Guardian News",
+    "next": "2026-12-29T10:20:51+00:00",
+    "title": "UK hasn't seen evidence to justify US strikes on Cuba says Ed Miliband",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=Bl_qflQ8OAw"
+   },
    "Xo34hSx9QYM": {
     "channel": "Guardian News",
     "next": "2026-12-29T11:55:40+00:00",
@@ -1248,7 +1255,7 @@
    }
   },
   "yt_stats": {
-   "apify": 923,
+   "apify": 924,
    "direct": 1
   }
  },
@@ -19852,6 +19859,11 @@
   "source": "yt-transcripts",
   "title": "Gwyneth Paltrow on Cooking Topless, Note from Madonna, Interviewing Robert Downey Jr & Goop Gifts"
  },
+ "ytv:Bl_qflQ8OAw": {
+  "first_seen": "2026-12-29T10:10:51+00:00",
+  "source": "yt-transcripts",
+  "title": "UK hasn't seen evidence to justify US strikes on Cuba says Ed Miliband"
+ },
  "ytv:BmSg7pwMBNY": {
   "first_seen": "2026-12-22T01:15:31+00:00",
   "source": "yt-transcripts",
@@ -30616,6 +30628,11 @@
   "first_seen": "2026-12-18T19:00:48+00:00",
   "source": "yt-transcripts",
   "title": "The privacy toggle for onchain finance"
+ },
+ "ytv:WkS222hkiIg": {
+  "first_seen": "2026-12-29T10:10:51+00:00",
+  "source": "yt-transcripts",
+  "title": "These democratic socialist candidates aren\u2019t sure about impeaching Trump | From Oct."
  },
  "ytv:WlrMiKaBwcs": {
   "first_seen": "2026-12-02T13:35:25+00:00",
