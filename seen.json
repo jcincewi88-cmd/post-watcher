@@ -1220,9 +1220,9 @@
    },
    "Hf-gzE6ctvE": {
     "channel": "C-SPAN",
-    "next": "2026-12-29T18:20:59+00:00",
+    "next": "2026-12-29T19:45:40+00:00",
     "title": "Opening Day of 120th Congress - U.S. Senate",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=Hf-gzE6ctvE"
    },
    "JeZ9xx5EQcI": {
@@ -1304,7 +1304,7 @@
    }
   },
   "yt_stats": {
-   "apify": 983,
+   "apify": 984,
    "direct": 1
   }
  },
@@ -43352,6 +43352,11 @@
   "first_seen": "2026-11-25T17:30:35+00:00",
   "source": "yt-transcripts",
   "title": "Anthropic IPO Day: The Best Beta Trades"
+ },
+ "ytv:uEEcEIe60BI": {
+  "first_seen": "2026-12-29T18:25:40+00:00",
+  "source": "yt-transcripts",
+  "title": "China to U.N.: U.S. \"flagrantly violating\" sovereignty"
  },
  "ytv:uESjuJ_Y5mE": {
   "first_seen": "2026-12-16T22:10:29+00:00",
