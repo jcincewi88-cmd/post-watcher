@@ -1225,13 +1225,6 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=hDueK3IgsBk"
    },
-   "lncqLorG5cA": {
-    "channel": "Timcast IRL",
-    "next": "2026-12-29T10:05:37+00:00",
-    "title": "US Launches STRIKES On Cuba, Trump Says \"We May Go All The Way\"",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=lncqLorG5cA"
-   },
    "pq0XWTGpytk": {
     "channel": "The Daily Wire",
     "next": "2026-12-29T11:35:39+00:00",
@@ -1255,7 +1248,7 @@
    }
   },
   "yt_stats": {
-   "apify": 922,
+   "apify": 923,
    "direct": 1
   }
  },
