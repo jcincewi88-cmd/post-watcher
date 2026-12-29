@@ -1255,9 +1255,9 @@
    },
    "KKZfGSqIwS4": {
     "channel": "Fox Business",
-    "next": "2026-12-29T19:00:59+00:00",
+    "next": "2026-12-29T21:45:40+00:00",
     "title": "WATCH LIVE: US addresses UN security council following strikes on Cuba",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=KKZfGSqIwS4"
    },
    "NFgwu3O7OVc": {
@@ -1332,7 +1332,7 @@
    }
   },
   "yt_stats": {
-   "apify": 992,
+   "apify": 993,
    "direct": 1
   }
  },
@@ -39285,6 +39285,11 @@
   "first_seen": "2026-12-16T13:25:22+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang could take his AI skills to China, Trump warns"
+ },
+ "ytv:m1O-TMA7Yc8": {
+  "first_seen": "2026-12-29T19:05:40+00:00",
+  "source": "yt-transcripts",
+  "title": "The Real Reason America Could Lose a War With China \ud83d\ude33"
  },
  "ytv:m1SI2fQeDlY": {
   "first_seen": "2026-12-18T01:05:27+00:00",
