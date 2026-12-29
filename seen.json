@@ -1236,9 +1236,9 @@
    },
    "BvGHZybZZr8": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-29T03:40:49+00:00",
+    "next": "2026-12-29T09:10:42+00:00",
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=BvGHZybZZr8"
    },
    "VzDdExxUouE": {
@@ -1299,9 +1299,9 @@
    },
    "w4T7gwJWXS0": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-29T03:40:49+00:00",
+    "next": "2026-12-29T09:10:42+00:00",
     "title": "Market Hang (12:30\u20131:30 p.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=w4T7gwJWXS0"
    }
   },
