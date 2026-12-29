@@ -1288,13 +1288,6 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=njXyyEsFsbU"
    },
-   "pgoTvyjiMhU": {
-    "channel": "JRE Clips",
-    "next": "2026-12-29T18:15:41+00:00",
-    "title": "Evidence of Pyramids on Mars?",
-    "tries": 1,
-    "url": "https://www.youtube.com/watch?v=pgoTvyjiMhU"
-   },
    "rbLX1QwsNnk": {
     "channel": "Yahoo Finance",
     "next": "2026-12-29T20:25:45+00:00",
@@ -1311,7 +1304,7 @@
    }
   },
   "yt_stats": {
-   "apify": 980,
+   "apify": 982,
    "direct": 1
   }
  },
@@ -17504,6 +17497,11 @@
   "first_seen": "2026-12-11T02:20:38+00:00",
   "source": "yt-transcripts",
   "title": "Rep Greg Steube: The Biden admin allowed these chips to go wherever"
+ },
+ "ytv:6ljSIluV990": {
+  "first_seen": "2026-12-29T18:15:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Do big investors need quantum fixes before they buy Bitcoin | Sozzi Unleashed"
  },
  "ytv:6q6ca41xMfY": {
   "first_seen": "2026-12-02T23:40:30+00:00",
