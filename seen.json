@@ -1227,9 +1227,9 @@
    },
    "Hf-gzE6ctvE": {
     "channel": "C-SPAN",
-    "next": "2026-12-29T22:25:49+00:00",
+    "next": "2026-12-30T03:50:42+00:00",
     "title": "Opening Day of 120th Congress - U.S. Senate",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=Hf-gzE6ctvE"
    },
    "JeZ9xx5EQcI": {
@@ -1238,13 +1238,6 @@
     "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:30 AM ET",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=JeZ9xx5EQcI"
-   },
-   "YbWyC2BHti0": {
-    "channel": "LiveNOW from FOX",
-    "next": "2026-12-29T22:30:41+00:00",
-    "title": "LIVE UPDATES: US strikes Cuba, UN emergency meeting on Cuba 10AM ET, Trump-Cuba officials to meet",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=YbWyC2BHti0"
    },
    "Z-tcFxXCPns": {
     "channel": "Yahoo Finance",
@@ -1262,9 +1255,9 @@
    },
    "d75ORkJ_i8I": {
     "channel": "C-SPAN",
-    "next": "2026-12-29T22:25:49+00:00",
+    "next": "2026-12-30T03:50:42+00:00",
     "title": "Opening Day of 120th Congress - House of Representatives",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=d75ORkJ_i8I"
    },
    "f0zw64fP124": {
@@ -1280,6 +1273,13 @@
     "title": "Senate Ceremonial Swearing-in",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=fHpAfceJz-Q"
+   },
+   "jKFhipVpVvw": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-29T22:40:42+00:00",
+    "title": "INTERVIEW - Jaime Florez Joins Matthew Alvarez for an Interview - 12/29/25",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=jKFhipVpVvw"
    },
    "lIUCX9DgHMQ": {
     "channel": "Guardian News",
@@ -37944,6 +37944,11 @@
   "first_seen": "2026-12-17T13:05:32+00:00",
   "source": "yt-transcripts",
   "title": "How pensions ate everything | FT"
+ },
+ "ytv:jKFhipVpVvw": {
+  "first_seen": "2026-12-29T22:30:42+00:00",
+  "source": "yt-transcripts",
+  "title": "INTERVIEW - Jaime Florez Joins Matthew Alvarez for an Interview - 12/29/25"
  },
  "ytv:jKbK1KGdS7E": {
   "first_seen": "2026-12-15T01:10:40+00:00",
