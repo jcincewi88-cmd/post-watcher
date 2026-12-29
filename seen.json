@@ -1211,11 +1211,18 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "G0IlJEnfguA": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-29T17:30:51+00:00",
+    "title": "Is Rubio Letting His Rivals Fight Before He Makes a Move?",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=G0IlJEnfguA"
+   },
    "Hf-gzE6ctvE": {
     "channel": "C-SPAN",
-    "next": "2026-12-29T17:20:41+00:00",
+    "next": "2026-12-29T17:40:51+00:00",
     "title": "Opening Day of 120th Congress - U.S. Senate",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=Hf-gzE6ctvE"
    },
    "JeZ9xx5EQcI": {
@@ -1238,13 +1245,6 @@
     "title": "Mike Waltz Speaks Before UN Following Cuba Strikes",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=NiJBCw0_noQ"
-   },
-   "Xo34hSx9QYM": {
-    "channel": "Guardian News",
-    "next": "2026-12-29T17:16:00+00:00",
-    "title": "The world reacts to US strikes on Cuba",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=Xo34hSx9QYM"
    },
    "YbWyC2BHti0": {
     "channel": "LiveNOW from FOX",
@@ -1283,9 +1283,9 @@
    },
    "iPKwMSLPJb8": {
     "channel": "Washington Post",
-    "next": "2026-12-29T17:20:41+00:00",
+    "next": "2026-12-29T17:40:51+00:00",
     "title": "3 restaurant trends that need to be left behind in 2026",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=iPKwMSLPJb8"
    },
    "lIUCX9DgHMQ": {
@@ -1318,7 +1318,7 @@
    }
   },
   "yt_stats": {
-   "apify": 967,
+   "apify": 968,
    "direct": 1
   }
  },
@@ -20407,6 +20407,11 @@
   "source": "yt-transcripts",
   "title": "Final Inflation Data Before The Fed\u2019s Decision (Crypto, Pay Attention)"
  },
+ "ytv:CiZRcKqx2ec": {
+  "first_seen": "2026-12-29T17:20:51+00:00",
+  "source": "yt-transcripts",
+  "title": "FISCAL NIGHTMARE: Medicare for All faces potential $50 TRILLION price tag"
+ },
  "ytv:CjDx8-eYvEM": {
   "first_seen": "2026-12-22T16:20:32+00:00",
   "source": "yt-transcripts",
@@ -22121,6 +22126,11 @@
   "first_seen": "2026-12-23T21:50:43+00:00",
   "source": "yt-transcripts",
   "title": "Robinhood CEO Vlad Tenev says the new American Dream is a Trump Account."
+ },
+ "ytv:G0IlJEnfguA": {
+  "first_seen": "2026-12-29T17:20:51+00:00",
+  "source": "yt-transcripts",
+  "title": "Is Rubio Letting His Rivals Fight Before He Makes a Move?"
  },
  "ytv:G0yqoB5MkFU": {
   "first_seen": "2026-12-23T19:11:07+00:00",
