@@ -1269,9 +1269,9 @@
    },
    "vshLZf03X1U": {
     "channel": "C-SPAN",
-    "next": "2026-12-29T16:50:40+00:00",
+    "next": "2026-12-29T17:10:42+00:00",
     "title": "Russian Ambassador: \"Brotherly Cuba has now become the target.\"",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=vshLZf03X1U"
    },
    "yja2cLdbEDA": {
@@ -1283,7 +1283,7 @@
    }
   },
   "yt_stats": {
-   "apify": 957,
+   "apify": 959,
    "direct": 1
   }
  },
@@ -16951,6 +16951,11 @@
   "first_seen": "2026-11-26T15:15:27+00:00",
   "source": "yt-transcripts",
   "title": "A tradition unlike any other \ud83c\uddfa\ud83c\uddf8"
+ },
+ "ytv:5kpRaYhAdTo": {
+  "first_seen": "2026-12-29T16:50:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Raul Castro, 95 orders family to kill him"
  },
  "ytv:5lk5YsFhFog": {
   "first_seen": "2026-12-17T18:40:47+00:00",
@@ -37946,6 +37951,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Nick Offerman on What Big Ag Costs American Farmers"
+ },
+ "ytv:k-olUWd4PxI": {
+  "first_seen": "2026-12-29T16:50:42+00:00",
+  "source": "yt-transcripts",
+  "title": "United States Ambassador to the U.N. Mike Waltz defends President Trump\u2019s attack on Cuba"
  },
  "ytv:k0_MFKDMkdg": {
   "first_seen": "2026-12-02T22:35:29+00:00",
