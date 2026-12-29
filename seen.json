@@ -1225,6 +1225,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=AamSRnA2riU"
    },
+   "DeZIOXyBanA": {
+    "channel": "Paul Barron Network",
+    "next": "2026-12-29T20:26:31+00:00",
+    "title": "2027 Crypto Catalysts\ud83d\ude80What Sends Crypto Back?",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=DeZIOXyBanA"
+   },
    "Hf-gzE6ctvE": {
     "channel": "C-SPAN",
     "next": "2026-12-29T22:25:49+00:00",
@@ -1262,16 +1269,16 @@
    },
    "Z-tcFxXCPns": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-29T20:15:53+00:00",
+    "next": "2026-12-30T01:36:31+00:00",
     "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=Z-tcFxXCPns"
    },
    "aflUnGlkKhI": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-29T20:15:38+00:00",
+    "next": "2026-12-29T20:36:31+00:00",
     "title": "LIVE: President Trump Holds a Meeting With Leaders of the Shield of the Americas - 12/29/26",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=aflUnGlkKhI"
    },
    "d75ORkJ_i8I": {
@@ -1325,7 +1332,7 @@
    }
   },
   "yt_stats": {
-   "apify": 1006,
+   "apify": 1008,
    "direct": 1
   }
  },
@@ -14059,6 +14066,11 @@
   "source": "yt-transcripts",
   "title": "Video shows moment child narrowly escapes being hit by train"
  },
+ "ytv:05QmYS7A11g": {
+  "first_seen": "2026-12-29T20:16:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Not Wait for Bitcoin at 32K?"
+ },
  "ytv:05e-Ona5dxk": {
   "first_seen": "2026-12-20T20:25:26+00:00",
   "source": "yt-transcripts",
@@ -20948,6 +20960,11 @@
   "first_seen": "2026-12-09T17:15:38+00:00",
   "source": "yt-transcripts",
   "title": "\"WHY JENSEN!?\" Jim Cramer FIGHTS TEARS Over Nvidia Fall From Grace"
+ },
+ "ytv:DeZIOXyBanA": {
+  "first_seen": "2026-12-29T20:16:31+00:00",
+  "source": "yt-transcripts",
+  "title": "2027 Crypto Catalysts\ud83d\ude80What Sends Crypto Back?"
  },
  "ytv:De_na6VQNQU": {
   "first_seen": "2026-12-06T12:10:38+00:00",
@@ -36353,6 +36370,11 @@
   "first_seen": "2026-12-17T20:25:41+00:00",
   "source": "yt-transcripts",
   "title": "How Michigan ended gerrymandering"
+ },
+ "ytv:gaOchq2gr78": {
+  "first_seen": "2026-12-29T20:16:31+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Did Strategy Make a New Low When Bitcoin Didn't?"
  },
  "ytv:gasjMlnxriM": {
   "first_seen": "2026-12-16T10:50:45+00:00",
