@@ -1278,7 +1278,7 @@
    }
   },
   "yt_stats": {
-   "apify": 916,
+   "apify": 917,
    "direct": 1
   }
  },
@@ -45356,6 +45356,11 @@
   "first_seen": "2026-12-03T16:25:35+00:00",
   "source": "yt-transcripts",
   "title": "Rep. Al Green (D-TX) Introduces Resolution to Impeach President Trump."
+ },
+ "ytv:yrT3GOiA4_M": {
+  "first_seen": "2026-12-29T06:55:38+00:00",
+  "source": "yt-transcripts",
+  "title": "'CONCERNS': Investors remain wary of potential rate hikes in 2027"
  },
  "ytv:ys7q7sI8cHk": {
   "first_seen": "2026-11-25T01:50:23+00:00",
