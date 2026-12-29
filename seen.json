@@ -1232,6 +1232,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=Z-tcFxXCPns"
    },
+   "lIUCX9DgHMQ": {
+    "channel": "Guardian News",
+    "next": "2026-12-29T15:25:43+00:00",
+    "title": "UN security council holds emergency meeting on strikes in Cuba - watch live",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=lIUCX9DgHMQ"
+   },
    "njXyyEsFsbU": {
     "channel": "Guardian News",
     "next": "2026-12-29T15:15:50+00:00",
@@ -38553,6 +38560,11 @@
   "first_seen": "2026-12-04T20:15:45+00:00",
   "source": "yt-transcripts",
   "title": "President Trump & Sec. Lutnick on Massive Economic Boost of Chip Building in U.S. - 12/04/26"
+ },
+ "ytv:lIUCX9DgHMQ": {
+  "first_seen": "2026-12-29T15:15:43+00:00",
+  "source": "yt-transcripts",
+  "title": "UN security council holds emergency meeting on strikes in Cuba - watch live"
  },
  "ytv:lIru_oV1GvQ": {
   "first_seen": "2026-12-20T17:01:06+00:00",
