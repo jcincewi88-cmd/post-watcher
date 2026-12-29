@@ -1220,9 +1220,9 @@
    },
    "AamSRnA2riU": {
     "channel": "PBD Podcast",
-    "next": "2026-12-29T20:45:40+00:00",
+    "next": "2026-12-29T23:25:45+00:00",
     "title": "Jorge Masvidal Jr. & Sr. - Escaping Castro\u2019s Cuba, Survival & UFC Comeback | PBD \ud83d\udd34 LIVE | #914",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=AamSRnA2riU"
    },
    "Hf-gzE6ctvE": {
@@ -1318,7 +1318,7 @@
    }
   },
   "yt_stats": {
-   "apify": 1009,
+   "apify": 1011,
    "direct": 1
   }
  },
@@ -14547,6 +14547,11 @@
   "source": "yt-transcripts",
   "title": "Zelenskyy slams Trump over Putin G20 invite, Ukraine snub"
  },
+ "ytv:0xlZXEFCuJ8": {
+  "first_seen": "2026-12-29T20:45:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Cuban Amb. says U.S. has \"dirty history\" in Latin America"
+ },
  "ytv:0xmYKIzCHRU": {
   "first_seen": "2026-12-14T16:05:24+00:00",
   "source": "yt-transcripts",
@@ -21386,6 +21391,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Bitcoin, Gold and Anthropic: Where the Money Goes Next"
+ },
+ "ytv:ETKCmPlXAc0": {
+  "first_seen": "2026-12-29T20:45:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Inside the 'playbook' behind 'Hands Off Cuba' protests"
  },
  "ytv:ETL6UB_m7mw": {
   "first_seen": "2026-12-03T04:00:39+00:00",
