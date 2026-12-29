@@ -1311,7 +1311,7 @@
    }
   },
   "yt_stats": {
-   "apify": 997,
+   "apify": 1000,
    "direct": 1
   }
  },
@@ -23405,6 +23405,11 @@
   "source": "yt-transcripts",
   "title": "Trump on Cuba's weapons and what's next after the attack"
  },
+ "ytv:IC6UviNET-I": {
+  "first_seen": "2026-12-29T19:15:57+00:00",
+  "source": "yt-transcripts",
+  "title": "Clavicular, John McEntee RALLY Young Men in NYC, Zoomer Right is SURGING"
+ },
  "ytv:IDLyjTarzCw": {
   "first_seen": "2026-11-25T10:50:24+00:00",
   "source": "yt-transcripts",
@@ -42700,6 +42705,11 @@
   "source": "yt-transcripts",
   "title": "Bobby Lee is Anxious About AI and the State of the World"
  },
+ "ytv:sivjJdsf_dY": {
+  "first_seen": "2026-12-29T19:15:57+00:00",
+  "source": "yt-transcripts",
+  "title": "Why did the US drop a Chinese chipmaker from its blacklist? | The 8:30"
+ },
  "ytv:sjCIG9xD-do": {
   "first_seen": "2026-12-03T19:20:32+00:00",
   "source": "yt-transcripts",
@@ -44659,6 +44669,11 @@
   "first_seen": "2026-12-02T20:55:27+00:00",
   "source": "yt-transcripts",
   "title": "Winners and losers from the midterms"
+ },
+ "ytv:wjcrLXNAJd8": {
+  "first_seen": "2026-12-29T19:15:57+00:00",
+  "source": "yt-transcripts",
+  "title": "December 7, 2026"
  },
  "ytv:wkJWj4BXrR0": {
   "first_seen": "2026-12-16T12:20:24+00:00",
