@@ -1304,13 +1304,6 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=gPw_ScrreGA"
    },
-   "hGxPISMjbtc": {
-    "channel": "Face the Nation",
-    "next": "2026-12-29T00:05:44+00:00",
-    "title": "Watch Live: Trump speaks after U.S. launches military strikes on Cuba",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=hGxPISMjbtc"
-   },
    "lncqLorG5cA": {
     "channel": "Timcast IRL",
     "next": "2026-12-29T00:35:33+00:00",
@@ -1327,9 +1320,9 @@
    },
    "v0PLeZCqvf0": {
     "channel": "C-SPAN",
-    "next": "2026-12-29T00:10:43+00:00",
+    "next": "2026-12-29T00:50:43+00:00",
     "title": "Havana opposes strikes, Miami celebrates",
-    "tries": 2,
+    "tries": 3,
     "url": "https://www.youtube.com/watch?v=v0PLeZCqvf0"
    },
    "w4T7gwJWXS0": {
@@ -1341,7 +1334,7 @@
    }
   },
   "yt_stats": {
-   "apify": 894,
+   "apify": 895,
    "direct": 1
   }
  },
@@ -33704,6 +33697,11 @@
   "first_seen": "2026-12-22T00:25:25+00:00",
   "source": "yt-transcripts",
   "title": "SpaceX\u2019s latest rocket launch was a success. \ud83d\ude80"
+ },
+ "ytv:c7PXI__ggCs": {
+  "first_seen": "2026-12-29T00:10:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Tucker Teases New Project\u2026"
  },
  "ytv:c8eFnMjSScA": {
   "first_seen": "2026-11-24T14:35:34+00:00",
