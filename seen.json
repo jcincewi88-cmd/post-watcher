@@ -1147,7 +1147,6 @@
    "yt-transcripts"
   ],
   "warned": [
-   "gh-xai-org",
    "usmint"
   ],
   "yt_channels": [
@@ -1255,6 +1254,13 @@
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=BvGHZybZZr8"
+   },
+   "C73AbqGAe58": {
+    "channel": "C-SPAN",
+    "next": "2026-12-29T00:30:39+00:00",
+    "title": "Washington Today (12-28-26): Pres. Trump: U.S. hit Cuban missiles, drones that were 'direct threat'",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=C73AbqGAe58"
    },
    "DxycmkqxUyA": {
     "channel": "Guardian News",
@@ -20068,6 +20074,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Jensen Huang Is Back at Nvidia. What Happens Now? | Market Hang"
+ },
+ "ytv:C73AbqGAe58": {
+  "first_seen": "2026-12-29T00:20:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Washington Today (12-28-26): Pres. Trump: U.S. hit Cuban missiles, drones that were 'direct threat'"
  },
  "ytv:C89c0fsHYIQ": {
   "first_seen": "2026-11-24T01:35:19+00:00",
