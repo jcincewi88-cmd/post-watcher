@@ -1327,7 +1327,7 @@
    }
   },
   "yt_stats": {
-   "apify": 900,
+   "apify": 901,
    "direct": 1
   }
  },
@@ -44495,6 +44495,11 @@
   "first_seen": "2026-12-18T01:15:28+00:00",
   "source": "yt-transcripts",
   "title": "Karoline Leavitt Delivers Message to the 2026 Amfest Crowd - 12/17/26"
+ },
+ "ytv:xMV0cMutqtE": {
+  "first_seen": "2026-12-29T01:11:03+00:00",
+  "source": "yt-transcripts",
+  "title": "Rubio: President Trump has the OBLIGATION to protect this country"
  },
  "ytv:xNTTbKbaVCw": {
   "first_seen": "2026-12-26T17:25:33+00:00",
