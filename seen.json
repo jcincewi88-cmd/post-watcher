@@ -1315,10 +1315,17 @@
     "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=rbLX1QwsNnk"
+   },
+   "xrXVAbb7Zrc": {
+    "channel": "Fox Business",
+    "next": "2026-12-29T23:15:41+00:00",
+    "title": "WATCH LIVE: President Trump meets with leaders of the Shield of the Americas coalition",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=xrXVAbb7Zrc"
    }
   },
   "yt_stats": {
-   "apify": 1030,
+   "apify": 1033,
    "direct": 1
   }
  },
@@ -21637,6 +21644,11 @@
   "source": "yt-transcripts",
   "title": "Tom O'Neill Says the CIA Learned Hypnosis in 1956"
  },
+ "ytv:EquUm-OG1QA": {
+  "first_seen": "2026-12-29T23:05:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Cuba\u2019s UN envoy declares \u2018FULL COMBAT READINESS\u2019 following US strikes"
+ },
  "ytv:EqwH_J3CalM": {
   "first_seen": "2026-11-25T14:10:30+00:00",
   "source": "yt-transcripts",
@@ -29666,6 +29678,11 @@
   "first_seen": "2026-12-14T22:00:50+00:00",
   "source": "yt-transcripts",
   "title": "Trump on ending Ukraine war: \"It takes two to tango\""
+ },
+ "ytv:U6PT2FaUukQ": {
+  "first_seen": "2026-12-29T23:05:41+00:00",
+  "source": "yt-transcripts",
+  "title": "INTERVIEW - Alfonso Aguilar Joins Matthew Alvarez for an Interview - 12/29/25"
  },
  "ytv:U7FJUBGt2KM": {
   "first_seen": "2026-12-24T23:25:54+00:00",
@@ -38092,6 +38109,11 @@
   "source": "yt-transcripts",
   "title": "4 THINGS TO DO TO FALL ASLEEP"
  },
+ "ytv:j_51hZI5R-A": {
+  "first_seen": "2026-12-29T23:05:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Claude collected data frome some user's computers without telling them."
+ },
  "ytv:ja1h2MD8XBk": {
   "first_seen": "2026-11-30T19:15:26+00:00",
   "source": "yt-transcripts",
@@ -45476,6 +45498,11 @@
   "first_seen": "2026-12-23T19:25:40+00:00",
   "source": "yt-transcripts",
   "title": "they all have work tomorrow"
+ },
+ "ytv:xrXVAbb7Zrc": {
+  "first_seen": "2026-12-29T23:05:41+00:00",
+  "source": "yt-transcripts",
+  "title": "WATCH LIVE: President Trump meets with leaders of the Shield of the Americas coalition"
  },
  "ytv:xrdwAw8lbME": {
   "first_seen": "2026-12-26T17:10:59+00:00",
