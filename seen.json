@@ -1239,6 +1239,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=njXyyEsFsbU"
    },
+   "rbLX1QwsNnk": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-29T15:20:43+00:00",
+    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
+    "tries": 1,
+    "url": "https://www.youtube.com/watch?v=rbLX1QwsNnk"
+   },
    "yja2cLdbEDA": {
     "channel": "Guardian News",
     "next": "2026-12-29T20:25:56+00:00",
@@ -1248,7 +1255,7 @@
    }
   },
   "yt_stats": {
-   "apify": 940,
+   "apify": 942,
    "direct": 1
   }
  },
@@ -23732,6 +23739,11 @@
   "source": "yt-transcripts",
   "title": "Why your taxes feel like a waste: Acorns CEO Noah Kerner"
  },
+ "ytv:JDBywWfE3N8": {
+  "first_seen": "2026-12-29T15:10:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Adobe, Canva and Figma Should Fear 2027"
+ },
  "ytv:JDCmNgZiLL4": {
   "first_seen": "2026-11-24T19:20:22+00:00",
   "source": "yt-transcripts",
@@ -30321,6 +30333,11 @@
   "first_seen": "2026-12-18T00:41:03+00:00",
   "source": "yt-transcripts",
   "title": "\"We Are the Freest Country\" Conservative Author Aditya Beevanapalli on RSBN - 12/17/26"
+ },
+ "ytv:W3jVGF5OLu8": {
+  "first_seen": "2026-12-29T15:10:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Breaking the wrong types of records"
  },
  "ytv:W3t4FKXXoRc": {
   "first_seen": "2026-12-17T17:35:55+00:00",
@@ -41811,6 +41828,11 @@
   "first_seen": "2026-12-06T05:15:36+00:00",
   "source": "yt-transcripts",
   "title": "Are bonds back in the conversation?"
+ },
+ "ytv:rbLX1QwsNnk": {
+  "first_seen": "2026-12-29T15:10:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)"
  },
  "ytv:rcGKzRgwaQ4": {
   "first_seen": "2026-12-10T21:15:52+00:00",
