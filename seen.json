@@ -1618,6 +1618,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=qIES4tbeptc"
    },
+   "qLaPjajkfxo": {
+    "channel": "Anthony Pompliano",
+    "next": "2026-12-30T15:35:46+00:00",
+    "title": "Put the Leather Jacket Back On, Jensen",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=qLaPjajkfxo"
+   },
    "qt_iOo4jGcA": {
     "channel": "Fox Business",
     "next": "2026-12-30T09:41:06+00:00",
@@ -42374,6 +42381,11 @@
   "first_seen": "2026-11-30T19:15:26+00:00",
   "source": "yt-transcripts",
   "title": "Who is supposed to check Elon Musk if Tesla and SpaceX merge? | The 8:30"
+ },
+ "ytv:qLaPjajkfxo": {
+  "first_seen": "2026-12-30T15:35:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Put the Leather Jacket Back On, Jensen"
  },
  "ytv:qNCf_l3eAQ8": {
   "first_seen": "2026-11-25T18:45:24+00:00",
