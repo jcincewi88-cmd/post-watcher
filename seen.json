@@ -1380,6 +1380,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=_RtrTVkwv_E"
    },
+   "_dhUH31zlto": {
+    "channel": "The Economist",
+    "next": "2026-12-30T11:10:36+00:00",
+    "title": "Donald Trump will be more volatile in 2027 | The Economist",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=_dhUH31zlto"
+   },
    "a7JPQZbdec0": {
     "channel": "VICE News",
     "next": "2026-12-30T07:00:56+00:00",
@@ -33407,6 +33414,11 @@
   "first_seen": "2026-12-01T16:55:35+00:00",
   "source": "yt-transcripts",
   "title": "\"They Stole the Election\": President Trump on Poor Economy After Democrats Stole Election - 12/01/26"
+ },
+ "ytv:_dhUH31zlto": {
+  "first_seen": "2026-12-30T11:10:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Donald Trump will be more volatile in 2027 | The Economist"
  },
  "ytv:_e7oRMEmxgc": {
   "first_seen": "2026-11-23T22:30:30+00:00",
