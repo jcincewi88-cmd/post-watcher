@@ -1730,6 +1730,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=dd5Aanzkkpc"
    },
+   "eOuLv1ZIY1k": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-30T19:30:49+00:00",
+    "title": "INTERVIEW - Alvin Lui Joins Matthew Alvarez for an Interview - 12/30/25",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=eOuLv1ZIY1k"
+   },
    "ezoshioqWVU": {
     "channel": "VirtualBacon",
     "next": "2026-12-30T17:40:50+00:00",
@@ -1981,6 +1988,13 @@
     "title": "US strikes Cuba: Talks with Havana have been 'pretty impactful,' Trump says",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=xAc0m6cgwPI"
+   },
+   "xFW_WElDQho": {
+    "channel": "Breaking Points",
+    "next": "2026-12-30T19:30:49+00:00",
+    "title": "\u201cR*tards!\u201d AI Exec CAUGHT in Profane Anti-Human Tirade",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=xFW_WElDQho"
    },
    "xrXVAbb7Zrc": {
     "channel": "Fox Business",
@@ -36392,6 +36406,11 @@
   "source": "yt-transcripts",
   "title": "\"F*** YOU!\" Ron Perlman Fights Back Against Cancel Culture"
  },
+ "ytv:eOuLv1ZIY1k": {
+  "first_seen": "2026-12-30T19:30:49+00:00",
+  "source": "yt-transcripts",
+  "title": "INTERVIEW - Alvin Lui Joins Matthew Alvarez for an Interview - 12/30/25"
+ },
  "ytv:eOx5n1H5uOY": {
   "first_seen": "2026-11-26T19:15:40+00:00",
   "source": "yt-transcripts",
@@ -46396,6 +46415,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "The Myanmar genocide ruling explained | FT #shorts"
+ },
+ "ytv:xFW_WElDQho": {
+  "first_seen": "2026-12-30T19:30:49+00:00",
+  "source": "yt-transcripts",
+  "title": "\u201cR*tards!\u201d AI Exec CAUGHT in Profane Anti-Human Tirade"
  },
  "ytv:xHjTXEg83d8": {
   "first_seen": "2026-12-12T00:00:34+00:00",
