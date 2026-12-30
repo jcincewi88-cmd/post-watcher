@@ -1282,6 +1282,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=HVOt3F62Hps"
    },
+   "JhKN5_-1ZN8": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-30T12:20:48+00:00",
+    "title": "LIVE: Lindsay Clancy back in court ahead of 2027 retrial",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=JhKN5_-1ZN8"
+   },
    "KcQ9RnsqRKY": {
     "channel": "Fox Business",
     "next": "2026-12-30T08:15:49+00:00",
@@ -24553,6 +24560,11 @@
   "first_seen": "2026-12-28T22:50:58+00:00",
   "source": "yt-transcripts",
   "title": "JUST IN: House Dems to hold EMERGENCY meeting over Cuba strikes"
+ },
+ "ytv:JhKN5_-1ZN8": {
+  "first_seen": "2026-12-30T12:20:48+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: Lindsay Clancy back in court ahead of 2027 retrial"
  },
  "ytv:JhO1n7RWigE": {
   "first_seen": "2026-12-02T15:50:28+00:00",
