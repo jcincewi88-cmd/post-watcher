@@ -1254,6 +1254,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=4aATMmeFfdk"
    },
+   "7IdxpL7iXSc": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-30T18:50:34+00:00",
+    "title": "Market Hang (12:30\u20131:30 p.m. ET)",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=7IdxpL7iXSc"
+   },
    "7QB4OHd3t30": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-30T13:55:43+00:00",
@@ -1925,6 +1932,13 @@
     "title": "Gemma Chan on how her character grapples with difficult parenting dynamics in her film \u201cJosephine\u201d",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=x7yXNdatWv4"
+   },
+   "xAc0m6cgwPI": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-30T18:50:34+00:00",
+    "title": "US strikes Cuba: Talks with Havana have been 'pretty impactful,' Trump says",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=xAc0m6cgwPI"
    },
    "xrXVAbb7Zrc": {
     "channel": "Fox Business",
@@ -18460,6 +18474,11 @@
   "first_seen": "2026-11-28T22:30:28+00:00",
   "source": "yt-transcripts",
   "title": "Miniature Horses & Dude Wipes"
+ },
+ "ytv:7IdxpL7iXSc": {
+  "first_seen": "2026-12-30T18:50:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Market Hang (12:30\u20131:30 p.m. ET)"
  },
  "ytv:7JxF235L5iE": {
   "first_seen": "2026-12-20T05:55:23+00:00",
@@ -46245,6 +46264,11 @@
   "first_seen": "2026-12-01T15:05:33+00:00",
   "source": "yt-transcripts",
   "title": "This is \u2018NO LONGER A VERY SERIOUS THREAT,\u2019 KT McFarland says #shorts"
+ },
+ "ytv:xAc0m6cgwPI": {
+  "first_seen": "2026-12-30T18:50:34+00:00",
+  "source": "yt-transcripts",
+  "title": "US strikes Cuba: Talks with Havana have been 'pretty impactful,' Trump says"
  },
  "ytv:xAc7zaM6lZg": {
   "first_seen": "2026-11-24T01:35:19+00:00",
