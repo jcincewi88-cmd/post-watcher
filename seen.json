@@ -1261,6 +1261,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=O-q21nONALA"
    },
+   "RDIvw-VW6bM": {
+    "channel": "The White House",
+    "next": "2026-12-30T00:01:23+00:00",
+    "title": "President Trump Participates in a Meeting with Leaders of the Shield of the Americas",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=RDIvw-VW6bM"
+   },
    "Z-tcFxXCPns": {
     "channel": "Yahoo Finance",
     "next": "2026-12-30T01:36:31+00:00",
@@ -28264,6 +28271,11 @@
   "first_seen": "2026-11-27T01:10:26+00:00",
   "source": "yt-transcripts",
   "title": "'EVERYTHING IS UP': Thanksgiving dinner prices HIT shoppers again"
+ },
+ "ytv:RDIvw-VW6bM": {
+  "first_seen": "2026-12-30T00:01:23+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump Participates in a Meeting with Leaders of the Shield of the Americas"
  },
  "ytv:RDPGAw3E0rE": {
   "first_seen": "2026-12-04T10:00:41+00:00",
