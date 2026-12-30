@@ -1464,6 +1464,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=cpSsBftzKZo"
    },
+   "dd5Aanzkkpc": {
+    "channel": "Fox Business",
+    "next": "2026-12-30T14:16:13+00:00",
+    "title": "California's minimum wage increase could put you OUT of a job",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=dd5Aanzkkpc"
+   },
    "gn1axDJtUvM": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-30T13:01:21+00:00",
@@ -35422,6 +35429,11 @@
   "first_seen": "2026-12-01T03:45:26+00:00",
   "source": "yt-transcripts",
   "title": "Black Friday spending HITS record $13.1 billion as shoppers prioritize necessities"
+ },
+ "ytv:dd5Aanzkkpc": {
+  "first_seen": "2026-12-30T14:16:13+00:00",
+  "source": "yt-transcripts",
+  "title": "California's minimum wage increase could put you OUT of a job"
  },
  "ytv:ddAdK-BUKfs": {
   "first_seen": "2026-11-24T21:40:30+00:00",
