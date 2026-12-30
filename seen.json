@@ -1660,6 +1660,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=lOMeCFlGfQI"
    },
+   "nM3yjEv5uvk": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-30T17:30:43+00:00",
+    "title": "Would I Long Crypto at an Expensive Price?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=nM3yjEv5uvk"
+   },
    "nSLMXIlumtY": {
     "channel": "Fox Business",
     "next": "2026-12-30T07:00:56+00:00",
@@ -40980,6 +40987,11 @@
   "first_seen": "2026-12-01T19:20:33+00:00",
   "source": "yt-transcripts",
   "title": "No one thought Jensen Huang would EVER return to Nvidia\u2026until like four minutes after they said that"
+ },
+ "ytv:nM3yjEv5uvk": {
+  "first_seen": "2026-12-30T17:30:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Would I Long Crypto at an Expensive Price?"
  },
  "ytv:nM8nt1oy-_k": {
   "first_seen": "2026-12-21T16:45:48+00:00",
