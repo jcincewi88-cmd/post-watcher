@@ -1436,6 +1436,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=lIUCX9DgHMQ"
    },
+   "lJZZEju5bPs": {
+    "channel": "The Wall Street Journal",
+    "next": "2026-12-30T03:21:07+00:00",
+    "title": "The U.S. Struck Cuba. Will It Bring Havana to the Table\u2014or Backfire?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=lJZZEju5bPs"
+   },
    "lLtsL8w2g2E": {
     "channel": "C-SPAN",
     "next": "2026-12-30T01:50:43+00:00",
@@ -39374,6 +39381,11 @@
   "first_seen": "2026-12-03T21:10:28+00:00",
   "source": "yt-transcripts",
   "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)"
+ },
+ "ytv:lJZZEju5bPs": {
+  "first_seen": "2026-12-30T03:21:07+00:00",
+  "source": "yt-transcripts",
+  "title": "The U.S. Struck Cuba. Will It Bring Havana to the Table\u2014or Backfire?"
  },
  "ytv:lKLwR5FYBnY": {
   "first_seen": "2026-11-26T01:45:30+00:00",
