@@ -1499,6 +1499,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=TUIh4kQz3SA"
    },
+   "TtOCMjLuKWQ": {
+    "channel": "CNBC",
+    "next": "2026-12-30T17:45:43+00:00",
+    "title": "The trade-offs of the new U.S. infrastructure permitting law",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=TtOCMjLuKWQ"
+   },
    "UJdas6Vukzc": {
     "channel": "Fox Business",
     "next": "2026-12-30T15:10:46+00:00",
@@ -30308,6 +30315,11 @@
   "first_seen": "2026-12-13T17:45:34+00:00",
   "source": "yt-transcripts",
   "title": "this week on update"
+ },
+ "ytv:TtOCMjLuKWQ": {
+  "first_seen": "2026-12-30T17:45:43+00:00",
+  "source": "yt-transcripts",
+  "title": "The trade-offs of the new U.S. infrastructure permitting law"
  },
  "ytv:TtZiI3-aYcw": {
   "first_seen": "2026-12-29T14:10:45+00:00",
