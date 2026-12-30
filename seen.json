@@ -1611,6 +1611,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=pnlx68-LPT0"
    },
+   "q2yJLGz0Pdc": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-30T15:40:52+00:00",
+    "title": "Florida Keys sheriff on Cuba strike",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=q2yJLGz0Pdc"
+   },
    "qIES4tbeptc": {
     "channel": "C-SPAN",
     "next": "2026-12-30T07:00:56+00:00",
@@ -42236,6 +42243,11 @@
   "first_seen": "2026-11-26T00:35:34+00:00",
   "source": "yt-transcripts",
   "title": "Thousands of lanterns fill the sky at Thailand\u2019s largest light festival"
+ },
+ "ytv:q2yJLGz0Pdc": {
+  "first_seen": "2026-12-30T15:40:52+00:00",
+  "source": "yt-transcripts",
+  "title": "Florida Keys sheriff on Cuba strike"
  },
  "ytv:q37zoahPchw": {
   "first_seen": "2026-12-10T15:40:42+00:00",
