@@ -1275,6 +1275,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=AYc907EpX9g"
    },
+   "Bz57m7f2WNc": {
+    "channel": "Guardian News",
+    "next": "2026-12-30T14:56:14+00:00",
+    "title": "Italian police detonate several tonnes of illegal fireworks",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Bz57m7f2WNc"
+   },
    "ET3pJxNtZeU": {
     "channel": "Yahoo Finance",
     "next": "2026-12-30T07:00:56+00:00",
@@ -1603,6 +1610,13 @@
     "title": "Jorge Masvidal Says This Is NOT an Invasion It Is Liberation",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=s4hmqJsj5DI"
+   },
+   "tPfgynw1Rcg": {
+    "channel": "CoinDesk",
+    "next": "2026-12-30T14:56:14+00:00",
+    "title": "Before Making Your 2027 Bitcoin Prediction, Remember That $150K Was the Expectation a Year Ago",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=tPfgynw1Rcg"
    },
    "tiVXYEhcJwo": {
     "channel": "Fox Business",
@@ -20495,6 +20509,11 @@
   "first_seen": "2026-11-30T17:10:32+00:00",
   "source": "yt-transcripts",
   "title": "'COMPLETE LIE': DSA leader UNEXPECTEDLY willing to work with Trump on healthcare"
+ },
+ "ytv:Bz57m7f2WNc": {
+  "first_seen": "2026-12-30T14:56:14+00:00",
+  "source": "yt-transcripts",
+  "title": "Italian police detonate several tonnes of illegal fireworks"
  },
  "ytv:C1GDO-ZvWEk": {
   "first_seen": "2026-12-11T17:55:40+00:00",
@@ -43810,6 +43829,11 @@
   "first_seen": "2026-12-23T20:05:43+00:00",
   "source": "yt-transcripts",
   "title": "Why Ether Beats Hyperliquid in 2027"
+ },
+ "ytv:tPfgynw1Rcg": {
+  "first_seen": "2026-12-30T14:56:14+00:00",
+  "source": "yt-transcripts",
+  "title": "Before Making Your 2027 Bitcoin Prediction, Remember That $150K Was the Expectation a Year Ago"
  },
  "ytv:tPnXaYXAo6U": {
   "first_seen": "2026-12-24T19:40:44+00:00",
