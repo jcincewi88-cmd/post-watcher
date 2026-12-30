@@ -1968,6 +1968,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=on2qLkQTGpk"
    },
+   "ooP65wFgQd4": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-30T20:56:00+00:00",
+    "title": "Every Fed decision in 2026",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=ooP65wFgQd4"
+   },
    "pnlx68-LPT0": {
     "channel": "Fox Business",
     "next": "2026-12-30T07:00:56+00:00",
@@ -42232,6 +42239,11 @@
   "first_seen": "2026-12-30T18:16:06+00:00",
   "source": "yt-transcripts",
   "title": "Jorge Masvidal's Dad Calls Fidel Castro a Piece of Sh*t"
+ },
+ "ytv:ooP65wFgQd4": {
+  "first_seen": "2026-12-30T20:56:00+00:00",
+  "source": "yt-transcripts",
+  "title": "Every Fed decision in 2026"
  },
  "ytv:ooiOf5qOtvA": {
   "first_seen": "2026-12-14T21:01:07+00:00",
