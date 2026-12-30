@@ -1611,6 +1611,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=tiVXYEhcJwo"
    },
+   "wqzkwDHsBzw": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-30T14:40:40+00:00",
+    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=wqzkwDHsBzw"
+   },
    "xrXVAbb7Zrc": {
     "channel": "Fox Business",
     "next": "2026-12-30T08:10:56+00:00",
@@ -45513,6 +45520,11 @@
   "first_seen": "2026-12-17T05:25:22+00:00",
   "source": "yt-transcripts",
   "title": "Trump VETOES Epstein Files Release"
+ },
+ "ytv:wqzkwDHsBzw": {
+  "first_seen": "2026-12-30T14:40:40+00:00",
+  "source": "yt-transcripts",
+  "title": "The 8:30 (8:30\u20139:30 a.m. ET)"
  },
  "ytv:wr1TcF4b0nQ": {
   "first_seen": "2026-12-12T20:10:26+00:00",
