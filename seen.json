@@ -1681,6 +1681,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=cpSsBftzKZo"
    },
+   "dMyMNaJ4q7M": {
+    "channel": "C-SPAN",
+    "next": "2026-12-30T18:55:33+00:00",
+    "title": "Trump: Hegseth \"most underrated man in government\"",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=dMyMNaJ4q7M"
+   },
    "dd5Aanzkkpc": {
     "channel": "Fox Business",
     "next": "2026-12-30T14:16:13+00:00",
@@ -35824,6 +35831,11 @@
   "first_seen": "2026-12-04T01:30:36+00:00",
   "source": "yt-transcripts",
   "title": "World\u2019s Biggest Wildlife Crossing Opens Near Los Angeles"
+ },
+ "ytv:dMyMNaJ4q7M": {
+  "first_seen": "2026-12-30T18:55:33+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump: Hegseth \"most underrated man in government\""
  },
  "ytv:dMzxNcagnBs": {
   "first_seen": "2026-11-28T16:05:24+00:00",
