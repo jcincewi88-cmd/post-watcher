@@ -1569,6 +1569,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=S37PiOGylCY"
    },
+   "SsWXSxFPBeg": {
+    "channel": "Fox Business",
+    "next": "2026-12-30T20:10:48+00:00",
+    "title": "America's 'DANGEROUS NEIGHBOR' needs to collapse, Cuban American exile warns",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=SsWXSxFPBeg"
+   },
    "SwsDXXj3LY4": {
     "channel": "C-SPAN",
     "next": "2026-12-30T18:16:06+00:00",
@@ -30074,6 +30081,11 @@
   "first_seen": "2026-12-03T22:05:31+00:00",
   "source": "yt-transcripts",
   "title": "Gavin Newsom to issue executive order on AI next week"
+ },
+ "ytv:SsWXSxFPBeg": {
+  "first_seen": "2026-12-30T20:10:48+00:00",
+  "source": "yt-transcripts",
+  "title": "America's 'DANGEROUS NEIGHBOR' needs to collapse, Cuban American exile warns"
  },
  "ytv:StzPFN5dy7g": {
   "first_seen": "2026-12-05T14:05:21+00:00",
