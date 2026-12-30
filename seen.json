@@ -1653,6 +1653,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=VaMAT0YWK3U"
    },
+   "WGYgQGB9U9I": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-30T20:30:57+00:00",
+    "title": "INTERVIEW - Matt Schuck Joins Matthew Alvarez for an Interview - 12/30/25",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=WGYgQGB9U9I"
+   },
    "YGm1BdVoNR4": {
     "channel": "The Daily Show",
     "next": "2026-12-30T19:16:04+00:00",
@@ -1750,6 +1757,13 @@
     "title": "Trump calls out lawmakers over Cuba strikes",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=bVK0QSvEkLM"
+   },
+   "bsIvhcRSVNU": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-30T20:30:57+00:00",
+    "title": "INTERVIEW - Robert Birkhead Joins Matthew Alvarez for an Interview - 12/30/25",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=bsIvhcRSVNU"
    },
    "cpSsBftzKZo": {
     "channel": "Financial Times",
@@ -31913,6 +31927,11 @@
   "source": "yt-transcripts",
   "title": "President Trump Returns to JBA Following Successful West Coast Trip - 12/05/26"
  },
+ "ytv:WGYgQGB9U9I": {
+  "first_seen": "2026-12-30T20:30:57+00:00",
+  "source": "yt-transcripts",
+  "title": "INTERVIEW - Matt Schuck Joins Matthew Alvarez for an Interview - 12/30/25"
+ },
  "ytv:WHux_k4Y8Lg": {
   "first_seen": "2026-12-07T19:50:32+00:00",
   "source": "yt-transcripts",
@@ -35222,6 +35241,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Access the Power of Now to Experience Life More Fully | Eckhart Tolle"
+ },
+ "ytv:bsIvhcRSVNU": {
+  "first_seen": "2026-12-30T20:30:57+00:00",
+  "source": "yt-transcripts",
+  "title": "INTERVIEW - Robert Birkhead Joins Matthew Alvarez for an Interview - 12/30/25"
  },
  "ytv:bsJq5gXm7bo": {
   "first_seen": "2026-12-09T22:10:33+00:00",
