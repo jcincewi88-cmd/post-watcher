@@ -1492,6 +1492,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=qIES4tbeptc"
    },
+   "qt_iOo4jGcA": {
+    "channel": "Fox Business",
+    "next": "2026-12-30T09:41:06+00:00",
+    "title": "TOO CLOSE FOR COMFORT: Why Cuba\u2019s drone stockpile raised concerns",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=qt_iOo4jGcA"
+   },
    "tiVXYEhcJwo": {
     "channel": "Fox Business",
     "next": "2026-12-30T07:00:56+00:00",
@@ -42391,6 +42398,11 @@
   "first_seen": "2026-11-27T16:10:25+00:00",
   "source": "yt-transcripts",
   "title": "U.S. Fertility Rate is CRASHING, Lowest in HISTORY"
+ },
+ "ytv:qt_iOo4jGcA": {
+  "first_seen": "2026-12-30T09:41:06+00:00",
+  "source": "yt-transcripts",
+  "title": "TOO CLOSE FOR COMFORT: Why Cuba\u2019s drone stockpile raised concerns"
  },
  "ytv:qtrfB5oduME": {
   "first_seen": "2026-12-17T17:35:55+00:00",
