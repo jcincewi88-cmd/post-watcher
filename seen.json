@@ -1443,6 +1443,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=VaMAT0YWK3U"
    },
+   "ZQyRybj3sx4": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-30T16:15:36+00:00",
+    "title": "Trump Says US Might Go \u201cALL THE WAY\u201d Against Cuba",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=ZQyRybj3sx4"
+   },
    "ZS2oH8n1FW8": {
     "channel": "Yahoo Finance",
     "next": "2026-12-30T15:20:54+00:00",
@@ -1701,6 +1708,13 @@
     "title": "WATCH LIVE: President Trump meets with leaders of the Shield of the Americas coalition",
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=xrXVAbb7Zrc"
+   },
+   "yKGqd_KC6UU": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-30T16:15:36+00:00",
+    "title": "Cubans Are Risking Their Lives to Escape",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=yKGqd_KC6UU"
    }
   },
   "yt_stats": {
@@ -33008,6 +33022,11 @@
   "source": "yt-transcripts",
   "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)"
  },
+ "ytv:ZQyRybj3sx4": {
+  "first_seen": "2026-12-30T16:15:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump Says US Might Go \u201cALL THE WAY\u201d Against Cuba"
+ },
  "ytv:ZR6NBJUB62o": {
   "first_seen": "2026-12-01T23:50:23+00:00",
   "source": "yt-transcripts",
@@ -46497,6 +46516,11 @@
   "first_seen": "2026-12-19T13:50:26+00:00",
   "source": "yt-transcripts",
   "title": "President Trump Defends Veto"
+ },
+ "ytv:yKGqd_KC6UU": {
+  "first_seen": "2026-12-30T16:15:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Cubans Are Risking Their Lives to Escape"
  },
  "ytv:yKeocCHlOWU": {
   "first_seen": "2026-12-08T18:05:29+00:00",
