@@ -1317,6 +1317,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Ca5dy9PsIb8"
    },
+   "CcbgPRHsplQ": {
+    "channel": "FULL SEND PODCAST",
+    "next": "2026-12-30T18:20:46+00:00",
+    "title": "Nelk Boys Recap the 100k Golf Money Match and Reveal Future Matches!",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=CcbgPRHsplQ"
+   },
    "DFJ19MOl9Wk": {
     "channel": "Vox",
     "next": "2026-12-30T17:20:47+00:00",
@@ -21097,6 +21104,11 @@
   "first_seen": "2026-12-16T21:01:09+00:00",
   "source": "yt-transcripts",
   "title": "Sen. Schumer pokes fun at retiring Sen. Mitch McConnell (R-KY)"
+ },
+ "ytv:CcbgPRHsplQ": {
+  "first_seen": "2026-12-30T18:20:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Nelk Boys Recap the 100k Golf Money Match and Reveal Future Matches!"
  },
  "ytv:Ccg-UlN2CoQ": {
   "first_seen": "2026-12-23T19:11:07+00:00",
