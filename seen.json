@@ -1226,6 +1226,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=36YEoFi8Nbc"
    },
+   "7oGQTcda8pw": {
+    "channel": "C-SPAN",
+    "next": "2026-12-30T00:25:40+00:00",
+    "title": "Washington Today (12-29-26): UN Security Council meets on U.S. military attack on Cuba",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=7oGQTcda8pw"
+   },
    "AYc907EpX9g": {
     "channel": "The Daily Wire",
     "next": "2026-12-29T23:55:41+00:00",
@@ -18142,6 +18149,11 @@
   "first_seen": "2026-12-04T18:50:29+00:00",
   "source": "yt-transcripts",
   "title": "Texas mass shooting: 8 shot including 4 officers & 3 children, shooter killed"
+ },
+ "ytv:7oGQTcda8pw": {
+  "first_seen": "2026-12-30T00:25:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Washington Today (12-29-26): UN Security Council meets on U.S. military attack on Cuba"
  },
  "ytv:7pIavdZD1f0": {
   "first_seen": "2026-11-23T22:30:30+00:00",
