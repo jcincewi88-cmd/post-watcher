@@ -1429,6 +1429,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=lLtsL8w2g2E"
    },
+   "lOMeCFlGfQI": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-30T02:25:35+00:00",
+    "title": "FULL: Trump hosts \u2018Shield of the Americas\u2019 leaders from Mar-a-Lago",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=lOMeCFlGfQI"
+   },
    "njXyyEsFsbU": {
     "channel": "Guardian News",
     "next": "2026-12-30T01:25:38+00:00",
@@ -39364,6 +39371,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Goodbye Ran."
+ },
+ "ytv:lOMeCFlGfQI": {
+  "first_seen": "2026-12-30T02:25:35+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL: Trump hosts \u2018Shield of the Americas\u2019 leaders from Mar-a-Lago"
  },
  "ytv:lOcXJ-TzB-U": {
   "first_seen": "2026-11-24T01:35:19+00:00",
