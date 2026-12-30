@@ -1415,6 +1415,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=TD3C1xTLqM4"
    },
+   "UJdas6Vukzc": {
+    "channel": "Fox Business",
+    "next": "2026-12-30T15:10:46+00:00",
+    "title": "Trump slams Dems for standing with Cuba's 'violent dictatorship'",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=UJdas6Vukzc"
+   },
    "UvLnpnucDms": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-30T07:00:56+00:00",
@@ -1561,6 +1568,13 @@
     "title": "What Navy SEALs Found at the Red Wings Crash Site \ud83d\ude14",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=nkSD31dzilg"
+   },
+   "nwlE853gsPU": {
+    "channel": "Fox Business",
+    "next": "2026-12-30T15:10:46+00:00",
+    "title": "'OUTRAGEOUS ASSUMPTION': Chicago council member takes aim at mayor's MULTIMILLION-dollar proposal",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=nwlE853gsPU"
    },
    "nx6jn_-mEFA": {
     "channel": "Timcast IRL",
@@ -30309,6 +30323,11 @@
   "source": "yt-transcripts",
   "title": "Heated Exchange Over Passenger Reimbursement"
  },
+ "ytv:UJdas6Vukzc": {
+  "first_seen": "2026-12-30T15:10:46+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump slams Dems for standing with Cuba's 'violent dictatorship'"
+ },
  "ytv:UK-GDHIR_Ls": {
   "first_seen": "2026-12-27T16:05:44+00:00",
   "source": "yt-transcripts",
@@ -41063,6 +41082,11 @@
   "first_seen": "2026-12-03T20:15:23+00:00",
   "source": "yt-transcripts",
   "title": "Senator Kennedy presses Jensen Huang on his security measures and Alice Huang."
+ },
+ "ytv:nwlE853gsPU": {
+  "first_seen": "2026-12-30T15:10:46+00:00",
+  "source": "yt-transcripts",
+  "title": "'OUTRAGEOUS ASSUMPTION': Chicago council member takes aim at mayor's MULTIMILLION-dollar proposal"
  },
  "ytv:nwttK3heLJs": {
   "first_seen": "2026-12-13T01:25:33+00:00",
