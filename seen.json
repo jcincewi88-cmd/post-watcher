@@ -1282,6 +1282,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=JeZ9xx5EQcI"
    },
+   "Kj17YQIqjUY": {
+    "channel": "Fox Business",
+    "next": "2026-12-30T01:15:59+00:00",
+    "title": "\u2018IMPERIALIST AGGRESSION\u2019: DSA condemns US strikes on Cuba",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Kj17YQIqjUY"
+   },
    "LFBMC85GG6E": {
     "channel": "Fox Business",
     "next": "2026-12-30T00:16:02+00:00",
@@ -24915,6 +24922,11 @@
   "first_seen": "2026-12-29T18:45:42+00:00",
   "source": "yt-transcripts",
   "title": "Waltz to briefer: \"Enjoy your freedoms\""
+ },
+ "ytv:Kj17YQIqjUY": {
+  "first_seen": "2026-12-30T01:15:59+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018IMPERIALIST AGGRESSION\u2019: DSA condemns US strikes on Cuba"
  },
  "ytv:KjH4LES6KZE": {
   "first_seen": "2026-12-02T20:40:25+00:00",
