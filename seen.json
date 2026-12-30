@@ -1520,6 +1520,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=oX0dV33N6hs"
    },
+   "pnlx68-LPT0": {
+    "channel": "Fox Business",
+    "next": "2026-12-30T05:25:40+00:00",
+    "title": "'I would be looking for the middleman': Victoria Coates on finding a path to a deal in Cuba",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=pnlx68-LPT0"
+   },
    "qIES4tbeptc": {
     "channel": "C-SPAN",
     "next": "2026-12-30T04:10:48+00:00",
@@ -41838,6 +41845,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Is this the beginning of the end of Brexit? | FT #shorts"
+ },
+ "ytv:pnlx68-LPT0": {
+  "first_seen": "2026-12-30T05:25:40+00:00",
+  "source": "yt-transcripts",
+  "title": "'I would be looking for the middleman': Victoria Coates on finding a path to a deal in Cuba"
  },
  "ytv:pnnw0oOLBJU": {
   "first_seen": "2026-12-15T18:05:22+00:00",
