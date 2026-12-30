@@ -1338,6 +1338,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=QdfS8rZVdUM"
    },
+   "R6cv63kt_6E": {
+    "channel": "Guardian News",
+    "next": "2026-12-30T11:50:40+00:00",
+    "title": "Fast-moving Hawaii brush fire forces hundreds of evacuations on Big Island",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=R6cv63kt_6E"
+   },
    "RDIvw-VW6bM": {
     "channel": "The White House",
     "next": "2026-12-30T07:00:56+00:00",
@@ -28441,6 +28448,11 @@
   "first_seen": "2026-11-28T19:10:25+00:00",
   "source": "yt-transcripts",
   "title": "Iowa Isn't the Only Place With Lead in the Water. \ud83d\ude33"
+ },
+ "ytv:R6cv63kt_6E": {
+  "first_seen": "2026-12-30T11:50:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Fast-moving Hawaii brush fire forces hundreds of evacuations on Big Island"
  },
  "ytv:R7LZ-v1v6Lo": {
   "first_seen": "2026-12-02T16:10:35+00:00",
