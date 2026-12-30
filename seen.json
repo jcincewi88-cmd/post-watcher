@@ -1387,6 +1387,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Hc_cQZkUyws"
    },
+   "IGptIKqRRqA": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-30T19:16:04+00:00",
+    "title": "The Question That Made a Navy SEAL Furious \ud83d\ude21",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=IGptIKqRRqA"
+   },
    "IZYfQiNR2sg": {
     "channel": "Breaking Points",
     "next": "2026-12-30T17:05:45+00:00",
@@ -1463,6 +1470,13 @@
     "title": "Trump reportedly warned of Iranian drones delivered to Cuba",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=NNgv9OBBz1M"
+   },
+   "NYFcj2jokBk": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-30T19:16:04+00:00",
+    "title": "Trump Warns of WW3, Says New Chip Bill Will Cause It",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=NYFcj2jokBk"
    },
    "O-q21nONALA": {
     "channel": "LiveNOW from FOX",
@@ -1596,6 +1610,13 @@
     "title": "Deirdre Bosa Live (4:00\u20135:00 p.m. ET)",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=VaMAT0YWK3U"
+   },
+   "YGm1BdVoNR4": {
+    "channel": "The Daily Show",
+    "next": "2026-12-30T19:16:04+00:00",
+    "title": "Goddamn, we\u2019re losing the war with Iran so bad, it converted Japan to Islam #dailyshow",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=YGm1BdVoNR4"
    },
    "ZQyRybj3sx4": {
     "channel": "Timcast IRL",
@@ -24287,6 +24308,11 @@
   "source": "yt-transcripts",
   "title": "How Goldfish Crackers Fixed Their Shark Problem"
  },
+ "ytv:IGptIKqRRqA": {
+  "first_seen": "2026-12-30T19:16:04+00:00",
+  "source": "yt-transcripts",
+  "title": "The Question That Made a Navy SEAL Furious \ud83d\ude21"
+ },
  "ytv:II97txqboTw": {
   "first_seen": "2026-12-13T06:30:32+00:00",
   "source": "yt-transcripts",
@@ -27091,6 +27117,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "DHH: Future of Programming, AI, Agentic Engineering, Vibe Coding & Linux | Lex Fridman Podcast #501"
+ },
+ "ytv:NYFcj2jokBk": {
+  "first_seen": "2026-12-30T19:16:04+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump Warns of WW3, Says New Chip Bill Will Cause It"
  },
  "ytv:NZLSMbB4xYE": {
   "first_seen": "2026-12-02T23:10:30+00:00",
@@ -32731,6 +32762,11 @@
   "first_seen": "2026-12-24T16:50:37+00:00",
   "source": "yt-transcripts",
   "title": "Why I Shorted Zcash at 807 on Anthropic News"
+ },
+ "ytv:YGm1BdVoNR4": {
+  "first_seen": "2026-12-30T19:16:04+00:00",
+  "source": "yt-transcripts",
+  "title": "Goddamn, we\u2019re losing the war with Iran so bad, it converted Japan to Islam #dailyshow"
  },
  "ytv:YIyQunYR4V0": {
   "first_seen": "2026-12-29T21:05:37+00:00",
