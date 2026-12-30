@@ -1625,6 +1625,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=a7JPQZbdec0"
    },
+   "aQM9Z-h_VzM": {
+    "channel": "PowerfulJRE",
+    "next": "2026-12-30T18:25:36+00:00",
+    "title": "JRE MMA Show #192 with John Danaher & Gordon Ryan",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=aQM9Z-h_VzM"
+   },
    "aflUnGlkKhI": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-30T12:10:56+00:00",
@@ -34344,6 +34351,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "Why The French Paid To Eat Mummies."
+ },
+ "ytv:aQM9Z-h_VzM": {
+  "first_seen": "2026-12-30T18:25:36+00:00",
+  "source": "yt-transcripts",
+  "title": "JRE MMA Show #192 with John Danaher & Gordon Ryan"
  },
  "ytv:aRcOp2j4eTw": {
   "first_seen": "2026-12-29T04:10:58+00:00",
