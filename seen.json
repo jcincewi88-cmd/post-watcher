@@ -1443,6 +1443,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=JUIr6hHPl-M"
    },
+   "JY6X4puZC68": {
+    "channel": "C-SPAN",
+    "next": "2026-12-30T21:26:08+00:00",
+    "title": "Mamdani previews NYE in Times Square with B.o.B. lyrics",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=JY6X4puZC68"
+   },
    "JhKN5_-1ZN8": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-30T12:20:48+00:00",
@@ -1491,6 +1498,13 @@
     "title": "Treasury, IRS propose new reporting rules for nonprofit fiscal sponsors",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=LQ4l5nxOEZs"
+   },
+   "LsqDC_qRuTg": {
+    "channel": "Face the Nation",
+    "next": "2026-12-30T21:26:08+00:00",
+    "title": "Democrats skeptical of idea Cuba posed imminent threat to U.S.",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=LsqDC_qRuTg"
    },
    "Lxp-D7y49ug": {
     "channel": "VirtualBacon",
@@ -25221,6 +25235,11 @@
   "source": "yt-transcripts",
   "title": "In the future, humans and AI will be \"one thing,\" Ejaaz Ahamadeen says."
  },
+ "ytv:JY6X4puZC68": {
+  "first_seen": "2026-12-30T21:26:08+00:00",
+  "source": "yt-transcripts",
+  "title": "Mamdani previews NYE in Times Square with B.o.B. lyrics"
+ },
  "ytv:JYLatsvf9RA": {
   "first_seen": "2026-12-09T00:20:23+00:00",
   "source": "yt-transcripts",
@@ -26530,6 +26549,11 @@
   "first_seen": "2026-12-15T19:25:30+00:00",
   "source": "yt-transcripts",
   "title": "China's President Xi Jinping Delivers Powerful Closing Remarks at G20 Summit - 12/15/26"
+ },
+ "ytv:LsqDC_qRuTg": {
+  "first_seen": "2026-12-30T21:26:08+00:00",
+  "source": "yt-transcripts",
+  "title": "Democrats skeptical of idea Cuba posed imminent threat to U.S."
  },
  "ytv:LtOz162KzKE": {
   "first_seen": "2026-11-30T18:20:36+00:00",
