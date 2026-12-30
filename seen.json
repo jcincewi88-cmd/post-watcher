@@ -1366,6 +1366,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=aflUnGlkKhI"
    },
+   "bVK0QSvEkLM": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-30T02:40:41+00:00",
+    "title": "Trump calls out lawmakers over Cuba strikes",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=bVK0QSvEkLM"
+   },
    "cpSsBftzKZo": {
     "channel": "Financial Times",
     "next": "2026-12-30T00:31:00+00:00",
@@ -34136,6 +34143,11 @@
   "first_seen": "2026-11-26T20:15:24+00:00",
   "source": "yt-transcripts",
   "title": "How Iran Really Beat Trump."
+ },
+ "ytv:bVK0QSvEkLM": {
+  "first_seen": "2026-12-30T02:40:41+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump calls out lawmakers over Cuba strikes"
  },
  "ytv:bVtgH5djfV0": {
   "first_seen": "2026-12-19T18:15:30+00:00",
