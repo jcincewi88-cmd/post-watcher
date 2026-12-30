@@ -1331,6 +1331,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=O-q21nONALA"
    },
+   "QdfS8rZVdUM": {
+    "channel": "Fox Business",
+    "next": "2026-12-30T10:50:38+00:00",
+    "title": "HEATED EXCHANGE: US, Cuban ambassadors SPAR over strikes",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=QdfS8rZVdUM"
+   },
    "RDIvw-VW6bM": {
     "channel": "The White House",
     "next": "2026-12-30T07:00:56+00:00",
@@ -28225,6 +28232,11 @@
   "first_seen": "2026-12-15T19:50:27+00:00",
   "source": "yt-transcripts",
   "title": "TONIGHT: Jack Gordon | Timcast IRL"
+ },
+ "ytv:QdfS8rZVdUM": {
+  "first_seen": "2026-12-30T10:50:38+00:00",
+  "source": "yt-transcripts",
+  "title": "HEATED EXCHANGE: US, Cuban ambassadors SPAR over strikes"
  },
  "ytv:QeH2bBxv0Ho": {
   "first_seen": "2026-12-13T03:10:22+00:00",
