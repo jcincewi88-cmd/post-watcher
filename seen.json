@@ -1744,6 +1744,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=qt_iOo4jGcA"
    },
+   "rGI7bexstdo": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-30T17:35:39+00:00",
+    "title": "LIVE: Covering the Latest on the U.S. Airstrikes in Cuba & 2026 Political Year in Review - 12/30/26",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=rGI7bexstdo"
+   },
    "rhBF1FGxNPQ": {
     "channel": "Fox Business",
     "next": "2026-12-30T11:35:41+00:00",
@@ -43042,6 +43049,11 @@
   "first_seen": "2026-12-14T23:10:28+00:00",
   "source": "yt-transcripts",
   "title": "Is this the standard now?"
+ },
+ "ytv:rGI7bexstdo": {
+  "first_seen": "2026-12-30T17:35:39+00:00",
+  "source": "yt-transcripts",
+  "title": "LIVE: Covering the Latest on the U.S. Airstrikes in Cuba & 2026 Political Year in Review - 12/30/26"
  },
  "ytv:rGPYY2yqNqg": {
   "first_seen": "2026-11-28T11:15:27+00:00",
