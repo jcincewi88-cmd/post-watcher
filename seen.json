@@ -1380,6 +1380,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Pph-w0clngs"
    },
+   "PuKiAfct1ZA": {
+    "channel": "Fox Business",
+    "next": "2026-12-30T16:25:48+00:00",
+    "title": "'WE WILL FIND YOU': Iranian elites STRANDED after US Treasury grounds their flights",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=PuKiAfct1ZA"
+   },
    "QBC6uizjyM0": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-30T14:36:00+00:00",
@@ -28026,6 +28033,11 @@
   "first_seen": "2026-11-24T14:10:29+00:00",
   "source": "yt-transcripts",
   "title": "Why Gold Keeps CRASHING."
+ },
+ "ytv:PuKiAfct1ZA": {
+  "first_seen": "2026-12-30T16:25:48+00:00",
+  "source": "yt-transcripts",
+  "title": "'WE WILL FIND YOU': Iranian elites STRANDED after US Treasury grounds their flights"
  },
  "ytv:PvcS-hY2-k0": {
   "first_seen": "2026-12-10T00:15:46+00:00",
