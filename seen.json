@@ -1667,6 +1667,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=_dhUH31zlto"
    },
+   "_fxsi-uitH0": {
+    "channel": "Guardian News",
+    "next": "2026-12-30T19:36:05+00:00",
+    "title": "Massive storm floods northern California",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=_fxsi-uitH0"
+   },
    "a7JPQZbdec0": {
     "channel": "VICE News",
     "next": "2026-12-30T07:00:56+00:00",
@@ -1918,6 +1925,13 @@
     "title": "TOO CLOSE FOR COMFORT: Why Cuba\u2019s drone stockpile raised concerns",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=qt_iOo4jGcA"
+   },
+   "r8byGQ3Yp6M": {
+    "channel": "The New York Times",
+    "next": "2026-12-30T19:36:05+00:00",
+    "title": "Behind Trump\u2019s Western Hemisphere Power Play",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=r8byGQ3Yp6M"
    },
    "rGI7bexstdo": {
     "channel": "Right Side Broadcasting Network",
@@ -34126,6 +34140,11 @@
   "source": "yt-transcripts",
   "title": "FULL EVENT: U.S. Army Holds Press Conference on Controversial Ammunition Plant Demolition - 11/24/26"
  },
+ "ytv:_fxsi-uitH0": {
+  "first_seen": "2026-12-30T19:36:05+00:00",
+  "source": "yt-transcripts",
+  "title": "Massive storm floods northern California"
+ },
  "ytv:_hTDPVAqa4o": {
   "first_seen": "2026-12-08T14:05:28+00:00",
   "source": "yt-transcripts",
@@ -43295,6 +43314,11 @@
   "first_seen": "2026-12-28T14:50:42+00:00",
   "source": "yt-transcripts",
   "title": "Trump gives press conference after launching strikes on Cuba - watch live"
+ },
+ "ytv:r8byGQ3Yp6M": {
+  "first_seen": "2026-12-30T19:36:05+00:00",
+  "source": "yt-transcripts",
+  "title": "Behind Trump\u2019s Western Hemisphere Power Play"
  },
  "ytv:r8zFAZr1uKY": {
   "first_seen": "2026-11-24T01:35:19+00:00",
