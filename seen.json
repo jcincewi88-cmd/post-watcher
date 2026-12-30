@@ -1261,6 +1261,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=JeZ9xx5EQcI"
    },
+   "LFBMC85GG6E": {
+    "channel": "Fox Business",
+    "next": "2026-12-30T00:16:02+00:00",
+    "title": "\u2018ILLEGAL ACT OF WAR\u2019: DSA condemns Trump administration\u2019s Cuba strikes",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=LFBMC85GG6E"
+   },
    "O-q21nONALA": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-30T00:01:00+00:00",
@@ -25130,6 +25137,11 @@
   "first_seen": "2026-11-28T16:05:24+00:00",
   "source": "yt-transcripts",
   "title": "Rick Ross Knew He Was DIFFERENT"
+ },
+ "ytv:LFBMC85GG6E": {
+  "first_seen": "2026-12-30T00:16:02+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018ILLEGAL ACT OF WAR\u2019: DSA condemns Trump administration\u2019s Cuba strikes"
  },
  "ytv:LG95xxatlzk": {
   "first_seen": "2026-12-11T13:40:33+00:00",
