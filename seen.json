@@ -1296,6 +1296,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Bz57m7f2WNc"
    },
+   "Ca5dy9PsIb8": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-30T17:15:37+00:00",
+    "title": "Meta's AI Chief Called Humans Stupid",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Ca5dy9PsIb8"
+   },
    "ET3pJxNtZeU": {
     "channel": "Yahoo Finance",
     "next": "2026-12-30T07:00:56+00:00",
@@ -20921,6 +20928,11 @@
   "first_seen": "2026-11-30T21:50:24+00:00",
   "source": "yt-transcripts",
   "title": "What\u2019s living in this Home Depot pond?"
+ },
+ "ytv:Ca5dy9PsIb8": {
+  "first_seen": "2026-12-30T17:15:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Meta's AI Chief Called Humans Stupid"
  },
  "ytv:CaZ6hl_Jyjw": {
   "first_seen": "2026-11-24T22:50:25+00:00",
