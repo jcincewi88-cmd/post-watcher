@@ -1303,6 +1303,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=LFBMC85GG6E"
    },
+   "MUVSdlOV6ko": {
+    "channel": "Club Random Podcast",
+    "next": "2026-12-30T03:15:41+00:00",
+    "title": "How Chevy Chase Found Out John Belushi Died",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=MUVSdlOV6ko"
+   },
    "O-q21nONALA": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-30T00:01:00+00:00",
@@ -25982,6 +25989,11 @@
   "first_seen": "2026-12-16T11:15:30+00:00",
   "source": "yt-transcripts",
   "title": "Why electric vehicles are better than gas, according to a climate economist"
+ },
+ "ytv:MUVSdlOV6ko": {
+  "first_seen": "2026-12-30T03:15:41+00:00",
+  "source": "yt-transcripts",
+  "title": "How Chevy Chase Found Out John Belushi Died"
  },
  "ytv:MUYt6PB6pIg": {
   "first_seen": "2026-12-15T21:10:34+00:00",
