@@ -1310,6 +1310,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=RDIvw-VW6bM"
    },
+   "RyYNTMHaWtA": {
+    "channel": "C-SPAN",
+    "next": "2026-12-30T01:30:56+00:00",
+    "title": "President Trump on U.S. strikes on Cuba",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=RyYNTMHaWtA"
+   },
    "Z-tcFxXCPns": {
     "channel": "Yahoo Finance",
     "next": "2026-12-30T01:36:31+00:00",
@@ -1372,6 +1379,13 @@
     "title": "everyone had the week off except Marco",
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=hexg3jRmLZQ"
+   },
+   "i3sgx89oiCw": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-30T01:30:56+00:00",
+    "title": "Trump: \u2018We\u2019re going to have a free Cuba\u2019",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=i3sgx89oiCw"
    },
    "i5P4T2bgXwI": {
     "channel": "The White House",
@@ -28743,6 +28757,11 @@
   "source": "yt-transcripts",
   "title": "A \u2018free Cuba\u2019 would be an enormous economic build up for wold: Art Laffer"
  },
+ "ytv:RyYNTMHaWtA": {
+  "first_seen": "2026-12-30T01:30:56+00:00",
+  "source": "yt-transcripts",
+  "title": "President Trump on U.S. strikes on Cuba"
+ },
  "ytv:RzTfDVIFE10": {
   "first_seen": "2026-12-12T21:15:28+00:00",
   "source": "yt-transcripts",
@@ -37477,6 +37496,11 @@
   "first_seen": "2026-12-28T19:25:38+00:00",
   "source": "yt-transcripts",
   "title": "Is the Fed a bigger problem than China, as Trump says? | The 8:30"
+ },
+ "ytv:i3sgx89oiCw": {
+  "first_seen": "2026-12-30T01:30:56+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump: \u2018We\u2019re going to have a free Cuba\u2019"
  },
  "ytv:i4QCGrLy2vY": {
   "first_seen": "2026-12-03T19:10:30+00:00",
