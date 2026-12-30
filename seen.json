@@ -1324,6 +1324,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=MUVSdlOV6ko"
    },
+   "NNgv9OBBz1M": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-30T05:15:40+00:00",
+    "title": "Trump reportedly warned of Iranian drones delivered to Cuba",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=NNgv9OBBz1M"
+   },
    "O-q21nONALA": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-30T00:01:00+00:00",
@@ -26486,6 +26493,11 @@
   "first_seen": "2026-12-12T17:30:34+00:00",
   "source": "yt-transcripts",
   "title": "Powerful blast at Serbian explosives factory causes fatalities, injures hundreds"
+ },
+ "ytv:NNgv9OBBz1M": {
+  "first_seen": "2026-12-30T05:15:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump reportedly warned of Iranian drones delivered to Cuba"
  },
  "ytv:NNv1Eq5_V9o": {
   "first_seen": "2026-11-25T01:50:23+00:00",
