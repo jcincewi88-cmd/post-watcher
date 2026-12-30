@@ -1240,6 +1240,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=7oGQTcda8pw"
    },
+   "90z3rP8RC2M": {
+    "channel": "Guardian News",
+    "next": "2026-12-30T04:10:48+00:00",
+    "title": "Cuba condemns US strikes as illegal aggression over \u2018false pretext\u2019 at UN security council",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=90z3rP8RC2M"
+   },
    "9TLe7chdoCw": {
     "channel": "IMPAULSIVE",
     "next": "2026-12-30T00:55:42+00:00",
@@ -1302,6 +1309,13 @@
     "title": "\u2018ILLEGAL ACT OF WAR\u2019: DSA condemns Trump administration\u2019s Cuba strikes",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=LFBMC85GG6E"
+   },
+   "LQ4l5nxOEZs": {
+    "channel": "Fox Business",
+    "next": "2026-12-30T04:10:48+00:00",
+    "title": "Treasury, IRS propose new reporting rules for nonprofit fiscal sponsors",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=LQ4l5nxOEZs"
    },
    "MUVSdlOV6ko": {
     "channel": "Club Random Podcast",
@@ -1484,6 +1498,13 @@
     "title": "Every Homeowner Needs to Hear This \ud83d\ude33",
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=oX0dV33N6hs"
+   },
+   "qIES4tbeptc": {
+    "channel": "C-SPAN",
+    "next": "2026-12-30T04:10:48+00:00",
+    "title": "Secretary Rubio Wants Cuba to Choose Their Own Leaders",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=qIES4tbeptc"
    },
    "rbLX1QwsNnk": {
     "channel": "Yahoo Finance",
@@ -18942,6 +18963,11 @@
   "source": "yt-transcripts",
   "title": "Princess Diana's 'revenge dress' goes on auction in New York \u2013 watch live via Sotheby's"
  },
+ "ytv:90z3rP8RC2M": {
+  "first_seen": "2026-12-30T04:10:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Cuba condemns US strikes as illegal aggression over \u2018false pretext\u2019 at UN security council"
+ },
  "ytv:91AxeEnWkAg": {
   "first_seen": "2026-12-09T20:25:33+00:00",
   "source": "yt-transcripts",
@@ -25441,6 +25467,11 @@
   "first_seen": "2026-12-04T08:15:20+00:00",
   "source": "yt-transcripts",
   "title": "'EXCEPTIONAL': Experts weigh in on Trump's economic momentum"
+ },
+ "ytv:LQ4l5nxOEZs": {
+  "first_seen": "2026-12-30T04:10:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Treasury, IRS propose new reporting rules for nonprofit fiscal sponsors"
  },
  "ytv:LQC4VoBSy4I": {
   "first_seen": "2026-12-24T15:15:45+00:00",
@@ -42051,6 +42082,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "\u2018TOTAL LIES!\u2019 Bernard-Henri L\u00e9vy x Mehdi Hasan on Trump, Iran, Gaza, Putin & More"
+ },
+ "ytv:qIES4tbeptc": {
+  "first_seen": "2026-12-30T04:10:48+00:00",
+  "source": "yt-transcripts",
+  "title": "Secretary Rubio Wants Cuba to Choose Their Own Leaders"
  },
  "ytv:qJIgLsrgIpY": {
   "first_seen": "2026-12-14T20:40:49+00:00",
