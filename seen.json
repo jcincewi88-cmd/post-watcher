@@ -1534,6 +1534,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=nkSD31dzilg"
    },
+   "nx6jn_-mEFA": {
+    "channel": "Timcast IRL",
+    "next": "2026-12-30T14:10:45+00:00",
+    "title": "Dems Call For IMPEACHING TRUMP Over Cuba",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=nx6jn_-mEFA"
+   },
    "oVgiYYvaI8U": {
     "channel": "Guardian News",
     "next": "2026-12-30T07:00:56+00:00",
@@ -40985,6 +40992,11 @@
   "first_seen": "2026-12-13T01:25:33+00:00",
   "source": "yt-transcripts",
   "title": "WATCH: VP Vance remarks at G20 summit in Florida"
+ },
+ "ytv:nx6jn_-mEFA": {
+  "first_seen": "2026-12-30T14:10:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Dems Call For IMPEACHING TRUMP Over Cuba"
  },
  "ytv:nxHZrw0_u58": {
   "first_seen": "2026-12-20T22:48:51+00:00",
