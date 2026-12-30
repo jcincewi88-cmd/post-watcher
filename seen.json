@@ -1219,6 +1219,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=0-SlN9heBag"
    },
+   "33Le4qFGhzY": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-30T02:20:36+00:00",
+    "title": "FULL EVENT: President Trump Holds a Meeting With Leaders of the Shield of the Americas - 12/29/26",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=33Le4qFGhzY"
+   },
    "36YEoFi8Nbc": {
     "channel": "Yahoo Finance",
     "next": "2026-12-30T05:40:44+00:00",
@@ -15832,6 +15839,11 @@
   "first_seen": "2026-12-22T23:35:40+00:00",
   "source": "yt-transcripts",
   "title": "Powerful Christmas week storm to impact travel across the US"
+ },
+ "ytv:33Le4qFGhzY": {
+  "first_seen": "2026-12-30T02:20:36+00:00",
+  "source": "yt-transcripts",
+  "title": "FULL EVENT: President Trump Holds a Meeting With Leaders of the Shield of the Americas - 12/29/26"
  },
  "ytv:344IbovyCUA": {
   "first_seen": "2026-12-04T23:25:27+00:00",
