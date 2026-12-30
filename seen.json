@@ -1436,6 +1436,13 @@
     "tries": 4,
     "url": "https://www.youtube.com/watch?v=cpSsBftzKZo"
    },
+   "gn1axDJtUvM": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-30T13:01:21+00:00",
+    "title": "TOP STORIES: Cuba latest, Lindsay Clancy hearing, New Year\u2019s Eve preps",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=gn1axDJtUvM"
+   },
    "hexg3jRmLZQ": {
     "channel": "The Daily Wire",
     "next": "2026-12-30T08:10:56+00:00",
@@ -36960,6 +36967,11 @@
   "first_seen": "2026-12-15T20:55:26+00:00",
   "source": "yt-transcripts",
   "title": "SC Kohl's shooting: new details revealed after 4 men shot"
+ },
+ "ytv:gn1axDJtUvM": {
+  "first_seen": "2026-12-30T13:01:21+00:00",
+  "source": "yt-transcripts",
+  "title": "TOP STORIES: Cuba latest, Lindsay Clancy hearing, New Year\u2019s Eve preps"
  },
  "ytv:gocI1srVc04": {
   "first_seen": "2026-12-24T18:10:56+00:00",
