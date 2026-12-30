@@ -1555,6 +1555,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=QBC6uizjyM0"
    },
+   "QYHeeOZJfYE": {
+    "channel": "Business Insider",
+    "next": "2026-12-30T21:13:37+00:00",
+    "title": "What happens when #AI advancements go beyond human understanding? #aiinsider #technology #science",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=QYHeeOZJfYE"
+   },
    "QdfS8rZVdUM": {
     "channel": "Fox Business",
     "next": "2026-12-30T10:50:38+00:00",
@@ -28991,6 +28998,11 @@
   "first_seen": "2026-12-26T16:11:05+00:00",
   "source": "yt-transcripts",
   "title": "Timoth\u00e9e Chalamet, Erika Kirk, & A Look Back From Outer Space | The Tim Dillon Show #527"
+ },
+ "ytv:QYHeeOZJfYE": {
+  "first_seen": "2026-12-30T21:13:37+00:00",
+  "source": "yt-transcripts",
+  "title": "What happens when #AI advancements go beyond human understanding? #aiinsider #technology #science"
  },
  "ytv:QYKqZQXTaOA": {
   "first_seen": "2026-12-04T18:10:27+00:00",
