@@ -1989,6 +1989,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=tiVXYEhcJwo"
    },
+   "vJwK_ZZ8aZw": {
+    "channel": "Right Side Broadcasting Network",
+    "next": "2026-12-30T20:00:47+00:00",
+    "title": "INTERVIEW - Pastor Brad Brandon Joins Matthew Alvarez for an Interview - 12/30/25",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=vJwK_ZZ8aZw"
+   },
    "vRvKJqx9iWM": {
     "channel": "Yahoo Finance",
     "next": "2026-12-30T15:06:00+00:00",
@@ -45468,6 +45475,11 @@
   "first_seen": "2026-12-08T21:15:38+00:00",
   "source": "yt-transcripts",
   "title": "Scientists map world\u2019s largest tropical marine forest off Brazil\u2019s coast"
+ },
+ "ytv:vJwK_ZZ8aZw": {
+  "first_seen": "2026-12-30T20:00:47+00:00",
+  "source": "yt-transcripts",
+  "title": "INTERVIEW - Pastor Brad Brandon Joins Matthew Alvarez for an Interview - 12/30/25"
  },
  "ytv:vK9FcxdtpZE": {
   "first_seen": "2026-12-19T00:55:25+00:00",
