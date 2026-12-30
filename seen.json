@@ -1660,6 +1660,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=WGYgQGB9U9I"
    },
+   "X9J-PFJOEeE": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-30T20:41:04+00:00",
+    "title": "DC air collision update: lawmakers & families discuss ROTOR Act",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=X9J-PFJOEeE"
+   },
    "YGm1BdVoNR4": {
     "channel": "The Daily Show",
     "next": "2026-12-30T19:16:04+00:00",
@@ -1848,6 +1855,13 @@
     "title": "What is Trump's endgame for Cuba? | FT #shorts",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=jBKFgEyP_XY"
+   },
+   "jCzAQb0EQgE": {
+    "channel": "All-In Podcast",
+    "next": "2026-12-30T20:41:04+00:00",
+    "title": "All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=jCzAQb0EQgE"
    },
    "lJZZEju5bPs": {
     "channel": "The Wall Street Journal",
@@ -32312,6 +32326,11 @@
   "source": "yt-transcripts",
   "title": "World\u2019s largest sculpture of the sun unveiled in London"
  },
+ "ytv:X9J-PFJOEeE": {
+  "first_seen": "2026-12-30T20:41:04+00:00",
+  "source": "yt-transcripts",
+  "title": "DC air collision update: lawmakers & families discuss ROTOR Act"
+ },
  "ytv:X9hUgEy__ZE": {
   "first_seen": "2026-11-25T13:05:27+00:00",
   "source": "yt-transcripts",
@@ -39151,6 +39170,11 @@
   "first_seen": "2026-12-21T01:20:55+00:00",
   "source": "yt-transcripts",
   "title": "'VERY TROUBLING': Booking.com CEO pans 'unjust' tech tax"
+ },
+ "ytv:jCzAQb0EQgE": {
+  "first_seen": "2026-12-30T20:41:04+00:00",
+  "source": "yt-transcripts",
+  "title": "All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba"
  },
  "ytv:jDqfexHXJ0Q": {
   "first_seen": "2026-12-12T16:05:26+00:00",
