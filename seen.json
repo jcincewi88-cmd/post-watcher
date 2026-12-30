@@ -1856,6 +1856,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=jBKFgEyP_XY"
    },
+   "jCYyyZKiPKE": {
+    "channel": "Financial Times",
+    "next": "2026-12-30T20:45:58+00:00",
+    "title": "My 2027 predictions | FT #shorts",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=jCYyyZKiPKE"
+   },
    "jCzAQb0EQgE": {
     "channel": "All-In Podcast",
     "next": "2026-12-30T20:41:04+00:00",
@@ -39170,6 +39177,11 @@
   "first_seen": "2026-12-21T01:20:55+00:00",
   "source": "yt-transcripts",
   "title": "'VERY TROUBLING': Booking.com CEO pans 'unjust' tech tax"
+ },
+ "ytv:jCYyyZKiPKE": {
+  "first_seen": "2026-12-30T20:45:58+00:00",
+  "source": "yt-transcripts",
+  "title": "My 2027 predictions | FT #shorts"
  },
  "ytv:jCzAQb0EQgE": {
   "first_seen": "2026-12-30T20:41:04+00:00",
