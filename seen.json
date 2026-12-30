@@ -1548,6 +1548,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=R6cv63kt_6E"
    },
+   "RAYY5tjC79U": {
+    "channel": "Danny Jones",
+    "next": "2026-12-30T20:20:40+00:00",
+    "title": "What Happens If You Dive Into a Brine Lake?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=RAYY5tjC79U"
+   },
    "RDIvw-VW6bM": {
     "channel": "The White House",
     "next": "2026-12-30T07:00:56+00:00",
@@ -2072,6 +2079,13 @@
     "title": "Cubans Are Risking Their Lives to Escape",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=yKGqd_KC6UU"
+   },
+   "zk6Tync2W7U": {
+    "channel": "Paul Barron Network",
+    "next": "2026-12-30T20:20:40+00:00",
+    "title": "First Double Death Cross in 30 Years\ud83d\udea8Crash or Fakeout?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=zk6Tync2W7U"
    }
   },
   "yt_stats": {
@@ -29159,6 +29173,11 @@
   "source": "yt-transcripts",
   "title": "Who would\u2019ve thought it would take this long for Trump\u2019s crypto to collapse? #DailyShow #Trump"
  },
+ "ytv:RAYY5tjC79U": {
+  "first_seen": "2026-12-30T20:20:40+00:00",
+  "source": "yt-transcripts",
+  "title": "What Happens If You Dive Into a Brine Lake?"
+ },
  "ytv:RAqCaZ0LxSQ": {
   "first_seen": "2026-11-25T01:30:26+00:00",
   "source": "yt-transcripts",
@@ -47973,6 +47992,11 @@
   "first_seen": "2026-11-25T20:15:35+00:00",
   "source": "yt-transcripts",
   "title": "Why are so many Border Patrol agents Latino?"
+ },
+ "ytv:zk6Tync2W7U": {
+  "first_seen": "2026-12-30T20:20:40+00:00",
+  "source": "yt-transcripts",
+  "title": "First Double Death Cross in 30 Years\ud83d\udea8Crash or Fakeout?"
  },
  "ytv:zk6Wftiikpk": {
   "first_seen": "2026-12-28T20:10:38+00:00",
