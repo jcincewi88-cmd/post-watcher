@@ -1471,6 +1471,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=rbLX1QwsNnk"
    },
+   "tiVXYEhcJwo": {
+    "channel": "Fox Business",
+    "next": "2026-12-30T02:46:03+00:00",
+    "title": "\u2018HAVE NO FEAR, EARNINGS GROWTH IS HERE\u2019: Expert shares investment playbook",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=tiVXYEhcJwo"
+   },
    "xrXVAbb7Zrc": {
     "channel": "Fox Business",
     "next": "2026-12-30T00:31:00+00:00",
@@ -43663,6 +43670,11 @@
   "first_seen": "2026-12-10T23:00:34+00:00",
   "source": "yt-transcripts",
   "title": "Zohran Mamdani Explains How His TAX THE RICH Proposal Will BENEFIT NEW YORKERS"
+ },
+ "ytv:tiVXYEhcJwo": {
+  "first_seen": "2026-12-30T02:46:03+00:00",
+  "source": "yt-transcripts",
+  "title": "\u2018HAVE NO FEAR, EARNINGS GROWTH IS HERE\u2019: Expert shares investment playbook"
  },
  "ytv:tk8h0zxYSd8": {
   "first_seen": "2026-12-05T00:40:25+00:00",
