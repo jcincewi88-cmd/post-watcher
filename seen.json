@@ -1786,6 +1786,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=rGI7bexstdo"
    },
+   "rbJR4juUY2E": {
+    "channel": "JRE Clips",
+    "next": "2026-12-30T18:10:41+00:00",
+    "title": "John Danaher Explains His Philosophy About Jiu-Jitsu and Life",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=rbJR4juUY2E"
+   },
    "rhBF1FGxNPQ": {
     "channel": "Fox Business",
     "next": "2026-12-30T11:35:41+00:00",
@@ -43319,6 +43326,11 @@
   "first_seen": "2026-12-06T05:15:36+00:00",
   "source": "yt-transcripts",
   "title": "Are bonds back in the conversation?"
+ },
+ "ytv:rbJR4juUY2E": {
+  "first_seen": "2026-12-30T18:10:41+00:00",
+  "source": "yt-transcripts",
+  "title": "John Danaher Explains His Philosophy About Jiu-Jitsu and Life"
  },
  "ytv:rbLX1QwsNnk": {
   "first_seen": "2026-12-29T15:10:43+00:00",
