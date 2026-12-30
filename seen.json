@@ -1233,6 +1233,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=7oGQTcda8pw"
    },
+   "9TLe7chdoCw": {
+    "channel": "IMPAULSIVE",
+    "next": "2026-12-30T00:55:42+00:00",
+    "title": "Mike Majlak SNAPS on Ray \ud83d\ude2d",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=9TLe7chdoCw"
+   },
    "AYc907EpX9g": {
     "channel": "The Daily Wire",
     "next": "2026-12-29T23:55:41+00:00",
@@ -1246,6 +1253,13 @@
     "title": "Is AI making it harder to get your first job?",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=ET3pJxNtZeU"
+   },
+   "EvOyk38Zflc": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-30T00:55:42+00:00",
+    "title": "Patrick Moorhead Says Anthropic's Tracking Controversy 'Clearly Went Across the Line'",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=EvOyk38Zflc"
    },
    "HVOt3F62Hps": {
     "channel": "Right Side Broadcasting Network",
@@ -19042,6 +19056,11 @@
   "source": "yt-transcripts",
   "title": "Fed Hike Fallout \ud83d\udcc9 Hawks Threaten Christmas Rally"
  },
+ "ytv:9TLe7chdoCw": {
+  "first_seen": "2026-12-30T00:55:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Mike Majlak SNAPS on Ray \ud83d\ude2d"
+ },
  "ytv:9TsHTdhrCoE": {
   "first_seen": "2026-12-11T21:50:38+00:00",
   "source": "yt-transcripts",
@@ -21801,6 +21820,11 @@
   "first_seen": "2026-12-10T17:05:33+00:00",
   "source": "yt-transcripts",
   "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)"
+ },
+ "ytv:EvOyk38Zflc": {
+  "first_seen": "2026-12-30T00:55:42+00:00",
+  "source": "yt-transcripts",
+  "title": "Patrick Moorhead Says Anthropic's Tracking Controversy 'Clearly Went Across the Line'"
  },
  "ytv:EwH5ENKBZrE": {
   "first_seen": "2026-12-03T00:10:28+00:00",
