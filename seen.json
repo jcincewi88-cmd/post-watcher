@@ -1520,6 +1520,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=qt_iOo4jGcA"
    },
+   "rhBF1FGxNPQ": {
+    "channel": "Fox Business",
+    "next": "2026-12-30T11:35:41+00:00",
+    "title": "CUBA RESPONSE: GOP lawmaker challenges Democratic Socialists defending Havana",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=rhBF1FGxNPQ"
+   },
    "tiVXYEhcJwo": {
     "channel": "Fox Business",
     "next": "2026-12-30T07:00:56+00:00",
@@ -42859,6 +42866,11 @@
   "first_seen": "2026-11-25T16:10:33+00:00",
   "source": "yt-transcripts",
   "title": "Kilmar Abrego Garcia SELF-DEPORTS to Spain, He is GONE"
+ },
+ "ytv:rhBF1FGxNPQ": {
+  "first_seen": "2026-12-30T11:35:41+00:00",
+  "source": "yt-transcripts",
+  "title": "CUBA RESPONSE: GOP lawmaker challenges Democratic Socialists defending Havana"
  },
  "ytv:rhFseaMGK5k": {
   "first_seen": "2026-12-07T15:10:33+00:00",
