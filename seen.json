@@ -1303,6 +1303,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=HVOt3F62Hps"
    },
+   "J0MByHi_NXA": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-30T15:06:00+00:00",
+    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=J0MByHi_NXA"
+   },
    "JhKN5_-1ZN8": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-30T12:20:48+00:00",
@@ -1624,6 +1631,13 @@
     "title": "\u2018HAVE NO FEAR, EARNINGS GROWTH IS HERE\u2019: Expert shares investment playbook",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=tiVXYEhcJwo"
+   },
+   "vRvKJqx9iWM": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-30T15:06:00+00:00",
+    "title": "Wyoming declares state of emergency after cyberattacks",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=vRvKJqx9iWM"
    },
    "wqzkwDHsBzw": {
     "channel": "Yahoo Finance",
@@ -24305,6 +24319,11 @@
   "source": "yt-transcripts",
   "title": "Congress CRUSHES Trump's Epstein Veto 98-1, DOJ To FIGHT BACK"
  },
+ "ytv:J0MByHi_NXA": {
+  "first_seen": "2026-12-30T15:06:00+00:00",
+  "source": "yt-transcripts",
+  "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)"
+ },
  "ytv:J0zSf9SG4xc": {
   "first_seen": "2026-12-03T21:05:35+00:00",
   "source": "yt-transcripts",
@@ -44859,6 +44878,11 @@
   "first_seen": "2026-12-04T00:05:25+00:00",
   "source": "yt-transcripts",
   "title": "Trump lights National Christmas Tree"
+ },
+ "ytv:vRvKJqx9iWM": {
+  "first_seen": "2026-12-30T15:06:00+00:00",
+  "source": "yt-transcripts",
+  "title": "Wyoming declares state of emergency after cyberattacks"
  },
  "ytv:vS1Y_Mv-7IQ": {
   "first_seen": "2026-12-18T01:45:45+00:00",
