@@ -1219,6 +1219,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=-3-NAwgCqnI"
    },
+   "-uwDZQ4u_Og": {
+    "channel": "Fox Business",
+    "next": "2026-12-30T19:20:40+00:00",
+    "title": "'GO TO CUBA': Former prisoner of war FIRES back at Democratic socialists",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=-uwDZQ4u_Og"
+   },
    "0-SlN9heBag": {
     "channel": "Timcast IRL",
     "next": "2026-12-30T09:30:56+00:00",
@@ -1673,6 +1680,13 @@
     "title": "JRE MMA Show #192 with John Danaher & Gordon Ryan",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=aQM9Z-h_VzM"
+   },
+   "aYFQA_9LKWI": {
+    "channel": "Fox Business",
+    "next": "2026-12-30T19:20:40+00:00",
+    "title": "ESCALATING: US-Cuba tensions RISE amid reports of Iran's involvement #shorts",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=aYFQA_9LKWI"
    },
    "aflUnGlkKhI": {
     "channel": "Right Side Broadcasting Network",
@@ -14642,6 +14656,11 @@
   "first_seen": "2026-12-04T22:40:25+00:00",
   "source": "yt-transcripts",
   "title": "Meet the original"
+ },
+ "ytv:-uwDZQ4u_Og": {
+  "first_seen": "2026-12-30T19:20:40+00:00",
+  "source": "yt-transcripts",
+  "title": "'GO TO CUBA': Former prisoner of war FIRES back at Democratic socialists"
  },
  "ytv:-v9TJAMV-hY": {
   "first_seen": "2026-12-15T19:10:38+00:00",
@@ -34497,6 +34516,11 @@
   "first_seen": "2026-12-29T21:30:52+00:00",
   "source": "yt-transcripts",
   "title": "I Cover Wall Street. Here\u2019s Why I Can\u2019t Trade Stocks."
+ },
+ "ytv:aYFQA_9LKWI": {
+  "first_seen": "2026-12-30T19:20:40+00:00",
+  "source": "yt-transcripts",
+  "title": "ESCALATING: US-Cuba tensions RISE amid reports of Iran's involvement #shorts"
  },
  "ytv:aYtJSSnCwNE": {
   "first_seen": "2026-12-15T15:50:31+00:00",
