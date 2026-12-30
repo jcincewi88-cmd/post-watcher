@@ -1562,6 +1562,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=RyYNTMHaWtA"
    },
+   "S37PiOGylCY": {
+    "channel": "Business Insider",
+    "next": "2026-12-30T20:05:34+00:00",
+    "title": "What $1,830 in rent gets a street #poet in #Brooklyn #nyc #streetpoetry #rentstabilized #thepaycheck",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=S37PiOGylCY"
+   },
    "SwsDXXj3LY4": {
     "channel": "C-SPAN",
     "next": "2026-12-30T18:16:06+00:00",
@@ -1862,6 +1869,13 @@
     "title": "What Navy SEALs Found at the Red Wings Crash Site \ud83d\ude14",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=nkSD31dzilg"
+   },
+   "nnuoFK-H7Yw": {
+    "channel": "Washington Post",
+    "next": "2026-12-30T20:05:34+00:00",
+    "title": "Car crashes through Hobby Lobby",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=nnuoFK-H7Yw"
    },
    "nwlE853gsPU": {
     "channel": "Fox Business",
@@ -29606,6 +29620,11 @@
   "source": "yt-transcripts",
   "title": "Mamdani stans seek presidential legal workaround for the NYC mayor"
  },
+ "ytv:S37PiOGylCY": {
+  "first_seen": "2026-12-30T20:05:34+00:00",
+  "source": "yt-transcripts",
+  "title": "What $1,830 in rent gets a street #poet in #Brooklyn #nyc #streetpoetry #rentstabilized #thepaycheck"
+ },
  "ytv:S3zT1x-ZH7k": {
   "first_seen": "2026-11-27T20:10:30+00:00",
   "source": "yt-transcripts",
@@ -41600,6 +41619,11 @@
   "first_seen": "2026-12-04T18:20:30+00:00",
   "source": "yt-transcripts",
   "title": "\"I've Never Told This Story\" Real Life GTA 6 Couple Tell All | Mari & Roger Reaves"
+ },
+ "ytv:nnuoFK-H7Yw": {
+  "first_seen": "2026-12-30T20:05:34+00:00",
+  "source": "yt-transcripts",
+  "title": "Car crashes through Hobby Lobby"
  },
  "ytv:noXC8kH0o48": {
   "first_seen": "2026-12-20T22:20:31+00:00",
