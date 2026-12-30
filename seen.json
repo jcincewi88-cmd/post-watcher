@@ -1562,6 +1562,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=UJdas6Vukzc"
    },
+   "Uuk8q5HVxgE": {
+    "channel": "Anthony Pompliano",
+    "next": "2026-12-30T18:31:24+00:00",
+    "title": "Young People Who Avoid AI Will Struggle to Get Jobs",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Uuk8q5HVxgE"
+   },
    "UvLnpnucDms": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-30T07:00:56+00:00",
@@ -30971,6 +30978,11 @@
   "first_seen": "2026-12-09T03:05:19+00:00",
   "source": "yt-transcripts",
   "title": "$3 BILLION TAX HIKE: New York\u2019s 'tax the rich' plan unveiled"
+ },
+ "ytv:Uuk8q5HVxgE": {
+  "first_seen": "2026-12-30T18:31:24+00:00",
+  "source": "yt-transcripts",
+  "title": "Young People Who Avoid AI Will Struggle to Get Jobs"
  },
  "ytv:UukrkMHZMNk": {
   "first_seen": "2026-12-10T20:15:26+00:00",
