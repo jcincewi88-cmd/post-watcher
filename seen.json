@@ -1436,6 +1436,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=VaMAT0YWK3U"
    },
+   "ZS2oH8n1FW8": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-30T15:20:54+00:00",
+    "title": "Meta's AI chief apologizes for calling humans 'stupid'",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=ZS2oH8n1FW8"
+   },
    "Ztbv7hsauEE": {
     "channel": "Fox Business",
     "next": "2026-12-30T07:00:56+00:00",
@@ -32972,6 +32979,11 @@
   "first_seen": "2026-12-01T23:50:23+00:00",
   "source": "yt-transcripts",
   "title": "BREAKING: 'Oracle of Omaha' Warren Buffett dead at 96"
+ },
+ "ytv:ZS2oH8n1FW8": {
+  "first_seen": "2026-12-30T15:20:54+00:00",
+  "source": "yt-transcripts",
+  "title": "Meta's AI chief apologizes for calling humans 'stupid'"
  },
  "ytv:ZSN0AEncgUA": {
   "first_seen": "2026-12-20T17:10:30+00:00",
