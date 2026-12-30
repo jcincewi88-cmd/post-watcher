@@ -29,7 +29,6 @@ jobs:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
           CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: python watcher.py
 
       - name: Save what was seen
