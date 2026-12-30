@@ -1226,6 +1226,13 @@
     "tries": 5,
     "url": "https://www.youtube.com/watch?v=0-SlN9heBag"
    },
+   "0BJjNiLRdLI": {
+    "channel": "C-SPAN",
+    "next": "2026-12-30T18:16:06+00:00",
+    "title": "Trump: Cuba strikes \"widely backed\"",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=0BJjNiLRdLI"
+   },
    "33Le4qFGhzY": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-30T07:00:56+00:00",
@@ -1443,6 +1450,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=O-q21nONALA"
    },
+   "OfrqCJZTuNs": {
+    "channel": "Fox Business",
+    "next": "2026-12-30T18:16:06+00:00",
+    "title": "KT McFarland: Drones are the warfare of the future",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=OfrqCJZTuNs"
+   },
    "Pph-w0clngs": {
     "channel": "Fox Business",
     "next": "2026-12-30T13:05:42+00:00",
@@ -1499,6 +1513,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=RyYNTMHaWtA"
    },
+   "SwsDXXj3LY4": {
+    "channel": "C-SPAN",
+    "next": "2026-12-30T18:16:06+00:00",
+    "title": "Milei calls Cuba a \"murderous dictatorship\"",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=SwsDXXj3LY4"
+   },
    "TD3C1xTLqM4": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-30T07:00:56+00:00",
@@ -1519,6 +1540,13 @@
     "title": "The trade-offs of the new U.S. infrastructure permitting law",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=TtOCMjLuKWQ"
+   },
+   "UEqBylRif6U": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-30T18:16:06+00:00",
+    "title": "Lindsay Clancy case update: judge rejects jury sequestration",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=UEqBylRif6U"
    },
    "UJdas6Vukzc": {
     "channel": "Fox Business",
@@ -1695,6 +1723,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=lOMeCFlGfQI"
    },
+   "l_Z1hyhvwgw": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-30T18:16:06+00:00",
+    "title": "Microsoft's AI Chief Predicts a Cyberattack on Critical Infrastructure in 2027",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=l_Z1hyhvwgw"
+   },
    "nM3yjEv5uvk": {
     "channel": "VirtualBacon",
     "next": "2026-12-30T17:30:43+00:00",
@@ -1708,6 +1743,13 @@
     "title": "THIS is designed to destabilize and to undermine: US Army Special Forces veteran",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=nSLMXIlumtY"
+   },
+   "nkMWOA40wys": {
+    "channel": "C-SPAN",
+    "next": "2026-12-30T18:16:06+00:00",
+    "title": "Trump on G20 in Miami despite Cuba's \"weapons\"",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=nkMWOA40wys"
    },
    "nkSD31dzilg": {
     "channel": "Shawn Ryan Show",
@@ -1744,6 +1786,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=oX0dV33N6hs"
    },
+   "on2qLkQTGpk": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-30T18:16:06+00:00",
+    "title": "Jorge Masvidal's Dad Calls Fidel Castro a Piece of Sh*t",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=on2qLkQTGpk"
+   },
    "pnlx68-LPT0": {
     "channel": "Fox Business",
     "next": "2026-12-30T07:00:56+00:00",
@@ -1764,6 +1813,13 @@
     "title": "Secretary Rubio Wants Cuba to Choose Their Own Leaders",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=qIES4tbeptc"
+   },
+   "qJzKJoah7Kw": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-30T18:16:06+00:00",
+    "title": "Judge issues rulings ahead of Clancy retrial",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=qJzKJoah7Kw"
    },
    "qLaPjajkfxo": {
     "channel": "Anthony Pompliano",
@@ -14666,6 +14722,11 @@
   "first_seen": "2026-12-15T00:45:25+00:00",
   "source": "yt-transcripts",
   "title": "Police footage shows officer pepper-spraying and tasing 70-year-old woman"
+ },
+ "ytv:0BJjNiLRdLI": {
+  "first_seen": "2026-12-30T18:16:06+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump: Cuba strikes \"widely backed\""
  },
  "ytv:0BY3nz-8lNk": {
   "first_seen": "2026-12-16T16:35:28+00:00",
@@ -27592,6 +27653,11 @@
   "source": "yt-transcripts",
   "title": "Trump threatens Ukraine aid cuts, troop withdrawals if government shuts down"
  },
+ "ytv:OfrqCJZTuNs": {
+  "first_seen": "2026-12-30T18:16:06+00:00",
+  "source": "yt-transcripts",
+  "title": "KT McFarland: Drones are the warfare of the future"
+ },
  "ytv:Og7J0bH8Qzg": {
   "first_seen": "2026-12-21T19:35:47+00:00",
   "source": "yt-transcripts",
@@ -29857,6 +29923,11 @@
   "source": "yt-transcripts",
   "title": "Now you too can get the deep, restful sleep that Trump gets in his meetings!"
  },
+ "ytv:SwsDXXj3LY4": {
+  "first_seen": "2026-12-30T18:16:06+00:00",
+  "source": "yt-transcripts",
+  "title": "Milei calls Cuba a \"murderous dictatorship\""
+ },
  "ytv:Sxj7FjS5MhE": {
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
@@ -30536,6 +30607,11 @@
   "first_seen": "2026-12-08T17:30:49+00:00",
   "source": "yt-transcripts",
   "title": "THE UNKNOWN: Gingrich raises CRITICAL question about Mamdani"
+ },
+ "ytv:UEqBylRif6U": {
+  "first_seen": "2026-12-30T18:16:06+00:00",
+  "source": "yt-transcripts",
+  "title": "Lindsay Clancy case update: judge rejects jury sequestration"
  },
  "ytv:UF7KT_ejO_8": {
   "first_seen": "2026-12-07T17:25:23+00:00",
@@ -40067,6 +40143,11 @@
   "source": "yt-transcripts",
   "title": "\u2018VERY RIDICULOUS\u2019: Tax the rich proposal criticized over use of private citizens\u2019 photos"
  },
+ "ytv:l_Z1hyhvwgw": {
+  "first_seen": "2026-12-30T18:16:06+00:00",
+  "source": "yt-transcripts",
+  "title": "Microsoft's AI Chief Predicts a Cyberattack on Critical Infrastructure in 2027"
+ },
  "ytv:l_bK8d5cq-Y": {
   "first_seen": "2026-12-09T18:25:36+00:00",
   "source": "yt-transcripts",
@@ -41287,6 +41368,11 @@
   "source": "yt-transcripts",
   "title": "Elon Musk says he\u2019ll donate another SpaceX share to every kid in America, every year."
  },
+ "ytv:nkMWOA40wys": {
+  "first_seen": "2026-12-30T18:16:06+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump on G20 in Miami despite Cuba's \"weapons\""
+ },
  "ytv:nkSD31dzilg": {
   "first_seen": "2026-12-30T04:45:59+00:00",
   "source": "yt-transcripts",
@@ -41806,6 +41892,11 @@
   "first_seen": "2026-11-27T15:20:44+00:00",
   "source": "yt-transcripts",
   "title": "Do you still need a CRM?"
+ },
+ "ytv:on2qLkQTGpk": {
+  "first_seen": "2026-12-30T18:16:06+00:00",
+  "source": "yt-transcripts",
+  "title": "Jorge Masvidal's Dad Calls Fidel Castro a Piece of Sh*t"
  },
  "ytv:ooiOf5qOtvA": {
   "first_seen": "2026-12-14T21:01:07+00:00",
@@ -42651,6 +42742,11 @@
   "first_seen": "2026-12-14T20:40:49+00:00",
   "source": "yt-transcripts",
   "title": "Why We Have War Fatigue #shorts"
+ },
+ "ytv:qJzKJoah7Kw": {
+  "first_seen": "2026-12-30T18:16:06+00:00",
+  "source": "yt-transcripts",
+  "title": "Judge issues rulings ahead of Clancy retrial"
  },
  "ytv:qKDnzPI1NH8": {
   "first_seen": "2026-11-24T19:50:29+00:00",
