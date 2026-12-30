@@ -1303,6 +1303,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Ca5dy9PsIb8"
    },
+   "DFJ19MOl9Wk": {
+    "channel": "Vox",
+    "next": "2026-12-30T17:20:47+00:00",
+    "title": "2026, in 7 minutes",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=DFJ19MOl9Wk"
+   },
    "ET3pJxNtZeU": {
     "channel": "Yahoo Finance",
     "next": "2026-12-30T07:00:56+00:00",
@@ -21288,6 +21295,11 @@
   "first_seen": "2026-12-05T21:00:49+00:00",
   "source": "yt-transcripts",
   "title": "TSMC Groundbreaking"
+ },
+ "ytv:DFJ19MOl9Wk": {
+  "first_seen": "2026-12-30T17:20:47+00:00",
+  "source": "yt-transcripts",
+  "title": "2026, in 7 minutes"
  },
  "ytv:DGIme8YMHWw": {
   "first_seen": "2026-12-13T00:10:52+00:00",
