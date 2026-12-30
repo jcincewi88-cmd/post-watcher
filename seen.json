@@ -1450,6 +1450,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=Kj17YQIqjUY"
    },
+   "KjCZjAwf-T0": {
+    "channel": "PBD Podcast",
+    "next": "2026-12-30T20:15:37+00:00",
+    "title": "Why Did Cubans Elect Fidel Castro?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=KjCZjAwf-T0"
+   },
    "LFBMC85GG6E": {
     "channel": "Fox Business",
     "next": "2026-12-30T07:00:56+00:00",
@@ -25701,6 +25708,11 @@
   "first_seen": "2026-12-30T01:15:59+00:00",
   "source": "yt-transcripts",
   "title": "\u2018IMPERIALIST AGGRESSION\u2019: DSA condemns US strikes on Cuba"
+ },
+ "ytv:KjCZjAwf-T0": {
+  "first_seen": "2026-12-30T20:15:37+00:00",
+  "source": "yt-transcripts",
+  "title": "Why Did Cubans Elect Fidel Castro?"
  },
  "ytv:KjH4LES6KZE": {
   "first_seen": "2026-12-02T20:40:25+00:00",
