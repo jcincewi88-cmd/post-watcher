@@ -1254,6 +1254,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=3CuoKRqrROM"
    },
+   "4Z42K1ZwFbU": {
+    "channel": "C-SPAN",
+    "next": "2026-12-30T21:46:07+00:00",
+    "title": "U.N. Secretary-General Antonio Guterres Delivers Farewell Remarks",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=4Z42K1ZwFbU"
+   },
    "4aATMmeFfdk": {
     "channel": "IMPAULSIVE",
     "next": "2026-12-30T18:46:15+00:00",
@@ -17359,6 +17366,11 @@
   "first_seen": "2026-12-17T19:05:29+00:00",
   "source": "yt-transcripts",
   "title": "False Gods Might Actually Be Real?! \ud83d\ude33"
+ },
+ "ytv:4Z42K1ZwFbU": {
+  "first_seen": "2026-12-30T21:46:07+00:00",
+  "source": "yt-transcripts",
+  "title": "U.N. Secretary-General Antonio Guterres Delivers Farewell Remarks"
  },
  "ytv:4ZWU4xwzejY": {
   "first_seen": "2026-12-16T08:00:34+00:00",
