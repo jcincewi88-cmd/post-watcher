@@ -1317,6 +1317,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=HVOt3F62Hps"
    },
+   "IZYfQiNR2sg": {
+    "channel": "Breaking Points",
+    "next": "2026-12-30T17:05:45+00:00",
+    "title": "The LASTING IMPACT Of Iran Contra DECADES LATER",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=IZYfQiNR2sg"
+   },
    "J0MByHi_NXA": {
     "channel": "Yahoo Finance",
     "next": "2026-12-30T15:06:00+00:00",
@@ -1442,6 +1449,13 @@
     "title": "Winter weather: Southern California braces for days of rain, flooding, mudslide threats",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=TD3C1xTLqM4"
+   },
+   "TUIh4kQz3SA": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-30T17:05:45+00:00",
+    "title": "Elon Musk doesn't want a class system in Tesla and SpaceX",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=TUIh4kQz3SA"
    },
    "UJdas6Vukzc": {
     "channel": "Fox Business",
@@ -24150,6 +24164,11 @@
   "source": "yt-transcripts",
   "title": "Sen John Kennedy to bank regulators: You're sweeping it UNDER THE RUG"
  },
+ "ytv:IZYfQiNR2sg": {
+  "first_seen": "2026-12-30T17:05:45+00:00",
+  "source": "yt-transcripts",
+  "title": "The LASTING IMPACT Of Iran Contra DECADES LATER"
+ },
  "ytv:I_CG-e0Z6sg": {
   "first_seen": "2026-12-01T22:55:27+00:00",
   "source": "yt-transcripts",
@@ -29984,6 +30003,11 @@
   "first_seen": "2026-11-25T01:50:23+00:00",
   "source": "yt-transcripts",
   "title": "two american icons"
+ },
+ "ytv:TUIh4kQz3SA": {
+  "first_seen": "2026-12-30T17:05:45+00:00",
+  "source": "yt-transcripts",
+  "title": "Elon Musk doesn't want a class system in Tesla and SpaceX"
  },
  "ytv:TUbrRQDhxEk": {
   "first_seen": "2026-12-10T16:55:31+00:00",
