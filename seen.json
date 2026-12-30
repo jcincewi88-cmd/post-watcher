@@ -1436,6 +1436,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=J0MByHi_NXA"
    },
+   "JUIr6hHPl-M": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-30T21:20:50+00:00",
+    "title": "Reddit's CEO is building the most human place on the internet\"",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=JUIr6hHPl-M"
+   },
    "JhKN5_-1ZN8": {
     "channel": "LiveNOW from FOX",
     "next": "2026-12-30T12:20:48+00:00",
@@ -25153,6 +25160,11 @@
   "first_seen": "2026-12-16T13:40:25+00:00",
   "source": "yt-transcripts",
   "title": "Why Harvey and Legora Are Spending Big on Sports Ads"
+ },
+ "ytv:JUIr6hHPl-M": {
+  "first_seen": "2026-12-30T21:20:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Reddit's CEO is building the most human place on the internet\""
  },
  "ytv:JUIuIhnNgrI": {
   "first_seen": "2026-12-10T23:05:30+00:00",
