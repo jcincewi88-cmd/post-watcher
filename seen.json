@@ -1324,6 +1324,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=Z-tcFxXCPns"
    },
+   "Ztbv7hsauEE": {
+    "channel": "Fox Business",
+    "next": "2026-12-30T01:35:36+00:00",
+    "title": "This is another example showing Trump's leader of the free world and all Dems do is react: Smiley",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Ztbv7hsauEE"
+   },
    "_RtrTVkwv_E": {
     "channel": "Shawn Ryan Show",
     "next": "2026-12-30T00:31:00+00:00",
@@ -32896,6 +32903,11 @@
   "first_seen": "2026-12-09T18:45:45+00:00",
   "source": "yt-transcripts",
   "title": "Congress to vote on competing bills as lawmakers try to avoid government shutdown"
+ },
+ "ytv:Ztbv7hsauEE": {
+  "first_seen": "2026-12-30T01:35:36+00:00",
+  "source": "yt-transcripts",
+  "title": "This is another example showing Trump's leader of the free world and all Dems do is react: Smiley"
  },
  "ytv:Zu-EGMTgn34": {
   "first_seen": "2026-12-06T17:55:39+00:00",
