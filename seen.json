@@ -1153,8 +1153,7 @@
   ],
   "warned": [
    "apify",
-   "usmint",
-   "yt-transcripts"
+   "usmint"
   ],
   "yt_channels": [
    "UC0p5jTq6Xx_DosDFxVXnWaQ",
@@ -1415,6 +1414,13 @@
     "title": "President Trump Signs the Historic Take Care of America\u2019s Veterans Act Into Law",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=i5P4T2bgXwI"
+   },
+   "jBKFgEyP_XY": {
+    "channel": "Financial Times",
+    "next": "2026-12-30T08:00:50+00:00",
+    "title": "What is Trump's endgame for Cuba? | FT #shorts",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=jBKFgEyP_XY"
    },
    "lJZZEju5bPs": {
     "channel": "The Wall Street Journal",
@@ -38228,6 +38234,11 @@
   "first_seen": "2026-12-18T13:10:28+00:00",
   "source": "yt-transcripts",
   "title": "Raw meat, Coca-Cola, and the world of alt diets | The Gray Area"
+ },
+ "ytv:jBKFgEyP_XY": {
+  "first_seen": "2026-12-30T08:00:50+00:00",
+  "source": "yt-transcripts",
+  "title": "What is Trump's endgame for Cuba? | FT #shorts"
  },
  "ytv:jBTqpxeABeM": {
   "first_seen": "2026-12-21T01:20:55+00:00",
