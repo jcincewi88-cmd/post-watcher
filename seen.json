@@ -1153,7 +1153,8 @@
   ],
   "warned": [
    "apify",
-   "usmint"
+   "usmint",
+   "yt-transcripts"
   ],
   "yt_channels": [
    "UC0p5jTq6Xx_DosDFxVXnWaQ",
@@ -1214,338 +1215,275 @@
   "yt_pending": {
    "0-SlN9heBag": {
     "channel": "Timcast IRL",
-    "next": "2026-12-30T01:40:44+00:00",
+    "next": "2026-12-30T09:30:56+00:00",
     "title": "TONIGHT: Myron Gaines | Timcast IRL",
-    "tries": 4,
+    "tries": 5,
     "url": "https://www.youtube.com/watch?v=0-SlN9heBag"
    },
    "33Le4qFGhzY": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-30T02:20:36+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "FULL EVENT: President Trump Holds a Meeting With Leaders of the Shield of the Americas - 12/29/26",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=33Le4qFGhzY"
    },
    "7oGQTcda8pw": {
     "channel": "C-SPAN",
-    "next": "2026-12-30T00:25:40+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "Washington Today (12-29-26): UN Security Council meets on U.S. military attack on Cuba",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=7oGQTcda8pw"
    },
    "90z3rP8RC2M": {
     "channel": "Guardian News",
-    "next": "2026-12-30T04:10:48+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "Cuba condemns US strikes as illegal aggression over \u2018false pretext\u2019 at UN security council",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=90z3rP8RC2M"
    },
    "9TLe7chdoCw": {
     "channel": "IMPAULSIVE",
-    "next": "2026-12-30T00:55:42+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "Mike Majlak SNAPS on Ray \ud83d\ude2d",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=9TLe7chdoCw"
    },
    "AYc907EpX9g": {
     "channel": "The Daily Wire",
-    "next": "2026-12-29T23:55:41+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "Time for their annual flag in bio update!",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=AYc907EpX9g"
    },
    "ET3pJxNtZeU": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-30T00:10:40+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "Is AI making it harder to get your first job?",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=ET3pJxNtZeU"
    },
    "EvOyk38Zflc": {
     "channel": "Yahoo Finance",
-    "next": "2026-12-30T00:55:42+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "Patrick Moorhead Says Anthropic's Tracking Controversy 'Clearly Went Across the Line'",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=EvOyk38Zflc"
    },
    "HVOt3F62Hps": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-30T00:01:00+00:00",
+    "next": "2026-12-30T07:10:56+00:00",
     "title": "INTERVIEW - Andrew McCarthy Joins Matthew Alvarez for an Interview - 12/29/25",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=HVOt3F62Hps"
-   },
-   "Hf-gzE6ctvE": {
-    "channel": "C-SPAN",
-    "next": "2026-12-30T03:50:42+00:00",
-    "title": "Opening Day of 120th Congress - U.S. Senate",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=Hf-gzE6ctvE"
-   },
-   "JeZ9xx5EQcI": {
-    "channel": "VirtualBacon",
-    "next": "2026-12-30T03:16:05+00:00",
-    "title": "Bitcoin Live: Wednesday's Plan | VirtualBacon 9:30 AM ET",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=JeZ9xx5EQcI"
    },
    "Kj17YQIqjUY": {
     "channel": "Fox Business",
-    "next": "2026-12-30T01:15:59+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "\u2018IMPERIALIST AGGRESSION\u2019: DSA condemns US strikes on Cuba",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=Kj17YQIqjUY"
    },
    "LFBMC85GG6E": {
     "channel": "Fox Business",
-    "next": "2026-12-30T00:16:02+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "\u2018ILLEGAL ACT OF WAR\u2019: DSA condemns Trump administration\u2019s Cuba strikes",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=LFBMC85GG6E"
    },
    "LQ4l5nxOEZs": {
     "channel": "Fox Business",
-    "next": "2026-12-30T04:10:48+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "Treasury, IRS propose new reporting rules for nonprofit fiscal sponsors",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=LQ4l5nxOEZs"
    },
    "MUVSdlOV6ko": {
     "channel": "Club Random Podcast",
-    "next": "2026-12-30T03:15:41+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "How Chevy Chase Found Out John Belushi Died",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=MUVSdlOV6ko"
    },
    "NNgv9OBBz1M": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-30T05:15:40+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "Trump reportedly warned of Iranian drones delivered to Cuba",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=NNgv9OBBz1M"
    },
    "O-q21nONALA": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-30T00:01:00+00:00",
+    "next": "2026-12-30T07:10:56+00:00",
     "title": "UPDATE: Diddy's release date moves up again to early January 2028",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=O-q21nONALA"
    },
    "RDIvw-VW6bM": {
     "channel": "The White House",
-    "next": "2026-12-30T00:01:23+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "President Trump Participates in a Meeting with Leaders of the Shield of the Americas",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=RDIvw-VW6bM"
    },
    "RyYNTMHaWtA": {
     "channel": "C-SPAN",
-    "next": "2026-12-30T01:30:56+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "President Trump on U.S. strikes on Cuba",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=RyYNTMHaWtA"
    },
    "TD3C1xTLqM4": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-30T04:50:44+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "Winter weather: Southern California braces for days of rain, flooding, mudslide threats",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=TD3C1xTLqM4"
    },
    "UvLnpnucDms": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-30T02:10:43+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "WATCH: Trump takes questions on US strikes in Cuba",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=UvLnpnucDms"
-   },
-   "Z-tcFxXCPns": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-30T01:36:31+00:00",
-    "title": "The 8:30 (8:30\u20139:30 a.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=Z-tcFxXCPns"
    },
    "Ztbv7hsauEE": {
     "channel": "Fox Business",
-    "next": "2026-12-30T01:35:36+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "This is another example showing Trump's leader of the free world and all Dems do is react: Smiley",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=Ztbv7hsauEE"
    },
    "_RtrTVkwv_E": {
     "channel": "Shawn Ryan Show",
-    "next": "2026-12-30T00:31:00+00:00",
+    "next": "2026-12-30T08:10:56+00:00",
     "title": "The Navy SEAL Who Refused to Die \ud83d\ude33",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=_RtrTVkwv_E"
    },
    "a7JPQZbdec0": {
     "channel": "VICE News",
-    "next": "2026-12-30T00:31:08+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "How Cubans Feel About the US Strikes on Havana",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=a7JPQZbdec0"
    },
    "aflUnGlkKhI": {
     "channel": "Right Side Broadcasting Network",
-    "next": "2026-12-30T01:20:48+00:00",
+    "next": "2026-12-30T12:10:56+00:00",
     "title": "LIVE: President Trump Holds a Meeting With Leaders of the Shield of the Americas - 12/29/26",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=aflUnGlkKhI"
    },
    "bVK0QSvEkLM": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-30T02:40:41+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "Trump calls out lawmakers over Cuba strikes",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=bVK0QSvEkLM"
    },
    "cpSsBftzKZo": {
     "channel": "Financial Times",
-    "next": "2026-12-30T00:31:00+00:00",
+    "next": "2026-12-30T08:10:56+00:00",
     "title": "China and Russia condemn US strikes on Cuba at UN Security Council meeting | FT #shorts",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=cpSsBftzKZo"
-   },
-   "d75ORkJ_i8I": {
-    "channel": "C-SPAN",
-    "next": "2026-12-30T03:50:42+00:00",
-    "title": "Opening Day of 120th Congress - House of Representatives",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=d75ORkJ_i8I"
-   },
-   "f0zw64fP124": {
-    "channel": "C-SPAN",
-    "next": "2026-12-30T04:00:48+00:00",
-    "title": "House Ceremonial Swearing-In",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=f0zw64fP124"
-   },
-   "fHpAfceJz-Q": {
-    "channel": "C-SPAN",
-    "next": "2026-12-30T04:00:48+00:00",
-    "title": "Senate Ceremonial Swearing-in",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=fHpAfceJz-Q"
    },
    "hexg3jRmLZQ": {
     "channel": "The Daily Wire",
-    "next": "2026-12-30T00:01:01+00:00",
+    "next": "2026-12-30T08:10:56+00:00",
     "title": "everyone had the week off except Marco",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=hexg3jRmLZQ"
    },
    "i3sgx89oiCw": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-30T01:30:56+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "Trump: \u2018We\u2019re going to have a free Cuba\u2019",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=i3sgx89oiCw"
    },
    "i5P4T2bgXwI": {
     "channel": "The White House",
-    "next": "2026-12-30T00:01:00+00:00",
+    "next": "2026-12-30T07:10:56+00:00",
     "title": "President Trump Signs the Historic Take Care of America\u2019s Veterans Act Into Law",
-    "tries": 1,
+    "tries": 2,
     "url": "https://www.youtube.com/watch?v=i5P4T2bgXwI"
-   },
-   "lIUCX9DgHMQ": {
-    "channel": "Guardian News",
-    "next": "2026-12-30T02:00:35+00:00",
-    "title": "UN security council holds emergency meeting on strikes in Cuba - watch live",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=lIUCX9DgHMQ"
    },
    "lJZZEju5bPs": {
     "channel": "The Wall Street Journal",
-    "next": "2026-12-30T03:21:07+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "The U.S. Struck Cuba. Will It Bring Havana to the Table\u2014or Backfire?",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=lJZZEju5bPs"
    },
    "lLtsL8w2g2E": {
     "channel": "C-SPAN",
-    "next": "2026-12-30T01:50:43+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "Secretary of State Rubio on the state of negotiations with Cuba",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=lLtsL8w2g2E"
    },
    "lOMeCFlGfQI": {
     "channel": "LiveNOW from FOX",
-    "next": "2026-12-30T02:25:35+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "FULL: Trump hosts \u2018Shield of the Americas\u2019 leaders from Mar-a-Lago",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=lOMeCFlGfQI"
    },
    "nSLMXIlumtY": {
     "channel": "Fox Business",
-    "next": "2026-12-30T03:10:38+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "THIS is designed to destabilize and to undermine: US Army Special Forces veteran",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=nSLMXIlumtY"
-   },
-   "njXyyEsFsbU": {
-    "channel": "Guardian News",
-    "next": "2026-12-30T01:25:38+00:00",
-    "title": "UN security council holds stakeout on Cuba strikes ahead of emergency meeting - watch live",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=njXyyEsFsbU"
    },
    "nkSD31dzilg": {
     "channel": "Shawn Ryan Show",
-    "next": "2026-12-30T04:45:59+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "What Navy SEALs Found at the Red Wings Crash Site \ud83d\ude14",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=nkSD31dzilg"
    },
    "oVgiYYvaI8U": {
     "channel": "Guardian News",
-    "next": "2026-12-30T00:10:40+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "'Trump did his duty' by ordering strike on Cuba, says US ambassador to the UN",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=oVgiYYvaI8U"
    },
    "oX0dV33N6hs": {
     "channel": "Shawn Ryan Show",
-    "next": "2026-12-30T02:31:00+00:00",
+    "next": "2026-12-30T12:10:56+00:00",
     "title": "Every Homeowner Needs to Hear This \ud83d\ude33",
-    "tries": 5,
+    "tries": 6,
     "url": "https://www.youtube.com/watch?v=oX0dV33N6hs"
    },
    "pnlx68-LPT0": {
     "channel": "Fox Business",
-    "next": "2026-12-30T05:25:40+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "'I would be looking for the middleman': Victoria Coates on finding a path to a deal in Cuba",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=pnlx68-LPT0"
    },
    "qIES4tbeptc": {
     "channel": "C-SPAN",
-    "next": "2026-12-30T04:10:48+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "Secretary Rubio Wants Cuba to Choose Their Own Leaders",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=qIES4tbeptc"
-   },
-   "rbLX1QwsNnk": {
-    "channel": "Yahoo Finance",
-    "next": "2026-12-30T01:45:53+00:00",
-    "title": "Sozzi Unleashed (9:30\u201310:00 a.m. ET)",
-    "tries": 6,
-    "url": "https://www.youtube.com/watch?v=rbLX1QwsNnk"
    },
    "tiVXYEhcJwo": {
     "channel": "Fox Business",
-    "next": "2026-12-30T02:46:03+00:00",
+    "next": "2026-12-30T07:00:56+00:00",
     "title": "\u2018HAVE NO FEAR, EARNINGS GROWTH IS HERE\u2019: Expert shares investment playbook",
-    "tries": 0,
+    "tries": 1,
     "url": "https://www.youtube.com/watch?v=tiVXYEhcJwo"
    },
    "xrXVAbb7Zrc": {
     "channel": "Fox Business",
-    "next": "2026-12-30T00:31:00+00:00",
+    "next": "2026-12-30T08:10:56+00:00",
     "title": "WATCH LIVE: President Trump meets with leaders of the Shield of the Americas coalition",
-    "tries": 3,
+    "tries": 4,
     "url": "https://www.youtube.com/watch?v=xrXVAbb7Zrc"
    }
   },
