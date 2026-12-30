@@ -1261,6 +1261,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=7vrt6U4YHfw"
    },
+   "8B17cWwhW1Y": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-30T16:40:40+00:00",
+    "title": "Rubio on US striking Cuba: \"We're never gonna apologize for protecting our people\"",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=8B17cWwhW1Y"
+   },
    "90z3rP8RC2M": {
     "channel": "Guardian News",
     "next": "2026-12-30T07:00:56+00:00",
@@ -18683,6 +18690,11 @@
   "first_seen": "2026-12-19T23:10:55+00:00",
   "source": "yt-transcripts",
   "title": "LONE STAR LOSS: Wealthy Texans eye MAJOR move to Florida's billionaire hub"
+ },
+ "ytv:8B17cWwhW1Y": {
+  "first_seen": "2026-12-30T16:40:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Rubio on US striking Cuba: \"We're never gonna apologize for protecting our people\""
  },
  "ytv:8BbPS9zHeec": {
   "first_seen": "2026-12-23T01:00:56+00:00",
