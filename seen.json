@@ -1212,6 +1212,13 @@
    "UCzQUP1qoWDoEbmsQxvdjxgQ"
   ],
   "yt_pending": {
+   "-3-NAwgCqnI": {
+    "channel": "Financial Times",
+    "next": "2026-12-30T13:45:38+00:00",
+    "title": "The monopoly behind Monopoly | FT #shorts",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=-3-NAwgCqnI"
+   },
    "0-SlN9heBag": {
     "channel": "Timcast IRL",
     "next": "2026-12-30T09:30:56+00:00",
@@ -13766,6 +13773,11 @@
   "first_seen": "2026-12-22T02:45:34+00:00",
   "source": "yt-transcripts",
   "title": "'A REALLY BIG MOMENT IN HISTORY\u2019: The fall of two governments could come soon"
+ },
+ "ytv:-3-NAwgCqnI": {
+  "first_seen": "2026-12-30T13:45:38+00:00",
+  "source": "yt-transcripts",
+  "title": "The monopoly behind Monopoly | FT #shorts"
  },
  "ytv:-3ILbQ4yWFs": {
   "first_seen": "2026-11-24T01:35:19+00:00",
