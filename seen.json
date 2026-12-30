@@ -1233,6 +1233,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=33Le4qFGhzY"
    },
+   "7QB4OHd3t30": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-30T13:55:43+00:00",
+    "title": "Iran urges Cuba to retaliate against US strike",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=7QB4OHd3t30"
+   },
    "7oGQTcda8pw": {
     "channel": "C-SPAN",
     "next": "2026-12-30T07:00:56+00:00",
@@ -18118,6 +18125,11 @@
   "first_seen": "2026-12-24T17:15:50+00:00",
   "source": "yt-transcripts",
   "title": "The Scariest Moment of His Life"
+ },
+ "ytv:7QB4OHd3t30": {
+  "first_seen": "2026-12-30T13:55:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Iran urges Cuba to retaliate against US strike"
  },
  "ytv:7QahpcLV_LA": {
   "first_seen": "2026-12-11T11:05:31+00:00",
