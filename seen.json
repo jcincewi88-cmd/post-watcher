@@ -1303,6 +1303,13 @@
     "tries": 3,
     "url": "https://www.youtube.com/watch?v=_RtrTVkwv_E"
    },
+   "a7JPQZbdec0": {
+    "channel": "VICE News",
+    "next": "2026-12-30T00:31:08+00:00",
+    "title": "How Cubans Feel About the US Strikes on Havana",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=a7JPQZbdec0"
+   },
    "aflUnGlkKhI": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-30T01:20:48+00:00",
@@ -33444,6 +33451,11 @@
   "first_seen": "2026-12-03T16:10:23+00:00",
   "source": "yt-transcripts",
   "title": "Supreme Court Takes On AR-15 BANS, Gun Rights Could EXPAND"
+ },
+ "ytv:a7JPQZbdec0": {
+  "first_seen": "2026-12-30T00:31:08+00:00",
+  "source": "yt-transcripts",
+  "title": "How Cubans Feel About the US Strikes on Havana"
  },
  "ytv:a9hNTHyeBkw": {
   "first_seen": "2026-11-27T20:20:32+00:00",
