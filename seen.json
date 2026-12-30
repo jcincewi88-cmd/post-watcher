@@ -1275,6 +1275,13 @@
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=HVOt3F62Hps"
    },
+   "KcQ9RnsqRKY": {
+    "channel": "Fox Business",
+    "next": "2026-12-30T08:15:49+00:00",
+    "title": "RECORD INCOME: Trump\u2019s policies credited for household income gains",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=KcQ9RnsqRKY"
+   },
    "Kj17YQIqjUY": {
     "channel": "Fox Business",
     "next": "2026-12-30T07:00:56+00:00",
@@ -24959,6 +24966,11 @@
   "first_seen": "2026-12-16T22:01:17+00:00",
   "source": "yt-transcripts",
   "title": "Sen. Elizabeth Warren thinks the Jensen Huang hearing was a wake-up call"
+ },
+ "ytv:KcQ9RnsqRKY": {
+  "first_seen": "2026-12-30T08:15:49+00:00",
+  "source": "yt-transcripts",
+  "title": "RECORD INCOME: Trump\u2019s policies credited for household income gains"
  },
  "ytv:KePWZoOkg6A": {
   "first_seen": "2026-12-08T18:55:31+00:00",
