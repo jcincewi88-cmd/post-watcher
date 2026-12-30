@@ -1310,6 +1310,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=EvOyk38Zflc"
    },
+   "G3MxQdicDSc": {
+    "channel": "Business Insider",
+    "next": "2026-12-30T17:11:08+00:00",
+    "title": "#Meta's #Hyperion data center is changing life for nearby residents. Some are moving out. #AI",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=G3MxQdicDSc"
+   },
    "HVOt3F62Hps": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-30T07:10:56+00:00",
@@ -1323,6 +1330,13 @@
     "title": "The LASTING IMPACT Of Iran Contra DECADES LATER",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=IZYfQiNR2sg"
+   },
+   "IoqSUP7R9yo": {
+    "channel": "LiveNOW from FOX",
+    "next": "2026-12-30T17:11:08+00:00",
+    "title": "El Salvador President Nayib Bukele praises President Trump",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=IoqSUP7R9yo"
    },
    "J0MByHi_NXA": {
     "channel": "Yahoo Finance",
@@ -1435,6 +1449,13 @@
     "title": "President Trump Participates in a Meeting with Leaders of the Shield of the Americas",
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=RDIvw-VW6bM"
+   },
+   "RvuRimYAIKs": {
+    "channel": "Fox Business",
+    "next": "2026-12-30T17:11:08+00:00",
+    "title": "'ESPIONAGE SUPERPOWER': Rubio reveals the DISTURBING truth about Cuban spies inside America",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=RvuRimYAIKs"
    },
    "RyYNTMHaWtA": {
     "channel": "C-SPAN",
@@ -1561,6 +1582,13 @@
     "title": "California's minimum wage increase could put you OUT of a job",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=dd5Aanzkkpc"
+   },
+   "fNhi6Bqofxs": {
+    "channel": "Fox Business",
+    "next": "2026-12-30T17:11:08+00:00",
+    "title": "Trump will NOT allow Cuba to become Caribbean Houthis",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=fNhi6Bqofxs"
    },
    "gn1axDJtUvM": {
     "channel": "LiveNOW from FOX",
@@ -22779,6 +22807,11 @@
   "source": "yt-transcripts",
   "title": "The 2026 Farm Bill fights for American farmers, providing long term certainty and other victories.\ud83c\uddfa\ud83c\uddf8"
  },
+ "ytv:G3MxQdicDSc": {
+  "first_seen": "2026-12-30T17:11:08+00:00",
+  "source": "yt-transcripts",
+  "title": "#Meta's #Hyperion data center is changing life for nearby residents. Some are moving out. #AI"
+ },
  "ytv:G4gpEr6jeBY": {
   "first_seen": "2026-12-01T14:20:35+00:00",
   "source": "yt-transcripts",
@@ -24348,6 +24381,11 @@
   "first_seen": "2026-12-26T23:05:42+00:00",
   "source": "yt-transcripts",
   "title": "This EV drove the length of Britain powered by the wind"
+ },
+ "ytv:IoqSUP7R9yo": {
+  "first_seen": "2026-12-30T17:11:08+00:00",
+  "source": "yt-transcripts",
+  "title": "El Salvador President Nayib Bukele praises President Trump"
  },
  "ytv:IpXzjIvCvQc": {
   "first_seen": "2026-12-13T06:50:26+00:00",
@@ -29168,6 +29206,11 @@
   "first_seen": "2026-12-27T19:10:50+00:00",
   "source": "yt-transcripts",
   "title": "Ken Jeong seized the chance to meet Director Park Chan-wook, even if it meant embarrassing Ronny"
+ },
+ "ytv:RvuRimYAIKs": {
+  "first_seen": "2026-12-30T17:11:08+00:00",
+  "source": "yt-transcripts",
+  "title": "'ESPIONAGE SUPERPOWER': Rubio reveals the DISTURBING truth about Cuban spies inside America"
  },
  "ytv:Rw7y3hgSH50": {
   "first_seen": "2026-11-25T01:50:23+00:00",
@@ -36513,6 +36556,11 @@
   "first_seen": "2026-11-28T19:10:25+00:00",
   "source": "yt-transcripts",
   "title": "Ian Made BIG MONEY Making Commercials in the 2000s"
+ },
+ "ytv:fNhi6Bqofxs": {
+  "first_seen": "2026-12-30T17:11:08+00:00",
+  "source": "yt-transcripts",
+  "title": "Trump will NOT allow Cuba to become Caribbean Houthis"
  },
  "ytv:fNngsUm9myk": {
   "first_seen": "2026-11-23T22:30:30+00:00",
