@@ -1485,6 +1485,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=njXyyEsFsbU"
    },
+   "nkSD31dzilg": {
+    "channel": "Shawn Ryan Show",
+    "next": "2026-12-30T04:45:59+00:00",
+    "title": "What Navy SEALs Found at the Red Wings Crash Site \ud83d\ude14",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=nkSD31dzilg"
+   },
    "oVgiYYvaI8U": {
     "channel": "Guardian News",
     "next": "2026-12-30T00:10:40+00:00",
@@ -40752,6 +40759,11 @@
   "first_seen": "2026-11-27T15:15:22+00:00",
   "source": "yt-transcripts",
   "title": "Elon Musk says he\u2019ll donate another SpaceX share to every kid in America, every year."
+ },
+ "ytv:nkSD31dzilg": {
+  "first_seen": "2026-12-30T04:45:59+00:00",
+  "source": "yt-transcripts",
+  "title": "What Navy SEALs Found at the Red Wings Crash Site \ud83d\ude14"
  },
  "ytv:nkiSrakHr40": {
   "first_seen": "2026-12-04T17:30:45+00:00",
