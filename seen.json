@@ -1233,6 +1233,13 @@
     "tries": 1,
     "url": "https://www.youtube.com/watch?v=7oGQTcda8pw"
    },
+   "7vrt6U4YHfw": {
+    "channel": "POLITICO",
+    "next": "2026-12-30T10:10:39+00:00",
+    "title": "Angie Nixon says Dems don\u2019t invest in Florida because they think it\u2019s \u2018racist\u2019 | From Oct.",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=7vrt6U4YHfw"
+   },
    "90z3rP8RC2M": {
     "channel": "Guardian News",
     "next": "2026-12-30T07:00:56+00:00",
@@ -18373,6 +18380,11 @@
   "first_seen": "2026-12-18T16:40:54+00:00",
   "source": "yt-transcripts",
   "title": "Bitcoin Live: Monday's Plan | VirtualBacon 9:00 AM ET"
+ },
+ "ytv:7vrt6U4YHfw": {
+  "first_seen": "2026-12-30T10:10:39+00:00",
+  "source": "yt-transcripts",
+  "title": "Angie Nixon says Dems don\u2019t invest in Florida because they think it\u2019s \u2018racist\u2019 | From Oct."
  },
  "ytv:7z4b5DOKof4": {
   "first_seen": "2026-12-07T10:45:29+00:00",
