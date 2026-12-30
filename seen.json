@@ -1233,6 +1233,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=AYc907EpX9g"
    },
+   "ET3pJxNtZeU": {
+    "channel": "Yahoo Finance",
+    "next": "2026-12-30T00:10:40+00:00",
+    "title": "Is AI making it harder to get your first job?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=ET3pJxNtZeU"
+   },
    "HVOt3F62Hps": {
     "channel": "Right Side Broadcasting Network",
     "next": "2026-12-30T00:01:00+00:00",
@@ -1344,6 +1351,13 @@
     "title": "UN security council holds stakeout on Cuba strikes ahead of emergency meeting - watch live",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=njXyyEsFsbU"
+   },
+   "oVgiYYvaI8U": {
+    "channel": "Guardian News",
+    "next": "2026-12-30T00:10:40+00:00",
+    "title": "'Trump did his duty' by ordering strike on Cuba, says US ambassador to the UN",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=oVgiYYvaI8U"
    },
    "oX0dV33N6hs": {
     "channel": "Shawn Ryan Show",
@@ -21472,6 +21486,11 @@
   "source": "yt-transcripts",
   "title": "Bitcoin, Gold and Anthropic: Where the Money Goes Next"
  },
+ "ytv:ET3pJxNtZeU": {
+  "first_seen": "2026-12-30T00:10:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Is AI making it harder to get your first job?"
+ },
  "ytv:ETKCmPlXAc0": {
   "first_seen": "2026-12-29T20:45:45+00:00",
   "source": "yt-transcripts",
@@ -40846,6 +40865,11 @@
   "first_seen": "2026-12-03T19:15:31+00:00",
   "source": "yt-transcripts",
   "title": "HUANG UNDER FIRE: Chinese spy allegations, chip smuggling take center stage at Nvidia hearing"
+ },
+ "ytv:oVgiYYvaI8U": {
+  "first_seen": "2026-12-30T00:10:40+00:00",
+  "source": "yt-transcripts",
+  "title": "'Trump did his duty' by ordering strike on Cuba, says US ambassador to the UN"
  },
  "ytv:oWBCVdWNWmo": {
   "first_seen": "2026-12-04T20:45:31+00:00",
