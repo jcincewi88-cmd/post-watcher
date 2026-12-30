@@ -1408,6 +1408,13 @@
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=lIUCX9DgHMQ"
    },
+   "lLtsL8w2g2E": {
+    "channel": "C-SPAN",
+    "next": "2026-12-30T01:50:43+00:00",
+    "title": "Secretary of State Rubio on the state of negotiations with Cuba",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=lLtsL8w2g2E"
+   },
    "njXyyEsFsbU": {
     "channel": "Guardian News",
     "next": "2026-12-30T01:25:38+00:00",
@@ -39308,6 +39315,11 @@
   "first_seen": "2026-12-08T21:00:43+00:00",
   "source": "yt-transcripts",
   "title": "Megan Kohler Gives Latest Update on Ohio's Political Landscape Following Midterms - 12/08/26"
+ },
+ "ytv:lLtsL8w2g2E": {
+  "first_seen": "2026-12-30T01:50:43+00:00",
+  "source": "yt-transcripts",
+  "title": "Secretary of State Rubio on the state of negotiations with Cuba"
  },
  "ytv:lMLEsEtJH7Q": {
   "first_seen": "2026-11-23T22:30:30+00:00",
