@@ -1317,6 +1317,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=DFJ19MOl9Wk"
    },
+   "Dq7gY9Q2lw4": {
+    "channel": "Andrew Huberman",
+    "next": "2026-12-30T17:50:36+00:00",
+    "title": "HOW MOVEMENT INCREASES MENTAL & PHYSICAL ENERGY & \u201cERASES\u201d LOW MOTIVATION",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Dq7gY9Q2lw4"
+   },
    "ET3pJxNtZeU": {
     "channel": "Yahoo Finance",
     "next": "2026-12-30T07:00:56+00:00",
@@ -1344,6 +1351,13 @@
     "title": "INTERVIEW - Andrew McCarthy Joins Matthew Alvarez for an Interview - 12/29/25",
     "tries": 2,
     "url": "https://www.youtube.com/watch?v=HVOt3F62Hps"
+   },
+   "Hc_cQZkUyws": {
+    "channel": "C-SPAN",
+    "next": "2026-12-30T17:50:36+00:00",
+    "title": "Rubio: Cuban people deserve \"a voice\"",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=Hc_cQZkUyws"
    },
    "IZYfQiNR2sg": {
     "channel": "Breaking Points",
@@ -21666,6 +21680,11 @@
   "source": "yt-transcripts",
   "title": "HIDDEN DANGER: AI insider addresses what's LURKING behind our screens"
  },
+ "ytv:Dq7gY9Q2lw4": {
+  "first_seen": "2026-12-30T17:50:36+00:00",
+  "source": "yt-transcripts",
+  "title": "HOW MOVEMENT INCREASES MENTAL & PHYSICAL ENERGY & \u201cERASES\u201d LOW MOTIVATION"
+ },
  "ytv:Dr71mvasOyY": {
   "first_seen": "2026-12-10T23:30:29+00:00",
   "source": "yt-transcripts",
@@ -23805,6 +23824,11 @@
   "first_seen": "2026-11-26T18:10:27+00:00",
   "source": "yt-transcripts",
   "title": "Did They Just Find Noah's Ark?! \ud83e\udd2f"
+ },
+ "ytv:Hc_cQZkUyws": {
+  "first_seen": "2026-12-30T17:50:36+00:00",
+  "source": "yt-transcripts",
+  "title": "Rubio: Cuban people deserve \"a voice\""
  },
  "ytv:HcanZcCb0NI": {
   "first_seen": "2026-12-10T16:25:25+00:00",
