@@ -1153,8 +1153,7 @@
   ],
   "warned": [
    "apify",
-   "usmint",
-   "yt-transcripts"
+   "usmint"
   ],
   "yt_channels": [
    "UC0p5jTq6Xx_DosDFxVXnWaQ",
@@ -1373,6 +1372,13 @@
     "title": "LIVE: President Trump Holds a Meeting With Leaders of the Shield of the Americas - 12/29/26",
     "tries": 6,
     "url": "https://www.youtube.com/watch?v=aflUnGlkKhI"
+   },
+   "b3GFgPM6puM": {
+    "channel": "Fox Business",
+    "next": "2026-12-30T07:10:40+00:00",
+    "title": "House Democrats vow to introduce War Powers Resolution on Cuba",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=b3GFgPM6puM"
    },
    "bVK0QSvEkLM": {
     "channel": "LiveNOW from FOX",
@@ -33991,6 +33997,11 @@
   "first_seen": "2026-11-24T01:35:19+00:00",
   "source": "yt-transcripts",
   "title": "Nvidia Earnings: The Chip Company Enters Its Post-Huang Era"
+ },
+ "ytv:b3GFgPM6puM": {
+  "first_seen": "2026-12-30T07:10:40+00:00",
+  "source": "yt-transcripts",
+  "title": "House Democrats vow to introduce War Powers Resolution on Cuba"
  },
  "ytv:b3Xx-0-6M2o": {
   "first_seen": "2026-12-11T21:05:35+00:00",
