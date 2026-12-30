@@ -1296,6 +1296,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=Bz57m7f2WNc"
    },
+   "C1Lhl7Gs8m4": {
+    "channel": "The Wall Street Journal",
+    "next": "2026-12-30T17:40:50+00:00",
+    "title": "How Ukraine Became a Testing Ground for AI Therapy | WSJ",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=C1Lhl7Gs8m4"
+   },
    "Ca5dy9PsIb8": {
     "channel": "Yahoo Finance",
     "next": "2026-12-30T17:15:37+00:00",
@@ -1596,6 +1603,13 @@
     "title": "California's minimum wage increase could put you OUT of a job",
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=dd5Aanzkkpc"
+   },
+   "ezoshioqWVU": {
+    "channel": "VirtualBacon",
+    "next": "2026-12-30T17:40:50+00:00",
+    "title": "Can Any Altcoin Be Made Quantum Proof?",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=ezoshioqWVU"
    },
    "fNhi6Bqofxs": {
     "channel": "Fox Business",
@@ -20715,6 +20729,11 @@
   "source": "yt-transcripts",
   "title": "\"PERFECT STORM\": NASA, Nuke Facility HACKED In Latest AI Incidents"
  },
+ "ytv:C1Lhl7Gs8m4": {
+  "first_seen": "2026-12-30T17:40:50+00:00",
+  "source": "yt-transcripts",
+  "title": "How Ukraine Became a Testing Ground for AI Therapy | WSJ"
+ },
  "ytv:C3r7Koa1KPc": {
   "first_seen": "2026-12-07T11:45:27+00:00",
   "source": "yt-transcripts",
@@ -36439,6 +36458,11 @@
   "first_seen": "2026-11-23T22:30:30+00:00",
   "source": "yt-transcripts",
   "title": "Paddy Pimblett on His Famous Choke and His Next Fight"
+ },
+ "ytv:ezoshioqWVU": {
+  "first_seen": "2026-12-30T17:40:50+00:00",
+  "source": "yt-transcripts",
+  "title": "Can Any Altcoin Be Made Quantum Proof?"
  },
  "ytv:f-6DgUvIMog": {
   "first_seen": "2026-11-24T01:35:19+00:00",
