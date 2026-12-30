@@ -1688,6 +1688,13 @@
     "tries": 0,
     "url": "https://www.youtube.com/watch?v=wqzkwDHsBzw"
    },
+   "x7yXNdatWv4": {
+    "channel": "The Daily Show",
+    "next": "2026-12-30T16:10:40+00:00",
+    "title": "Gemma Chan on how her character grapples with difficult parenting dynamics in her film \u201cJosephine\u201d",
+    "tries": 0,
+    "url": "https://www.youtube.com/watch?v=x7yXNdatWv4"
+   },
    "xrXVAbb7Zrc": {
     "channel": "Fox Business",
     "next": "2026-12-30T08:10:56+00:00",
@@ -45790,6 +45797,11 @@
   "first_seen": "2026-12-12T15:10:29+00:00",
   "source": "yt-transcripts",
   "title": "How This Coat Transformed John Turturro into a Pickpocket"
+ },
+ "ytv:x7yXNdatWv4": {
+  "first_seen": "2026-12-30T16:10:40+00:00",
+  "source": "yt-transcripts",
+  "title": "Gemma Chan on how her character grapples with difficult parenting dynamics in her film \u201cJosephine\u201d"
  },
  "ytv:x8dizJXQBlo": {
   "first_seen": "2026-12-24T23:10:37+00:00",
